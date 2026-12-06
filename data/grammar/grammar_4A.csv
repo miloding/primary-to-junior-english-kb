@@ -1,0 +1,28 @@
+﻿grammar_id,book,unit,语法点,核心句型,要求层级,来源板块,先修(prerequisite),出题提示,edition_status
+4A-U1-1,4A,Unit 1,情态动词 can / can't 表示能力（陈述句）,主语 + can / can't + 动词原形.,核心,In focus + Check it,3A-U3-4; 3A-U4-4,can 后接动词原形，主语三单时也不加 s（He can run，不是 He cans/can runs）,正式本
+4A-U1-2,4A,Unit 1,一般疑问句 Can you…? 及回答,"Can you + 动词原形? — Yes, I can. / No, I can't.",核心,In focus + Check it,4A-U1-1; 3B-U3-2,用什么问用什么答：Can…? → can / can't,正式本
+4A-U1-3,4A,Unit 1,can't = cannot,can + not = can't,核心,Tip,4A-U1-1,,正式本
+4A-U1-4,4A,Unit 1,副词修饰动词 fast / high / far / well,run fast / jump high / jump far / play well,核心(词块),In focus / Fuel up,4A-U1-1,副词放动词（短语）后；very 修饰副词,正式本
+4A-U1-5,4A,Unit 1,like + doing（复现）/ because of（感知）,I like + 动词-ing (and + 动词-ing).,复现 / 感知,Get ready / Speed up,3B-U4-1,,正式本
+4A-U1-6,4A,Unit 1,否定祈使句 Don't… / Never…,Don't + 动词原形 + …! / Never + 动词原形!,感知,Fuel up,3A-U5-4,,正式本
+4A-U2-1,4A,Unit 2,May I…? 请求许可,May I + 动词原形? — Yes. / Sure.,核心,In focus + Check it,4A-U1-2,礼貌请求：May I…?（我可以…吗）,正式本
+4A-U2-2,4A,Unit 2,Can you (help me) + 动词原形…? 请求帮助,Can you help me + 动词原形…? / Can you + 动词短语?,核心,In focus + Check it,4A-U1-2,help sb do sth（help me clean，不加 to）；对比 Can you…? 问能力 vs 请求,正式本
+4A-U2-3,4A,Unit 2,家务动词短语,wash the dishes / make the bed / sweep the floor / take out the rubbish / clean the table,核心(词块),Get ready,—,动词与名词搭配题,正式本
+4A-U2-4,4A,Unit 2,need to + 动词原形（感知）,I need to + 动词原形 + ….,感知,Start up,3B-U6-3,,正式本
+4A-U2-5,4A,Unit 2,一般现在时三单（叙述）,主语（三单）+ 动词-s / loves + 动词-ing + …. / 主语 + can….,感知,Start up 活动2,3B-U4-2,,正式本
+4A-U3-1,4A,Unit 3,询问天气 What's the weather like? — It's + 天气形容词,What's the weather like? — It's sunny and warm.,核心,In focus + Check it,3A-U3-1,天气形容词 sunny / cloudy / windy / rainy / snowy（名词 + y）；It's 后不加 a（自评单提示：描述天气用 It's…）,正式本
+4A-U3-2,4A,Unit 3,名词 → 形容词（+y）,sun → sunny; cloud → cloudy; wind → windy; rain → rainy; snow → snowy,核心(构词),Get ready / Start up,4A-U3-1,sun → sunny 双写 n,正式本
+4A-U3-3,4A,Unit 3,We can + 动词 / Let's + 动词（复现）,We can go out to + 动词原形. / Let's + 动词原形!,复现,Start up,4A-U1-1; 3A-U1-5,天气与活动结合,正式本
+4A-U3-4,4A,Unit 3,一般现在时三单（叙述，故事）,主语（三单）+ 动词-s + …; It never + 动词-s!,感知,Speed up,3B-U5-3,never + 三单,正式本
+4A-U4-1,4A,Unit 4,询问最喜欢的季节 What's your favourite season? — I like… best.,What's your favourite season? — I like spring best.,核心,In focus + Check it,3B-U3-1,like … best 结构,正式本
+4A-U4-2,4A,Unit 4,Why…? — Because…,Why do you like…? — Because….,核心(感知),Start up / In focus,4A-U4-1,because 为本册黑体词（Unit 1）,正式本
+4A-U4-3,4A,Unit 4,in + 季节；can 谈季节活动,I can + 动词 + in + 季节.,核心,In focus + 自评单,4A-U1-1,季节前用 in，不加 the（in spring）,正式本
+4A-U4-4,4A,Unit 4,I don't like…（复现）/ They are + 形容词,I don't like + 季节/事物. / It's + 形容词.,复现,Start up,3B-U3-1,,正式本
+4A-U5-1,4A,Unit 5,询问出行方式 How do we get there? — Let's go / We go by….,How do we get there? — We go by + 交通工具. / Let's go by + 交通工具.,核心,In focus + Check it,3B-U3-2; 3A-U1-5,by + 交通工具（不加冠词）；步行 on foot（自评单提示：We go on foot.）,正式本
+4A-U5-2,4A,Unit 5,by + 交通工具 / on foot,by bus / by car / by train / by plane / by ship / on foot,核心,In focus / Speed up,4A-U5-1,on foot 不说 by foot——易错点,正式本
+4A-U5-3,4A,Unit 5,Let's + 动词原形（提议，复现）,Let's go for a + 名词. / Let's meet in + 时间段.,复现,Start up,3A-U1-5,,正式本
+4A-U5-4,4A,Unit 5,We've got… / It comes from…（叙述，感知）,We've got a lot of + 名词. / It comes from + 地点 + by + 交通方式!,感知,Speed up,3B-U2-1,,正式本
+4A-U6-1,4A,Unit 6,指路祈使句 Go straight on. / Turn left / right.,Go straight on (to…). Turn left / right (at…).,核心,In focus + Check it,3A-W-3; 3A-U6-5,祈使句以动词原形开头；at + 地点,正式本
+4A-U6-2,4A,Unit 6,"问路 Can you tell me the way to…, please?","Can you tell me the way to the…, please? — Sure. Go straight….",核心,In focus 活动4,4A-U2-2,,正式本
+4A-U6-3,4A,Unit 6,一般现在时第三人称单数（叙述动作）,Where does she go? — She turns right / goes straight on.,核心(故事主线),Start up 标题 + 课文,3B-U4-2; 3B-U5-3,does 问句首次出现：Where does she go? 动词还原；回答动词 +s / +es,正式本
+4A-U6-4,4A,Unit 6,方位 on your right / left; first / then 顺序,"The + 地点 + is on your + 方位. / First…, then…",感知,Speed up,3A-U6-2,,正式本

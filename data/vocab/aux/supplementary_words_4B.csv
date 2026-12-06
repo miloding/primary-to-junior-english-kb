@@ -1,0 +1,23 @@
+﻿type,word,中文,book,备注,edition_status
+proper_noun,Jake,杰克,4B,OCR,正式本
+proper_noun,Jay,杰伊,4B,OCR 释义识别差，按常用译名补全,正式本
+proper_noun,Ray,雷,4B,OCR 释义识别差，按常用译名补全,正式本
+proper_noun,Zach,扎克,4B,OCR 释义识别差，按常用译名补全,正式本
+proper_noun,Aki,秋（OCR，存疑）,4B,OCR 释义识别差，按常用译名补全,正式本
+proper_noun,Australia,澳大利亚,4B,OCR,正式本
+proper_noun,Japan,日本,4B,OCR,正式本
+proper_noun,Brazil,巴西,4B,OCR,正式本
+proper_noun,Italy,意大利,4B,OCR,正式本
+proper_noun,Beijing opera,京剧,4B,OCR,正式本
+plays,sell,卖，售出,4B,OCR,正式本
+plays,wife,妻子,4B,OCR 释义识别差，按常用译名补全,正式本
+plays,himself,他自己,4B,OCR,正式本
+plays,pass away,去世,4B,OCR 释义识别差，按常用译名补全,正式本
+plays,wave,挥手，招手,4B,OCR,正式本
+plays,servant,仆人，佣人,4B,OCR,正式本
+plays,funny,使人发笑的，滑稽的,4B,OCR,正式本
+plays,Your Majesty,陛下（对国王或女王的称呼）,4B,OCR,正式本
+plays,throw,投，扔,4B,OCR 释义识别差，按常用译名补全,正式本
+plays,ground,地，地面,4B,OCR,正式本
+plays,loudly,响亮地，大声地,4B,OCR,正式本
+plays,musician,乐师,4B,OCR,正式本

@@ -1,0 +1,30 @@
+﻿grammar_id,book,unit,语法点,核心句型,要求层级,来源板块,先修(prerequisite),出题提示,edition_status
+5A-U1-1,5A,Unit 1,情态动词 should 提建议,You should + 动词原形.,核心,In focus,4B-U2-4; 4A-U1-1,should 后接动词原形，没有人称变化,正式本
+5A-U1-2,5A,Unit 1,否定祈使句 Don't + 动词原形,Don't + 动词原形 + too much + (名词)!,核心,In focus / Wrap up,4A-U1-6,Don't + 动词原形 与 You shouldn't 意义接近,正式本
+5A-U1-3,5A,Unit 1,too much / so much / a lot of / a few / enough（数量表达）,too much + 不可数 / a few + 可数复数,核心(语义),Start up / Speed up,4B-U5-1,much 修饰不可数，a few 修饰可数复数（本单元 a few 为词表词）,正式本
+5A-U1-4,5A,Unit 1,一般现在时 + 频度副词 always / often,主语 + always / often + 动词 + …. / I often feel + 形容词.,核心(复现),Speed up,4B-U1-2,always 为本单元黑体词；频度副词位置,正式本
+5A-U1-5,5A,Unit 1,副词 slowly / fast 修饰动词,主语 + should + 动词原形 + 副词（slowly / fast）.,核心,Speed up,4A-U1-4,形容词 slow + ly → 副词,正式本
+5A-U1-6,5A,Unit 1,What … have you got? / I want…（复现）,What + 名词 + have you got now? / What do you want to + 动词原形?,复现,Start up,3B-U2-1; 3B-U6-3,,正式本
+5A-U2-1,5A,Unit 2,祈使句（肯定/否定）Take it. / Don't throw it away.,动词原形… / Don't + 动词原形….,核心,In focus,5A-U1-2,动副短语 throw away / take away + 代词时代词放中间（throw it away）——易错点,正式本
+5A-U2-2,5A,Unit 2,give sth to sb / give sb sth,"Give + 物 + to + 宾格代词, please. / Give me + 物.",核心,Start up / In focus 活动4,3A-U6-5,双宾语两种结构转换,正式本
+5A-U2-3,5A,Unit 2,Let's be + 形容词 / make use of / keep sth + 形容词,Let's be + 形容词 + to + 名词. / They keep + 宾语 + 形容词.,感知,In focus 活动3,3A-U1-5,,正式本
+5A-U2-4,5A,Unit 2,because / so 连接原因与结果（感知）,"…, so we + 过去式 + …. / … because + 句子.",感知,In focus 活动3,4A-U4-2,made 为一般过去时首次感知（5B 才系统学）,正式本
+5A-U2-5,5A,Unit 2,步骤说明（祈使句 + 序号）,Open the…. / Make it + 形容词. / Put it into….,感知,Speed up,4A-U6-1,为 6A U4 First/Next/Then/Last 铺垫,正式本
+5A-U3-1,5A,Unit 3,并列连词 and / but 连接句子,"…, and… / …, but…",核心,In focus,4A-U4-2,and 表顺承/并列，but 表转折,正式本
+5A-U3-2,5A,Unit 3,原因状语 because,… because ….,核心,In focus,4A-U4-2; 5A-U3-1,because 引出原因；and / because / but 三选一填空,正式本
+5A-U3-3,5A,Unit 3,一般现在时三单叙述（故事）,主语（三单）+ 动词-s + 形容词. / 主语 + sits down next to + 宾格代词.,复现,Start up,4A-U6-3,,正式本
+5A-U3-4,5A,Unit 3,may 表示可能（感知）,主语 + may (not) + 动词原形 + ….,感知,Start up,—,,正式本
+5A-U4-1,5A,Unit 4,一般将来时 be going to + 动词原形（陈述）,I'm / We're / She's going to + 动词原形.,核心,In focus,4B-U2-1,be 随主语变化 + going to + 动词原形；表示计划、打算,正式本
+5A-U4-2,5A,Unit 4,There is going to be…,There is going to be + 名词.,核心,Start up / In focus 活动3,4B-U5-1; 5A-U4-1,不说 There is going to have,正式本
+5A-U4-3,5A,Unit 4,将来时间状语 tomorrow / next month / next time,… tomorrow / next month,核心,In focus,5A-U4-1,,正式本
+5A-U4-4,5A,Unit 4,How can you…better? / 一般现在时（叙述）,How can you + 动词原形 + 比较级? （一般现在时叙述）,感知,In focus 活动4,4A-U1-2,better 比较级首次感知（6A U2 系统学）,正式本
+5A-U4-5,5A,Unit 4,have to + 动词原形（感知）,主语 + have / has to + 动词原形 + ….,感知,Speed up,—,,正式本
+5A-U5-1,5A,Unit 5,一般将来时 will / won't（陈述）,It will + 动词原形. / They won't….,核心,In focus,5A-U4-1,will 后接动词原形，没有人称变化；won't = will not,正式本
+5A-U5-2,5A,Unit 5,"一般疑问句 Will it…? — Yes, it will. / No, it won't.","Will it + 动词原形? — Yes, it will. / No, it won't.",核心,In focus,5A-U5-1,,正式本
+5A-U5-3,5A,Unit 5,特殊疑问句 What will it do? / Where will…?,What will + 主语 + do?,核心,In focus / Speed up,5A-U5-2,,正式本
+5A-U5-4,5A,Unit 5,There will be…（感知）,There will be + 名词.,感知,Speed up,4B-U5-1; 5A-U5-1,,正式本
+5A-U5-5,5A,Unit 5,We'll = We will 等缩写,We'll / I'll / won't,核心,Start up,5A-U5-1,,正式本
+5A-U6-1,5A,Unit 6,be going to 谈节日计划（复现+扩展）,What … are you going to make? / How are you going to + 动词原形? — I'm going to….,核心,In focus,5A-U4-1,特殊疑问词 + be + 主语 + going to + do,正式本
+5A-U6-2,5A,Unit 6,will 与 be going to 并用（预测 vs 计划）,I'll + 动词原形 + …. / They will be + 形容词!,核心(复现),Start up / In focus / Speed up,5A-U5-1,计划用 be going to；临时决定/预测用 will（小学阶段只需感知区别）,正式本
+5A-U6-3,5A,Unit 6,want to + 动词原形 / What is your favourite…?（复现）,I want to + 动词原形 + …. / What is your favourite + 名词?,复现,Start up / In focus,3B-U6-3; 4A-U4-1,,正式本
+5A-U6-4,5A,Unit 6,Please don't…（否定祈使，复现）,Please don't + 动词原形 + ….,复现,Speed up,5A-U2-1,,正式本

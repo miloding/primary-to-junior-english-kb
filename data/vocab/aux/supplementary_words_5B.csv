@@ -1,0 +1,40 @@
+﻿type,word,中文,book,备注,edition_status
+proper_noun,Simba,辛巴（《狮子王》主角）,5B,OCR,正式本
+proper_noun,Sherlock Holmes,夏洛克·福尔摩斯,5B,OCR,正式本
+proper_noun,Tom Sawyer,汤姆·索亚,5B,OCR,正式本
+proper_noun,Frances Hodgson Burnett,弗朗西丝·霍奇森·伯内特,5B,OCR,正式本
+proper_noun,Colin,科林,5B,OCR,正式本
+proper_noun,Dickon,迪康,5B,OCR 释义识别差，按常用译名补全,正式本
+proper_noun,Roald Dahl,罗尔德·达尔,5B,OCR 释义识别差，按常用译名补全,正式本
+proper_noun,Samuel Pepys,塞缪尔·佩皮斯,5B,OCR 释义识别差，按常用译名补全,正式本
+proper_noun,Jim Burton,吉姆·伯顿,5B,OCR 释义识别差，按常用译名补全,正式本
+proper_noun,Sharp,夏普,5B,OCR,正式本
+proper_noun,Susan,苏珊,5B,OCR 释义识别差，按常用译名补全,正式本
+proper_noun,York,约克,5B,OCR,正式本
+proper_noun,National Museum of China,中国国家博物馆,5B,OCR,正式本
+proper_noun,the Party,（指the Communist Party of China）中国共产党,5B,OCR,正式本
+proper_noun,the Tang Dynasty,唐代,5B,OCR,正式本
+proper_noun,the Silk Road,丝绸之路,5B,OCR,正式本
+proper_noun,River Thames,泰晤士河,5B,OCR,正式本
+proper_noun,Peking University,北京大学,5B,OCR,正式本
+proper_noun,Mogao Caves,莫高窟,5B,OCR 释义识别差，按常用译名补全,正式本
+plays,ugly,丑陋的,5B,OCR 释义识别差，按常用译名补全,正式本
+plays,duckling,小鸭，幼鸭,5B,OCR,正式本
+plays,sheep,羊,5B,OCR 释义识别差，按常用译名补全,正式本
+plays,grey,灰色的,5B,OCR,正式本
+plays,quietly,轻声地，悄声地,5B,OCR,正式本
+plays,swan,天鹅,5B,OCR 释义识别差，按常用译名补全,正式本
+plays,Matilda,玛蒂尔达,5B,OCR,正式本
+plays,Mrs,太太，夫人,5B,OCR 释义识别差，按常用译名补全,正式本
+plays,Phelps,费尔普斯,5B,OCR,正式本
+plays,surprised,吃惊的，惊奇的,5B,OCR,正式本
+plays,grown-up,成年人，大人,5B,OCR,正式本
+plays,might,也许，可能，大概,5B,OCR,正式本
+plays,Great Expectations,《远大前程》,5B,OCR,正式本
+plays,Charles Dickens,查尔斯·狄更斯,5B,OCR,正式本
+plays,owner,主人，所有人,5B,OCR,正式本
+plays,tag,标签，标牌,5B,OCR,正式本
+plays,possible,可能的，可能做到的，可能实现的,5B,OCR,正式本
+plays,map,地图,5B,OCR,正式本
+plays,check,检查，核查，审查,5B,OCR,正式本
+plays,cup,一杯之量,5B,OCR,正式本

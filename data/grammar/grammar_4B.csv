@@ -1,0 +1,27 @@
+﻿grammar_id,book,unit,语法点,核心句型,要求层级,来源板块,先修(prerequisite),出题提示,edition_status
+4B-U1-1,4B,Unit 1,询问职业 What does he / she do? — He's / She's a(n)…,What does he / she do? — He's / She's a + 职业.,核心,In focus + Check it,4A-U6-3; 3B-U1-5,does 问句中动词用原形 do；回答用 be + a / an + 职业（an engineer 类注意 an）,正式本
+4B-U1-2,4B,Unit 1,一般现在时第三人称单数 + 频度副词 often,He often works…. / He uses….,核心(课文主线),Start up,4A-U6-3,often 放实义动词前；动词 +s,正式本
+4B-U1-3,4B,Unit 1,"一般疑问句 Is he a…? — No, he isn't.","Is he a farmer? — No, he isn't.",复现,Start up,3A-U2-3,,正式本
+4B-U1-4,4B,Unit 1,一般现在时复数主语（职业与工作时间）,Bus drivers work at night.,感知,Speed up,4B-U1-2,复数主语动词原形 vs 单数主语 +s 对比,正式本
+4B-U1-5,4B,Unit 1,want to be + 职业（感知）,What do you want to be?,感知,Wrap up / Hit it big,3B-U6-3,,正式本
+4B-U2-1,4B,Unit 2,现在进行时 be + doing：一般疑问句及回答,"Is he / she + doing? — Yes, he / she is. / No, … isn't.",核心,In focus + Check it,3A-U1-1; 3B-U4-1,本套书现在进行时首次作为核心；be 动词随主语变化,正式本
+4B-U2-2,4B,Unit 2,现在进行时陈述句 I'm feeling / doing…,主语 + be + 动词-ing + 副词. （I'm / They're + 动词-ing）,核心,In focus + Check it,4B-U2-1,,正式本
+4B-U2-3,4B,Unit 2,感受形容词 be + happy / sad / excited / angry,I'm so excited. / She's sad.,核心(词汇+句型),Start up / Speed up,3A-U1-1,,正式本
+4B-U2-4,4B,Unit 2,can't + 动词 / Don't be + 形容词 / should（感知）,主语 + can't + 动词原形. / Don't be + 形容词. / I shouldn't + 动词原形 + …,感知,Start up / Speed up,4A-U1-1; 4A-U1-6,should 为本单元黑体词，5A U1 才成为核心,正式本
+4B-U3-1,4B,Unit 3,现在进行时特殊疑问句 What are you doing / looking at?,What are you + doing? — I'm + doing.,核心,In focus + Check it,4B-U2-1,特殊疑问词 + be + 主语 + doing,正式本
+4B-U3-2,4B,Unit 3,Why are you + doing?,Why are you + 动词-ing?,核心,Speed up + Check it,4B-U3-1,,正式本
+4B-U3-3,4B,Unit 3,现在进行时第三人称 She's / They're + doing,She's / He's / They're + 动词-ing + (副词). / Everyone's + 动词-ing + ….,核心,Start up / Speed up,4B-U2-2,everyone 作主语用 is（Everyone's）,正式本
+4B-U3-4,4B,Unit 3,be good at + doing,I'm (not) good at + doing.,核心(词块),Speed up 活动2,3B-U4-1,at 后用动名词,正式本
+4B-U3-5,4B,Unit 3,一般现在时三单 vs 现在进行时（感知）,主语（三单）+ 动词-s + so + 副词. / He's + 动词-ing + so + 副词.,感知,Speed up,4B-U3-3; 3B-U4-2,两种时态对比,正式本
+4B-U4-1,4B,Unit 4,现在进行时（复数）What are you doing? — We're + doing.,What are you doing? — We're digging.,核心,In focus + Check it,4B-U3-1,,正式本
+4B-U4-2,4B,Unit 4,"Are … + doing? — Yes, they are. / Why aren't…?","Are your seeds growing? — Yes, they are.",核心,In focus,4B-U2-1,,正式本
+4B-U4-3,4B,Unit 4,动词 -ing 形式拼写规则,dig → digging; make → making,核心,Tips,3B-U4-1,"双写（dig, run, swim, sit）/ 去 e（make, take, write）/ 直接 +ing",正式本
+4B-U4-4,4B,Unit 4,一般现在时三单 + want to / can（叙述，感知）,He wants to + 动词原形 + …. / He can + 动词原形 + ….,感知,Speed up,4B-U1-2,will 首次感知（本单元黑体词）,正式本
+4B-U5-1,4B,Unit 5,There be 句型陈述 There is / There are…,There is a + 单数. / There are + 复数.,核心,In focus + Check it,3A-U6-2; 3B-U1-3,就近原则：There is + 单数 / 不可数；There are + 复数,正式本
+4B-U5-2,4B,Unit 5,There be 一般疑问句 Is / Are there…? 及回答；any,"Are there any…? — Yes, there are. / No, there aren't.",核心,In focus + Check it,4B-U5-1,疑问句、否定句用 any，肯定句用 some,正式本
+4B-U5-3,4B,Unit 5,"现在进行时（复现）Are you drawing? — No, I'm writing…","Are you drawing? — No, I'm writing Chinese words.",复现,Start up,4B-U2-1,,正式本
+4B-U5-4,4B,Unit 5,look like…（感知）,主语 + look like + 名词.,感知,Start up,—,,正式本
+4B-U6-1,4B,Unit 6,现在进行时谈穿着 What are you / is he wearing? — I'm / He's wearing…,What's + 人名 + wearing? — He's / She's wearing + 衣物.,核心,In focus + Check it,4B-U3-1,,正式本
+4B-U6-2,4B,Unit 6,现在进行时问答（综合）,What are you doing? — I'm looking for…. / Are you + 动词-ing + …?,核心,In focus,4B-U2-1; 4B-U3-1,look for（寻找）vs look at（看）,正式本
+4B-U6-3,4B,Unit 6,成双名词常用复数 shorts / trousers,shorts / trousers（复数形式）,核心(词汇语法),Get ready / In focus,3B-U2-4,不说 a shorts,正式本
+4B-U6-4,4B,Unit 6,too + 形容词 / I have an idea（感知）,It's + 形容词 + for me. / too + 形容词,感知,Start up,—,,正式本

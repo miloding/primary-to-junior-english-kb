@@ -1,0 +1,1415 @@
+﻿word,中文,type,first_book,first_unit,first_unit_title,首次词表级别,order_key,listed_in(所有出现的册/单元),bold_in(黑体所在册/单元),textbook_first_seen(课文中最早检出),备注,status,status_cn,status_from,edition_status
+a (an),一（个）,词表词,3A,Welcome,Welcome to school,黑体(课标二级必掌握),0,3A Welcome,3A Welcome,3A Welcome,,can_spell,已学可拼写,词表黑体,正式本
+"be (am, is, are)",是,词表词,3A,Welcome,Welcome to school,黑体(课标二级必掌握),0,3A Welcome,3A Welcome,3A Welcome,,can_spell,已学可拼写,词表黑体,正式本
+book,书,词表词,3A,Welcome,Welcome to school,黑体(课标二级必掌握),0,3A Welcome,3A Welcome,3A Welcome,,can_spell,已学可拼写,词表黑体,正式本
+close,合上,词表词,3A,Welcome,Welcome to school,黑体(课标二级必掌握),0,3A Welcome,3A Welcome,3A Welcome,,can_spell,已学可拼写,词表黑体,正式本
+day,一天,词表词,3A,Welcome,Welcome to school,黑体(课标二级必掌握),0,3A Welcome,3A Welcome,3A Welcome,,can_spell,已学可拼写,词表黑体,正式本
+good,好的,词表词,3A,Welcome,Welcome to school,黑体(课标二级必掌握),0,3A Welcome,3A Welcome,3A Welcome,,can_spell,已学可拼写,词表黑体,正式本
+goodbye,再见,词表词,3A,Welcome,Welcome to school,黑体(课标二级必掌握),0,3A Welcome,3A Welcome,3A Welcome,,can_spell,已学可拼写,词表黑体,正式本
+have,有，拥有,词表词,3A,Welcome,Welcome to school,黑体(课标二级必掌握),0,3A Welcome,3A Welcome,3A Welcome,,can_spell,已学可拼写,词表黑体,正式本
+hello,喂，哈啰，你好,词表词,3A,Welcome,Welcome to school,黑体(课标二级必掌握),0,3A Welcome,3A Welcome,3A Welcome,,can_spell,已学可拼写,词表黑体,正式本
+hi,嘿，喂，你好,词表词,3A,Welcome,Welcome to school,黑体(课标二级必掌握),0,3A Welcome,3A Welcome,3A Welcome,,can_spell,已学可拼写,词表黑体,正式本
+I,我,词表词,3A,Welcome,Welcome to school,黑体(课标二级必掌握),0,3A Welcome,3A Welcome,3A Welcome,,can_spell,已学可拼写,词表黑体,正式本
+listen,听,词表词,3A,Welcome,Welcome to school,黑体(课标二级必掌握),0,3A Welcome,3A Welcome,3A Welcome,,can_spell,已学可拼写,词表黑体,正式本
+morning,早晨，上午,词表词,3A,Welcome,Welcome to school,黑体(课标二级必掌握),0,3A Welcome,3A Welcome,3A Welcome,,can_spell,已学可拼写,词表黑体,正式本
+Ms,女士,词表词,3A,Welcome,Welcome to school,黑体(课标二级必掌握),0,3A Welcome,3A Welcome,3A Welcome,,can_spell,已学可拼写,词表黑体,正式本
+my,我的,词表词,3A,Welcome,Welcome to school,黑体(课标二级必掌握),0,3A Welcome,3A Welcome,3A Welcome,,can_spell,已学可拼写,词表黑体,正式本
+name,名字,词表词,3A,Welcome,Welcome to school,黑体(课标二级必掌握),0,3A Welcome,3A Welcome,3A Welcome,,can_spell,已学可拼写,词表黑体,正式本
+nice,令人愉快的,词表词,3A,Welcome,Welcome to school,黑体(课标二级必掌握),0,3A Welcome,3A Welcome,3A Welcome,,can_spell,已学可拼写,词表黑体,正式本
+open,打开,词表词,3A,Welcome,Welcome to school,黑体(课标二级必掌握),0,3A Welcome,3A Welcome,3A Welcome,,can_spell,已学可拼写,词表黑体,正式本
+point,指,词表词,3A,Welcome,Welcome to school,非黑体(拓展/认读),0,3A Welcome,,3A Welcome,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+read,阅读,词表词,3A,Welcome,Welcome to school,黑体(课标二级必掌握),0,3A Welcome,3A Welcome,3A Welcome,,can_spell,已学可拼写,词表黑体,正式本
+say,说,词表词,3A,Welcome,Welcome to school,黑体(课标二级必掌握),0,3A Welcome,3A Welcome,3A Welcome,,can_spell,已学可拼写,词表黑体,正式本
+school,学校,词表词,3A,Welcome,Welcome to school,黑体(课标二级必掌握),0,3A Welcome,3A Welcome,3A Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+sit,坐,词表词,3A,Welcome,Welcome to school,黑体(课标二级必掌握),0,3A Welcome,3A Welcome,3A Welcome,,can_spell,已学可拼写,词表黑体,正式本
+sit down,坐下,词表词,3A,Welcome,Welcome to school,非黑体(拓展/认读),0,3A Welcome,,3A Welcome,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+stand,站立,词表词,3A,Welcome,Welcome to school,黑体(课标二级必掌握),0,3A Welcome,3A Welcome,3A Welcome,,can_spell,已学可拼写,词表黑体,正式本
+stand up,站起来,词表词,3A,Welcome,Welcome to school,非黑体(拓展/认读),0,3A Welcome,,3A Welcome,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+to,（用于动词、名词或形容词后，使意思完整）；向，到，往,词表词,3A,Welcome,Welcome to school,黑体(课标二级必掌握),0,3A Welcome,3A Welcome,3A Welcome,,can_spell,已学可拼写,词表黑体,正式本
+welcome,欢迎,词表词,3A,Welcome,Welcome to school,黑体(课标二级必掌握),0,3A Welcome,3A Welcome,3A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+what,什么,词表词,3A,Welcome,Welcome to school,黑体(课标二级必掌握),0,3A Welcome,3A Welcome,3A Welcome,,can_spell,已学可拼写,词表黑体,正式本
+write,写,词表词,3A,Welcome,Welcome to school,黑体(课标二级必掌握),0,3A Welcome,3A Welcome,3A Welcome,,can_spell,已学可拼写,词表黑体,正式本
+your,你的；你们的,词表词,3A,Welcome,Welcome to school,黑体(课标二级必掌握),0,3A Welcome,3A Welcome,3A Welcome,,can_spell,已学可拼写,词表黑体,正式本
+Amy,埃米,专有名词,3A,Welcome,Welcome to school,,0,,,3A Welcome,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Bobo,博博,专有名词,3A,Welcome,Welcome to school,,0,,,3A Welcome,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Sam,萨姆,专有名词,3A,Welcome,Welcome to school,,0,,,3A Welcome,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Smart,斯马特,专有名词,3A,Welcome,Welcome to school,,0,,,3A Welcome,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+and,然后，接着；和,词表词,3A,Unit 1,Let's be friends!,黑体(课标二级必掌握),1,3A Unit 1,3A Unit 1,3A Welcome,,can_spell,已学可拼写,词表黑体,正式本
+come,来；来到,词表词,3A,Unit 1,Let's be friends!,黑体(课标二级必掌握),1,3A Unit 1,3A Unit 1,3A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+dear,亲爱的,词表词,3A,Unit 1,Let's be friends!,黑体(课标二级必掌握),1,3A Unit 1,3A Unit 1,3A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+do,（构成疑问句或否定句）；做,词表词,3A,Unit 1,Let's be friends!,黑体(课标二级必掌握),1,3A Unit 1,3A Unit 1,3A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+everybody,每个人，人人,词表词,3A,Unit 1,Let's be friends!,非黑体(拓展/认读),1,3A Unit 1,,3A Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+everyone,每个人，人人,词表词,3A,Unit 1,Let's be friends!,非黑体(拓展/认读),1,3A Unit 1,,3A Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+friend,朋友,词表词,3A,Unit 1,Let's be friends!,黑体(课标二级必掌握),1,3A Unit 1,3A Unit 1,3A Welcome,,can_spell,已学可拼写,词表黑体,正式本
+from,从,词表词,3A,Unit 1,Let's be friends!,黑体(课标二级必掌握),1,3A Unit 1,3A Unit 1,3A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+great,极棒的，极好的,词表词,3A,Unit 1,Let's be friends!,黑体(课标二级必掌握),1,3A Unit 1,3A Unit 1,3A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+happy,高兴的，快乐的,词表词,3A,Unit 1,Let's be friends!,黑体(课标二级必掌握),1,3A Unit 1,3A Unit 1,3A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+he,他,词表词,3A,Unit 1,Let's be friends!,黑体(课标二级必掌握),1,3A Unit 1,3A Unit 1,3A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+help,帮助，帮忙,词表词,3A,Unit 1,Let's be friends!,黑体(课标二级必掌握),1,3A Unit 1,3A Unit 1,3A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+here,在这里,词表词,3A,Unit 1,Let's be friends!,黑体(课标二级必掌握),1,3A Unit 1,3A Unit 1,3A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+here you are,给你,词表词,3A,Unit 1,Let's be friends!,非黑体(拓展/认读),1,3A Unit 1,,3A Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+know,认识；知道，了解,词表词,3A,Unit 1,Let's be friends!,黑体(课标二级必掌握),1,3A Unit 1,3A Unit 1,3A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+let's = let us,让我们,词表词,3A,Unit 1,Let's be friends!,黑体(课标二级必掌握),1,3A Unit 1,3A Unit 1,3A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+me,我,词表词,3A,Unit 1,Let's be friends!,黑体(课标二级必掌握),1,3A Unit 1,3A Unit 1,3A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+meet,认识，结识,词表词,3A,Unit 1,Let's be friends!,黑体(课标二级必掌握),1,3A Unit 1,3A Unit 1,3A Welcome,,can_spell,已学可拼写,词表黑体,正式本
+new,新的,词表词,3A,Unit 1,Let's be friends!,黑体(课标二级必掌握),1,3A Unit 1,3A Unit 1,3A Welcome,,can_spell,已学可拼写,词表黑体,正式本
+nine,九,词表词,3A,Unit 1,Let's be friends!,黑体(课标二级必掌握),1,3A Unit 1,3A Unit 1,3A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+no,不，不行,词表词,3A,Unit 1,Let's be friends!,黑体(课标二级必掌握),1,3A Unit 1,3A Unit 1,3A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+now,现在,词表词,3A,Unit 1,Let's be friends!,黑体(课标二级必掌握),1,3A Unit 1,3A Unit 1,3A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+oh,噢,词表词,3A,Unit 1,Let's be friends!,非黑体(拓展/认读),1,3A Unit 1,,3A Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+OK,行，可以,词表词,3A,Unit 1,Let's be friends!,黑体(课标二级必掌握),1,3A Unit 1,3A Unit 1,3A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+our,我们的,词表词,3A,Unit 1,Let's be friends!,黑体(课标二级必掌握),1,3A Unit 1,3A Unit 1,3A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+play,玩，玩耍,词表词,3A,Unit 1,Let's be friends!,黑体(课标二级必掌握),1,3A Unit 1,3A Unit 1,3A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+she,她,词表词,3A,Unit 1,Let's be friends!,黑体(课标二级必掌握),1,3A Unit 1,3A Unit 1,3A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+sing,唱，歌唱,词表词,3A,Unit 1,Let's be friends!,黑体(课标二级必掌握),1,3A Unit 1,3A Unit 1,3A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+song,歌曲,词表词,3A,Unit 1,Let's be friends!,黑体(课标二级必掌握),1,3A Unit 1,3A Unit 1,3A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+thank,感谢，向……表示谢意,词表词,3A,Unit 1,Let's be friends!,黑体(课标二级必掌握),1,3A Unit 1,3A Unit 1,3A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+the,（用于表示正在谈论一个已经提到过、已经知道，或是唯一存在的人或物）,词表词,3A,Unit 1,Let's be friends!,黑体(课标二级必掌握),1,3A Unit 1,3A Unit 1,3A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+they,他们,词表词,3A,Unit 1,Let's be friends!,黑体(课标二级必掌握),1,3A Unit 1,3A Unit 1,3A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+together,一起，一块儿,词表词,3A,Unit 1,Let's be friends!,非黑体(拓展/认读),1,3A Unit 1,,3A Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+too,也,词表词,3A,Unit 1,Let's be friends!,黑体(课标二级必掌握),1,3A Unit 1,3A Unit 1,3A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+twin,双胞胎中的一个,词表词,3A,Unit 1,Let's be friends!,非黑体(拓展/认读),1,3A Unit 1,,3A Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+we,我们,词表词,3A,Unit 1,Let's be friends!,黑体(课标二级必掌握),1,3A Unit 1,3A Unit 1,3A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+with,和……一起,词表词,3A,Unit 1,Let's be friends!,黑体(课标二级必掌握),1,3A Unit 1,3A Unit 1,3A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+you,你；你们,词表词,3A,Unit 1,Let's be friends!,黑体(课标二级必掌握),1,3A Unit 1,3A Unit 1,3A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+age,年龄,课文见过(未进词表),3A,Unit 1,Let's be friends!,,1,,,3A Unit 1,维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,课文见过未进词表,正式本
+Ben,本,专有名词,3A,Unit 1,Let's be friends!,,1,,,3A Unit 1,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+circle,,指令语词(视为已见),3A,Unit 1,Let's be friends!,,1,,,3A Unit 1,仅见于活动指令/栏目名,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+David,戴维,专有名词,3A,Unit 1,Let's be friends!,,1,,,3A Unit 1,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+focus,,指令语词(视为已见),3A,Unit 1,Let's be friends!,,1,,,3A Unit 1,仅见于活动指令/栏目名,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+fuel,,指令语词(视为已见),3A,Unit 1,Let's be friends!,,1,,,3A Unit 1,仅见于活动指令/栏目名,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+groups,,指令语词(视为已见),3A,Unit 1,Let's be friends!,,1,,,3A Unit 1,仅见于活动指令/栏目名,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Mia,米娅,专有名词,3A,Unit 1,Let's be friends!,,1,,,3A Unit 1,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+pairs,,指令语词(视为已见),3A,Unit 1,Let's be friends!,,1,,,3A Unit 1,仅见于活动指令/栏目名,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Sarah,萨拉,专有名词,3A,Unit 1,Let's be friends!,,1,,,3A Unit 1,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+speed,,指令语词(视为已见),3A,Unit 1,Let's be friends!,,1,,,3A Unit 1,仅见于活动指令/栏目名,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+start,,指令语词(视为已见),3A,Unit 1,Let's be friends!,,1,,,3A Unit 1,仅见于活动指令/栏目名,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Tara,塔拉,专有名词,3A,Unit 1,Let's be friends!,,1,,,3A Unit 1,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+the UK (the United Kingdom),英国,专有名词,3A,Unit 1,Let's be friends!,,1,,,3A Unit 1,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+the US (the United States of America),美国,专有名词,3A,Unit 1,Let's be friends!,,1,,,3A Unit 1,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+tips,,指令语词(视为已见),3A,Unit 1,Let's be friends!,,1,,,3A Unit 1,仅见于活动指令/栏目名,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+words,,指令语词(视为已见),3A,Unit 1,Let's be friends!,,1,,,3A Unit 1,仅见于活动指令/栏目名,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+wow,呀，哇,剧本词(plays),3A,Unit 1,Let's be friends!,,1,,,3A Unit 1,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+wrap,,指令语词(视为已见),3A,Unit 1,Let's be friends!,,1,,,3A Unit 1,仅见于活动指令/栏目名,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+back,回到原处,词表词,3A,Unit 2,My school things,黑体(课标二级必掌握),2,3A Unit 2,3A Unit 2,3A Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+bag,袋；包,词表词,3A,Unit 2,My school things,黑体(课标二级必掌握),2,3A Unit 2,3A Unit 2,3A Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+bye,再见，拜拜,词表词,3A,Unit 2,My school things,黑体(课标二级必掌握),2,3A Unit 2,3A Unit 2,3A Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+come back,回来,词表词,3A,Unit 2,My school things,非黑体(拓展/认读),2,3A Unit 2,,3A Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+eraser,橡皮,词表词,3A,Unit 2,My school things,非黑体(拓展/认读),2,3A Unit 2,,3A Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+find,发现，找到,词表词,3A,Unit 2,My school things,黑体(课标二级必掌握),2,3A Unit 2,3A Unit 2,3A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+for,为了,词表词,3A,Unit 2,My school things,黑体(课标二级必掌握),2,3A Unit 2,3A Unit 2,3A Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+guess,猜，猜测,词表词,3A,Unit 2,My school things,非黑体(拓展/认读),2,3A Unit 2,,3A Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+in,在……里,词表词,3A,Unit 2,My school things,黑体(课标二级必掌握),2,3A Unit 2,3A Unit 2,3A Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+it,它,词表词,3A,Unit 2,My school things,黑体(课标二级必掌握),2,3A Unit 2,3A Unit 2,3A Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+kid,小孩，儿童,词表词,3A,Unit 2,My school things,黑体(课标二级必掌握),2,3A Unit 2,3A Unit 2,3A Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+look,看，瞧，望,词表词,3A,Unit 2,My school things,黑体(课标二级必掌握),2,3A Unit 2,3A Unit 2,3A Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+look at sb / sth,看某人 / 某物,词表词,3A,Unit 2,My school things,非黑体(拓展/认读),2,3A Unit 2,,,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+lost and found,失物招领,词表词,3A,Unit 2,My school things,非黑体(拓展/认读),2,3A Unit 2,,,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+not,不，不是,词表词,3A,Unit 2,My school things,黑体(课标二级必掌握),2,3A Unit 2,3A Unit 2,3A Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+pack,收拾好,词表词,3A,Unit 2,My school things,非黑体(拓展/认读),2,3A Unit 2,,3A Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+pen,钢笔,词表词,3A,Unit 2,My school things,黑体(课标二级必掌握),2,3A Unit 2,3A Unit 2,3A Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+pencil,铅笔,词表词,3A,Unit 2,My school things,黑体(课标二级必掌握),2,3A Unit 2,3A Unit 2,3A Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+pencil case,笔袋；铅笔盒,词表词,3A,Unit 2,My school things,非黑体(拓展/认读),2,3A Unit 2,,3A Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+please,请,词表词,3A,Unit 2,My school things,黑体(课标二级必掌握),2,3A Unit 2,3A Unit 2,3A Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+ruler,尺子，直尺,词表词,3A,Unit 2,My school things,黑体(课标二级必掌握),2,3A Unit 2,3A Unit 2,3A Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+schoolbag,书包,词表词,3A,Unit 2,My school things,黑体(课标二级必掌握),2,3A Unit 2,3A Unit 2,3A Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+take care of sb / sth,照看（照料）某人 / 某物,词表词,3A,Unit 2,My school things,非黑体(拓展/认读),2,3A Unit 2,,3A Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+that,那，那个,词表词,3A,Unit 2,My school things,黑体(课标二级必掌握),2,3A Unit 2,3A Unit 2,3A Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+there,在那里,词表词,3A,Unit 2,My school things,黑体(课标二级必掌握),2,3A Unit 2,3A Unit 2,3A Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+thing,东西,词表词,3A,Unit 2,My school things,非黑体(拓展/认读),2,3A Unit 2,,3A Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+this,这，这个,词表词,3A,Unit 2,My school things,黑体(课标二级必掌握),2,3A Unit 2,3A Unit 2,3A Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+yes,是，对,词表词,3A,Unit 2,My school things,黑体(课标二级必掌握),2,3A Unit 2,3A Unit 2,3A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+chant,,指令语词(视为已见),3A,Unit 2,My school things,,2,,,3A Unit 2,仅见于活动指令/栏目名,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+ideas,,指令语词(视为已见),3A,Unit 2,My school things,,2,,,3A Unit 2,仅见于活动指令/栏目名,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+letters,,指令语词(视为已见),3A,Unit 2,My school things,,2,,,3A Unit 2,仅见于活动指令/栏目名,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+miss,错过（Miss a turn，游戏指令）,指令语词(视为已见),3A,Unit 2,My school things,,2,,,3A Unit 2,,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Olivia,奥利维娅,专有名词,3A,Unit 2,My school things,,2,,,3A Unit 2,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Tom,汤姆,专有名词,3A,Unit 2,My school things,,2,,,3A Unit 2,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Yoyo,友友,专有名词,3A,Unit 2,My school things,,2,,,3A Unit 2,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+balloon,气球,词表词,3A,Unit 3,It's a colourful world!,非黑体(拓展/认读),3,3A Unit 3,,3A Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+black,黑色（的）,词表词,3A,Unit 3,It's a colourful world!,黑体(课标二级必掌握),3,3A Unit 3,3A Unit 3,3A Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+blue,蓝色（的）,词表词,3A,Unit 3,It's a colourful world!,黑体(课标二级必掌握),3,3A Unit 3,3A Unit 3,3A Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+can,能，会,词表词,3A,Unit 3,It's a colourful world!,黑体(课标二级必掌握),3,3A Unit 3,3A Unit 3,3A Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+clothes,衣服,词表词,3A,Unit 3,It's a colourful world!,黑体(课标二级必掌握),3,3A Unit 3,3A Unit 3,,,can_spell,已学可拼写,词表黑体,正式本
+colour,颜色,词表词,3A,Unit 3,It's a colourful world!,黑体(课标二级必掌握),3,3A Unit 3,3A Unit 3,3A Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+colourful,颜色鲜艳的，色彩丰富的,词表词,3A,Unit 3,It's a colourful world!,黑体(课标二级必掌握),3,3A Unit 3,3A Unit 3,3A Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+first,第一的,词表词,3A,Unit 3,It's a colourful world!,黑体(课标二级必掌握),3,3A Unit 3,3A Unit 3,3A Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+fun,有趣的，逗乐的,词表词,3A,Unit 3,It's a colourful world!,非黑体(拓展/认读),3,3A Unit 3,,3A Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+green,绿色（的）,词表词,3A,Unit 3,It's a colourful world!,黑体(课标二级必掌握),3,3A Unit 3,3A Unit 3,3A Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+hooray,好哇,词表词,3A,Unit 3,It's a colourful world!,非黑体(拓展/认读),3,3A Unit 3,,3A Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+magical,神奇的；有魔力的,词表词,3A,Unit 3,It's a colourful world!,非黑体(拓展/认读),3,3A Unit 3,,,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+many,许多；大量,词表词,3A,Unit 3,It's a colourful world!,黑体(课标二级必掌握),3,3A Unit 3,3A Unit 3,3A Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+orange,橙色（的）,词表词,3A,Unit 3,It's a colourful world!,黑体(课标二级必掌握),3,3A Unit 3,3A Unit 3,3A Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+paint,画，作画,词表词,3A,Unit 3,It's a colourful world!,非黑体(拓展/认读),3,3A Unit 3,,3A Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+picture,画，图画,词表词,3A,Unit 3,It's a colourful world!,黑体(课标二级必掌握),3,3A Unit 3,3A Unit 3,3A Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+pink,粉红色（的）,词表词,3A,Unit 3,It's a colourful world!,黑体(课标二级必掌握),3,3A Unit 3,3A Unit 3,3A Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+purple,紫色（的）,词表词,3A,Unit 3,It's a colourful world!,非黑体(拓展/认读),3,3A Unit 3,,3A Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+rainbow,彩虹,词表词,3A,Unit 3,It's a colourful world!,非黑体(拓展/认读),3,3A Unit 3,,3A Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+red,红色（的）,词表词,3A,Unit 3,It's a colourful world!,黑体(课标二级必掌握),3,3A Unit 3,3A Unit 3,3A Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+right,正确的，对的,词表词,3A,Unit 3,It's a colourful world!,黑体(课标二级必掌握),3,3A Unit 3,3A Unit 3,3A Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+see,看见，看到,词表词,3A,Unit 3,It's a colourful world!,黑体(课标二级必掌握),3,3A Unit 3,3A Unit 3,3A Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+so,这么，如此,词表词,3A,Unit 3,It's a colourful world!,黑体(课标二级必掌握),3,3A Unit 3,3A Unit 3,,,can_spell,已学可拼写,词表黑体,正式本
+today,今天,词表词,3A,Unit 3,It's a colourful world!,黑体(课标二级必掌握),3,3A Unit 3,3A Unit 3,3A Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+umbrella,伞；雨伞,词表词,3A,Unit 3,It's a colourful world!,黑体(课标二级必掌握),3,3A Unit 3,3A Unit 3,,,can_spell,已学可拼写,词表黑体,正式本
+want,想要,词表词,3A,Unit 3,It's a colourful world!,黑体(课标二级必掌握),3,3A Unit 3,3A Unit 3,3A Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+world,世界,词表词,3A,Unit 3,It's a colourful world!,黑体(课标二级必掌握),3,3A Unit 3,3A Unit 3,3A Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+yellow,黄色（的）,词表词,3A,Unit 3,It's a colourful world!,黑体(课标二级必掌握),3,3A Unit 3,3A Unit 3,3A Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+China,中国,专有名词,3A,Unit 3,It's a colourful world!,,3,,,3A Unit 3,附录 Proper nouns / Words in plays，不在单元词表。维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,课文见过未进词表,正式本
+National Day,国庆节,专有名词,3A,Unit 3,It's a colourful world!,,3,,,3A Unit 3,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+all,全部，所有,词表词,3A,Unit 4,Fun with numbers,黑体(课标二级必掌握),4,3A Unit 4,3A Unit 4,3A Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+all around,处处，到处,词表词,3A,Unit 4,Fun with numbers,非黑体(拓展/认读),4,3A Unit 4,,3A Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+around,环绕，在（……）周围,词表词,3A,Unit 4,Fun with numbers,非黑体(拓展/认读),4,3A Unit 4,,3A Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+baby,幼崽；雏鸟,词表词,3A,Unit 4,Fun with numbers,黑体(课标二级必掌握),4,3A Unit 4,3A Unit 4,3A Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+beautiful,美丽的,词表词,3A,Unit 4,Fun with numbers,黑体(课标二级必掌握),4,3A Unit 4,3A Unit 4,3A Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+big,大的,词表词,3A,Unit 4,Fun with numbers,黑体(课标二级必掌握),4,3A Unit 4,3A Unit 4,3A Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+bird,鸟,词表词,3A,Unit 4,Fun with numbers,黑体(课标二级必掌握),4,3A Unit 4,3A Unit 4,3A Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+cheep,吱吱（或唧唧）的叫声,词表词,3A,Unit 4,Fun with numbers,非黑体(拓展/认读),4,3A Unit 4,,3A Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+Chinese knot,中国结,词表词,3A,Unit 4,Fun with numbers,非黑体(拓展/认读),4,3A Unit 4,,3A Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+count,数数,词表词,3A,Unit 4,Fun with numbers,非黑体(拓展/认读),4,3A Unit 4,,3A Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+egg,蛋,词表词,3A,Unit 4,Fun with numbers,黑体(课标二级必掌握),4,3A Unit 4,3A Unit 4,3A Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+eight,八,词表词,3A,Unit 4,Fun with numbers,黑体(课标二级必掌握),4,3A Unit 4,3A Unit 4,3A Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+eleven,十一,词表词,3A,Unit 4,Fun with numbers,黑体(课标二级必掌握),4,3A Unit 4,3A Unit 4,3A Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+everywhere,在各个地方；处处,词表词,3A,Unit 4,Fun with numbers,非黑体(拓展/认读),4,3A Unit 4,,3A Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+five,五,词表词,3A,Unit 4,Fun with numbers,黑体(课标二级必掌握),4,3A Unit 4,3A Unit 4,3A Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+four,四,词表词,3A,Unit 4,Fun with numbers,黑体(课标二级必掌握),4,3A Unit 4,3A Unit 4,3A Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+how,多少；怎样，如何,词表词,3A,Unit 4,Fun with numbers,黑体(课标二级必掌握),4,3A Unit 4,3A Unit 4,3A Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+hungry,饥饿的,词表词,3A,Unit 4,Fun with numbers,黑体(课标二级必掌握),4,3A Unit 4,3A Unit 4,3A Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+little,小的,词表词,3A,Unit 4,Fun with numbers,黑体(课标二级必掌握),4,3A Unit 4,3A Unit 4,3A Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+make,制作,词表词,3A,Unit 4,Fun with numbers,黑体(课标二级必掌握),4,3A Unit 4,3A Unit 4,3A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+number,数，数字,词表词,3A,Unit 4,Fun with numbers,非黑体(拓展/认读),4,3A Unit 4,,3A Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+one,一,词表词,3A,Unit 4,Fun with numbers,黑体(课标二级必掌握),4,3A Unit 4,3A Unit 4,3A Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+only,仅仅,词表词,3A,Unit 4,Fun with numbers,非黑体(拓展/认读),4,3A Unit 4,,3A Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+rope,绳,词表词,3A,Unit 4,Fun with numbers,非黑体(拓展/认读),4,3A Unit 4,,3A Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+seven,七,词表词,3A,Unit 4,Fun with numbers,黑体(课标二级必掌握),4,3A Unit 4,3A Unit 4,3A Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+show,给……看,词表词,3A,Unit 4,Fun with numbers,黑体(课标二级必掌握),4,3A Unit 4,3A Unit 4,3A Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+six,六,词表词,3A,Unit 4,Fun with numbers,黑体(课标二级必掌握),4,3A Unit 4,3A Unit 4,3A Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+ten,十,词表词,3A,Unit 4,Fun with numbers,黑体(课标二级必掌握),4,3A Unit 4,3A Unit 4,3A Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+three,三,词表词,3A,Unit 4,Fun with numbers,黑体(课标二级必掌握),4,3A Unit 4,3A Unit 4,3A Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+twelve,十二,词表词,3A,Unit 4,Fun with numbers,黑体(课标二级必掌握),4,3A Unit 4,3A Unit 4,3A Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+two,二,词表词,3A,Unit 4,Fun with numbers,黑体(课标二级必掌握),4,3A Unit 4,3A Unit 4,3A Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+who,谁，什么人,词表词,3A,Unit 4,Fun with numbers,黑体(课标二级必掌握),4,3A Unit 4,3A Unit 4,3A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+box,盒；箱,词表词,3A,Unit 5,We're family,黑体(课标二级必掌握),5,3A Unit 5,3A Unit 5,3A Unit 5,,can_spell,已学可拼写,词表黑体,正式本
+brother,哥哥；弟弟,词表词,3A,Unit 5,We're family,黑体(课标二级必掌握),5,3A Unit 5,3A Unit 5,3A Unit 5,,can_spell,已学可拼写,词表黑体,正式本
+but,但是，然而,词表词,3A,Unit 5,We're family,黑体(课标二级必掌握),5,3A Unit 5,3A Unit 5,3A Unit 5,,can_spell,已学可拼写,词表黑体,正式本
+cap,帽子,词表词,3A,Unit 5,We're family,黑体(课标二级必掌握),5,3A Unit 5,3A Unit 5,3A Unit 5,,can_spell,已学可拼写,词表黑体,正式本
+come on,快点；加油,词表词,3A,Unit 5,We're family,非黑体(拓展/认读),5,3A Unit 5,,3A Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+dad (father),爸爸,词表词,3A,Unit 5,We're family,黑体(课标二级必掌握),5,3A Unit 5,3A Unit 5,3A Unit 5,,can_spell,已学可拼写,词表黑体,正式本
+daddy,爸爸,词表词,3A,Unit 5,We're family,黑体(课标二级必掌握),5,3A Unit 5,3A Unit 5,3A Unit 5,,can_spell,已学可拼写,词表黑体,正式本
+dog,狗,词表词,3A,Unit 5,We're family,黑体(课标二级必掌握),5,3A Unit 5,3A Unit 5,3A Unit 5,,can_spell,已学可拼写,词表黑体,正式本
+family,家庭；家人,词表词,3A,Unit 5,We're family,黑体(课标二级必掌握),5,3A Unit 5,3A Unit 5,3A Unit 5,,can_spell,已学可拼写,词表黑体,正式本
+grandma (grandmother),祖母；外祖母,词表词,3A,Unit 5,We're family,黑体(课标二级必掌握),5,3A Unit 5,3A Unit 5,3A Unit 5,,can_spell,已学可拼写,词表黑体,正式本
+grandpa (grandfather),祖父；外祖父,词表词,3A,Unit 5,We're family,黑体(课标二级必掌握),5,3A Unit 5,3A Unit 5,3A Unit 5,,can_spell,已学可拼写,词表黑体,正式本
+love,爱，关爱,词表词,3A,Unit 5,We're family,黑体(课标二级必掌握),5,3A Unit 5,3A Unit 5,3A Unit 5,,can_spell,已学可拼写,词表黑体,正式本
+mum (mother),妈妈,词表词,3A,Unit 5,We're family,黑体(课标二级必掌握),5,3A Unit 5,3A Unit 5,3A Unit 5,,can_spell,已学可拼写,词表黑体,正式本
+mummy,妈妈,词表词,3A,Unit 5,We're family,黑体(课标二级必掌握),5,3A Unit 5,3A Unit 5,3A Unit 5,,can_spell,已学可拼写,词表黑体,正式本
+on,在……上面,词表词,3A,Unit 5,We're family,黑体(课标二级必掌握),5,3A Unit 5,3A Unit 5,3A Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+people,人；人们,词表词,3A,Unit 5,We're family,黑体(课标二级必掌握),5,3A Unit 5,3A Unit 5,3A Unit 5,,can_spell,已学可拼写,词表黑体,正式本
+photo,照片，相片,词表词,3A,Unit 5,We're family,黑体(课标二级必掌握),5,3A Unit 5,3A Unit 5,3A Unit 5,,can_spell,已学可拼写,词表黑体,正式本
+sister,姐姐；妹妹,词表词,3A,Unit 5,We're family,黑体(课标二级必掌握),5,3A Unit 5,3A Unit 5,3A Unit 5,,can_spell,已学可拼写,词表黑体,正式本
+story,故事,词表词,3A,Unit 5,We're family,黑体(课标二级必掌握),5,3A Unit 5,3A Unit 5,3A Unit 5,,can_spell,已学可拼写,词表黑体,正式本
+where,在哪里,词表词,3A,Unit 5,We're family,黑体(课标二级必掌握),5,3A Unit 5,3A Unit 5,3A Unit 5,,can_spell,已学可拼写,词表黑体,正式本
+worry,担心,词表词,3A,Unit 5,We're family,黑体(课标二级必掌握),5,3A Unit 5,3A Unit 5,3A Unit 5,,can_spell,已学可拼写,词表黑体,正式本
+questions,,指令语词(视为已见),3A,Unit 5,We're family,,5,,,3A Unit 5,仅见于活动指令/栏目名,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+apple,苹果,词表词,3A,Unit 6,My sweet home,黑体(课标二级必掌握),6,3A Unit 6,3A Unit 6,3A Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+ball,球,词表词,3A,Unit 6,My sweet home,黑体(课标二级必掌握),6,3A Unit 6,3A Unit 6,3A Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+bathroom,浴室，卫生间,词表词,3A,Unit 6,My sweet home,非黑体(拓展/认读),6,3A Unit 6,,3A Unit 6,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+bed,床,词表词,3A,Unit 6,My sweet home,黑体(课标二级必掌握),6,3A Unit 6,3A Unit 6,3A Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+bedroom,卧室,词表词,3A,Unit 6,My sweet home,非黑体(拓展/认读),6,3A Unit 6,,3A Unit 6,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+cat,猫,词表词,3A,Unit 6,My sweet home,黑体(课标二级必掌握),6,3A Unit 6,3A Unit 6,3A Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+chair,椅子,词表词,3A,Unit 6,My sweet home,黑体(课标二级必掌握),6,3A Unit 6,3A Unit 6,3A Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+cooking,做饭,词表词,3A,Unit 6,My sweet home,黑体(课标二级必掌握),6,3A Unit 6,3A Unit 6,3A Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+dining room,餐厅,词表词,3A,Unit 6,My sweet home,非黑体(拓展/认读),6,3A Unit 6,,3A Unit 6,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+door,门,词表词,3A,Unit 6,My sweet home,黑体(课标二级必掌握),6,3A Unit 6,3A Unit 6,3A Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+game,游戏,词表词,3A,Unit 6,My sweet home,黑体(课标二级必掌握),6,3A Unit 6,3A Unit 6,3A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+home,家,词表词,3A,Unit 6,My sweet home,黑体(课标二级必掌握),6,3A Unit 6,3A Unit 6,3A Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+kitchen,厨房,词表词,3A,Unit 6,My sweet home,黑体(课标二级必掌握),6,3A Unit 6,3A Unit 6,3A Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+like,喜欢,词表词,3A,Unit 6,My sweet home,黑体(课标二级必掌握),6,3A Unit 6,3A Unit 6,3A Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+living room,客厅,词表词,3A,Unit 6,My sweet home,非黑体(拓展/认读),6,3A Unit 6,,3A Unit 6,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+lucky,幸运的,词表词,3A,Unit 6,My sweet home,非黑体(拓展/认读),6,3A Unit 6,,3A Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+miaow,咪，喵（猫叫声）,词表词,3A,Unit 6,My sweet home,非黑体(拓展/认读),6,3A Unit 6,,3A Unit 6,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+put,放,词表词,3A,Unit 6,My sweet home,黑体(课标二级必掌握),6,3A Unit 6,3A Unit 6,3A Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+room,房间,词表词,3A,Unit 6,My sweet home,黑体(课标二级必掌握),6,3A Unit 6,3A Unit 6,3A Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+run,跑,词表词,3A,Unit 6,My sweet home,黑体(课标二级必掌握),6,3A Unit 6,3A Unit 6,3A Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+share,共用；分享,词表词,3A,Unit 6,My sweet home,黑体(课标二级必掌握),6,3A Unit 6 | 5B Unit 6,3A Unit 6,3A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+sun,太阳,词表词,3A,Unit 6,My sweet home,黑体(课标二级必掌握),6,3A Unit 6,3A Unit 6,3A Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+sweet,甜蜜的,词表词,3A,Unit 6,My sweet home,非黑体(拓展/认读),6,3A Unit 6,,3A Unit 6,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+table,桌子,词表词,3A,Unit 6,My sweet home,黑体(课标二级必掌握),6,3A Unit 6,3A Unit 6,3A Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+their,他们的,词表词,3A,Unit 6,My sweet home,黑体(课标二级必掌握),6,3A Unit 6,3A Unit 6,3A Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+think,想，认为,词表词,3A,Unit 6,My sweet home,黑体(课标二级必掌握),6,3A Unit 6,3A Unit 6,3A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+toy,玩具,词表词,3A,Unit 6,My sweet home,黑体(课标二级必掌握),6,3A Unit 6,3A Unit 6,3A Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+under,在……下面；在……底下,词表词,3A,Unit 6,My sweet home,黑体(课标二级必掌握),6,3A Unit 6,3A Unit 6,3A Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+army,军队,剧本词(plays),3A,Plays,Friends help / Mulan / Goldilocks,,9,,,3A Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+bowl,碗,剧本词(plays),3A,Plays,Friends help / Mulan / Goldilocks,,9,,,3A Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+deer,鹿,剧本词(plays),3A,Plays,Friends help / Mulan / Goldilocks,,9,,,3A Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+each other,互相，彼此,剧本词(plays),3A,Plays,Friends help / Mulan / Goldilocks,,9,,,3A Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+enter,进入,剧本词(plays),3A,Plays,Friends help / Mulan / Goldilocks,,9,,,3A Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+get out,逃出去,剧本词(plays),3A,Plays,Friends help / Mulan / Goldilocks,,9,,,3A Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+girl,女儿；女孩,剧本词(plays),3A,Plays,Friends help / Mulan / Goldilocks,,9,,,3A Plays,附录 Proper nouns / Words in plays，不在单元词表。维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,课文见过未进词表,正式本
+Goldilocks,金发姑娘,剧本词(plays),3A,Plays,Friends help / Mulan / Goldilocks,,9,,,3A Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+house,房屋，房子,剧本词(plays),3A,Plays,Friends help / Mulan / Goldilocks,,9,,,3A Plays,附录 Proper nouns / Words in plays，不在单元词表。维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,课文见过未进词表,正式本
+hunter,猎人,剧本词(plays),3A,Plays,Friends help / Mulan / Goldilocks,,9,,,3A Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+mouse,老鼠,剧本词(plays),3A,Plays,Friends help / Mulan / Goldilocks,,9,,,3A Plays,附录 Proper nouns / Words in plays，不在单元词表。维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,课文见过未进词表,正式本
+mulan,,指令语词(视为已见),3A,Plays,Friends help / Mulan / Goldilocks,,9,,,3A Plays,仅见于活动指令/栏目名,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+must,必须,剧本词(plays),3A,Plays,Friends help / Mulan / Goldilocks,,9,,,3A Plays,附录 Proper nouns / Words in plays，不在单元词表。维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,课文见过未进词表,正式本
+next to,紧靠着,剧本词(plays),3A,Plays,Friends help / Mulan / Goldilocks,,9,,,3A Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+run after,追逐，追赶,剧本词(plays),3A,Plays,Friends help / Mulan / Goldilocks,,9,,,3A Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+so much,非常,剧本词(plays),3A,Plays,Friends help / Mulan / Goldilocks,,9,,,3A Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+soldier,士兵,剧本词(plays),3A,Plays,Friends help / Mulan / Goldilocks,,9,,,3A Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+sorry,对不起，很抱歉,剧本词(plays),3A,Plays,Friends help / Mulan / Goldilocks,,9,,,3A Plays,附录 Proper nouns / Words in plays，不在单元词表。维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,课文见过未进词表,正式本
+upstairs,楼上,剧本词(plays),3A,Plays,Friends help / Mulan / Goldilocks,,9,,,3A Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+wake up,醒来,剧本词(plays),3A,Plays,Friends help / Mulan / Goldilocks,,9,,,3A Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+along,一起,词表词,3B,Unit 1,Animal friends,非黑体(拓展/认读),11,3B Unit 1,,3B Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+animal,动物,词表词,3B,Unit 1,Animal friends,黑体(课标二级必掌握),11,3B Unit 1,3B Unit 1,3A Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+bear,熊,词表词,3B,Unit 1,Animal friends,黑体(课标二级必掌握),11,3B Unit 1,3B Unit 1,3B Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+brown,棕色的；褐色的,词表词,3B,Unit 1,Animal friends,黑体(课标二级必掌握),11,3B Unit 1,3B Unit 1,3B Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+chameleon,变色龙,词表词,3B,Unit 1,Animal friends,非黑体(拓展/认读),11,3B Unit 1,,3A Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+cute,可爱的，漂亮的，逗人喜爱的,词表词,3B,Unit 1,Animal friends,黑体(课标二级必掌握),11,3B Unit 1,3B Unit 1,3B Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+dance,跳舞,词表词,3B,Unit 1,Animal friends,黑体(课标二级必掌握),11,3B Unit 1,3B Unit 1,3B Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+draw,画，绘画,词表词,3B,Unit 1,Animal friends,黑体(课标二级必掌握),11,3B Unit 1,3B Unit 1,3A Unit 3,早在 3A Unit 1 指令语中见过（视为已见）,can_spell,已学可拼写,词表黑体,正式本
+elephant,象,词表词,3B,Unit 1,Animal friends,黑体(课标二级必掌握),11,3B Unit 1,3B Unit 1,3B Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+fast,快的，快速的,词表词,3B,Unit 1,Animal friends,黑体(课标二级必掌握),11,3B Unit 1,3B Unit 1,3B Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+giraffe,长颈鹿,词表词,3B,Unit 1,Animal friends,非黑体(拓展/认读),11,3B Unit 1,,3B Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+go,走，去,词表词,3B,Unit 1,Animal friends,黑体(课标二级必掌握),11,3B Unit 1,3B Unit 1,3B Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+hat,帽子,词表词,3B,Unit 1,Animal friends,非黑体(拓展/认读),11,3B Unit 1,,3B Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+him,他；它（指雄性动物）,词表词,3B,Unit 1,Animal friends,黑体(课标二级必掌握),11,3B Unit 1,3B Unit 1,3B Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+lion,狮子,词表词,3B,Unit 1,Animal friends,黑体(课标二级必掌握),11,3B Unit 1,3B Unit 1,3B Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+monkey,猴,词表词,3B,Unit 1,Animal friends,黑体(课标二级必掌握),11,3B Unit 1,3B Unit 1,3B Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+move,移动,词表词,3B,Unit 1,Animal friends,黑体(课标二级必掌握),11,3B Unit 1,3B Unit 1,3B Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+ostrich,鸵鸟,词表词,3B,Unit 1,Animal friends,非黑体(拓展/认读),11,3B Unit 1,,3B Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+out,往外，向外，出来,词表词,3B,Unit 1,Animal friends,黑体(课标二级必掌握),11,3B Unit 1,3B Unit 1,3B Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+panda,大熊猫,词表词,3B,Unit 1,Animal friends,黑体(课标二级必掌握),11,3B Unit 1,3B Unit 1,3B Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+road,路，道路,词表词,3B,Unit 1,Animal friends,非黑体(拓展/认读),11,3B Unit 1,,,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+shoe,鞋,词表词,3B,Unit 1,Animal friends,黑体(课标二级必掌握),11,3B Unit 1,3B Unit 1,3B Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+short,个子矮的,词表词,3B,Unit 1,Animal friends,黑体(课标二级必掌握),11,3B Unit 1,3B Unit 1,3B Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+small,小的,词表词,3B,Unit 1,Animal friends,黑体(课标二级必掌握),11,3B Unit 1,3B Unit 1,3A Unit 5,,can_spell,已学可拼写,词表黑体,正式本
+stone,石头,词表词,3B,Unit 1,Animal friends,非黑体(拓展/认读),11,3B Unit 1,,3B Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+strong,强壮的，力气大的,词表词,3B,Unit 1,Animal friends,黑体(课标二级必掌握),11,3B Unit 1,3B Unit 1,3B Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+tall,高的，高大的,词表词,3B,Unit 1,Animal friends,黑体(课标二级必掌握),11,3B Unit 1,3B Unit 1,3B Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+them,他们；她们；它们,词表词,3B,Unit 1,Animal friends,黑体(课标二级必掌握),11,3B Unit 1,3B Unit 1,3B Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+tiger,老虎，虎,词表词,3B,Unit 1,Animal friends,黑体(课标二级必掌握),11,3B Unit 1,3B Unit 1,3B Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+which,哪一个；哪些,词表词,3B,Unit 1,Animal friends,黑体(课标二级必掌握),11,3B Unit 1,3B Unit 1,3B Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+white,白的，白色的,词表词,3B,Unit 1,Animal friends,黑体(课标二级必掌握),11,3B Unit 1,3B Unit 1,3B Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+word,字，词，单词,词表词,3B,Unit 1,Animal friends,黑体(课标二级必掌握),11,3B Unit 1,3B Unit 1,,早在 3A Unit 4 指令语中见过（视为已见）,can_spell,已学可拼写,词表黑体,正式本
+zebra,斑马,词表词,3B,Unit 1,Animal friends,非黑体(拓展/认读),11,3B Unit 1,,3B Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+zoo,动物园,词表词,3B,Unit 1,Animal friends,黑体(课标二级必掌握),11,3B Unit 1,3B Unit 1,3B Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+Abu,阿布,专有名词,3B,Unit 1,Animal friends,,11,,,3B Unit 1,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Africa,非洲,专有名词,3B,Unit 1,Animal friends,,11,,,3B Unit 1,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+andcircle,,指令语词(视为已见),3B,Unit 1,Animal friends,,11,,,3B Unit 1,仅见于活动指令/栏目名（OCR）,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+bat,,指令语词(视为已见),3B,Unit 1,Animal friends,,11,,,3B Unit 1,仅见于活动指令/栏目名（OCR）,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Leon,利昂,专有名词,3B,Unit 1,Animal friends,,11,,,3B Unit 1,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Linda,琳达,专有名词,3B,Unit 1,Animal friends,,11,,,3B Unit 1,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Mufasa,木法沙,专有名词,3B,Unit 1,Animal friends,,11,,,3B Unit 1,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+pict,,指令语词(视为已见),3B,Unit 1,Animal friends,,11,,,3B Unit 1,仅见于活动指令/栏目名（OCR）,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+poster,,指令语词(视为已见),3B,Unit 1,Animal friends,,11,,,3B Unit 1,仅见于活动指令/栏目名（OCR）,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+sounds,,指令语词(视为已见),3B,Unit 1,Animal friends,,11,,,3B Unit 1,仅见于活动指令/栏目名（OCR）,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Tippi,蒂皮,专有名词,3B,Unit 1,Animal friends,,11,,,3B Unit 1,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Zack,扎克,专有名词,3B,Unit 1,Animal friends,,11,,,3B Unit 1,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Zoe,佐伊,专有名词,3B,Unit 1,Animal friends,,11,,,3B Unit 1,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+answer,回答，答复,词表词,3B,Unit 2,Know your body,黑体(课标二级必掌握),12,3B Unit 2,3B Unit 2,3A Unit 6,早在 3A Unit 1 指令语中见过（视为已见）,can_spell,已学可拼写,词表黑体,正式本
+arm,手臂，上肢,词表词,3B,Unit 2,Know your body,黑体(课标二级必掌握),12,3B Unit 2,3B Unit 2,3B Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+ask,问，提问,词表词,3B,Unit 2,Know your body,黑体(课标二级必掌握),12,3B Unit 2,3B Unit 2,3A Unit 4,早在 3A Unit 3 指令语中见过（视为已见）,can_spell,已学可拼写,词表黑体,正式本
+best,最好的,词表词,3B,Unit 2,Know your body,黑体(课标二级必掌握),12,3B Unit 2,3B Unit 2,3B Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+body,身体,词表词,3B,Unit 2,Know your body,黑体(课标二级必掌握),12,3B Unit 2,3B Unit 2,3B Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+child,（复数children）儿童，小孩,词表词,3B,Unit 2,Know your body,黑体(课标二级必掌握),12,3B Unit 2,3B Unit 2,3B Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+cool,时髦的，酷的,词表词,3B,Unit 2,Know your body,黑体(课标二级必掌握),12,3B Unit 2,3B Unit 2,3B Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+different,不同的，不一样的，有差异的,词表词,3B,Unit 2,Know your body,非黑体(拓展/认读),12,3B Unit 2,,3A Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+dream,梦,词表词,3B,Unit 2,Know your body,非黑体(拓展/认读),12,3B Unit 2 | 4B Unit 4,,3A Unit 6,早在 3A Unit 6 指令语中见过（视为已见）,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+ear,耳朵,词表词,3B,Unit 2,Know your body,黑体(课标二级必掌握),12,3B Unit 2,3B Unit 2,3B Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+eat,吃,词表词,3B,Unit 2,Know your body,黑体(课标二级必掌握),12,3B Unit 2,3B Unit 2,,,can_spell,已学可拼写,词表黑体,正式本
+eye,眼睛,词表词,3B,Unit 2,Know your body,黑体(课标二级必掌握),12,3B Unit 2,3B Unit 2,3B Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+face,脸,词表词,3B,Unit 2,Know your body,黑体(课标二级必掌握),12,3B Unit 2,3B Unit 2,3B Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+foot,（复数feet）脚,词表词,3B,Unit 2,Know your body,黑体(课标二级必掌握),12,3B Unit 2,3B Unit 2,3B Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+get,获得，得到,词表词,3B,Unit 2,Know your body,黑体(课标二级必掌握),12,3B Unit 2,3B Unit 2,3B Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+hair,头发,词表词,3B,Unit 2,Know your body,黑体(课标二级必掌握),12,3B Unit 2,3B Unit 2,3B Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+hand,手,词表词,3B,Unit 2,Know your body,黑体(课标二级必掌握),12,3B Unit 2,3B Unit 2,3B Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+head,头，头部,词表词,3B,Unit 2,Know your body,黑体(课标二级必掌握),12,3B Unit 2,3B Unit 2,3B Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+hear,听见,词表词,3B,Unit 2,Know your body,黑体(课标二级必掌握),12,3B Unit 2,3B Unit 2,3B Unit 2,早在 3A Unit 1 指令语中见过（视为已见）,can_spell,已学可拼写,词表黑体,正式本
+hey,嘿，喂,词表词,3B,Unit 2,Know your body,非黑体(拓展/认读),12,3B Unit 2 | 4B Unit 5,,3B Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+important,重要的，重大的,词表词,3B,Unit 2,Know your body,非黑体(拓展/认读),12,3B Unit 2,,3B Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+leg,腿,词表词,3B,Unit 2,Know your body,黑体(课标二级必掌握),12,3B Unit 2,3B Unit 2,3B Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+long,长的,词表词,3B,Unit 2,Know your body,黑体(课标二级必掌握),12,3B Unit 2,3B Unit 2,3B Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+mouth,嘴，口,词表词,3B,Unit 2,Know your body,黑体(课标二级必掌握),12,3B Unit 2,3B Unit 2,3B Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+nose,鼻子,词表词,3B,Unit 2,Know your body,黑体(课标二级必掌握),12,3B Unit 2,3B Unit 2,3B Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+part,器官；部位；组成部分,词表词,3B,Unit 2,Know your body,非黑体(拓展/认读),12,3B Unit 2,,3B Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+rock,石头，石子,词表词,3B,Unit 2,Know your body,非黑体(拓展/认读),12,3B Unit 2,,3B Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+smell,闻到，嗅到,词表词,3B,Unit 2,Know your body,非黑体(拓展/认读),12,3B Unit 2,,3B Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+snowman,雪人,词表词,3B,Unit 2,Know your body,非黑体(拓展/认读),12,3B Unit 2,,3B Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+snowy,多雪的，积雪的,词表词,3B,Unit 2,Know your body,非黑体(拓展/认读),12,3B Unit 2,,3B Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+stop,停止，终止,词表词,3B,Unit 2,Know your body,黑体(课标二级必掌握),12,3B Unit 2,3B Unit 2,3B Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+talk,说话,词表词,3B,Unit 2,Know your body,黑体(课标二级必掌握),12,3B Unit 2,3B Unit 2,3A Unit 1,早在 3A Unit 1 指令语中见过（视为已见）,can_spell,已学可拼写,词表黑体,正式本
+team,队,词表词,3B,Unit 2,Know your body,非黑体(拓展/认读),12,3B Unit 2,,,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+toe,脚趾,词表词,3B,Unit 2,Know your body,非黑体(拓展/认读),12,3B Unit 2,,3B Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+touch,触摸，碰,词表词,3B,Unit 2,Know your body,非黑体(拓展/认读),12,3B Unit 2,,3B Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+well,嗯，这个；健康的,词表词,3B,Unit 2,Know your body,黑体(课标二级必掌握),12,3B Unit 2,3B Unit 2,3B Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+work,事情，工作,词表词,3B,Unit 2,Know your body,黑体(课标二级必掌握),12,3B Unit 2,3B Unit 2,3B Unit 2,早在 3A Unit 1 指令语中见过（视为已见）,can_spell,已学可拼写,词表黑体,正式本
+Helen,海伦,专有名词,3B,Unit 2,Know your body,,12,,,3B Unit 2,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Ken,肯,专有名词,3B,Unit 2,Know your body,,12,,,3B Unit 2,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+tangtang,,指令语词(视为已见),3B,Unit 2,Know your body,,12,,,3B Unit 2,仅见于活动指令/栏目名（OCR）,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+about,关于,词表词,3B,Unit 3,Yummy food,黑体(课标二级必掌握),13,3B Unit 3,3B Unit 3,3A Unit 1,早在 3A Unit 1 指令语中见过（视为已见）,can_spell,已学可拼写,词表黑体,正式本
+afternoon,下午，午后,词表词,3B,Unit 3,Yummy food,黑体(课标二级必掌握),13,3B Unit 3,3B Unit 3,3B Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+afternoon tea,下午茶,词表词,3B,Unit 3,Yummy food,非黑体(拓展/认读),13,3B Unit 3,,,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+banana,香蕉,词表词,3B,Unit 3,Yummy food,黑体(课标二级必掌握),13,3B Unit 3,3B Unit 3,3B Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+bean,豆子,词表词,3B,Unit 3,Yummy food,非黑体(拓展/认读),13,3B Unit 3,,3B Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+beef,牛肉,词表词,3B,Unit 3,Yummy food,非黑体(拓展/认读),13,3B Unit 3,,3B Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+breakfast,早餐，早饭,词表词,3B,Unit 3,Yummy food,黑体(课标二级必掌握),13,3B Unit 3,3B Unit 3,3B Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+cake,蛋糕,词表词,3B,Unit 3,Yummy food,黑体(课标二级必掌握),13,3B Unit 3,3B Unit 3,3B Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+carrot,胡萝卜,词表词,3B,Unit 3,Yummy food,非黑体(拓展/认读),13,3B Unit 3,,3B Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+chicken,鸡肉；鸡,词表词,3B,Unit 3,Yummy food,黑体(课标二级必掌握),13,3B Unit 3,3B Unit 3,3B Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+corn,玉米,词表词,3B,Unit 3,Yummy food,非黑体(拓展/认读),13,3B Unit 3,,3B Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+cucumber,黄瓜,词表词,3B,Unit 3,Yummy food,非黑体(拓展/认读),13,3B Unit 3,,3B Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+cupcake,杯形蛋糕,词表词,3B,Unit 3,Yummy food,非黑体(拓展/认读),13,3B Unit 3,,3B Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+dumpling,水饺,词表词,3B,Unit 3,Yummy food,非黑体(拓展/认读),13,3B Unit 3,,3B Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+early,提早，提前；早的,词表词,3B,Unit 3,Yummy food,黑体(课标二级必掌握),13,3B Unit 3,3B Unit 3,3B Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+every,每，每逢，每隔,词表词,3B,Unit 3,Yummy food,黑体(课标二级必掌握),13,3B Unit 3,3B Unit 3,3B Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+fish,鱼肉；鱼,词表词,3B,Unit 3,Yummy food,黑体(课标二级必掌握),13,3B Unit 3,3B Unit 3,3B Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+food,食物,词表词,3B,Unit 3,Yummy food,黑体(课标二级必掌握),13,3B Unit 3,3B Unit 3,3B Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+fruit,水果,词表词,3B,Unit 3,Yummy food,黑体(课标二级必掌握),13,3B Unit 3 | 5A Unit 1,3B Unit 3 | 5A Unit 1,3B Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+grape,葡萄,词表词,3B,Unit 3,Yummy food,黑体(课标二级必掌握),13,3B Unit 3,3B Unit 3,3B Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+hot,热的,词表词,3B,Unit 3,Yummy food,黑体(课标二级必掌握),13,3B Unit 3,3B Unit 3,3B Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+hot dog,热狗,词表词,3B,Unit 3,Yummy food,非黑体(拓展/认读),13,3B Unit 3,,,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+juice,汁,词表词,3B,Unit 3,Yummy food,黑体(课标二级必掌握),13,3B Unit 3,3B Unit 3,3B Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+lunch,午餐,词表词,3B,Unit 3,Yummy food,黑体(课标二级必掌握),13,3B Unit 3,3B Unit 3,3B Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+meat,肉,词表词,3B,Unit 3,Yummy food,黑体(课标二级必掌握),13,3B Unit 3 | 5A Unit 1,3B Unit 3 | 5A Unit 1,3B Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+milk,奶，牛奶,词表词,3B,Unit 3,Yummy food,黑体(课标二级必掌握),13,3B Unit 3,3B Unit 3,3B Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+much,非常,词表词,3B,Unit 3,Yummy food,黑体(课标二级必掌握),13,3B Unit 3,3B Unit 3,3B Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+noodles,（一般用复数）面条,词表词,3B,Unit 3,Yummy food,黑体(课标二级必掌握),13,3B Unit 3,3B Unit 3,3B Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+ready,准备好的,词表词,3B,Unit 3,Yummy food,非黑体(拓展/认读),13,3B Unit 3,,3B Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+rice,米；米饭,词表词,3B,Unit 3,Yummy food,黑体(课标二级必掌握),13,3B Unit 3,3B Unit 3,3B Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+salad,沙拉,词表词,3B,Unit 3,Yummy food,非黑体(拓展/认读),13,3B Unit 3,,3B Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+sandwich,三明治，夹心面包,词表词,3B,Unit 3,Yummy food,非黑体(拓展/认读),13,3B Unit 3,,3B Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+still,还，仍然,词表词,3B,Unit 3,Yummy food,非黑体(拓展/认读),13,3B Unit 3,,3B Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+strawberry,草莓,词表词,3B,Unit 3,Yummy food,非黑体(拓展/认读),13,3B Unit 3,,3B Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+sushi,寿司,词表词,3B,Unit 3,Yummy food,非黑体(拓展/认读),13,3B Unit 3,,3B Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+tea,茶；茶叶,词表词,3B,Unit 3,Yummy food,黑体(课标二级必掌握),13,3B Unit 3,3B Unit 3,3B Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+then,那么；然后，接下来,词表词,3B,Unit 3,Yummy food,黑体(课标二级必掌握),13,3B Unit 3,3B Unit 3,3A Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+time,时间,词表词,3B,Unit 3,Yummy food,黑体(课标二级必掌握),13,3B Unit 3,3B Unit 3,3B Unit 3,早在 3A Unit 1 指令语中见过（视为已见）,can_spell,已学可拼写,词表黑体,正式本
+tomato,番茄，西红柿,词表词,3B,Unit 3,Yummy food,黑体(课标二级必掌握),13,3B Unit 3,3B Unit 3,3B Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+tree,树,词表词,3B,Unit 3,Yummy food,黑体(课标二级必掌握),13,3B Unit 3,3B Unit 3,3B Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+vegetable,蔬菜,词表词,3B,Unit 3,Yummy food,黑体(课标二级必掌握),13,3B Unit 3,3B Unit 3,3B Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+very,很，非常,词表词,3B,Unit 3,Yummy food,黑体(课标二级必掌握),13,3B Unit 3,3B Unit 3,3B Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+very much,非常,词表词,3B,Unit 3,Yummy food,非黑体(拓展/认读),13,3B Unit 3,,3B Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+week,星期，周,词表词,3B,Unit 3,Yummy food,黑体(课标二级必掌握),13,3B Unit 3,3B Unit 3,3B Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+what about...,……怎么样,词表词,3B,Unit 3,Yummy food,非黑体(拓展/认读),13,3B Unit 3,,3B Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+why,为什么,词表词,3B,Unit 3,Yummy food,黑体(课标二级必掌握),13,3B Unit 3,3B Unit 3,3B Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+yummy,美味的，很好吃的,词表词,3B,Unit 3,Yummy food,非黑体(拓展/认读),13,3B Unit 3,,3B Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+list,,指令语词(视为已见),3B,Unit 3,Yummy food,,13,,,3B Unit 3,仅见于活动指令/栏目名（OCR）,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Mako,真子,专有名词,3B,Unit 3,Yummy food,,13,,,3B Unit 3,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+shopping,,指令语词(视为已见),3B,Unit 3,Yummy food,,13,,,3B Unit 3,仅见于活动指令/栏目名（OCR）,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+a lot,大量，许多,词表词,3B,Unit 4,What's your hobby?,非黑体(拓展/认读),14,3B Unit 4,,3B Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+after,在……后,词表词,3B,Unit 4,What's your hobby?,黑体(课标二级必掌握),14,3B Unit 4,3B Unit 4,3B Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+country,国家,词表词,3B,Unit 4,What's your hobby?,非黑体(拓展/认读),14,3B Unit 4,,3B Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+free,空闲的，有空的,词表词,3B,Unit 4,What's your hobby?,黑体(课标二级必掌握),14,3B Unit 4,3B Unit 4,3B Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+garden,做园艺工作；花园,词表词,3B,Unit 4,What's your hobby?,黑体(课标二级必掌握),14,3B Unit 4,3B Unit 4,3B Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+grow,成长，长大,词表词,3B,Unit 4,What's your hobby?,非黑体(拓展/认读),14,3B Unit 4,,3B Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+grow up,长大,词表词,3B,Unit 4,What's your hobby?,非黑体(拓展/认读),14,3B Unit 4,,3B Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+his,他的,词表词,3B,Unit 4,What's your hobby?,黑体(课标二级必掌握),14,3B Unit 4,3B Unit 4,3B Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+hobby,业余爱好，嗜好,词表词,3B,Unit 4,What's your hobby?,非黑体(拓展/认读),14,3B Unit 4,,3B Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+ice,冰,词表词,3B,Unit 4,What's your hobby?,黑体(课标二级必掌握),14,3B Unit 4,3B Unit 4,3B Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+insect,昆虫,词表词,3B,Unit 4,What's your hobby?,非黑体(拓展/认读),14,3B Unit 4,,3B Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+interesting,有趣的，吸引人的,词表词,3B,Unit 4,What's your hobby?,黑体(课标二级必掌握),14,3B Unit 4,3B Unit 4,3B Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+kite,风筝,词表词,3B,Unit 4,What's your hobby?,黑体(课标二级必掌握),14,3B Unit 4,3B Unit 4,3B Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+learn,学习,词表词,3B,Unit 4,What's your hobby?,黑体(课标二级必掌握),14,3B Unit 4,3B Unit 4,3B Unit 4,早在 3A Unit 1 指令语中见过（视为已见）,can_spell,已学可拼写,词表黑体,正式本
+lot,许多,词表词,3B,Unit 4,What's your hobby?,黑体(课标二级必掌握),14,3B Unit 4,3B Unit 4,3B Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+man,成年男子，男人,词表词,3B,Unit 4,What's your hobby?,黑体(课标二级必掌握),14,3B Unit 4,3B Unit 4,3B Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+mantis,螳螂,词表词,3B,Unit 4,What's your hobby?,非黑体(拓展/认读),14,3B Unit 4,,3B Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+plant,植物,词表词,3B,Unit 4,What's your hobby?,黑体(课标二级必掌握),14,3B Unit 4 | 4B Unit 4,3B Unit 4 | 4B Unit 4,3A Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+question,问题，疑问,词表词,3B,Unit 4,What's your hobby?,黑体(课标二级必掌握),14,3B Unit 4,3B Unit 4,3B Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+robot,机器人,词表词,3B,Unit 4,What's your hobby?,黑体(课标二级必掌握),14,3B Unit 4,3B Unit 4,3B Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+skate,滑冰，溜冰,词表词,3B,Unit 4,What's your hobby?,非黑体(拓展/认读),14,3B Unit 4,,3B Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+ski,滑雪,词表词,3B,Unit 4,What's your hobby?,非黑体(拓展/认读),14,3B Unit 4,,,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+stay,停留，逗留，留下,词表词,3B,Unit 4,What's your hobby?,非黑体(拓展/认读),14,3B Unit 4,,3B Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+study,研究；仔细察看,词表词,3B,Unit 4,What's your hobby?,黑体(课标二级必掌握),14,3B Unit 4,3B Unit 4,3B Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+swim,游泳,词表词,3B,Unit 4,What's your hobby?,黑体(课标二级必掌握),14,3B Unit 4,3B Unit 4,3B Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+tai chi,太极,词表词,3B,Unit 4,What's your hobby?,非黑体(拓展/认读),14,3B Unit 4,,3B Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+these,这些（this的复数形式）,词表词,3B,Unit 4,What's your hobby?,黑体(课标二级必掌握),14,3B Unit 4,3B Unit 4,3B Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+watch,观察,词表词,3B,Unit 4,What's your hobby?,黑体(课标二级必掌握),14,3B Unit 4,3B Unit 4,3B Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+when,什么时候,词表词,3B,Unit 4,What's your hobby?,黑体(课标二级必掌握),14,3B Unit 4,3B Unit 4,3B Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+dr,,指令语词(视为已见),3B,Unit 4,What's your hobby?,,14,,,3B Unit 4,仅见于活动指令/栏目名（OCR）,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Fabre,法布尔,专有名词,3B,Unit 4,What's your hobby?,,14,,,3B Unit 4,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Lisa,莉萨,专有名词,3B,Unit 4,What's your hobby?,,14,,,3B Unit 4,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Rena,雷娜,专有名词,3B,Unit 4,What's your hobby?,,14,,,3B Unit 4,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Sally,萨莉,专有名词,3B,Unit 4,What's your hobby?,,14,,,3B Unit 4,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Stan,斯坦,专有名词,3B,Unit 4,What's your hobby?,,14,,,3B Unit 4,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+activity,活动,词表词,3B,Unit 5,What time is it?,非黑体(拓展/认读),15,3B Unit 5,,3B Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+call,（给……）打电话,词表词,3B,Unit 5,What time is it?,黑体(课标二级必掌握),15,3B Unit 5,3B Unit 5,3B Unit 5,,can_spell,已学可拼写,词表黑体,正式本
+class,课；班级,词表词,3B,Unit 5,What time is it?,黑体(课标二级必掌握),15,3B Unit 5,3B Unit 5,3A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+clock,时钟,词表词,3B,Unit 5,What time is it?,黑体(课标二级必掌握),15,3B Unit 5,3B Unit 5,3B Unit 5,,can_spell,已学可拼写,词表黑体,正式本
+dinner,正餐，主餐,词表词,3B,Unit 5,What time is it?,黑体(课标二级必掌握),15,3B Unit 5,3B Unit 5,3B Unit 5,,can_spell,已学可拼写,词表黑体,正式本
+evening,傍晚；晚上,词表词,3B,Unit 5,What time is it?,黑体(课标二级必掌握),15,3B Unit 5,3B Unit 5,3B Unit 5,,can_spell,已学可拼写,词表黑体,正式本
+fifteen,十五,词表词,3B,Unit 5,What time is it?,黑体(课标二级必掌握),15,3B Unit 5,3B Unit 5,3B Unit 5,,can_spell,已学可拼写,词表黑体,正式本
+forty-five,四十五,词表词,3B,Unit 5,What time is it?,黑体(课标二级必掌握),15,3B Unit 5,3B Unit 5,3B Unit 5,,can_spell,已学可拼写,词表黑体,正式本
+half,一半，半,词表词,3B,Unit 5,What time is it?,黑体(课标二级必掌握),15,3B Unit 5,3B Unit 5,3B Unit 5,,can_spell,已学可拼写,词表黑体,正式本
+half past one / two...,1点半 / 2点半等,词表词,3B,Unit 5,What time is it?,非黑体(拓展/认读),15,3B Unit 5,,,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+her,她的,词表词,3B,Unit 5,What time is it?,黑体(课标二级必掌握),15,3B Unit 5,3B Unit 5,3A Unit 5,,can_spell,已学可拼写,词表黑体,正式本
+homework,家庭作业，功课,词表词,3B,Unit 5,What time is it?,非黑体(拓展/认读),15,3B Unit 5,,3B Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+need,需要,词表词,3B,Unit 5,What time is it?,非黑体(拓展/认读),15,3B Unit 5,,3B Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+o'clock,点钟,词表词,3B,Unit 5,What time is it?,黑体(课标二级必掌握),15,3B Unit 5,3B Unit 5,3B Unit 5,,can_spell,已学可拼写,词表黑体,正式本
+past,晚于；在……之后,词表词,3B,Unit 5,What time is it?,非黑体(拓展/认读),15,3B Unit 5,,3B Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+tell,告诉，告知,词表词,3B,Unit 5,What time is it?,黑体(课标二级必掌握),15,3B Unit 5,3B Unit 5,3A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+thirty,三十,词表词,3B,Unit 5,What time is it?,黑体(课标二级必掌握),15,3B Unit 5,3B Unit 5,3B Unit 5,,can_spell,已学可拼写,词表黑体,正式本
+tick-tock,嘀嗒声,词表词,3B,Unit 5,What time is it?,非黑体(拓展/认读),15,3B Unit 5,,3B Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+urgh,呃，呀,词表词,3B,Unit 5,What time is it?,非黑体(拓展/认读),15,3B Unit 5,,3B Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+August,八月,专项表见过(未进词表),3B,Unit 5,What time is it?,,15,,,3B Unit 5（时间表达单元，按裁定起算）,维护者 2026-11-28 裁定：词表未收的数词/月份，自三下 Unit 5《What time is it?》（时间表达）起算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,专项表见过未进词表,正式本
+Danny,丹尼,专有名词,3B,Unit 5,What time is it?,,15,,,3B Unit 5,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+December,十二月,专项表见过(未进词表),3B,Unit 5,What time is it?,,15,,,3B Unit 5（时间表达单元，按裁定起算）,维护者 2026-11-28 裁定：词表未收的数词/月份，自三下 Unit 5《What time is it?》（时间表达）起算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,专项表见过未进词表,正式本
+eighteen,十八,专项表见过(未进词表),3B,Unit 5,What time is it?,,15,,,3B Unit 5（时间表达单元，按裁定起算）,维护者 2026-11-28 裁定：词表未收的数词/月份，自三下 Unit 5《What time is it?》（时间表达）起算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,专项表见过未进词表,正式本
+eighteenth,第十八,专项表见过(未进词表),3B,Unit 5,What time is it?,,15,,,3B Unit 5（时间表达单元，按裁定起算）,维护者 2026-11-28 裁定：词表未收的数词/月份，自三下 Unit 5《What time is it?》（时间表达）起算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,专项表见过未进词表,正式本
+eighth,第八,专项表见过(未进词表),3B,Unit 5,What time is it?,,15,,,3B Unit 5（时间表达单元，按裁定起算）,维护者 2026-11-28 裁定：词表未收的数词/月份，自三下 Unit 5《What time is it?》（时间表达）起算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,专项表见过未进词表,正式本
+eightieth,第八十,专项表见过(未进词表),3B,Unit 5,What time is it?,,15,,,3B Unit 5（时间表达单元，按裁定起算）,维护者 2026-11-28 裁定：词表未收的数词/月份，自三下 Unit 5《What time is it?》（时间表达）起算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,专项表见过未进词表,正式本
+eighty,八十,专项表见过(未进词表),3B,Unit 5,What time is it?,,15,,,3B Unit 5（时间表达单元，按裁定起算）,维护者 2026-11-28 裁定：词表未收的数词/月份，自三下 Unit 5《What time is it?》（时间表达）起算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,专项表见过未进词表,正式本
+eleventh,第十一,专项表见过(未进词表),3B,Unit 5,What time is it?,,15,,,3B Unit 5（时间表达单元，按裁定起算）,维护者 2026-11-28 裁定：词表未收的数词/月份，自三下 Unit 5《What time is it?》（时间表达）起算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,专项表见过未进词表,正式本
+fifteenth,第十五,专项表见过(未进词表),3B,Unit 5,What time is it?,,15,,,3B Unit 5（时间表达单元，按裁定起算）,维护者 2026-11-28 裁定：词表未收的数词/月份，自三下 Unit 5《What time is it?》（时间表达）起算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,专项表见过未进词表,正式本
+fifth,第五,专项表见过(未进词表),3B,Unit 5,What time is it?,,15,,,3B Unit 5（时间表达单元，按裁定起算）,维护者 2026-11-28 裁定：词表未收的数词/月份，自三下 Unit 5《What time is it?》（时间表达）起算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,专项表见过未进词表,正式本
+fiftieth,第五十,专项表见过(未进词表),3B,Unit 5,What time is it?,,15,,,3B Unit 5（时间表达单元，按裁定起算）,维护者 2026-11-28 裁定：词表未收的数词/月份，自三下 Unit 5《What time is it?》（时间表达）起算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,专项表见过未进词表,正式本
+fifty,五十,专项表见过(未进词表),3B,Unit 5,What time is it?,,15,,,3B Unit 5（时间表达单元，按裁定起算）,维护者 2026-11-28 裁定：词表未收的数词/月份，自三下 Unit 5《What time is it?》（时间表达）起算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,专项表见过未进词表,正式本
+fortieth,第四十,专项表见过(未进词表),3B,Unit 5,What time is it?,,15,,,3B Unit 5（时间表达单元，按裁定起算）,维护者 2026-11-28 裁定：词表未收的数词/月份，自三下 Unit 5《What time is it?》（时间表达）起算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,专项表见过未进词表,正式本
+forty,四十,专项表见过(未进词表),3B,Unit 5,What time is it?,,15,,,3B Unit 5（时间表达单元，按裁定起算）,维护者 2026-11-28 裁定：词表未收的数词/月份，自三下 Unit 5《What time is it?》（时间表达）起算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,专项表见过未进词表,正式本
+fourteen,十四,专项表见过(未进词表),3B,Unit 5,What time is it?,,15,,,3B Unit 5（时间表达单元，按裁定起算）,维护者 2026-11-28 裁定：词表未收的数词/月份，自三下 Unit 5《What time is it?》（时间表达）起算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,专项表见过未进词表,正式本
+fourteenth,第十四,专项表见过(未进词表),3B,Unit 5,What time is it?,,15,,,3B Unit 5（时间表达单元，按裁定起算）,维护者 2026-11-28 裁定：词表未收的数词/月份，自三下 Unit 5《What time is it?》（时间表达）起算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,专项表见过未进词表,正式本
+fourth,第四,专项表见过(未进词表),3B,Unit 5,What time is it?,,15,,,3B Unit 5（时间表达单元，按裁定起算）,维护者 2026-11-28 裁定：词表未收的数词/月份，自三下 Unit 5《What time is it?》（时间表达）起算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,专项表见过未进词表,正式本
+hundredth,第一百,专项表见过(未进词表),3B,Unit 5,What time is it?,,15,,,3B Unit 5（时间表达单元，按裁定起算）,维护者 2026-11-28 裁定：词表未收的数词/月份，自三下 Unit 5《What time is it?》（时间表达）起算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,专项表见过未进词表,正式本
+July,七月,专项表见过(未进词表),3B,Unit 5,What time is it?,,15,,,3B Unit 5（时间表达单元，按裁定起算）,维护者 2026-11-28 裁定：词表未收的数词/月份，自三下 Unit 5《What time is it?》（时间表达）起算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,专项表见过未进词表,正式本
+London,伦敦,专有名词,3B,Unit 5,What time is it?,,15,,,3B Unit 5,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+May,五月,专项表见过(未进词表),3B,Unit 5,What time is it?,,15,,,3B Unit 5（时间表达单元，按裁定起算）,维护者 2026-11-28 裁定：词表未收的数词/月份，自三下 Unit 5《What time is it?》（时间表达）起算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,专项表见过未进词表,正式本
+member,,指令语词(视为已见),3B,Unit 5,What time is it?,,15,,,3B Unit 5,仅见于活动指令/栏目名（OCR）,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+New York,纽约,专有名词,3B,Unit 5,What time is it?,,15,,,3B Unit 5,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+nineteen,十九,专项表见过(未进词表),3B,Unit 5,What time is it?,,15,,,3B Unit 5（时间表达单元，按裁定起算）,维护者 2026-11-28 裁定：词表未收的数词/月份，自三下 Unit 5《What time is it?》（时间表达）起算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,专项表见过未进词表,正式本
+nineteenth,第十九,专项表见过(未进词表),3B,Unit 5,What time is it?,,15,,,3B Unit 5（时间表达单元，按裁定起算）,维护者 2026-11-28 裁定：词表未收的数词/月份，自三下 Unit 5《What time is it?》（时间表达）起算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,专项表见过未进词表,正式本
+ninetieth,第九十,专项表见过(未进词表),3B,Unit 5,What time is it?,,15,,,3B Unit 5（时间表达单元，按裁定起算）,维护者 2026-11-28 裁定：词表未收的数词/月份，自三下 Unit 5《What time is it?》（时间表达）起算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,专项表见过未进词表,正式本
+ninety,九十,专项表见过(未进词表),3B,Unit 5,What time is it?,,15,,,3B Unit 5（时间表达单元，按裁定起算）,维护者 2026-11-28 裁定：词表未收的数词/月份，自三下 Unit 5《What time is it?》（时间表达）起算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,专项表见过未进词表,正式本
+ninth,第九,专项表见过(未进词表),3B,Unit 5,What time is it?,,15,,,3B Unit 5（时间表达单元，按裁定起算）,维护者 2026-11-28 裁定：词表未收的数词/月份，自三下 Unit 5《What time is it?》（时间表达）起算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,专项表见过未进词表,正式本
+seventeen,十七,专项表见过(未进词表),3B,Unit 5,What time is it?,,15,,,3B Unit 5（时间表达单元，按裁定起算）,维护者 2026-11-28 裁定：词表未收的数词/月份，自三下 Unit 5《What time is it?》（时间表达）起算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,专项表见过未进词表,正式本
+seventeenth,第十七,专项表见过(未进词表),3B,Unit 5,What time is it?,,15,,,3B Unit 5（时间表达单元，按裁定起算）,维护者 2026-11-28 裁定：词表未收的数词/月份，自三下 Unit 5《What time is it?》（时间表达）起算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,专项表见过未进词表,正式本
+seventh,第七,专项表见过(未进词表),3B,Unit 5,What time is it?,,15,,,3B Unit 5（时间表达单元，按裁定起算）,维护者 2026-11-28 裁定：词表未收的数词/月份，自三下 Unit 5《What time is it?》（时间表达）起算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,专项表见过未进词表,正式本
+seventieth,第七十,专项表见过(未进词表),3B,Unit 5,What time is it?,,15,,,3B Unit 5（时间表达单元，按裁定起算）,维护者 2026-11-28 裁定：词表未收的数词/月份，自三下 Unit 5《What time is it?》（时间表达）起算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,专项表见过未进词表,正式本
+seventy,七十,专项表见过(未进词表),3B,Unit 5,What time is it?,,15,,,3B Unit 5（时间表达单元，按裁定起算）,维护者 2026-11-28 裁定：词表未收的数词/月份，自三下 Unit 5《What time is it?》（时间表达）起算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,专项表见过未进词表,正式本
+sixteen,十六,专项表见过(未进词表),3B,Unit 5,What time is it?,,15,,,3B Unit 5（时间表达单元，按裁定起算）,维护者 2026-11-28 裁定：词表未收的数词/月份，自三下 Unit 5《What time is it?》（时间表达）起算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,专项表见过未进词表,正式本
+sixteenth,第十六,专项表见过(未进词表),3B,Unit 5,What time is it?,,15,,,3B Unit 5（时间表达单元，按裁定起算）,维护者 2026-11-28 裁定：词表未收的数词/月份，自三下 Unit 5《What time is it?》（时间表达）起算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,专项表见过未进词表,正式本
+sixth,第六,专项表见过(未进词表),3B,Unit 5,What time is it?,,15,,,3B Unit 5（时间表达单元，按裁定起算）,维护者 2026-11-28 裁定：词表未收的数词/月份，自三下 Unit 5《What time is it?》（时间表达）起算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,专项表见过未进词表,正式本
+sixtieth,第六十,专项表见过(未进词表),3B,Unit 5,What time is it?,,15,,,3B Unit 5（时间表达单元，按裁定起算）,维护者 2026-11-28 裁定：词表未收的数词/月份，自三下 Unit 5《What time is it?》（时间表达）起算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,专项表见过未进词表,正式本
+sixty,六十,专项表见过(未进词表),3B,Unit 5,What time is it?,,15,,,3B Unit 5（时间表达单元，按裁定起算）,维护者 2026-11-28 裁定：词表未收的数词/月份，自三下 Unit 5《What time is it?》（时间表达）起算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,专项表见过未进词表,正式本
+Sydney,悉尼,专有名词,3B,Unit 5,What time is it?,,15,,,3B Unit 5,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+tenth,第十,专项表见过(未进词表),3B,Unit 5,What time is it?,,15,,,3B Unit 5（时间表达单元，按裁定起算）,维护者 2026-11-28 裁定：词表未收的数词/月份，自三下 Unit 5《What time is it?》（时间表达）起算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,专项表见过未进词表,正式本
+thirteen,十三,专项表见过(未进词表),3B,Unit 5,What time is it?,,15,,,3B Unit 5（时间表达单元，按裁定起算）,维护者 2026-11-28 裁定：词表未收的数词/月份，自三下 Unit 5《What time is it?》（时间表达）起算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,专项表见过未进词表,正式本
+thirteenth,第十三,专项表见过(未进词表),3B,Unit 5,What time is it?,,15,,,3B Unit 5（时间表达单元，按裁定起算）,维护者 2026-11-28 裁定：词表未收的数词/月份，自三下 Unit 5《What time is it?》（时间表达）起算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,专项表见过未进词表,正式本
+thirtieth,第三十,专项表见过(未进词表),3B,Unit 5,What time is it?,,15,,,3B Unit 5（时间表达单元，按裁定起算）,维护者 2026-11-28 裁定：词表未收的数词/月份，自三下 Unit 5《What time is it?》（时间表达）起算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,专项表见过未进词表,正式本
+Toby,托比,专有名词,3B,Unit 5,What time is it?,,15,,,3B Unit 5,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+twelfth,第十二,专项表见过(未进词表),3B,Unit 5,What time is it?,,15,,,3B Unit 5（时间表达单元，按裁定起算）,维护者 2026-11-28 裁定：词表未收的数词/月份，自三下 Unit 5《What time is it?》（时间表达）起算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,专项表见过未进词表,正式本
+twentieth,第二十,专项表见过(未进词表),3B,Unit 5,What time is it?,,15,,,3B Unit 5（时间表达单元，按裁定起算）,维护者 2026-11-28 裁定：词表未收的数词/月份，自三下 Unit 5《What time is it?》（时间表达）起算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,专项表见过未进词表,正式本
+twenty,二十,专项表见过(未进词表),3B,Unit 5,What time is it?,,15,,,3B Unit 5（时间表达单元，按裁定起算）,维护者 2026-11-28 裁定：词表未收的数词/月份，自三下 Unit 5《What time is it?》（时间表达）起算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,专项表见过未进词表,正式本
+walk,走，行走,剧本词(plays),3B,Unit 5,What time is it?,,15,,,3B Unit 5,附录 Proper nouns / Words in plays，不在单元词表。维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,课文见过未进词表,正式本
+afterschool,课外的,词表词,3B,Unit 6,A great week,非黑体(拓展/认读),16,3B Unit 6,,3B Unit 6,2026-11-28 审计更正 3B 单元 5→6,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+art,美术，艺术,词表词,3B,Unit 6,A great week,黑体(课标二级必掌握),16,3B Unit 6,3B Unit 6,3B Unit 6,2026-11-28 审计更正 3B 单元 5→6,can_spell,已学可拼写,词表黑体,正式本
+basketball,篮球,词表词,3B,Unit 6,A great week,黑体(课标二级必掌握),16,3B Unit 6,3B Unit 6,3B Unit 6,2026-11-28 审计更正 3B 单元 5→6,can_spell,已学可拼写,词表黑体,正式本
+bookmark,书签,词表词,3B,Unit 6,A great week,非黑体(拓展/认读),16,3B Unit 6,,3B Unit 6,2026-11-28 审计更正 3B 单元 5→6,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+busy,忙的，忙碌的,词表词,3B,Unit 6,A great week,黑体(课标二级必掌握),16,3B Unit 6,3B Unit 6,3B Unit 6,2026-11-28 审计更正 3B 单元 5→6,can_spell,已学可拼写,词表黑体,正式本
+card,卡片,词表词,3B,Unit 6,A great week,黑体(课标二级必掌握),16,3B Unit 6,3B Unit 6,3A Unit 5,2026-11-28 审计更正 3B 单元 5→6,can_spell,已学可拼写,词表黑体,正式本
+club,俱乐部,词表词,3B,Unit 6,A great week,非黑体(拓展/认读),16,3B Unit 6,,3B Unit 6,2026-11-28 审计更正 3B 单元 5→6,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+computer,计算机；电脑,词表词,3B,Unit 6,A great week,黑体(课标二级必掌握),16,3B Unit 6,3B Unit 6,3B Unit 6,2026-11-28 审计更正 3B 单元 5→6,can_spell,已学可拼写,词表黑体,正式本
+English,英语,词表词,3B,Unit 6,A great week,黑体(课标二级必掌握),16,3B Unit 6,3B Unit 6,3B Unit 6,2026-11-28 审计更正 3B 单元 5→6,can_spell,已学可拼写,词表黑体,正式本
+flower,花，花朵,词表词,3B,Unit 6,A great week,黑体(课标二级必掌握),16,3B Unit 6,3B Unit 6,3B Unit 6,2026-11-28 审计更正 3B 单元 5→6,can_spell,已学可拼写,词表黑体,正式本
+football,足球,词表词,3B,Unit 6,A great week,黑体(课标二级必掌握),16,3B Unit 6,3B Unit 6,3B Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+Friday,星期五,词表词,3B,Unit 6,A great week,黑体(课标二级必掌握),16,3B Unit 6,3B Unit 6,3B Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+idea,想法，主意,词表词,3B,Unit 6,A great week,黑体(课标二级必掌握),16,3B Unit 6,3B Unit 6,3B Unit 6,2026-11-28 审计更正 3B 单元 5→6,can_spell,已学可拼写,词表黑体,正式本
+lesson,课，课程,词表词,3B,Unit 6,A great week,黑体(课标二级必掌握),16,3B Unit 6,3B Unit 6,3B Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+maths,数学,词表词,3B,Unit 6,A great week,黑体(课标二级必掌握),16,3B Unit 6,3B Unit 6,3B Unit 6,2026-11-28 审计更正 3B 单元 5→6,can_spell,已学可拼写,词表黑体,正式本
+Monday,星期一,词表词,3B,Unit 6,A great week,黑体(课标二级必掌握),16,3B Unit 6,3B Unit 6,3B Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+music,音乐,词表词,3B,Unit 6,A great week,黑体(课标二级必掌握),16,3B Unit 6,3B Unit 6,3B Unit 6,2026-11-28 审计更正 3B 单元 5→6,can_spell,已学可拼写,词表黑体,正式本
+old,年老的；相识很久的,词表词,3B,Unit 6,A great week,黑体(课标二级必掌握),16,3B Unit 6,3B Unit 6,3B Unit 6,2026-11-28 审计更正 3B 单元 5→6,can_spell,已学可拼写,词表黑体,正式本
+park,公园,词表词,3B,Unit 6,A great week,黑体(课标二级必掌握),16,3B Unit 6,3B Unit 6,3B Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+piano,钢琴,词表词,3B,Unit 6,A great week,黑体(课标二级必掌握),16,3B Unit 6,3B Unit 6,3B Unit 6,2026-11-28 审计更正 3B 单元 5→6,can_spell,已学可拼写,词表黑体,正式本
+Saturday,星期六,词表词,3B,Unit 6,A great week,黑体(课标二级必掌握),16,3B Unit 6,3B Unit 6,3B Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+science,科学,词表词,3B,Unit 6,A great week,黑体(课标二级必掌握),16,3B Unit 6,3B Unit 6,3A Unit 4,2026-11-28 审计更正 3B 单元 5→6,can_spell,已学可拼写,词表黑体,正式本
+some,一些，若干,词表词,3B,Unit 6,A great week,黑体(课标二级必掌握),16,3B Unit 6,3B Unit 6,3B Unit 6,2026-11-28 审计更正 3B 单元 5→6,can_spell,已学可拼写,词表黑体,正式本
+something,某物；某事,词表词,3B,Unit 6,A great week,非黑体(拓展/认读),16,3B Unit 6,,3B Unit 6,2026-11-28 审计更正 3B 单元 5→6,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+soon,不久，即刻，很快,词表词,3B,Unit 6,A great week,非黑体(拓展/认读),16,3B Unit 6,,3B Unit 6,2026-11-28 审计更正 3B 单元 5→6,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+stick,木棍，拐杖,词表词,3B,Unit 6,A great week,非黑体(拓展/认读),16,3B Unit 6,,3B Unit 6,2026-11-28 审计更正 3B 单元 5→6,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+subject,学科,词表词,3B,Unit 6,A great week,黑体(课标二级必掌握),16,3B Unit 6,3B Unit 6,3B Unit 6,2026-11-28 审计更正 3B 单元 5→6,can_spell,已学可拼写,词表黑体,正式本
+Sunday,星期日,词表词,3B,Unit 6,A great week,黑体(课标二级必掌握),16,3B Unit 6,3B Unit 6,3B Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+sure,当然，好的,词表词,3B,Unit 6,A great week,黑体(课标二级必掌握),16,3B Unit 6,3B Unit 6,3B Unit 6,2026-11-28 审计更正 3B 单元 5→6,can_spell,已学可拼写,词表黑体,正式本
+teach,教，教授,词表词,3B,Unit 6,A great week,非黑体(拓展/认读),16,3B Unit 6,,3B Unit 6,2026-11-28 审计更正 3B 单元 5→6,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+Thursday,星期四,词表词,3B,Unit 6,A great week,黑体(课标二级必掌握),16,3B Unit 6,3B Unit 6,3B Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+Tuesday,星期二,词表词,3B,Unit 6,A great week,黑体(课标二级必掌握),16,3B Unit 6,3B Unit 6,3B Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+visit,看望，拜访,词表词,3B,Unit 6,A great week,黑体(课标二级必掌握),16,3B Unit 6,3B Unit 6,3B Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+Wednesday,星期三,词表词,3B,Unit 6,A great week,黑体(课标二级必掌握),16,3B Unit 6,3B Unit 6,3B Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+classisit,,指令语词(视为已见),3B,Unit 6,A great week,,16,,,3B Unit 6,仅见于活动指令/栏目名（OCR）,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+posters,,指令语词(视为已见),3B,Unit 6,A great week,,16,,,3B Unit 6,仅见于活动指令/栏目名（OCR）,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+yo,,指令语词(视为已见),3B,Unit 6,A great week,,16,,,3B Unit 6,仅见于活动指令/栏目名（OCR）,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+bring,带来,剧本词(plays),3B,Plays,,,19,,,3B Plays,附录 Proper nouns / Words in plays，不在单元词表。维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,课文见过未进词表,正式本
+fire,炉火，灶火,剧本词(plays),3B,Plays,,,19,,,3B Plays,附录 Proper nouns / Words in plays，不在单元词表。维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,课文见过未进词表,正式本
+forest,森林,剧本词(plays),3B,Plays,,,19,,,3B Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+front,前面,课文见过(未进词表),3B,Plays,,,19,,,3B Plays,维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,课文见过未进词表,正式本
+in front of sb / sth,在某人/某物的前面,剧本词(plays),3B,Plays,,,19,,,3B Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+king,国王,剧本词(plays),3B,Plays,,,19,,,3B Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+no way,不行,剧本词(plays),3B,Plays,,,19,,,3B Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+those,那些（that的复数形式）,剧本词(plays),3B,Plays,,,19,,,3B Plays,附录 Proper nouns / Words in plays，不在单元词表。维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,课文见过未进词表,正式本
+ability,才能；能力,词表词,4A,Unit 1,I love sports,非黑体(拓展/认读),21,4A Unit 1,,4A Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+across,从一边到另一边；穿过，越过,词表词,4A,Unit 1,I love sports,非黑体(拓展/认读),21,4A Unit 1,,4A Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+because,因为,词表词,4A,Unit 1,I love sports,黑体(课标二级必掌握),21,4A Unit 1,4A Unit 1,4A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+because of sb / sth,因为某人 / 某事物,词表词,4A,Unit 1,I love sports,非黑体(拓展/认读),21,4A Unit 1,,4A Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+cancer,癌（症）,词表词,4A,Unit 1,I love sports,非黑体(拓展/认读),21,4A Unit 1,,4A Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+fail,失败,词表词,4A,Unit 1,I love sports,非黑体(拓展/认读),21,4A Unit 1,,4A Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+far,远,词表词,4A,Unit 1,I love sports,黑体(课标二级必掌握),21,4A Unit 1,4A Unit 1,4A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+give,给予,词表词,4A,Unit 1,I love sports,黑体(课标二级必掌握),21,4A Unit 1,4A Unit 1,4A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+give up,放弃,词表词,4A,Unit 1,I love sports,非黑体(拓展/认读),21,4A Unit 1,,4A Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+hard,困难的,词表词,4A,Unit 1,I love sports,黑体(课标二级必掌握),21,4A Unit 1,4A Unit 1,4A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+high,高高地,词表词,4A,Unit 1,I love sports,非黑体(拓展/认读),21,4A Unit 1,,4A Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+hope,希望,词表词,4A,Unit 1,I love sports,非黑体(拓展/认读),21,4A Unit 1,,4A Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+ill,生病的,词表词,4A,Unit 1,I love sports,黑体(课标二级必掌握),21,4A Unit 1,4A Unit 1,4A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+jump,跳,词表词,4A,Unit 1,I love sports,黑体(课标二级必掌握),21,4A Unit 1,4A Unit 1,4A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+keep,持续；继续,词表词,4A,Unit 1,I love sports,黑体(课标二级必掌握),21,4A Unit 1,4A Unit 1,4A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+kind,亲切的；友好的；善良的,词表词,4A,Unit 1,I love sports,黑体(课标二级必掌握),21,4A Unit 1,4A Unit 1,3B Unit 5,,can_spell,已学可拼写,词表黑体,正式本
+lose,失去,词表词,4A,Unit 1,I love sports,非黑体(拓展/认读),21,4A Unit 1,,3A Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+money,钱,词表词,4A,Unit 1,I love sports,黑体(课标二级必掌握),21,4A Unit 1,4A Unit 1,4A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+month,一个月,词表词,4A,Unit 1,I love sports,黑体(课标二级必掌握),21,4A Unit 1,4A Unit 1,4A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+never,决不，永不,词表词,4A,Unit 1,I love sports,黑体(课标二级必掌握),21,4A Unit 1,4A Unit 1,4A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+ping-pong,乒乓球运动,词表词,4A,Unit 1,I love sports,黑体(课标二级必掌握),21,4A Unit 1,4A Unit 1,4A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+player,运动员，选手，球员,词表词,4A,Unit 1,I love sports,非黑体(拓展/认读),21,4A Unit 1,,4A Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+remember,纪念；记住,词表词,4A,Unit 1,I love sports,非黑体(拓展/认读),21,4A Unit 1,,4A Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+sport,体育运动,词表词,4A,Unit 1,I love sports,黑体(课标二级必掌握),21,4A Unit 1,4A Unit 1,4A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+star,明星，最出色者,词表词,4A,Unit 1,I love sports,黑体(课标二级必掌握),21,4A Unit 1,4A Unit 1,,,can_spell,已学可拼写,词表黑体,正式本
+try,努力；尝试,词表词,4A,Unit 1,I love sports,黑体(课标二级必掌握),21,4A Unit 1,4A Unit 1,4A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+try your best,尽最大努力,词表词,4A,Unit 1,I love sports,非黑体(拓展/认读),21,4A Unit 1,,4A Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+volleyball,排球（运动）,词表词,4A,Unit 1,I love sports,非黑体(拓展/认读),21,4A Unit 1,,4A Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+year,年；年度,词表词,4A,Unit 1,I love sports,黑体(课标二级必掌握),21,4A Unit 1,4A Unit 1,4A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+Canada,加拿大,专有名词,4A,Unit 1,I love sports,,21,,,4A Unit 1,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Terry Fox,特里·福克斯,专有名词,4A,Unit 1,I love sports,,21,,,4A Unit 1,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Terry Fox Run,希望马拉松,专有名词,4A,Unit 1,I love sports,,21,,,4A Unit 1,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+again,又，再一次,词表词,4A,Unit 2,Helping at home,黑体(课标二级必掌握),22,4A Unit 2,4A Unit 2,3B Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+also,除此之外，还,词表词,4A,Unit 2,Helping at home,黑体(课标二级必掌握),22,4A Unit 2,4A Unit 2,3B Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+chore,家庭杂务,词表词,4A,Unit 2,Helping at home,黑体(课标二级必掌握),22,4A Unit 2,4A Unit 2,4A Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+clean,（把……）弄干净，（使）清洁,词表词,4A,Unit 2,Helping at home,黑体(课标二级必掌握),22,4A Unit 2,4A Unit 2,4A Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+cow,奶牛,词表词,4A,Unit 2,Helping at home,黑体(课标二级必掌握),22,4A Unit 2,4A Unit 2,4A Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+cut,修剪,词表词,4A,Unit 2,Helping at home,黑体(课标二级必掌握),22,4A Unit 2,4A Unit 2,4A Unit 2,早在 3B Unit 1 指令语中见过（视为已见）,can_spell,已学可拼写,词表黑体,正式本
+desk,书桌，写字台,词表词,4A,Unit 2,Helping at home,黑体(课标二级必掌握),22,4A Unit 2,4A Unit 2,4A Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+dirty,脏的,词表词,4A,Unit 2,Helping at home,黑体(课标二级必掌握),22,4A Unit 2,4A Unit 2,4A Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+dish,盘子，碟子,词表词,4A,Unit 2,Helping at home,非黑体(拓展/认读),22,4A Unit 2,,4A Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+easy,容易的,词表词,4A,Unit 2,Helping at home,黑体(课标二级必掌握),22,4A Unit 2,4A Unit 2,4A Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+feed,喂养，给……食物,词表词,4A,Unit 2,Helping at home,非黑体(拓展/认读),22,4A Unit 2,,4A Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+feel,感受到，觉得,词表词,4A,Unit 2,Helping at home,黑体(课标二级必掌握),22,4A Unit 2,4A Unit 2,4A Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+floor,地板，地面,词表词,4A,Unit 2,Helping at home,黑体(课标二级必掌握),22,4A Unit 2,4A Unit 2,4A Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+Good job!,干得好！真不错！,词表词,4A,Unit 2,Helping at home,非黑体(拓展/认读),22,4A Unit 2,,4A Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+grass,草地；草，青草,词表词,4A,Unit 2,Helping at home,黑体(课标二级必掌握),22,4A Unit 2,4A Unit 2,4A Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+helper,帮手；助手,词表词,4A,Unit 2,Helping at home,非黑体(拓展/认读),22,4A Unit 2,,4A Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+helpful,乐于助人的,词表词,4A,Unit 2,Helping at home,黑体(课标二级必掌握),22,4A Unit 2,4A Unit 2,4A Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+job,任务，事情,词表词,4A,Unit 2,Helping at home,黑体(课标二级必掌握),22,4A Unit 2,4A Unit 2,4A Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+may,可以（表示允许某人做某事）,词表词,4A,Unit 2,Helping at home,黑体(课标二级必掌握),22,4A Unit 2,4A Unit 2,4A Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+outside,在室外，在外面,词表词,4A,Unit 2,Helping at home,非黑体(拓展/认读),22,4A Unit 2,,4A Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+phew,啊，唷，唉,词表词,4A,Unit 2,Helping at home,非黑体(拓展/认读),22,4A Unit 2,,4A Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+pick,采，摘,词表词,4A,Unit 2,Helping at home,非黑体(拓展/认读),22,4A Unit 2,,4A Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+pig,猪,词表词,4A,Unit 2,Helping at home,黑体(课标二级必掌握),22,4A Unit 2,4A Unit 2,4A Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+rubbish,垃圾,词表词,4A,Unit 2,Helping at home,非黑体(拓展/认读),22,4A Unit 2,,4A Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+sometimes,有时,词表词,4A,Unit 2,Helping at home,黑体(课标二级必掌握),22,4A Unit 2,4A Unit 2,4A Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+sunshine,阳光,词表词,4A,Unit 2,Helping at home,非黑体(拓展/认读),22,4A Unit 2,,4A Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+sweep,扫，打扫，清扫,词表词,4A,Unit 2,Helping at home,黑体(课标二级必掌握),22,4A Unit 2,4A Unit 2,4A Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+tidy,整理，收拾,词表词,4A,Unit 2,Helping at home,黑体(课标二级必掌握),22,4A Unit 2,4A Unit 2,4A Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+tired,疲惫的，累的,词表词,4A,Unit 2,Helping at home,黑体(课标二级必掌握),22,4A Unit 2,4A Unit 2,4A Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+to-do list,待办清单,词表词,4A,Unit 2,Helping at home,非黑体(拓展/认读),22,4A Unit 2,,,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+wall,墙,词表词,4A,Unit 2,Helping at home,黑体(课标二级必掌握),22,4A Unit 2,4A Unit 2,4A Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+warm,（使）温暖起来,词表词,4A,Unit 2,Helping at home,黑体(课标二级必掌握),22,4A Unit 2,4A Unit 2,4A Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+warm up,（使）变暖,词表词,4A,Unit 2,Helping at home,非黑体(拓展/认读),22,4A Unit 2,,4A Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+wash,洗,词表词,4A,Unit 2,Helping at home,黑体(课标二级必掌握),22,4A Unit 2,4A Unit 2,4A Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+water,给……浇水,词表词,4A,Unit 2,Helping at home,黑体(课标二级必掌握),22,4A Unit 2,4A Unit 2,4A Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+woof,汪汪（形容狗吠声）,词表词,4A,Unit 2,Helping at home,非黑体(拓展/认读),22,4A Unit 2,,4A Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+yard,庭院,词表词,4A,Unit 2,Helping at home,非黑体(拓展/认读),22,4A Unit 2,,4A Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+Bobby,博比,专有名词,4A,Unit 2,Helping at home,,22,,,4A Unit 2,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+farm,农场,课文见过(未进词表),4A,Unit 2,Helping at home,,22,,,4A Unit 2,维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,课文见过未进词表,正式本
+wonderful,奇妙的，极好的,课文见过(未进词表),4A,Unit 2,Helping at home,,22,,,4A Unit 2,维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,课文见过未进词表,正式本
+any,任何一个,词表词,4A,Unit 3,What's the weather like?,黑体(课标二级必掌握),23,4A Unit 3,4A Unit 3,4A Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+blow,吹，刮,词表词,4A,Unit 3,What's the weather like?,非黑体(拓展/认读),23,4A Unit 3,,4A Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+by,经过,词表词,4A,Unit 3,What's the weather like?,黑体(课标二级必掌握),23,4A Unit 3,4A Unit 3,4A Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+cloud,云,词表词,4A,Unit 3,What's the weather like?,非黑体(拓展/认读),23,4A Unit 3,,4A Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+cloudy,多云的，阴天的,词表词,4A,Unit 3,What's the weather like?,黑体(课标二级必掌握),23,4A Unit 3,4A Unit 3,4A Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+coat,外套,词表词,4A,Unit 3,What's the weather like?,黑体(课标二级必掌握),23,4A Unit 3,4A Unit 3,4A Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+cold,冷的，寒冷的,词表词,4A,Unit 3,What's the weather like?,黑体(课标二级必掌握),23,4A Unit 3,4A Unit 3,4A Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+diary,日记,词表词,4A,Unit 3,What's the weather like?,非黑体(拓展/认读),23,4A Unit 3,,4A Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+enjoy,享受……的乐趣,词表词,4A,Unit 3,What's the weather like?,非黑体(拓展/认读),23,4A Unit 3,,4A Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+ice cream,冰激凌，雪糕,词表词,4A,Unit 3,What's the weather like?,黑体(课标二级必掌握),23,4A Unit 3,4A Unit 3,4A Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+later,之后,词表词,4A,Unit 3,What's the weather like?,非黑体(拓展/认读),23,4A Unit 3,,4A Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+or,或者,词表词,4A,Unit 3,What's the weather like?,黑体(课标二级必掌握),23,4A Unit 3,4A Unit 3,3A Unit 4,早在 3B Unit 1 指令语中见过（视为已见）,can_spell,已学可拼写,词表黑体,正式本
+rain,雨,词表词,4A,Unit 3,What's the weather like?,黑体(课标二级必掌握),23,4A Unit 3,4A Unit 3,4A Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+rainy,多雨的,词表词,4A,Unit 3,What's the weather like?,非黑体(拓展/认读),23,4A Unit 3,,4A Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+real,真的，真正的,词表词,4A,Unit 3,What's the weather like?,非黑体(拓展/认读),23,4A Unit 3,,4A Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+report,报道,词表词,4A,Unit 3,What's the weather like?,非黑体(拓展/认读),23,4A Unit 3,,4A Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+snow,雪,词表词,4A,Unit 3,What's the weather like?,黑体(课标二级必掌握),23,4A Unit 3,4A Unit 3,4A Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+sunny,阳光充足的,词表词,4A,Unit 3,What's the weather like?,黑体(课标二级必掌握),23,4A Unit 3,4A Unit 3,4A Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+taste,有……的味道,词表词,4A,Unit 3,What's the weather like?,非黑体(拓展/认读),23,4A Unit 3,,3B Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+teacher,教师，老师,词表词,4A,Unit 3,What's the weather like?,黑体(课标二级必掌握),23,4A Unit 3,4A Unit 3,3A Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+turn,转身；转动,词表词,4A,Unit 3,What's the weather like?,黑体(课标二级必掌握),23,4A Unit 3,4A Unit 3,3A Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+turn on,打开,词表词,4A,Unit 3,What's the weather like?,非黑体(拓展/认读),23,4A Unit 3,,4A Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+TV,电视,词表词,4A,Unit 3,What's the weather like?,非黑体(拓展/认读),23,4A Unit 3,,3B Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+weather,天气,词表词,4A,Unit 3,What's the weather like?,黑体(课标二级必掌握),23,4A Unit 3,4A Unit 3,4A Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+wind,风,词表词,4A,Unit 3,What's the weather like?,非黑体(拓展/认读),23,4A Unit 3,,4A Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+windy,风大的；多风的,词表词,4A,Unit 3,What's the weather like?,黑体(课标二级必掌握),23,4A Unit 3,4A Unit 3,4A Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+arrow,,指令语词(视为已见),4A,Unit 3,What's the weather like?,,23,,,4A Unit 3,仅见于活动指令/栏目名,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Harbin,哈尔滨,专有名词,4A,Unit 3,What's the weather like?,,23,,,4A Unit 3,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+all year round,全年,词表词,4A,Unit 4,Wonderful seasons,非黑体(拓展/认读),24,4A Unit 4,,4A Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+autumn,秋天，秋季,词表词,4A,Unit 4,Wonderful seasons,黑体(课标二级必掌握),24,4A Unit 4,4A Unit 4,4A Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+beach,海滩，沙滩,词表词,4A,Unit 4,Wonderful seasons,黑体(课标二级必掌握),24,4A Unit 4,4A Unit 4,4A Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+birthday,生日,词表词,4A,Unit 4,Wonderful seasons,黑体(课标二级必掌握),24,4A Unit 4,4A Unit 4,4A Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+equator,赤道,词表词,4A,Unit 4,Wonderful seasons,非黑体(拓展/认读),24,4A Unit 4,,4A Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+favourite,最喜欢的,词表词,4A,Unit 4,Wonderful seasons,黑体(课标二级必掌握),24,4A Unit 4,4A Unit 4,4A Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+fly,放飞,词表词,4A,Unit 4,Wonderful seasons,黑体(课标二级必掌握),24,4A Unit 4,4A Unit 4,3B Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+join,参与，加入,词表词,4A,Unit 4,Wonderful seasons,非黑体(拓展/认读),24,4A Unit 4,,4A Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+quite,非常，十分,词表词,4A,Unit 4,Wonderful seasons,非黑体(拓展/认读),24,4A Unit 4,,4A Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+round,循环地，周而复始地,词表词,4A,Unit 4,Wonderful seasons,非黑体(拓展/认读),24,4A Unit 4,,4A Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+sea,海，海洋,词表词,4A,Unit 4,Wonderful seasons,黑体(课标二级必掌握),24,4A Unit 4,4A Unit 4,4A Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+season,季节,词表词,4A,Unit 4,Wonderful seasons,黑体(课标二级必掌握),24,4A Unit 4,4A Unit 4,4A Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+snowstorm,雪暴，暴风雪,词表词,4A,Unit 4,Wonderful seasons,非黑体(拓展/认读),24,4A Unit 4,,4A Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+spring,春天，春季,词表词,4A,Unit 4,Wonderful seasons,黑体(课标二级必掌握),24,4A Unit 4,4A Unit 4,4A Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+summer,夏天，夏季,词表词,4A,Unit 4,Wonderful seasons,黑体(课标二级必掌握),24,4A Unit 4,4A Unit 4,4A Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+winter,冬天，冬季,词表词,4A,Unit 4,Wonderful seasons,黑体(课标二级必掌握),24,4A Unit 4,4A Unit 4,4A Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+Cody,科迪,专有名词,4A,Unit 4,Wonderful seasons,,24,,,4A Unit 4,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Singapore,新加坡,专有名词,4A,Unit 4,Wonderful seasons,,24,,,4A Unit 4,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+wait,等待,课文见过(未进词表),4A,Unit 4,Wonderful seasons,,24,,,4A Unit 4,维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,课文见过未进词表,正式本
+away,离开，相距,词表词,4A,Unit 5,Let's go!,非黑体(拓展/认读),25,4A Unit 5,,4A Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+bamboo,竹，竹子,词表词,4A,Unit 5,Let's go!,非黑体(拓展/认读),25,4A Unit 5,,4A Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+beep,（使）（汽车喇叭）鸣响,词表词,4A,Unit 5,Let's go!,非黑体(拓展/认读),25,4A Unit 5,,4A Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+bike,自行车,词表词,4A,Unit 5,Let's go!,黑体(课标二级必掌握),25,4A Unit 5,4A Unit 5,4A Unit 5,,can_spell,已学可拼写,词表黑体,正式本
+bus,公交车，公共汽车,词表词,4A,Unit 5,Let's go!,黑体(课标二级必掌握),25,4A Unit 5,4A Unit 5,4A Unit 5,,can_spell,已学可拼写,词表黑体,正式本
+car,汽车,词表词,4A,Unit 5,Let's go!,黑体(课标二级必掌握),25,4A Unit 5,4A Unit 5,3A Unit 5,,can_spell,已学可拼写,词表黑体,正式本
+chug,（汽车、火车等）突突地缓慢前进,词表词,4A,Unit 5,Let's go!,非黑体(拓展/认读),25,4A Unit 5,,4A Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+city,城市,词表词,4A,Unit 5,Let's go!,黑体(课标二级必掌握),25,4A Unit 5,4A Unit 5,4A Unit 5,,can_spell,已学可拼写,词表黑体,正式本
+live,住，居住,词表词,4A,Unit 5,Let's go!,黑体(课标二级必掌握),25,4A Unit 5,4A Unit 5,3A Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+minute,分钟,词表词,4A,Unit 5,Let's go!,黑体(课标二级必掌握),25,4A Unit 5,4A Unit 5,4A Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+near,（距离）近的,词表词,4A,Unit 5,Let's go!,黑体(课标二级必掌握),25,4A Unit 5,4A Unit 5,4A Unit 5,,can_spell,已学可拼写,词表黑体,正式本
+picnic,野餐,词表词,4A,Unit 5,Let's go!,非黑体(拓展/认读),25,4A Unit 5,,4A Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+place,地方，地点,词表词,4A,Unit 5,Let's go!,黑体(课标二级必掌握),25,4A Unit 5,4A Unit 5,4A Unit 3,早在 3B Unit 1 指令语中见过（视为已见）,can_spell,已学可拼写,词表黑体,正式本
+plane,飞机,词表词,4A,Unit 5,Let's go!,黑体(课标二级必掌握),25,4A Unit 5,4A Unit 5,4A Unit 5,,can_spell,已学可拼写,词表黑体,正式本
+ring,（钟、铃）鸣响,词表词,4A,Unit 5,Let's go!,非黑体(拓展/认读),25,4A Unit 5,,4A Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+ship,大船,词表词,4A,Unit 5,Let's go!,黑体(课标二级必掌握),25,4A Unit 5,4A Unit 5,4A Unit 5,,can_spell,已学可拼写,词表黑体,正式本
+sky,天，天空,词表词,4A,Unit 5,Let's go!,非黑体(拓展/认读),25,4A Unit 5,,4A Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+subway,地铁,词表词,4A,Unit 5,Let's go!,非黑体(拓展/认读),25,4A Unit 5,,4A Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+town,镇，城镇,词表词,4A,Unit 5,Let's go!,非黑体(拓展/认读),25,4A Unit 5,,4A Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+train,火车，列车,词表词,4A,Unit 5,Let's go!,黑体(课标二级必掌握),25,4A Unit 5,4A Unit 5,4A Unit 5,,can_spell,已学可拼写,词表黑体,正式本
+tram,有轨电车,词表词,4A,Unit 5,Let's go!,非黑体(拓展/认读),25,4A Unit 5,,4A Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+travel,旅行,词表词,4A,Unit 5,Let's go!,黑体(课标二级必掌握),25,4A Unit 5,4A Unit 5,4A Unit 5,,can_spell,已学可拼写,词表黑体,正式本
+truck,货车，卡车,词表词,4A,Unit 5,Let's go!,非黑体(拓展/认读),25,4A Unit 5,,4A Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+way,方式,词表词,4A,Unit 5,Let's go!,黑体(课标二级必掌握),25,4A Unit 5,4A Unit 5,3A Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+wear,穿；戴,词表词,4A,Unit 5,Let's go!,黑体(课标二级必掌握),25,4A Unit 5,4A Unit 5,4A Unit 5,,can_spell,已学可拼写,词表黑体,正式本
+whoosh,（呼呼地）飞快移动,词表词,4A,Unit 5,Let's go!,非黑体(拓展/认读),25,4A Unit 5,,4A Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+Luca,卢卡,专有名词,4A,Unit 5,Let's go!,,25,,,4A Unit 5,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+members,,指令语词(视为已见),4A,Unit 5,Let's go!,,25,,,4A Unit 5,仅见于活动指令/栏目名,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Qatar,卡塔尔,专有名词,4A,Unit 5,Let's go!,,25,,,4A Unit 5,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+be careful,当心，小心,词表词,4A,Unit 6,Find your way,非黑体(拓展/认读),26,4A Unit 6,,4A Unit 6,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+careful,谨慎的,词表词,4A,Unit 6,Find your way,黑体(课标二级必掌握),26,4A Unit 6,4A Unit 6,4A Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+centre,中心,词表词,4A,Unit 6,Find your way,非黑体(拓展/认读),26,4A Unit 6,,4A Unit 6,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+cinema,电影院,词表词,4A,Unit 6,Find your way,黑体(课标二级必掌握),26,4A Unit 6,4A Unit 6,4A Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+cross,横穿,词表词,4A,Unit 6,Find your way,非黑体(拓展/认读),26,4A Unit 6,,4A Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+hospital,医院,词表词,4A,Unit 6,Find your way,黑体(课标二级必掌握),26,4A Unit 6,4A Unit 6,4A Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+left,向左，朝左,词表词,4A,Unit 6,Find your way,黑体(课标二级必掌握),26,4A Unit 6,4A Unit 6,4A Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+library,图书室；图书馆,词表词,4A,Unit 6,Find your way,黑体(课标二级必掌握),26,4A Unit 6,4A Unit 6,4A Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+museum,博物馆，博物院,词表词,4A,Unit 6,Find your way,非黑体(拓展/认读),26,4A Unit 6,,4A Unit 6,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+on one's own,独立地,词表词,4A,Unit 6,Find your way,非黑体(拓展/认读),26,4A Unit 6,,,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+own,自己的,词表词,4A,Unit 6,Find your way,非黑体(拓展/认读),26,4A Unit 6,,4A Unit 6,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+step,步；一步（的距离）,词表词,4A,Unit 6,Find your way,非黑体(拓展/认读),26,4A Unit 6,,4A Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+straight,笔直地,词表词,4A,Unit 6,Find your way,非黑体(拓展/认读),26,4A Unit 6,,4A Unit 6,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+supermarket,超市,词表词,4A,Unit 6,Find your way,黑体(课标二级必掌握),26,4A Unit 6,4A Unit 6,4A Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+tomorrow,（在）明天,词表词,4A,Unit 6,Find your way,黑体(课标二级必掌握),26,4A Unit 6,4A Unit 6,4A Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+underground,在地（面）下,词表词,4A,Unit 6,Find your way,非黑体(拓展/认读),26,4A Unit 6,,4A Unit 6,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+wheel,车轮,词表词,4A,Unit 6,Find your way,非黑体(拓展/认读),26,4A Unit 6,,4A Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+wish,愿望,词表词,4A,Unit 6,Find your way,黑体(课标二级必掌握),26,4A Unit 6,4A Unit 6,4A Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+woman,成年女子，妇女,词表词,4A,Unit 6,Find your way,黑体(课标二级必掌握),26,4A Unit 6,4A Unit 6,4A Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+Jane,简,专有名词,4A,Unit 6,Find your way,,26,,,4A Unit 6,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+map,地图,课文见过(未进词表),4A,Unit 6,Find your way,,26,,,4A Unit 6,维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,课文见过未进词表,正式本
+restaurant,饭店，餐馆,剧本词(plays),4A,Unit 6,Find your way,,26,,,4A Unit 6,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+symbols,,指令语词(视为已见),4A,Unit 6,Find your way,,26,,,4A Unit 6,仅见于活动指令/栏目名,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+at last,终于,剧本词(plays),4A,Plays,,,29,,,4A Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+cry,哭，哭泣,剧本词(plays),4A,Plays,,,29,,,4A Plays,附录 Proper nouns / Words in plays，不在单元词表。维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,课文见过未进词表,正式本
+duck,鸭,剧本词(plays),4A,Plays,,,29,,,4A Plays,附录 Proper nouns / Words in plays，不在单元词表。维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,课文见过未进词表,正式本
+I’m fine,我很好。,剧本词(plays),4A,Plays,,,29,,,,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+last,最后的,课文见过(未进词表),4A,Plays,,,29,,,4A Plays,维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,课文见过未进词表,正式本
+Martin,马丁,剧本词(plays),4A,Plays,,,29,,,4A Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Mike,迈克,剧本词(plays),4A,Plays,,,29,,,4A Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+aunt,姑母；姨母,词表词,4B,Unit 1,People at work,黑体(课标二级必掌握),31,4B Unit 1,4B Unit 1,4A Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+bake,烘，烤，焙,词表词,4B,Unit 1,People at work,非黑体(拓展/认读),31,4B Unit 1,,4B Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+bee,蜜蜂,词表词,4B,Unit 1,People at work,黑体(课标二级必掌握),31,4B Unit 1,4B Unit 1,3B Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+brush,刷子；毛刷,词表词,4B,Unit 1,People at work,非黑体(拓展/认读),31,4B Unit 1,,3A Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+cook,厨师，炊事员,词表词,4B,Unit 1,People at work,黑体(课标二级必掌握),31,4B Unit 1,4B Unit 1,3A Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+doctor,医生，大夫,词表词,4B,Unit 1,People at work,黑体(课标二级必掌握),31,4B Unit 1,4B Unit 1,4B Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+driver,司机，驾驶员,词表词,4B,Unit 1,People at work,黑体(课标二级必掌握),31,4B Unit 1,4B Unit 1,4A Unit 5,,can_spell,已学可拼写,词表黑体,正式本
+farmer,农民；农场主；养殖场主,词表词,4B,Unit 1,People at work,黑体(课标二级必掌握),31,4B Unit 1,4B Unit 1,4B Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+field,田地，田野,词表词,4B,Unit 1,People at work,非黑体(拓展/认读),31,4B Unit 1,,4B Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+fireman,消防队员,词表词,4B,Unit 1,People at work,非黑体(拓展/认读),31,4B Unit 1,,4B Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+life,生活,词表词,4B,Unit 1,People at work,非黑体(拓展/认读),31,4B Unit 1,,4B Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+light,照亮,词表词,4B,Unit 1,People at work,黑体(课标二级必掌握),31,4B Unit 1,4B Unit 1,4A Unit 5,,can_spell,已学可拼写,词表黑体,正式本
+mountain,高山,词表词,4B,Unit 1,People at work,非黑体(拓展/认读),31,4B Unit 1,,4B Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+night,夜晚，夜间,词表词,4B,Unit 1,People at work,黑体(课标二级必掌握),31,4B Unit 1,4B Unit 1,3B Unit 1,早在 3B Unit 1 指令语中见过（视为已见）,can_spell,已学可拼写,词表黑体,正式本
+night owl,夜猫子，喜欢熬夜的人,词表词,4B,Unit 1,People at work,非黑体(拓展/认读),31,4B Unit 1,,4B Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+nurse,护士,词表词,4B,Unit 1,People at work,黑体(课标二级必掌握),31,4B Unit 1,4B Unit 1,4B Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+often,经常，时常，多次,词表词,4B,Unit 1,People at work,黑体(课标二级必掌握),31,4B Unit 1,4B Unit 1,3B Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+owl,猫头鹰,词表词,4B,Unit 1,People at work,非黑体(拓展/认读),31,4B Unit 1,,4B Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+painter,画家,词表词,4B,Unit 1,People at work,非黑体(拓展/认读),31,4B Unit 1,,4B Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+police,警察,词表词,4B,Unit 1,People at work,黑体(课标二级必掌握),31,4B Unit 1,4B Unit 1,4B Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+police officer,警察，警官,词表词,4B,Unit 1,People at work,非黑体(拓展/认读),31,4B Unit 1,,4B Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+police station,警察（分）局，派出所,词表词,4B,Unit 1,People at work,非黑体(拓展/认读),31,4B Unit 1,,4B Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+postman,邮递员,词表词,4B,Unit 1,People at work,非黑体(拓展/认读),31,4B Unit 1,,4B Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+safe,安全的，没有危险的,词表词,4B,Unit 1,People at work,黑体(课标二级必掌握),31,4B Unit 1,4B Unit 1,4B Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+same,相同的，完全相同的，一模一样的,词表词,4B,Unit 1,People at work,非黑体(拓展/认读),31,4B Unit 1,,4A Unit 6,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+scientist,科学家,词表词,4B,Unit 1,People at work,非黑体(拓展/认读),31,4B Unit 1,,4B Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+sound,声，声音,词表词,4B,Unit 1,People at work,非黑体(拓展/认读),31,4B Unit 1,,4A Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+station,所；站；台；局,词表词,4B,Unit 1,People at work,非黑体(拓展/认读),31,4B Unit 1,,4B Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+taxi,出租车，计程车,词表词,4B,Unit 1,People at work,黑体(课标二级必掌握),31,4B Unit 1,4B Unit 1,4B Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+uncle,叔叔，伯伯,词表词,4B,Unit 1,People at work,黑体(课标二级必掌握),31,4B Unit 1,4B Unit 1,4B Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+use,用，使用,词表词,4B,Unit 1,People at work,黑体(课标二级必掌握),31,4B Unit 1,4B Unit 1,3A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+worker,工人,词表词,4B,Unit 1,People at work,黑体(课标二级必掌握),31,4B Unit 1,4B Unit 1,4B Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+writer,作家；作者,词表词,4B,Unit 1,People at work,非黑体(拓展/认读),31,4B Unit 1,,,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+Jake,杰克,专有名词,4B,Unit 1,People at work,,31,,,4B Unit 1,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+angry,发怒的，生气的，气愤的,词表词,4B,Unit 2,How do you feel today?,黑体(课标二级必掌握),32,4B Unit 2,4B Unit 2,4B Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+better,（健康状况）好转的；（疼痛、伤势等）减轻的,词表词,4B,Unit 2,How do you feel today?,非黑体(拓展/认读),32,4B Unit 2,,4B Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+cough,咳嗽，咳,词表词,4B,Unit 2,How do you feel today?,非黑体(拓展/认读),32,4B Unit 2,,4B Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+excited,兴奋的，激动的,词表词,4B,Unit 2,How do you feel today?,黑体(课标二级必掌握),32,4B Unit 2,4B Unit 2,4B Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+feeling,感觉，感触,词表词,4B,Unit 2,How do you feel today?,非黑体(拓展/认读),32,4B Unit 2,,4B Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+gift,礼物,词表词,4B,Unit 2,How do you feel today?,黑体(课标二级必掌握),32,4B Unit 2,4B Unit 2,4B Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+hit,撞击，碰撞,词表词,4B,Unit 2,How do you feel today?,非黑体(拓展/认读),32,4B Unit 2,,4B Unit 2,早在 3A Unit 1 指令语中见过（视为已见）,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+huge,巨大的,词表词,4B,Unit 2,How do you feel today?,非黑体(拓展/认读),32,4B Unit 2,,4B Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+laugh,发出笑声，（大）笑,词表词,4B,Unit 2,How do you feel today?,非黑体(拓展/认读),32,4B Unit 2,,4B Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+model,（尤指可拼装的）模型,词表词,4B,Unit 2,How do you feel today?,非黑体(拓展/认读),32,4B Unit 2,,4A Unit 6,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+next,（时间）紧接着的；下次的,词表词,4B,Unit 2,How do you feel today?,黑体(课标二级必掌握),32,4B Unit 2,4B Unit 2,4B Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+opera,歌剧,词表词,4B,Unit 2,How do you feel today?,非黑体(拓展/认读),32,4B Unit 2,,3B Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+sad,不愉快的，伤心的，难过的,词表词,4B,Unit 2,How do you feel today?,黑体(课标二级必掌握),32,4B Unit 2,4B Unit 2,4B Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+scared,害怕的，恐惧的；紧张的,词表词,4B,Unit 2,How do you feel today?,非黑体(拓展/认读),32,4B Unit 2,,4B Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+should,应当，应该,词表词,4B,Unit 2,How do you feel today?,黑体(课标二级必掌握),32,4B Unit 2,4B Unit 2,4B Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+shout,大声说，喊叫，呼喊,词表词,4B,Unit 2,How do you feel today?,非黑体(拓展/认读),32,4B Unit 2,,4B Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+street,大街，街道,词表词,4B,Unit 2,How do you feel today?,黑体(课标二级必掌握),32,4B Unit 2,4B Unit 2,4B Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+worried,担心的，焦虑的,词表词,4B,Unit 2,How do you feel today?,非黑体(拓展/认读),32,4B Unit 2,,4B Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+Beijing opera,京剧,专有名词,4B,Unit 2,How do you feel today?,,32,,,4B Unit 2,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Jay,杰伊,专有名词,4B,Unit 2,How do you feel today?,,32,,,4B Unit 2,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+masks,,指令语词(视为已见),4B,Unit 2,How do you feel today?,,32,,,4B Unit 2,仅见于活动指令/栏目名（OCR）,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Ray,雷,专有名词,4B,Unit 2,How do you feel today?,,32,,,4B Unit 2,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+sichuan,,指令语词(视为已见),4B,Unit 2,How do you feel today?,,32,,,4B Unit 2,仅见于活动指令/栏目名（OCR）,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+act,演出；扮演,词表词,4B,Unit 3,Everyone's got talent!,非黑体(拓展/认读),33,4B Unit 3,,3B Unit 6,早在 3A Unit 1 指令语中见过（视为已见）,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+boy,男孩；儿子,词表词,4B,Unit 3,Everyone's got talent!,黑体(课标二级必掌握),33,4B Unit 3,4B Unit 3,4B Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+dancer,舞蹈演员,词表词,4B,Unit 3,Everyone's got talent!,非黑体(拓展/认读),33,4B Unit 3,,4B Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+just,就，只是,词表词,4B,Unit 3,Everyone's got talent!,非黑体(拓展/认读),33,4B Unit 3,,4B Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+magic,魔术，戏法,词表词,4B,Unit 3,Everyone's got talent!,非黑体(拓展/认读),33,4B Unit 3,,4B Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+puzzle,拼图游戏,词表词,4B,Unit 3,Everyone's got talent!,非黑体(拓展/认读),33,4B Unit 3,,4B Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+shine,表现突出，出众,词表词,4B,Unit 3,Everyone's got talent!,非黑体(拓展/认读),33,4B Unit 3,,4B Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+slowly,缓慢地，慢慢地,词表词,4B,Unit 3,Everyone's got talent!,非黑体(拓展/认读),33,4B Unit 3,,4B Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+talent,天资，天赋，才能,词表词,4B,Unit 3,Everyone's got talent!,非黑体(拓展/认读),33,4B Unit 3,,4B Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+win,获胜，赢,词表词,4B,Unit 3,Everyone's got talent!,黑体(课标二级必掌握),33,4B Unit 3,4B Unit 3,3B Unit 2,早在 3A Unit 2 指令语中见过（视为已见）,can_spell,已学可拼写,词表黑体,正式本
+answe,,指令语词(视为已见),4B,Unit 3,Everyone's got talent!,,33,,,4B Unit 3,仅见于活动指令/栏目名（OCR）,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+come true,实现,词表词,4B,Unit 4,Plant life,非黑体(拓展/认读),34,4B Unit 4,,,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+dig,挖，掘,词表词,4B,Unit 4,Plant life,非黑体(拓展/认读),34,4B Unit 4,,4B Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+earth,泥土，土壤,词表词,4B,Unit 4,Plant life,黑体(课标二级必掌握),34,4B Unit 4,4B Unit 4,4B Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+leaf,叶，叶子,词表词,4B,Unit 4,Plant life,非黑体(拓展/认读),34,4B Unit 4,,4B Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+paper,纸,词表词,4B,Unit 4,Plant life,黑体(课标二级必掌握),34,4B Unit 4,4B Unit 4,4A Unit 2,早在 3B Unit 1 指令语中见过（视为已见）,can_spell,已学可拼写,词表黑体,正式本
+root,根,词表词,4B,Unit 4,Plant life,非黑体(拓展/认读),34,4B Unit 4,,4B Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+seed,种子，籽,词表词,4B,Unit 4,Plant life,非黑体(拓展/认读),34,4B Unit 4,,4B Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+sleep,睡，睡觉,词表词,4B,Unit 4,Plant life,黑体(课标二级必掌握),34,4B Unit 4,4B Unit 4,3B Unit 1,早在 3B Unit 1 指令语中见过（视为已见）,can_spell,已学可拼写,词表黑体,正式本
+stem,（植物的）茎，梗，柄,词表词,4B,Unit 4,Plant life,非黑体(拓展/认读),34,4B Unit 4,,4B Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+sunflower,向日葵,词表词,4B,Unit 4,Plant life,非黑体(拓展/认读),34,4B Unit 4,,4B Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+thin,细的,词表词,4B,Unit 4,Plant life,黑体(课标二级必掌握),34,4B Unit 4,4B Unit 4,4B Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+true,真的，真实的,词表词,4B,Unit 4,Plant life,非黑体(拓展/认读),34,4B Unit 4,,,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+will,将，会，要,词表词,4B,Unit 4,Plant life,黑体(课标二级必掌握),34,4B Unit 4,4B Unit 4,4B Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+Japan,日本,专有名词,4B,Unit 4,Plant life,,34,,,4B Unit 4,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+leave,,指令语词(视为已见),4B,Unit 4,Plant life,,34,,,4B Unit 4,仅见于活动指令/栏目名（OCR）,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+culture,文化,词表词,4B,Unit 5,School activities,非黑体(拓展/认读),35,4B Unit 5,,4B Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+design,设计,词表词,4B,Unit 5,School activities,非黑体(拓展/认读),35,4B Unit 5,,3A Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+dot,点，小圆点,词表词,4B,Unit 5,School activities,非黑体(拓展/认读),35,4B Unit 5,,4B Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+drama,戏剧,词表词,4B,Unit 5,School activities,非黑体(拓展/认读),35,4B Unit 5,,4B Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+fair,集市；义卖会；户外游艺会,词表词,4B,Unit 5,School activities,非黑体(拓展/认读),35,4B Unit 5,,4B Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+festival,节，节庆，汇演,词表词,4B,Unit 5,School activities,非黑体(拓展/认读),35,4B Unit 5,,4B Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+hometown,家乡，故乡,词表词,4B,Unit 5,School activities,黑体(课标二级必掌握),35,4B Unit 5,4B Unit 5,3B Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+horn,角,词表词,4B,Unit 5,School activities,非黑体(拓展/认读),35,4B Unit 5,,4B Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+hour,小时,词表词,4B,Unit 5,School activities,黑体(课标二级必掌握),35,4B Unit 5,4B Unit 5,4B Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+keeper,看守人，保管人,词表词,4B,Unit 5,School activities,非黑体(拓展/认读),35,4B Unit 5,,4B Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+lovely,美好的；令人愉快的；可爱的,词表词,4B,Unit 5,School activities,黑体(课标二级必掌握),35,4B Unit 5,4B Unit 5,4B Unit 5,,can_spell,已学可拼写,词表黑体,正式本
+more,更多的,词表词,4B,Unit 5,School activities,非黑体(拓展/认读),35,4B Unit 5,,4B Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+note,笔记，记录,词表词,4B,Unit 5,School activities,非黑体(拓展/认读),35,4B Unit 5,,4B Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+raindrop,雨点，雨滴,词表词,4B,Unit 5,School activities,非黑体(拓展/认读),35,4B Unit 5,,4B Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+special,特殊的，特别的,词表词,4B,Unit 5,School activities,非黑体(拓展/认读),35,4B Unit 5,,4B Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+student,学生,词表词,4B,Unit 5,School activities,黑体(课标二级必掌握),35,4B Unit 5,4B Unit 5,4B Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+trip,旅游；旅行，出行,词表词,4B,Unit 5,School activities,非黑体(拓展/认读),35,4B Unit 5,,4B Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+vote,选票,词表词,4B,Unit 5,School activities,非黑体(拓展/认读),35,4B Unit 5,,4B Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+Australia,澳大利亚,专有名词,4B,Unit 5,School activities,,35,,,4B Unit 5,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Brazil,巴西,专有名词,4B,Unit 5,School activities,,35,,,4B Unit 5,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Italy,意大利,专有名词,4B,Unit 5,School activities,,35,,,4B Unit 5,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+sch,,指令语词(视为已见),4B,Unit 5,School activities,,35,,,4B Unit 5,仅见于活动指令/栏目名（OCR）,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+clever,聪明的,词表词,4B,Unit 6,Cool clothes,黑体(课标二级必掌握),36,4B Unit 6,4B Unit 6,4B Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+dress,连衣裙,词表词,4B,Unit 6,Cool clothes,黑体(课标二级必掌握),36,4B Unit 6,4B Unit 6,4B Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+dressmaker,裁缝,词表词,4B,Unit 6,Cool clothes,非黑体(拓展/认读),36,4B Unit 6,,,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+Mr,先生,词表词,4B,Unit 6,Cool clothes,黑体(课标二级必掌握),36,4B Unit 6,4B Unit 6,4A Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+party,聚会，宴会,词表词,4B,Unit 6,Cool clothes,黑体(课标二级必掌握),36,4B Unit 6,4B Unit 6,4B Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+robe,长袍,词表词,4B,Unit 6,Cool clothes,非黑体(拓展/认读),36,4B Unit 6,,4B Unit 6,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+scarf,围巾,词表词,4B,Unit 6,Cool clothes,非黑体(拓展/认读),36,4B Unit 6,,4B Unit 6,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+shirt,衬衫,词表词,4B,Unit 6,Cool clothes,黑体(课标二级必掌握),36,4B Unit 6,4B Unit 6,4B Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+shorts,短裤,词表词,4B,Unit 6,Cool clothes,黑体(课标二级必掌握),36,4B Unit 6,4B Unit 6,4B Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+skirt,半身裙，裙子,词表词,4B,Unit 6,Cool clothes,黑体(课标二级必掌握),36,4B Unit 6,4B Unit 6,4B Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+sweater,毛线衣，羊毛衫，针织衫,词表词,4B,Unit 6,Cool clothes,黑体(课标二级必掌握),36,4B Unit 6,4B Unit 6,4B Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+T-shirt,T恤（衫）,词表词,4B,Unit 6,Cool clothes,非黑体(拓展/认读),36,4B Unit 6,,4B Unit 6,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+trousers,裤子,词表词,4B,Unit 6,Cool clothes,黑体(课标二级必掌握),36,4B Unit 6,4B Unit 6,4B Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+uniform,制服,词表词,4B,Unit 6,Cool clothes,非黑体(拓展/认读),36,4B Unit 6,,4B Unit 6,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+whale,鲸,词表词,4B,Unit 6,Cool clothes,非黑体(拓展/认读),36,4B Unit 6,,4B Unit 6,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+wrong,不正确的，错误的,词表词,4B,Unit 6,Cool clothes,黑体(课标二级必掌握),36,4B Unit 6,4B Unit 6,4B Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+Aki,秋（OCR，存疑）,专有名词,4B,Unit 6,Cool clothes,,36,,,4B Unit 6,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+andanswer,,指令语词(视为已见),4B,Unit 6,Cool clothes,,36,,,4B Unit 6,仅见于活动指令/栏目名（OCR）,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+sock,短袜,课文见过(未进词表),4B,Unit 6,Cool clothes,,36,,,4B Unit 6,维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,课文见过未进词表,正式本
+Zach,扎克,专有名词,4B,Unit 6,Cool clothes,,36,,,4B Unit 6,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+ground,地，地面,剧本词(plays),4B,Plays,,,39,,,4B Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+himself,他自己,剧本词(plays),4B,Plays,,,39,,,4B Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+musician,乐师,剧本词(plays),4B,Plays,,,39,,,4B Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+pass away,去世,剧本词(plays),4B,Plays,,,39,,,4B Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+servant,仆人，佣人,剧本词(plays),4B,Plays,,,39,,,4B Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+wife,妻子,剧本词(plays),4B,Plays,,,39,,,4B Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Your Majesty,陛下（对国王或女王的称呼）,剧本词(plays),4B,Plays,,,39,,,4B Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+a few,一些，几个,词表词,5A,Unit 1,What's on your plate?,非黑体(拓展/认读),41,5A Unit 1,,5A Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+always,总是，一直,词表词,5A,Unit 1,What's on your plate?,黑体(课标二级必掌握),41,5A Unit 1,5A Unit 1,5A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+bad,不好的，糟糕的，坏的,词表词,5A,Unit 1,What's on your plate?,黑体(课标二级必掌握),41,5A Unit 1,5A Unit 1,5A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+bar,块，条，棒，根,词表词,5A,Unit 1,What's on your plate?,非黑体(拓展/认读),41,5A Unit 1,,5A Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+biscuit,饼干,词表词,5A,Unit 1,What's on your plate?,非黑体(拓展/认读),41,5A Unit 1,,5A Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+bottle,瓶子；一瓶之量,词表词,5A,Unit 1,What's on your plate?,非黑体(拓展/认读),41,5A Unit 1,,5A Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+bread,面包,词表词,5A,Unit 1,What's on your plate?,黑体(课标二级必掌握),41,5A Unit 1,5A Unit 1,3B Unit 3,早在 4B Unit 1 指令语中见过（视为已见）,can_spell,已学可拼写,词表黑体,正式本
+candy,糖果,词表词,5A,Unit 1,What's on your plate?,黑体(课标二级必掌握),41,5A Unit 1,5A Unit 1,5A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+change,变化，改变,词表词,5A,Unit 1,What's on your plate?,非黑体(拓展/认读),41,5A Unit 1,,4B Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+chips,炸薯条；炸薯片,词表词,5A,Unit 1,What's on your plate?,非黑体(拓展/认读),41,5A Unit 1,,5A Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+chocolate,巧克力，朱古力,词表词,5A,Unit 1,What's on your plate?,非黑体(拓展/认读),41,5A Unit 1,,5A Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+choose,挑选，选择,词表词,5A,Unit 1,What's on your plate?,非黑体(拓展/认读),41,5A Unit 1,,3B Unit 1,早在 3A Unit 5 指令语中见过（视为已见）,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+cola,可乐,词表词,5A,Unit 1,What's on your plate?,非黑体(拓展/认读),41,5A Unit 1,,5A Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+enough,足够,词表词,5A,Unit 1,What's on your plate?,非黑体(拓展/认读),41,5A Unit 1,,5A Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+food group,食物类别,词表词,5A,Unit 1,What's on your plate?,非黑体(拓展/认读),41,5A Unit 1,,,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+group,群体,词表词,5A,Unit 1,What's on your plate?,非黑体(拓展/认读),41,5A Unit 1,,4B Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+healthy,健康的；有益健康的,词表词,5A,Unit 1,What's on your plate?,黑体(课标二级必掌握),41,5A Unit 1,5A Unit 1,5A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+heavy,沉重的,词表词,5A,Unit 1,What's on your plate?,黑体(课标二级必掌握),41,5A Unit 1,5A Unit 1,5A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+letter,信，函,词表词,5A,Unit 1,What's on your plate?,黑体(课标二级必掌握),41,5A Unit 1,5A Unit 1,3A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+nut,坚果；果仁,词表词,5A,Unit 1,What's on your plate?,非黑体(拓展/认读),41,5A Unit 1,,5A Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+oats,燕麦,词表词,5A,Unit 1,What's on your plate?,非黑体(拓展/认读),41,5A Unit 1,,5A Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+oil,植物油，动物油,词表词,5A,Unit 1,What's on your plate?,非黑体(拓展/认读),41,5A Unit 1,,5A Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+plate,盘，碟,词表词,5A,Unit 1,What's on your plate?,非黑体(拓展/认读),41,5A Unit 1,,5A Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+potato,马铃薯，土豆,词表词,5A,Unit 1,What's on your plate?,黑体(课标二级必掌握),41,5A Unit 1,5A Unit 1,5A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+problem,问题，难题；困难,词表词,5A,Unit 1,What's on your plate?,非黑体(拓展/认读),41,5A Unit 1,,5A Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+sleepy,困倦的，瞌睡的,词表词,5A,Unit 1,What's on your plate?,非黑体(拓展/认读),41,5A Unit 1,,5A Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+slow,慢下来；缓慢的,词表词,5A,Unit 1,What's on your plate?,黑体(课标二级必掌握),41,5A Unit 1,5A Unit 1,4B Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+snack,小吃，点心,词表词,5A,Unit 1,What's on your plate?,非黑体(拓展/认读),41,5A Unit 1,,4B Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+soup,汤,词表词,5A,Unit 1,What's on your plate?,黑体(课标二级必掌握),41,5A Unit 1,5A Unit 1,5A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+stomach,胃,词表词,5A,Unit 1,What's on your plate?,非黑体(拓展/认读),41,5A Unit 1,,5A Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+sugar,糖,词表词,5A,Unit 1,What's on your plate?,非黑体(拓展/认读),41,5A Unit 1,,5A Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+teaspoon,茶匙；一茶匙之量,词表词,5A,Unit 1,What's on your plate?,非黑体(拓展/认读),41,5A Unit 1,,5A Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+that's enough,够了,词表词,5A,Unit 1,What's on your plate?,非黑体(拓展/认读),41,5A Unit 1,,,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+whoa,冷静，慢些,词表词,5A,Unit 1,What's on your plate?,非黑体(拓展/认读),41,5A Unit 1,,5A Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+meal,一餐；饭,剧本词(plays),5A,Unit 1,What's on your plate?,,41,,,5A Unit 1,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+beginning,开始，开端，起点,词表词,5A,Unit 2,A green life,非黑体(拓展/认读),42,5A Unit 2,,5A Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+each,每个，各,词表词,5A,Unit 2,A green life,非黑体(拓展/认读),42,5A Unit 2,,3A Unit 6,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+flat,平的,词表词,5A,Unit 2,A green life,非黑体(拓展/认读),42,5A Unit 2,,5A Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+into,（表示状态的改变）,词表词,5A,Unit 2,A green life,非黑体(拓展/认读),42,5A Unit 2,,5A Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+land,陆地,词表词,5A,Unit 2,A green life,非黑体(拓展/认读),42,5A Unit 2,,5A Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+metal,金属,词表词,5A,Unit 2,A green life,非黑体(拓展/认读),42,5A Unit 2,,5A Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+newspaper,报纸,词表词,5A,Unit 2,A green life,非黑体(拓展/认读),42,5A Unit 2,,5A Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+off,从（某物）上移开,词表词,5A,Unit 2,A green life,黑体(课标二级必掌握),42,5A Unit 2,5A Unit 2,5A Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+over,大于，高于，超出,词表词,5A,Unit 2,A green life,黑体(课标二级必掌握),42,5A Unit 2,5A Unit 2,5A Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+plastic,塑料制的,词表词,5A,Unit 2,A green life,非黑体(拓展/认读),42,5A Unit 2,,5A Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+recycle,再利用，回收利用,词表词,5A,Unit 2,A green life,非黑体(拓展/认读),42,5A Unit 2,,5A Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+seat,座，座位,词表词,5A,Unit 2,A green life,非黑体(拓展/认读),42,5A Unit 2,,4A Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+shop,商店,词表词,5A,Unit 2,A green life,黑体(课标二级必掌握),42,5A Unit 2,5A Unit 2,4A Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+take off,拿掉；移去,词表词,5A,Unit 2,A green life,非黑体(拓展/认读),42,5A Unit 2,,5A Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+throw,扔,词表词,5A,Unit 2,A green life,非黑体(拓展/认读),42,5A Unit 2,,5A Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+turn into,变成,词表词,5A,Unit 2,A green life,非黑体(拓展/认读),42,5A Unit 2,,5A Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+useful,有用的，有益的,词表词,5A,Unit 2,A green life,非黑体(拓展/认读),42,5A Unit 2,,5A Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+waste,废料，废弃物,词表词,5A,Unit 2,A green life,非黑体(拓展/认读),42,5A Unit 2,,5A Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+Yours,（用于书信结尾）你真挚的,词表词,5A,Unit 2,A green life,非黑体(拓展/认读),42,5A Unit 2,,5A Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+both,两个都,词表词,5A,Unit 3,Happy together,非黑体(拓展/认读),43,5A Unit 3,,5A Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+difference,差别，差异,词表词,5A,Unit 3,Happy together,非黑体(拓展/认读),43,5A Unit 3,,3B Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+er,喂，哦,词表词,5A,Unit 3,Happy together,非黑体(拓展/认读),43,5A Unit 3,,3A Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+friendship,友谊，朋友关系,词表词,5A,Unit 3,Happy together,非黑体(拓展/认读),43,5A Unit 3,,5A Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+funny,有趣的,词表词,5A,Unit 3,Happy together,非黑体(拓展/认读),43,5A Unit 3,,5A Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+key,关键,词表词,5A,Unit 3,Happy together,非黑体(拓展/认读),43,5A Unit 3,,5A Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+musical,擅长音乐的；对音乐感兴趣的,词表词,5A,Unit 3,Happy together,非黑体(拓展/认读),43,5A Unit 3,,4B Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+openly,坦诚地,词表词,5A,Unit 3,Happy together,非黑体(拓展/认读),43,5A Unit 3,,5A Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+parent,父，母,词表词,5A,Unit 3,Happy together,黑体(课标二级必掌握),43,5A Unit 3,5A Unit 3,4A Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+plan,计划,词表词,5A,Unit 3,Happy together,非黑体(拓展/认读),43,5A Unit 3,,3B Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+rabbit,兔,词表词,5A,Unit 3,Happy together,黑体(课标二级必掌握),43,5A Unit 3,5A Unit 3,3B Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+similar,相似的,词表词,5A,Unit 3,Happy together,非黑体(拓展/认读),43,5A Unit 3,,5A Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+tip,窍门，忠告，建议,词表词,5A,Unit 3,Happy together,非黑体(拓展/认读),43,5A Unit 3,,3A Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+unhappy,伤心的，难过的，不开心的,词表词,5A,Unit 3,Happy together,非黑体(拓展/认读),43,5A Unit 3,,5A Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+between,在……之间,课文见过(未进词表),5A,Unit 3,Happy together,,43,,,5A Unit 3,维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,课文见过未进词表,正式本
+afraid,害怕的，恐惧的,词表词,5A,Unit 4,A better me,非黑体(拓展/认读),44,5A Unit 4,,5A Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+be late for school,上学迟到,词表词,5A,Unit 4,A better me,非黑体(拓展/认读),44,5A Unit 4,,,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+before,在……以前,词表词,5A,Unit 4,A better me,黑体(课标二级必掌握),44,5A Unit 4,5A Unit 4,5A Unit 4,早在 3B Unit 6 指令语中见过（视为已见）,can_spell,已学可拼写,词表黑体,正式本
+buy,买，购买,词表词,5A,Unit 4,A better me,黑体(课标二级必掌握),44,5A Unit 4,5A Unit 4,4A Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+classroom,教室，课堂,词表词,5A,Unit 4,A better me,黑体(课标二级必掌握),44,5A Unit 4,5A Unit 4,4A Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+complete,使完整,词表词,5A,Unit 4,A better me,非黑体(拓展/认读),44,5A Unit 4,,3B Unit 2,早在 3B Unit 1 指令语中见过（视为已见）,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+drink,喝,词表词,5A,Unit 4,A better me,黑体(课标二级必掌握),44,5A Unit 4,5A Unit 4,5A Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+exercise,运动，锻炼,词表词,5A,Unit 4,A better me,黑体(课标二级必掌握),44,5A Unit 4,5A Unit 4,5A Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+goal,目标，目的,词表词,5A,Unit 4,A better me,非黑体(拓展/认读),44,5A Unit 4,,5A Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+healthily,健康地,词表词,5A,Unit 4,A better me,非黑体(拓展/认读),44,5A Unit 4,,5A Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+hurry,赶紧，匆忙（地走）,词表词,5A,Unit 4,A better me,黑体(课标二级必掌握),44,5A Unit 4,5A Unit 4,5A Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+late,迟到的,词表词,5A,Unit 4,A better me,黑体(课标二级必掌握),44,5A Unit 4,5A Unit 4,5A Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+match,体育比赛，竞赛,词表词,5A,Unit 4,A better me,非黑体(拓展/认读),44,5A Unit 4,,3A Unit 2,早在 3A Unit 1 指令语中见过（视为已见）,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+medicine,药，药物,词表词,5A,Unit 4,A better me,非黑体(拓展/认读),44,5A Unit 4,,5A Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+metre,米,词表词,5A,Unit 4,A better me,非黑体(拓展/认读),44,5A Unit 4,,,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+November,十一月,词表词,5A,Unit 4,A better me,黑体(课标二级必掌握),44,5A Unit 4,5A Unit 4,5A Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+October,十月,词表词,5A,Unit 4,A better me,黑体(课标二级必掌握),44,5A Unit 4,5A Unit 4,5A Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+record,（尤指体育运动的）纪录,词表词,5A,Unit 4,A better me,非黑体(拓展/认读),44,5A Unit 4,,5A Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+sell,卖，出售,词表词,5A,Unit 4,A better me,黑体(课标二级必掌握),44,5A Unit 4,5A Unit 4,4B Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+sentence,句子,词表词,5A,Unit 4,A better me,非黑体(拓展/认读),44,5A Unit 4,,5A Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+set,创造（纪录）,词表词,5A,Unit 4,A better me,非黑体(拓展/认读),44,5A Unit 4,,5A Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+survey,调查,词表词,5A,Unit 4,A better me,非黑体(拓展/认读),44,5A Unit 4,,3B Unit 4,早在 3B Unit 3 指令语中见过（视为已见）,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+test,测验，测试,词表词,5A,Unit 4,A better me,非黑体(拓展/认读),44,5A Unit 4,,5A Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+top,最高的,词表词,5A,Unit 4,A better me,黑体(课标二级必掌握),44,5A Unit 4,5A Unit 4,5A Unit 4,早在 4A Unit 3 指令语中见过（视为已见）,can_spell,已学可拼写,词表黑体,正式本
+Billy,比利,专有名词,5A,Unit 4,A better me,,44,,,5A Unit 4,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Julia,朱莉娅,专有名词,5A,Unit 4,A better me,,44,,,5A Unit 4,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Miss,小姐（对女性的称谓）,课文见过(未进词表),5A,Unit 4,A better me,,44,,,5A Unit 4,维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,课文见过未进词表,正式本
+others,,指令语词(视为已见),5A,Unit 4,A better me,,44,,,5A Unit 4,仅见于活动指令/栏目名,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+bright,（前途）光明的；明亮的,词表词,5A,Unit 5,Look into the future,非黑体(拓展/认读),45,5A Unit 5,,5A Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+celebrate,庆祝,词表词,5A,Unit 5,Look into the future,非黑体(拓展/认读),45,5A Unit 5,,5A Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+danger,危险,词表词,5A,Unit 5,Look into the future,非黑体(拓展/认读),45,5A Unit 5,,5A Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+drive,开车，驾驶,词表词,5A,Unit 5,Look into the future,非黑体(拓展/认读),45,5A Unit 5,,5A Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+fries,炸薯条,词表词,5A,Unit 5,Look into the future,非黑体(拓展/认读),45,5A Unit 5,,5A Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+future,将来，未来,词表词,5A,Unit 5,Look into the future,非黑体(拓展/认读),45,5A Unit 5,,5A Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+glass,玻璃,词表词,5A,Unit 5,Look into the future,黑体(课标二级必掌握),45,5A Unit 5,5A Unit 5,5A Unit 5,,can_spell,已学可拼写,词表黑体,正式本
+hundred,一百,词表词,5A,Unit 5,Look into the future,黑体(课标二级必掌握),45,5A Unit 5,5A Unit 5,5A Unit 5,,can_spell,已学可拼写,词表黑体,正式本
+pet,宠物,词表词,5A,Unit 5,Look into the future,黑体(课标二级必掌握),45,5A Unit 5,5A Unit 5,5A Unit 5,,can_spell,已学可拼写,词表黑体,正式本
+pie,馅饼，派,词表词,5A,Unit 5,Look into the future,非黑体(拓展/认读),45,5A Unit 5,,5A Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+pill,药丸，药片,词表词,5A,Unit 5,Look into the future,非黑体(拓展/认读),45,5A Unit 5,,5A Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+shape,形，形状，外形,词表词,5A,Unit 5,Look into the future,非黑体(拓展/认读),45,5A Unit 5,,5A Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+space,太空,词表词,5A,Unit 5,Look into the future,黑体(课标二级必掌握),45,5A Unit 5,5A Unit 5,3B Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+Frank,弗兰克,专有名词,5A,Unit 5,Look into the future,,45,,,5A Unit 5,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Grace,格雷丝,专有名词,5A,Unit 5,Look into the future,,45,,,5A Unit 5,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Henry,亨利,专有名词,5A,Unit 5,Look into the future,,45,,,5A Unit 5,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Mars,火星,专有名词,5A,Unit 5,Look into the future,,45,,,5A Unit 5,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Mid-Autumn Festival,中秋节,专有名词,5A,Unit 5,Look into the future,,45,,,5A Unit 5,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+moon,月亮，月球,专有名词,5A,Unit 5,Look into the future,,45,,,5A Unit 5,附录 Proper nouns / Words in plays，不在单元词表。维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,课文见过未进词表,正式本
+unit,,指令语词(视为已见),5A,Unit 5,Look into the future,,45,,,5A Unit 5,仅见于活动指令/栏目名,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+bell,钟；铃,词表词,5A,Unit 6,Enjoy the festivals,非黑体(拓展/认读),46,5A Unit 6,,5A Unit 6,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+candle,蜡烛,词表词,5A,Unit 6,Enjoy the festivals,黑体(课标二级必掌握),46,5A Unit 6,5A Unit 6,5A Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+celebration,庆祝；庆祝活动,词表词,5A,Unit 6,Enjoy the festivals,非黑体(拓展/认读),46,5A Unit 6 | 6B Unit 6,,5A Unit 6,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+merry,快乐的,词表词,5A,Unit 6,Enjoy the festivals,非黑体(拓展/认读),46,5A Unit 6,,5A Unit 6,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+Merry Christmas!,圣诞快乐！,词表词,5A,Unit 6,Enjoy the festivals,非黑体(拓展/认读),46,5A Unit 6,,5A Unit 6,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+mooncake,月饼,词表词,5A,Unit 6,Enjoy the festivals,非黑体(拓展/认读),46,5A Unit 6,,5A Unit 6,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+September,九月,词表词,5A,Unit 6,Enjoy the festivals,黑体(课标二级必掌握),46,5A Unit 6,5A Unit 6,5A Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+zookeeper,动物园饲养员,词表词,5A,Unit 6,Enjoy the festivals,非黑体(拓展/认读),46,5A Unit 6,,5A Unit 6,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+Barbapapa,巴巴爸爸,专有名词,5A,Unit 6,Enjoy the festivals,,46,,,5A Unit 6,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Bell Tower,钟楼,专有名词,5A,Unit 6,Enjoy the festivals,,46,,,5A Unit 6,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+boat,小船,课文见过(未进词表),5A,Unit 6,Enjoy the festivals,,46,,,5A Unit 6,维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,课文见过未进词表,正式本
+Christmas,圣诞节,专有名词,5A,Unit 6,Enjoy the festivals,,46,,,5A Unit 6,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Dragon Boat Festival,端午节,专有名词,5A,Unit 6,Enjoy the festivals,,46,,,5A Unit 6,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Lantern Festival,元宵节,专有名词,5A,Unit 6,Enjoy the festivals,,46,,,5A Unit 6,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+New Year,新年,专有名词,5A,Unit 6,Enjoy the festivals,,46,,,5A Unit 6,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Spring Festival,春节,专有名词,5A,Unit 6,Enjoy the festivals,,46,,,5A Unit 6,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+3-D printed food,3D打印食物,专有名词,5A,Appendix,,,49,,,,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Be quiet!,安静！别作声！,剧本词(plays),5A,Plays,,,49,,,5A Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+beast,野兽,剧本词(plays),5A,Plays,,,49,,,5A Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Clee,克利,剧本词(plays),5A,Plays,,,49,,,5A Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Corey,科里,剧本词(plays),5A,Plays,,,49,,,5A Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Davy,戴维,剧本词(plays),5A,Plays,,,49,,,5A Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Felix,费利克斯,剧本词(plays),5A,Plays,,,49,,,5A Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+fireworks,烟火，烟花,剧本词(plays),5A,Plays,,,49,,,5A Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+happily,快乐地，欢乐地,剧本词(plays),5A,Plays,,,49,,,5A Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+hurt,（身体部位）感到疼痛,剧本词(plays),5A,Plays,,,49,,,5A Plays,附录 Proper nouns / Words in plays，不在单元词表。维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,课文见过未进词表,正式本
+lie,躺，卧,剧本词(plays),5A,Plays,,,49,,,5A Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+PE,体育（课）,课文见过(未进词表),5A,Plays,,,49,,,5A Plays,维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,课文见过未进词表,正式本
+beat,击败，打败，战胜,词表词,5B,Unit 1,Growing up,非黑体(拓展/认读),51,5B Unit 1,,5B Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+camp,活动营地，度假营地,词表词,5B,Unit 1,Growing up,非黑体(拓展/认读),51,5B Unit 1,,5B Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+could,能，会，可以,词表词,5B,Unit 1,Growing up,非黑体(拓展/认读),51,5B Unit 1,,5B Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+difficulty,难题，难事,词表词,5B,Unit 1,Growing up,非黑体(拓展/认读),51,5B Unit 1,,5B Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+fall,摔倒，跌倒,词表词,5B,Unit 1,Growing up,非黑体(拓展/认读),51,5B Unit 1,,5B Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+film,电影，影片,词表词,5B,Unit 1,Growing up,黑体(课标二级必掌握),51,5B Unit 1,5B Unit 1,5A Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+holiday,假期,词表词,5B,Unit 1,Growing up,黑体(课标二级必掌握),51,5B Unit 1,5B Unit 1,5B Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+ID,身份证明,词表词,5B,Unit 1,Growing up,非黑体(拓展/认读),51,5B Unit 1,,5B Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+kill,弄死，杀死,词表词,5B,Unit 1,Growing up,非黑体(拓展/认读),51,5B Unit 1,,5B Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+mean,意思是，表示……的意思,词表词,5B,Unit 1,Growing up,非黑体(拓展/认读),51,5B Unit 1,,5B Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+pay,付款；付钱给（某人）,词表词,5B,Unit 1,Growing up,非黑体(拓展/认读),51,5B Unit 1,,5B Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+ride,骑，骑自行车,词表词,5B,Unit 1,Growing up,非黑体(拓展/认读),51,5B Unit 1,,5A Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+skier,滑雪者,词表词,5B,Unit 1,Growing up,非黑体(拓展/认读),51,5B Unit 1,,5B Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+summer camp,夏令营,词表词,5B,Unit 1,Growing up,非黑体(拓展/认读),51,5B Unit 1,,5B Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+third,第三的,词表词,5B,Unit 1,Growing up,黑体(课标二级必掌握),51,5B Unit 1,5B Unit 1,4B Unit 5,,can_spell,已学可拼写,词表黑体,正式本
+training,训练，培训,词表词,5B,Unit 1,Growing up,非黑体(拓展/认读),51,5B Unit 1,,5B Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+check,检查，核查，审查,剧本词(plays),5B,Unit 1,Growing up,,51,,,5B Unit 1,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+eg,,指令语词(视为已见),5B,Unit 1,Growing up,,51,,,5B Unit 1,仅见于活动指令/栏目名（OCR）,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+growing-up,,指令语词(视为已见),5B,Unit 1,Growing up,,51,,,5B Unit 1,仅见于活动指令/栏目名（OCR）,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+mom,,指令语词(视为已见),5B,Unit 1,Growing up,,51,,,5B Unit 1,仅见于活动指令/栏目名（OCR）,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Simba,辛巴（《狮子王》主角）,专有名词,5B,Unit 1,Growing up,,51,,,5B Unit 1,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+become,成为，变成,词表词,5B,Unit 2,You can make a difference,非黑体(拓展/认读),52,5B Unit 2,,5A Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+care home,护理院,词表词,5B,Unit 2,You can make a difference,非黑体(拓展/认读),52,5B Unit 2,,5B Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+full,吃饱了的,词表词,5B,Unit 2,You can make a difference,非黑体(拓展/认读),52,5B Unit 2,,5B Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+guitar,吉他,词表词,5B,Unit 2,You can make a difference,非黑体(拓展/认读),52,5B Unit 2,,5B Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+heart,心，内心；感情,词表词,5B,Unit 2,You can make a difference,非黑体(拓展/认读),52,5B Unit 2,,5B Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+hero,英雄,词表词,5B,Unit 2,You can make a difference,非黑体(拓展/认读),52,5B Unit 2,,5B Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+hill,小山，小丘，山冈,词表词,5B,Unit 2,You can make a difference,黑体(课标二级必掌握),52,5B Unit 2,5B Unit 2,5B Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+June,六月,词表词,5B,Unit 2,You can make a difference,黑体(课标二级必掌握),52,5B Unit 2,5B Unit 2,5B Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+lunchtime,午餐时间,词表词,5B,Unit 2,You can make a difference,非黑体(拓展/认读),52,5B Unit 2,,5B Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+most,最多，最大程度地,词表词,5B,Unit 2,You can make a difference,非黑体(拓展/认读),52,5B Unit 2,,5B Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+playful,活泼的，爱玩的,词表词,5B,Unit 2,You can make a difference,非黑体(拓展/认读),52,5B Unit 2,,5B Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+playground,操场，运动场,词表词,5B,Unit 2,You can make a difference,黑体(课标二级必掌握),52,5B Unit 2,5B Unit 2,5B Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+poem,诗；韵文,词表词,5B,Unit 2,You can make a difference,非黑体(拓展/认读),52,5B Unit 2,,5B Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+second,第二的,词表词,5B,Unit 2,You can make a difference,黑体(课标二级必掌握),52,5B Unit 2,5B Unit 2,5B Unit 2,2026-11-28 审计更正：5B 只在 Unit 2 列出,can_spell,已学可拼写,词表黑体,正式本
+side,一侧，身边，旁边,词表词,5B,Unit 2,You can make a difference,非黑体(拓展/认读),52,5B Unit 2,,5B Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+someone,某人，有人,词表词,5B,Unit 2,You can make a difference,非黑体(拓展/认读),52,5B Unit 2,,5B Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+ukulele,尤克里里琴,词表词,5B,Unit 2,You can make a difference,非黑体(拓展/认读),52,5B Unit 2,,5B Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+volunteer,自愿（做某事）；志愿者,词表词,5B,Unit 2,You can make a difference,非黑体(拓展/认读),52,5B Unit 2,,5B Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+winner,获胜者，获胜的人,词表词,5B,Unit 2,You can make a difference,非黑体(拓展/认读),52,5B Unit 2,,5B Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+yesterday,在昨天，在昨日；昨天,词表词,5B,Unit 2,You can make a difference,黑体(课标二级必掌握),52,5B Unit 2,5B Unit 2,5B Unit 1,,can_spell,已学可拼写,词表黑体,正式本
+the Party,（指the Communist Party of China）中国共产党,专有名词,5B,Unit 2,You can make a difference,,52,,,5B Unit 2,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+voluntee,,指令语词(视为已见),5B,Unit 2,You can make a difference,,52,,,5B Unit 2,仅见于活动指令/栏目名（OCR）,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+adventure,历险（经历）；奇遇,词表词,5B,Unit 3,We love reading,非黑体(拓展/认读),53,5B Unit 3,,5B Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+air,空中，天空,词表词,5B,Unit 3,We love reading,黑体(课标二级必掌握),53,5B Unit 3 | 6B Unit 5,5B Unit 3 | 6B Unit 5,5B Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+British,英国的；英国人的,词表词,5B,Unit 3,We love reading,非黑体(拓展/认读),53,5B Unit 3,,5B Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+building,建筑物；楼房，房子，楼宇,词表词,5B,Unit 3,We love reading,非黑体(拓展/认读),53,5B Unit 3 | 6B Unit 4,,5B Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+cousin,堂（表）兄弟；堂（表）姐妹,词表词,5B,Unit 3,We love reading,黑体(课标二级必掌握),53,5B Unit 3,5B Unit 3,,,can_spell,已学可拼写,词表黑体,正式本
+fantasy,幻想作品,词表词,5B,Unit 3,We love reading,非黑体(拓展/认读),53,5B Unit 3,,,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+friendly,友好的，友善的,词表词,5B,Unit 3,We love reading,非黑体(拓展/认读),53,5B Unit 3,,,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+history,历史,词表词,5B,Unit 3,We love reading,非黑体(拓展/认读),53,5B Unit 3,,3A Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+horse,马,词表词,5B,Unit 3,We love reading,黑体(课标二级必掌握),53,5B Unit 3,5B Unit 3,,,can_spell,已学可拼写,词表黑体,正式本
+horseback,马背,词表词,5B,Unit 3,We love reading,非黑体(拓展/认读),53,5B Unit 3,,5B Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+journey,旅行，旅程,词表词,5B,Unit 3,We love reading,非黑体(拓展/认读),53,5B Unit 3,,5B Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+librarian,图书管理员；图书馆馆长,词表词,5B,Unit 3,We love reading,非黑体(拓展/认读),53,5B Unit 3,,5B Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+mystery,悬疑（推理，侦探）故事,词表词,5B,Unit 3,We love reading,非黑体(拓展/认读),53,5B Unit 3,,5B Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+nation,民族,词表词,5B,Unit 3,We love reading,非黑体(拓展/认读),53,5B Unit 3,,5A Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+nature,大自然，自然界,词表词,5B,Unit 3,We love reading,非黑体(拓展/认读),53,5B Unit 3,,3A Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+pair,两个（人），一对,词表词,5B,Unit 3,We love reading,黑体(课标二级必掌握),53,5B Unit 3,5B Unit 3,5B Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+science fiction,科幻小说,词表词,5B,Unit 3,We love reading,非黑体(拓展/认读),53,5B Unit 3,,5B Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+secret,秘密的，隐秘的,词表词,5B,Unit 3,We love reading,非黑体(拓展/认读),53,5B Unit 3,,5B Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+thousand,一千,词表词,5B,Unit 3,We love reading,非黑体(拓展/认读),53,5B Unit 3,,5A Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+title,书名；题目，标题,词表词,5B,Unit 3,We love reading,非黑体(拓展/认读),53,5B Unit 3,,5B Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+west,西，西面,词表词,5B,Unit 3,We love reading,非黑体(拓展/认读),53,5B Unit 3,,5B Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+would,愿意；要（表示礼貌地要求或建议）,词表词,5B,Unit 3,We love reading,非黑体(拓展/认读),53,5B Unit 3,,5B Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+bo,,指令语词(视为已见),5B,Unit 3,We love reading,,53,,,5B Unit 3,仅见于活动指令/栏目名（OCR）,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+charlotte,,指令语词(视为已见),5B,Unit 3,We love reading,,53,,,5B Unit 3,仅见于活动指令/栏目名（OCR）,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Colin,科林,专有名词,5B,Unit 3,We love reading,,53,,,5B Unit 3,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Dickon,迪康,专有名词,5B,Unit 3,We love reading,,53,,,5B Unit 3,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Frances Hodgson Burnett,弗朗西丝·霍奇森·伯内特,专有名词,5B,Unit 3,We love reading,,53,,,5B Unit 3,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+happen,,指令语词(视为已见),5B,Unit 3,We love reading,,53,,,5B Unit 3,仅见于活动指令/栏目名（OCR）,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+libr,,指令语词(视为已见),5B,Unit 3,We love reading,,53,,,5B Unit 3,仅见于活动指令/栏目名（OCR）,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Sherlock Holmes,夏洛克·福尔摩斯,专有名词,5B,Unit 3,We love reading,,53,,,5B Unit 3,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Tom Sawyer,汤姆·索亚,专有名词,5B,Unit 3,We love reading,,53,,,5B Unit 3,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+web,,指令语词(视为已见),5B,Unit 3,We love reading,,53,,,5B Unit 3,仅见于活动指令/栏目名（OCR）,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+ye,,指令语词(视为已见),5B,Unit 3,We love reading,,53,,,5B Unit 3,仅见于活动指令/栏目名（OCR）,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+yonglie,,指令语词(视为已见),5B,Unit 3,We love reading,,53,,,5B Unit 3,仅见于活动指令/栏目名（OCR）,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+ago,以前,词表词,5B,Unit 4,Back in time,黑体(课标二级必掌握),54,5B Unit 4,5B Unit 4,5B Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+ancient,古代的,词表词,5B,Unit 4,Back in time,非黑体(拓展/认读),54,5B Unit 4,,5B Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+cave,洞穴，山洞，岩洞；窑洞,词表词,5B,Unit 4,Back in time,非黑体(拓展/认读),54,5B Unit 4,,5B Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+central,中部的,词表词,5B,Unit 4,Back in time,非黑体(拓展/认读),54,5B Unit 4,,4B Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+cheese,干酪，奶酪,词表词,5B,Unit 4,Back in time,非黑体(拓展/认读),54,5B Unit 4,,5B Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+choice,选择；选择权,词表词,5B,Unit 4,Back in time,非黑体(拓展/认读),54,5B Unit 4,,3B Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+daughter,女儿,词表词,5B,Unit 4,Back in time,非黑体(拓展/认读),54,5B Unit 4,,5B Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+expensive,贵的，花钱多的,词表词,5B,Unit 4,Back in time,非黑体(拓展/认读),54,5B Unit 4,,5B Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+February,二月,词表词,5B,Unit 4,Back in time,黑体(课标二级必掌握),54,5B Unit 4,5B Unit 4,,,can_spell,已学可拼写,词表黑体,正式本
+hole,洞，孔，坑,词表词,5B,Unit 4,Back in time,非黑体(拓展/认读),54,5B Unit 4,,5B Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+icebox,冰箱,词表词,5B,Unit 4,Back in time,非黑体(拓展/认读),54,5B Unit 4,,5B Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+lamp,灯,词表词,5B,Unit 4,Back in time,非黑体(拓展/认读),54,5B Unit 4,,5B Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+March,三月,词表词,5B,Unit 4,Back in time,黑体(课标二级必掌握),54,5B Unit 4,5B Unit 4,5A Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+mirror,镜子,词表词,5B,Unit 4,Back in time,非黑体(拓展/认读),54,5B Unit 4,,5B Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+painting,绘画（作品）,词表词,5B,Unit 4,Back in time,非黑体(拓展/认读),54,5B Unit 4,,3B Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+pillow,枕头,词表词,5B,Unit 4,Back in time,非黑体(拓展/认读),54,5B Unit 4,,5B Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+pot,陶制容器,词表词,5B,Unit 4,Back in time,非黑体(拓展/认读),54,5B Unit 4,,5B Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+protect,保护；防护,词表词,5B,Unit 4,Back in time,非黑体(拓展/认读),54,5B Unit 4,,5B Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+pull,拉；扯；拖,词表词,5B,Unit 4,Back in time,非黑体(拓展/认读),54,5B Unit 4,,,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+quickly,快速地,词表词,5B,Unit 4,Back in time,非黑体(拓展/认读),54,5B Unit 4,,,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+really,真的吗；是吗（表示感兴趣或惊讶）,词表词,5B,Unit 4,Back in time,非黑体(拓展/认读),54,5B Unit 4,,5B Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+river,江，河,词表词,5B,Unit 4,Back in time,黑体(课标二级必掌握),54,5B Unit 4,5B Unit 4,5B Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+save,救，拯救，挽救,词表词,5B,Unit 4,Back in time,非黑体(拓展/认读),54,5B Unit 4 | 6A Unit 1,,5B Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+silk,丝绸,词表词,5B,Unit 4,Back in time,非黑体(拓展/认读),54,5B Unit 4,,4B Unit 6,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+solve,解决（问题）,词表词,5B,Unit 4,Back in time,非黑体(拓展/认读),54,5B Unit 4,,5B Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+voice,意见，呼声；嗓音,词表词,5B,Unit 4,Back in time,非黑体(拓展/认读),54,5B Unit 4,,,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+event,,指令语词(视为已见),5B,Unit 4,Back in time,,54,,,5B Unit 4,仅见于活动指令/栏目名（OCR）,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Mogao Caves,莫高窟,专有名词,5B,Unit 4,Back in time,,54,,,5B Unit 4,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+National Museum of China,中国国家博物馆,专有名词,5B,Unit 4,Back in time,,54,,,5B Unit 4,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Peking University,北京大学,专有名词,5B,Unit 4,Back in time,,54,,,5B Unit 4,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Samuel Pepys,塞缪尔·佩皮斯,专有名词,5B,Unit 4,Back in time,,54,,,5B Unit 4,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+the Tang Dynasty,唐代,专有名词,5B,Unit 4,Back in time,,54,,,5B Unit 4,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+aha,啊哈（表示明白或意识到某事）,词表词,5B,Unit 5,Work it out,非黑体(拓展/认读),55,5B Unit 5,,5B Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+another,另一个，别的，不同的,词表词,5B,Unit 5,Work it out,非黑体(拓展/认读),55,5B Unit 5,,,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+carefully,小心地，仔细地,词表词,5B,Unit 5,Work it out,非黑体(拓展/认读),55,5B Unit 5,,5B Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+coin,硬币,词表词,5B,Unit 5,Work it out,非黑体(拓展/认读),55,5B Unit 5,,5B Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+detective,侦探，警探,词表词,5B,Unit 5,Work it out,非黑体(拓展/认读),55,5B Unit 5,,5B Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+its,它的,词表词,5B,Unit 5,Work it out,黑体(课标二级必掌握),55,5B Unit 5,5B Unit 5,5B Unit 5,,can_spell,已学可拼写,词表黑体,正式本
+jewel,珠宝首饰,词表词,5B,Unit 5,Work it out,非黑体(拓展/认读),55,5B Unit 5,,5B Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+message,消息；信息,词表词,5B,Unit 5,Work it out,非黑体(拓展/认读),55,5B Unit 5,,5B Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+north,向北，朝北,词表词,5B,Unit 5,Work it out,非黑体(拓展/认读),55,5B Unit 5,,5B Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+prison,监狱；看守所，拘留所,词表词,5B,Unit 5,Work it out,非黑体(拓展/认读),55,5B Unit 5,,5B Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+shiny,光滑发亮的，有光泽的,词表词,5B,Unit 5,Work it out,非黑体(拓展/认读),55,5B Unit 5,,,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+steal,偷，窃取,词表词,5B,Unit 5,Work it out,非黑体(拓展/认读),55,5B Unit 5,,5B Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+strange,奇怪的，不寻常的,词表词,5B,Unit 5,Work it out,非黑体(拓展/认读),55,5B Unit 5,,5B Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+Jim Burton,吉姆·伯顿,专有名词,5B,Unit 5,Work it out,,55,,,5B Unit 5,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Sharp,夏普,专有名词,5B,Unit 5,Work it out,,55,,,5B Unit 5,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Susan,苏珊,专有名词,5B,Unit 5,Work it out,,55,,,5B Unit 5,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+York,约克,专有名词,5B,Unit 5,Work it out,,55,,,5B Unit 5,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+break,使骨折,词表词,5B,Unit 6,Then and now,非黑体(拓展/认读),56,5B Unit 6,,5B Unit 6,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+climb,（手脚并用地）攀登，爬,词表词,5B,Unit 6,Then and now,非黑体(拓展/认读),56,5B Unit 6,,5B Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+hamburger,汉堡包,词表词,5B,Unit 6,Then and now,非黑体(拓展/认读),56,5B Unit 6,,5B Unit 6,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+high-speed,高速的，快速的,词表词,5B,Unit 6,Then and now,非黑体(拓展/认读),56,5B Unit 6,,5B Unit 6,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+ladder,梯子,词表词,5B,Unit 6,Then and now,非黑体(拓展/认读),56,5B Unit 6,,5B Unit 6,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+million,百万,词表词,5B,Unit 6,Then and now,非黑体(拓展/认读),56,5B Unit 6,,5B Unit 6,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+steel,钢，钢铁,词表词,5B,Unit 6,Then and now,非黑体(拓展/认读),56,5B Unit 6,,,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+surprise,意想不到的事；不同寻常的事；使吃惊，使诧异，使感到意外,词表词,5B,Unit 6,Then and now,非黑体(拓展/认读),56,5B Unit 6,,5B Unit 6,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+teahouse,茶馆，茶楼，茶室,词表词,5B,Unit 6,Then and now,非黑体(拓展/认读),56,5B Unit 6,,5B Unit 6,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+chengdu,,指令语词(视为已见),5B,Unit 6,Then and now,,56,,,5B Unit 6,仅见于活动指令/栏目名（OCR）,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+mistakes,,指令语词(视为已见),5B,Unit 6,Then and now,,56,,,5B Unit 6,仅见于活动指令/栏目名（OCR）,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Charles Dickens,查尔斯·狄更斯,剧本词(plays),5B,Plays,,,59,,,5B Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+cup,一杯之量,剧本词(plays),5B,Plays,,,59,,,5B Plays,附录 Proper nouns / Words in plays，不在单元词表。维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,课文见过未进词表,正式本
+duckling,小鸭，幼鸭,剧本词(plays),5B,Plays,,,59,,,5B Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Great Expectations,《远大前程》,剧本词(plays),5B,Plays,,,59,,,5B Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+grown-up,成年人，大人,剧本词(plays),5B,Plays,,,59,,,5B Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Matilda,玛蒂尔达,剧本词(plays),5B,Plays,,,59,,,5B Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+might,也许，可能，大概,剧本词(plays),5B,Plays,,,59,,,5B Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Mrs,太太，夫人,剧本词(plays),5B,Plays,,,59,,,5B Plays,附录 Proper nouns / Words in plays，不在单元词表。维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,课文见过未进词表,正式本
+Phelps,费尔普斯,剧本词(plays),5B,Plays,,,59,,,5B Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+River Thames,泰晤士河,专有名词,5B,Appendix,,,59,,,,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Roald Dahl,罗尔德·达尔,专有名词,5B,Appendix,,,59,,,,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+sheep,羊,剧本词(plays),5B,Plays,,,59,,,5B Plays,附录 Proper nouns / Words in plays，不在单元词表。维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,课文见过未进词表,正式本
+swan,天鹅,剧本词(plays),5B,Plays,,,59,,,5B Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+tag,标签，标牌,剧本词(plays),5B,Plays,,,59,,,5B Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+the Silk Road,丝绸之路,专有名词,5B,Appendix,,,59,,,,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+ugly,丑陋的,剧本词(plays),5B,Plays,,,59,,,5B Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+clang,叮当声,词表词,6A,Unit 1,What do you do with money?,非黑体(拓展/认读),61,6A Unit 1,,6A Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+crayon,彩色蜡笔,词表词,6A,Unit 1,What do you do with money?,非黑体(拓展/认读),61,6A Unit 1,,6A Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+everything,每件事物；所有事物,词表词,6A,Unit 1,What do you do with money?,非黑体(拓展/认读),61,6A Unit 1,,6A Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+gold,黄金；黄金制品,词表词,6A,Unit 1,What do you do with money?,非黑体(拓展/认读),61,6A Unit 1,,6A Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+golden touch,点石成金,词表词,6A,Unit 1,What do you do with money?,非黑体(拓展/认读),61,6A Unit 1,,6A Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+pocket money,零花钱,词表词,6A,Unit 1,What do you do with money?,非黑体(拓展/认读),61,6A Unit 1,,6A Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+saving,存钱,词表词,6A,Unit 1,What do you do with money?,非黑体(拓展/认读),61,6A Unit 1,,6A Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+shopkeeper,店主,词表词,6A,Unit 1,What do you do with money?,非黑体(拓展/认读),61,6A Unit 1,,6A Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+smile,微笑,词表词,6A,Unit 1,What do you do with money?,非黑体(拓展/认读),61,6A Unit 1,,4B Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+spend,用（钱），花费,词表词,6A,Unit 1,What do you do with money?,非黑体(拓展/认读),61,6A Unit 1,,6A Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+surprised,吃惊的,词表词,6A,Unit 1,What do you do with money?,非黑体(拓展/认读),61,6A Unit 1,,5B Unit 6,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+Midas,弥达斯,专有名词,6A,Unit 1,What do you do with money?,,61,,,6A Unit 1,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+renminbi,,指令语词(视为已见),6A,Unit 1,What do you do with money?,,61,,,6A Unit 1,仅见于活动指令/栏目名,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+debate,讨论，辩论,词表词,6A,Unit 2,What's your opinion?,非黑体(拓展/认读),62,6A Unit 2,,6A Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+dinosaur,恐龙,词表词,6A,Unit 2,What's your opinion?,非黑体(拓展/认读),62,6A Unit 2,,6A Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+explore,探讨，探究,词表词,6A,Unit 2,What's your opinion?,非黑体(拓展/认读),62,6A Unit 2,,3B Unit 3,早在 3A Unit 1 指令语中见过（视为已见）,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+fact,事实；真相,词表词,6A,Unit 2,What's your opinion?,非黑体(拓展/认读),62,6A Unit 2,,6A Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+fairy tale,童话；神话,词表词,6A,Unit 2,What's your opinion?,非黑体(拓展/认读),62,6A Unit 2,,,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+grey,灰色；灰色的,词表词,6A,Unit 2,What's your opinion?,非黑体(拓展/认读),62,6A Unit 2,,3B Unit 1,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+health,健康（状况）,词表词,6A,Unit 2,What's your opinion?,非黑体(拓展/认读),62,6A Unit 2,,5B Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+line,线，线条,词表词,6A,Unit 2,What's your opinion?,非黑体(拓展/认读),62,6A Unit 2,,6A Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+opinion,意见，看法，主张,词表词,6A,Unit 2,What's your opinion?,非黑体(拓展/认读),62,6A Unit 2,,6A Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+peel,（水果和蔬菜的）外皮,词表词,6A,Unit 2,What's your opinion?,非黑体(拓展/认读),62,6A Unit 2,,6A Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+reason,原因，理由,词表词,6A,Unit 2,What's your opinion?,非黑体(拓展/认读),62,6A Unit 2,,6A Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+than,比（用于两个事物的比较，引出第二个事物）,词表词,6A,Unit 2,What's your opinion?,非黑体(拓展/认读),62,6A Unit 2,,6A Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+truth,事实，真相，实情,词表词,6A,Unit 2,What's your opinion?,非黑体(拓展/认读),62,6A Unit 2,,6A Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+Alex,亚历克斯,专有名词,6A,Unit 2,What's your opinion?,,62,,,6A Unit 2,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Cinderella,灰姑娘,专有名词,6A,Unit 2,What's your opinion?,,62,,,6A Unit 2,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Duncan,邓肯,专有名词,6A,Unit 2,What's your opinion?,,62,,,6A Unit 2,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Jacob,雅各布,专有名词,6A,Unit 2,What's your opinion?,,62,,,6A Unit 2,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+deep,深的,词表词,6A,Unit 3,Wonderful nature,非黑体(拓展/认读),63,6A Unit 3,,6A Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+desert,沙漠，荒漠,词表词,6A,Unit 3,Wonderful nature,非黑体(拓展/认读),63,6A Unit 3,,6A Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+famous,著名的，出名的,词表词,6A,Unit 3,Wonderful nature,黑体(课标二级必掌握),63,6A Unit 3,6A Unit 3,4B Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+grassland,草原,词表词,6A,Unit 3,Wonderful nature,非黑体(拓展/认读),63,6A Unit 3,,5B Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+interested,表现出兴趣的,词表词,6A,Unit 3,Wonderful nature,非黑体(拓展/认读),63,6A Unit 3,,5B Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+lake,湖，湖泊,词表词,6A,Unit 3,Wonderful nature,黑体(课标二级必掌握),63,6A Unit 3,6A Unit 3,6A Unit 3,,can_spell,已学可拼写,词表黑体,正式本
+natural,自然的，天然的,词表词,6A,Unit 3,Wonderful nature,非黑体(拓展/认读),63,6A Unit 3,,6A Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+plateau,高原,词表词,6A,Unit 3,Wonderful nature,非黑体(拓展/认读),63,6A Unit 3,,6A Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+square kilometre,平方千米,词表词,6A,Unit 3,Wonderful nature,非黑体(拓展/认读),63,6A Unit 3,,,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+traveller,旅客，旅行者；经常旅行的人,词表词,6A,Unit 3,Wonderful nature,非黑体(拓展/认读),63,6A Unit 3,,6A Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+waterfall,瀑布,词表词,6A,Unit 3,Wonderful nature,非黑体(拓展/认读),63,6A Unit 3,,6A Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+wide,……宽的,词表词,6A,Unit 3,Wonderful nature,非黑体(拓展/认读),63,6A Unit 3,,6A Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+wonder,奇迹，奇观,词表词,6A,Unit 3,Wonderful nature,非黑体(拓展/认读),63,6A Unit 3,,6A Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+young,年幼的；年轻的,词表词,6A,Unit 3,Wonderful nature,黑体(课标二级必掌握),63,6A Unit 3,6A Unit 3,5B Unit 5,,can_spell,已学可拼写,词表黑体,正式本
+Asia,亚洲,专有名词,6A,Unit 3,Wonderful nature,,63,,,6A Unit 3,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Mount Qomolangma,珠穆朗玛峰,专有名词,6A,Unit 3,Wonderful nature,,63,,,6A Unit 3,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+the Antarctic Desert,南极荒漠,专有名词,6A,Unit 3,Wonderful nature,,63,,,6A Unit 3,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+the Nile,尼罗河,专有名词,6A,Unit 3,Wonderful nature,,63,,,6A Unit 3,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+the Qinghai-Tibet Plateau,青藏高原,专有名词,6A,Unit 3,Wonderful nature,,63,,,6A Unit 3,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+the Roof of the World,世界,专有名词,6A,Unit 3,Wonderful nature,,63,,,6A Unit 3,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+the Sahara,撒哈拉沙漠,专有名词,6A,Unit 3,Wonderful nature,,63,,,6A Unit 3,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+bird feeder,鸟食罐,词表词,6A,Unit 4,We can do it!,非黑体(拓展/认读),64,6A Unit 4,,6A Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+bottom,底部；下端,词表词,6A,Unit 4,We can do it!,非黑体(拓展/认读),64,6A Unit 4,,6A Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+cloth,布料,词表词,6A,Unit 4,We can do it!,非黑体(拓展/认读),64,6A Unit 4,,4A Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+drum,鼓,词表词,6A,Unit 4,We can do it!,非黑体(拓展/认读),64,6A Unit 4,,6A Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+easily,容易地，轻易地,词表词,6A,Unit 4,We can do it!,非黑体(拓展/认读),64,6A Unit 4,,6A Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+fan,扇子,词表词,6A,Unit 4,We can do it!,黑体(课标二级必掌握),64,6A Unit 4,6A Unit 4,5B Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+fine,健康的；好的,词表词,6A,Unit 4,We can do it!,黑体(课标二级必掌握),64,6A Unit 4,6A Unit 4,6A Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+fold,折叠,词表词,6A,Unit 4,We can do it!,非黑体(拓展/认读),64,6A Unit 4,,4A Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+glue,黏合，粘贴,词表词,6A,Unit 4,We can do it!,非黑体(拓展/认读),64,6A Unit 4,,6A Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+instrument,乐器,词表词,6A,Unit 4,We can do it!,非黑体(拓展/认读),64,6A Unit 4,,6A Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+invention,发明（物）,词表词,6A,Unit 4,We can do it!,非黑体(拓展/认读),64,6A Unit 4,,6A Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+inventor,发明者，发明家,词表词,6A,Unit 4,We can do it!,非黑体(拓展/认读),64,6A Unit 4,,6A Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+material,材料（如木材、塑料、金属等）,词表词,6A,Unit 4,We can do it!,非黑体(拓展/认读),64,6A Unit 4,,4A Unit 3,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+middle,中间，中部,词表词,6A,Unit 4,We can do it!,黑体(课标二级必掌握),64,6A Unit 4,6A Unit 4,6A Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+phone,电话,词表词,6A,Unit 4,We can do it!,黑体(课标二级必掌握),64,6A Unit 4,6A Unit 4,6A Unit 4,,can_spell,已学可拼写,词表黑体,正式本
+string,线，细绳，带子,词表词,6A,Unit 4,We can do it!,非黑体(拓展/认读),64,6A Unit 4,,6A Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+tooth,（复数teeth）牙，牙齿,词表词,6A,Unit 4,We can do it!,非黑体(拓展/认读),64,6A Unit 4,,5A Unit 2,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+wheelchair,轮椅,词表词,6A,Unit 4,We can do it!,非黑体(拓展/认读),64,6A Unit 4,,6A Unit 4,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+window,窗户,词表词,6A,Unit 4,We can do it!,黑体(课标二级必掌握),64,6A Unit 4,6A Unit 4,4A Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+internet,互联网,课文见过(未进词表),6A,Unit 4,We can do it!,,64,,,6A Unit 4,维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,seen_not_spelling,见过不考拼写,课文见过未进词表,正式本
+blackboard,黑板,词表词,6A,Unit 5,Health matters,黑体(课标二级必掌握),65,6A Unit 5,6A Unit 5,6A Unit 5,,can_spell,已学可拼写,词表黑体,正式本
+dark,昏暗的；暗处,词表词,6A,Unit 5,Health matters,非黑体(拓展/认读),65,6A Unit 5,,6A Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+fever,发烧，发热,词表词,6A,Unit 5,Health matters,非黑体(拓展/认读),65,6A Unit 5,,6A Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+flu,流行性感冒，流感,词表词,6A,Unit 5,Health matters,非黑体(拓展/认读),65,6A Unit 5,,6A Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+gladly,高兴地；快乐地,词表词,6A,Unit 5,Health matters,非黑体(拓展/认读),65,6A Unit 5,,6A Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+headache,头痛,词表词,6A,Unit 5,Health matters,非黑体(拓展/认读),65,6A Unit 5,,6A Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+matter,重要，要紧，有关系,词表词,6A,Unit 5,Health matters,非黑体(拓展/认读),65,6A Unit 5,,6A Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+runny,流鼻涕的,词表词,6A,Unit 5,Health matters,非黑体(拓展/认读),65,6A Unit 5,,6A Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+sore,疼痛的,词表词,6A,Unit 5,Health matters,非黑体(拓展/认读),65,6A Unit 5,,6A Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+throat,喉咙，咽喉,词表词,6A,Unit 5,Health matters,非黑体(拓展/认读),65,6A Unit 5,,6A Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+toothache,牙痛,词表词,6A,Unit 5,Health matters,非黑体(拓展/认读),65,6A Unit 5,,6A Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+virus,病毒,词表词,6A,Unit 5,Health matters,非黑体(拓展/认读),65,6A Unit 5,,6A Unit 5,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+April,四月,词表词,6A,Unit 6,See the world,黑体(课标二级必掌握),66,6A Unit 6,6A Unit 6,5A Unit 2,,can_spell,已学可拼写,词表黑体,正式本
+bridge,桥，桥梁,词表词,6A,Unit 6,See the world,非黑体(拓展/认读),66,6A Unit 6,,6A Unit 6,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+cultural,文化的；文化上的,词表词,6A,Unit 6,See the world,非黑体(拓展/认读),66,6A Unit 6,,6A Unit 6,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+luck,好运，幸运,词表词,6A,Unit 6,See the world,非黑体(拓展/认读),66,6A Unit 6,,6A Unit 6,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+neck,颈，脖子,词表词,6A,Unit 6,See the world,非黑体(拓展/认读),66,6A Unit 6,,6A Unit 6,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+pretty,漂亮的，好看的，标致的,词表词,6A,Unit 6,See the world,非黑体(拓展/认读),66,6A Unit 6,,6A Unit 6,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+speak,会说，会讲（某种语言）,词表词,6A,Unit 6,See the world,黑体(课标二级必掌握),66,6A Unit 6,6A Unit 6,3B Unit 6,,can_spell,已学可拼写,词表黑体,正式本
+splash,溅湿，往……上泼,词表词,6A,Unit 6,See the world,非黑体(拓展/认读),66,6A Unit 6,,6A Unit 6,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+view,视野；视线,词表词,6A,Unit 6,See the world,非黑体(拓展/认读),66,6A Unit 6,,6A Unit 6,,seen_not_spelling,见过不考拼写,词表非黑体,正式本
+Big Ben,大本钟,专有名词,6A,Unit 6,See the world,,66,,,6A Unit 6,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Buckingham Palace,白金汉宫,专有名词,6A,Unit 6,See the world,,66,,,6A Unit 6,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Dai New Year,傣族新年,专有名词,6A,Unit 6,See the world,,66,,,6A Unit 6,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+France,法国,专有名词,6A,Unit 6,See the world,,66,,,6A Unit 6,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+John,约翰,专有名词,6A,Unit 6,See the world,,66,,,6A Unit 6,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Penny,彭妮,专有名词,6A,Unit 6,See the world,,66,,,6A Unit 6,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+the Danyang-Kunshan Grand Bridge,丹昆特大桥,专有名词,6A,Unit 6,See the world,,66,,,6A Unit 6,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+the Eiffel Tower,埃菲尔铁塔,专有名词,6A,Unit 6,See the world,,66,,,6A Unit 6,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+the London Eye,伦敦眼,专有名词,6A,Unit 6,See the world,,66,,,6A Unit 6,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+the Water-splashing Festival,泼水节,专有名词,6A,Unit 6,See the world,,66,,,6A Unit 6,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Tower Bridge,塔桥,专有名词,6A,Unit 6,See the world,,66,,,6A Unit 6,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+Alan,艾伦,剧本词(plays),6A,Plays,,,69,,,6A Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+couch,长沙发,剧本词(plays),6A,Plays,,,69,,,6A Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+couch potato,老泡在电视机,剧本词(plays),6A,Plays,,,69,,,6A Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+drawing,图画；素描,剧本词(plays),6A,Plays,,,69,,,6A Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,正式本
+behaviour,行为，举止,词表词,6B,Unit 1,Play by the rules,非黑体(拓展/认读),71,6B Unit 1,,6B Unit 1,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+behind,在……后面,词表词,6B,Unit 1,Play by the rules,黑体(课标二级必掌握),71,6B Unit 1,6B Unit 1,6B Unit 1,6B 为新版早期版,can_spell,已学可拼写,词表黑体,早期版/待正式本核对
+bin,垃圾箱，垃圾桶,词表词,6B,Unit 1,Play by the rules,非黑体(拓展/认读),71,6B Unit 1,,6B Unit 4,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+contact,联系，联络,词表词,6B,Unit 1,Play by the rules,非黑体(拓展/认读),71,6B Unit 1,,6B Unit 1,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+if,如果,词表词,6B,Unit 1,Play by the rules,非黑体(拓展/认读),71,6B Unit 1,,6B Unit 1,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+information,资料；消息,词表词,6B,Unit 1,Play by the rules,非黑体(拓展/认读),71,6B Unit 1,,6B Unit 1,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+litter,垃圾；乱扔垃圾,词表词,6B,Unit 1,Play by the rules,非黑体(拓展/认读),71,6B Unit 1,,6B Unit 1,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+loudly,大声地,词表词,6B,Unit 1,Play by the rules,非黑体(拓展/认读),71,6B Unit 1,,6B Unit 1,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+nicely,令人满意地；令人愉快地,词表词,6B,Unit 1,Play by the rules,非黑体(拓展/认读),71,6B Unit 1,,6B Unit 1,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+notebook,笔记本,词表词,6B,Unit 1,Play by the rules,非黑体(拓展/认读),71,6B Unit 1,,6B Unit 1,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+ouch,哎哟（突然感到疼痛时的叫声）,词表词,6B,Unit 1,Play by the rules,非黑体(拓展/认读),71,6B Unit 1,,6B Unit 1,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+parking,（车辆等的）停放,词表词,6B,Unit 1,Play by the rules,非黑体(拓展/认读),71,6B Unit 1,,,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+quiet,安静的；轻声的,词表词,6B,Unit 1,Play by the rules,黑体(课标二级必掌握),71,6B Unit 1,6B Unit 1,4B Unit 2,6B 为新版早期版,can_spell,已学可拼写,词表黑体,早期版/待正式本核对
+quietly,安静地；轻声地,词表词,6B,Unit 1,Play by the rules,非黑体(拓展/认读),71,6B Unit 1,,6B Unit 1,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+sign,指示牌，标牌,词表词,6B,Unit 1,Play by the rules,非黑体(拓展/认读),71,6B Unit 1,,6B Unit 1,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+stranger,陌生人,词表词,6B,Unit 1,Play by the rules,非黑体(拓展/认读),71,6B Unit 1,,6B Unit 1,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+toilet,厕所，洗手间，卫生间,词表词,6B,Unit 1,Play by the rules,黑体(课标二级必掌握),71,6B Unit 1,6B Unit 1,6B Unit 1,6B 为新版早期版,can_spell,已学可拼写,词表黑体,早期版/待正式本核对
+tool,工具,词表词,6B,Unit 1,Play by the rules,非黑体(拓展/认读),71,6B Unit 1,,,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+wake,醒来，睡醒,词表词,6B,Unit 1,Play by the rules,黑体(课标二级必掌握),71,6B Unit 1,6B Unit 1,6B Unit 1,6B 为新版早期版,can_spell,已学可拼写,词表黑体,早期版/待正式本核对
+whew,哟，哎呀,词表词,6B,Unit 1,Play by the rules,非黑体(拓展/认读),71,6B Unit 1,,6B Unit 1,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+wild,野生的,词表词,6B,Unit 1,Play by the rules,非黑体(拓展/认读),71,6B Unit 1,,6B Unit 1,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+app,,指令语词(视为已见),6B,Unit 1,Play by the rules,,71,,,6B Unit 1,仅见于活动指令/栏目名（OCR）,seen_not_spelling,见过不考拼写,课文/指令/专名已见,早期版/待正式本核对
+discuss,,指令语词(视为已见),6B,Unit 1,Play by the rules,,71,,,6B Unit 1,仅见于活动指令/栏目名（OCR）,seen_not_spelling,见过不考拼写,课文/指令/专名已见,早期版/待正式本核对
+Dora,多拉,专有名词,6B,Unit 1,Play by the rules,,71,,,6B Unit 1,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,早期版/待正式本核对
+download,,指令语词(视为已见),6B,Unit 1,Play by the rules,,71,,,6B Unit 1,仅见于活动指令/栏目名（OCR）,seen_not_spelling,见过不考拼写,课文/指令/专名已见,早期版/待正式本核对
+ircle,,指令语词(视为已见),6B,Unit 1,Play by the rules,,71,,,6B Unit 1,仅见于活动指令/栏目名（OCR）,seen_not_spelling,见过不考拼写,课文/指令/专名已见,早期版/待正式本核对
+Oliver,奥利弗,专有名词,6B,Unit 1,Play by the rules,,71,,,6B Unit 1,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,早期版/待正式本核对
+area,地区，区域,词表词,6B,Unit 2,In the face of disasters,非黑体(拓展/认读),72,6B Unit 2,,6B Unit 2,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+bakery,面包烘房；面包店,词表词,6B,Unit 2,In the face of disasters,非黑体(拓展/认读),72,6B Unit 2,,6B Unit 2,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+cupboard,橱柜；衣柜,词表词,6B,Unit 2,In the face of disasters,非黑体(拓展/认读),72,6B Unit 2,,6B Unit 2,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+decision,决定,词表词,6B,Unit 2,In the face of disasters,非黑体(拓展/认读),72,6B Unit 2,,6B Unit 2,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+eastern,东部的；来自东部的,词表词,6B,Unit 2,In the face of disasters,非黑体(拓展/认读),72,6B Unit 2,,6B Unit 2,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+eruption,（火山）爆发，喷发,词表词,6B,Unit 2,In the face of disasters,非黑体(拓展/认读),72,6B Unit 2,,6B Unit 2,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+flood,洪水，水灾,词表词,6B,Unit 2,In the face of disasters,非黑体(拓展/认读),72,6B Unit 2,,6B Unit 2,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+fridge,冰箱,词表词,6B,Unit 2,In the face of disasters,非黑体(拓展/认读),72,6B Unit 2,,6B Unit 2,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+highway,公路,词表词,6B,Unit 2,In the face of disasters,非黑体(拓展/认读),72,6B Unit 2,,6B Unit 2,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+inside,往里面,词表词,6B,Unit 2,In the face of disasters,非黑体(拓展/认读),72,6B Unit 2,,6B Unit 2,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+January,一月,词表词,6B,Unit 2,In the face of disasters,非黑体(拓展/认读),72,6B Unit 2,,6B Unit 2,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+lightning,闪电,词表词,6B,Unit 2,In the face of disasters,非黑体(拓展/认读),72,6B Unit 2,,6B Unit 2,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+movement,运动,词表词,6B,Unit 2,In the face of disasters,非黑体(拓展/认读),72,6B Unit 2,,6B Unit 2,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+nothing,没有任何东西,词表词,6B,Unit 2,In the face of disasters,非黑体(拓展/认读),72,6B Unit 2,,6B Unit 2,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+onto,到……上,词表词,6B,Unit 2,In the face of disasters,非黑体(拓展/认读),72,6B Unit 2,,6B Unit 2,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+owner,所有人,词表词,6B,Unit 2,In the face of disasters,非黑体(拓展/认读),72,6B Unit 2,,6B Unit 2,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+package,（包装食物等的）盒，包,词表词,6B,Unit 2,In the face of disasters,非黑体(拓展/认读),72,6B Unit 2,,6B Unit 2,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+parrot,鹦鹉,词表词,6B,Unit 2,In the face of disasters,非黑体(拓展/认读),72,6B Unit 2,,6B Unit 2,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+quiz,小测验，小考,词表词,6B,Unit 2,In the face of disasters,非黑体(拓展/认读),72,6B Unit 2,,6B Unit 2,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+rat,大老鼠,词表词,6B,Unit 2,In the face of disasters,非黑体(拓展/认读),72,6B Unit 2,,6B Unit 1,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+safety,安全,词表词,6B,Unit 2,In the face of disasters,非黑体(拓展/认读),72,6B Unit 2,,4A Unit 5,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+snake,蛇,词表词,6B,Unit 2,In the face of disasters,非黑体(拓展/认读),72,6B Unit 2,,6B Unit 2,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+thunder,雷声,词表词,6B,Unit 2,In the face of disasters,非黑体(拓展/认读),72,6B Unit 2,,6B Unit 2,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+tsunami,海啸,词表词,6B,Unit 2,In the face of disasters,非黑体(拓展/认读),72,6B Unit 2,,6B Unit 2,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+volcanic,火山的,词表词,6B,Unit 2,In the face of disasters,非黑体(拓展/认读),72,6B Unit 2,,6B Unit 2,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+warning,警告，警示；告诫,词表词,6B,Unit 2,In the face of disasters,非黑体(拓展/认读),72,6B Unit 2,,6B Unit 2,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+wave,海浪,词表词,6B,Unit 2,In the face of disasters,非黑体(拓展/认读),72,6B Unit 2,,6B Unit 2,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+Casey,凯西,专有名词,6B,Unit 2,In the face of disasters,,72,,,6B Unit 2,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,早期版/待正式本核对
+Chuck,查克,专有名词,6B,Unit 2,In the face of disasters,,72,,,6B Unit 2,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,早期版/待正式本核对
+clap,,指令语词(视为已见),6B,Unit 2,In the face of disasters,,72,,,6B Unit 2,仅见于活动指令/栏目名（OCR）,seen_not_spelling,见过不考拼写,课文/指令/专名已见,早期版/待正式本核对
+dam,水坝，水堤，堤坝,剧本词(plays),6B,Unit 2,In the face of disasters,,72,,,6B Unit 2,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,早期版/待正式本核对
+introduce,介绍；使互相认识,剧本词(plays),6B,Unit 2,In the face of disasters,,72,,,6B Unit 2,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,早期版/待正式本核对
+rhythm,,指令语词(视为已见),6B,Unit 2,In the face of disasters,,72,,,6B Unit 2,仅见于活动指令/栏目名（OCR）,seen_not_spelling,见过不考拼写,课文/指令/专名已见,早期版/待正式本核对
+Australian,澳大利亚的,词表词,6B,Unit 3,Wild animals,非黑体(拓展/认读),73,6B Unit 3,,6B Unit 3,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+broken,骨折的,词表词,6B,Unit 3,Wild animals,非黑体(拓展/认读),73,6B Unit 3,,6B Unit 3,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+digest,消化,词表词,6B,Unit 3,Wild animals,非黑体(拓展/认读),73,6B Unit 3,,6B Unit 3,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+dolphin,海豚,词表词,6B,Unit 3,Wild animals,非黑体(拓展/认读),73,6B Unit 3,,6B Unit 3,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+ever,总是,词表词,6B,Unit 3,Wild animals,非黑体(拓展/认读),73,6B Unit 3,,,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+fox,狐狸,词表词,6B,Unit 3,Wild animals,非黑体(拓展/认读),73,6B Unit 3,,3B Unit 1,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+frog,蛙，青蛙,词表词,6B,Unit 3,Wild animals,非黑体(拓展/认读),73,6B Unit 3,,6B Unit 3,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+gecko,壁虎,词表词,6B,Unit 3,Wild animals,非黑体(拓展/认读),73,6B Unit 3,,6B Unit 3,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+glad,高兴的，开心的,词表词,6B,Unit 3,Wild animals,非黑体(拓展/认读),73,6B Unit 3,,6A Unit 5,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+kangaroo,袋鼠,词表词,6B,Unit 3,Wild animals,非黑体(拓展/认读),73,6B Unit 3,,6B Unit 3,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+seal,海豹,词表词,6B,Unit 3,Wild animals,非黑体(拓展/认读),73,6B Unit 3,,6B Unit 3,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+sloth,树懒,词表词,6B,Unit 3,Wild animals,非黑体(拓展/认读),73,6B Unit 3,,6B Unit 3,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+squirrel,松鼠,词表词,6B,Unit 3,Wild animals,非黑体(拓展/认读),73,6B Unit 3,,6B Unit 3,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+tail,尾巴,词表词,6B,Unit 3,Wild animals,黑体(课标二级必掌握),73,6B Unit 3,6B Unit 3,6B Unit 3,6B 为新版早期版,can_spell,已学可拼写,词表黑体,早期版/待正式本核对
+village,乡村，村庄,词表词,6B,Unit 3,Wild animals,非黑体(拓展/认读),73,6B Unit 3,,6B Unit 3,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+weekend,周末,词表词,6B,Unit 3,Wild animals,非黑体(拓展/认读),73,6B Unit 3,,3B Unit 5,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+andgirclethe,,指令语词(视为已见),6B,Unit 3,Wild animals,,73,,,6B Unit 3,仅见于活动指令/栏目名（OCR）,seen_not_spelling,见过不考拼写,课文/指令/专名已见,早期版/待正式本核对
+Kelly,凯利,专有名词,6B,Unit 3,Wild animals,,73,,,6B Unit 3,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,早期版/待正式本核对
+Max,迈克斯,专有名词,6B,Unit 3,Wild animals,,73,,,6B Unit 3,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,早期版/待正式本核对
+artist,画家，美术家；艺术家,词表词,6B,Unit 4,Let's be creative!,非黑体(拓展/认读),74,6B Unit 4,,6B Unit 4,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+artwork,艺术作品,词表词,6B,Unit 4,Let's be creative!,非黑体(拓展/认读),74,6B Unit 4,,6B Unit 4,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+beauty,美丽,词表词,6B,Unit 4,Let's be creative!,非黑体(拓展/认读),74,6B Unit 4,,6A Unit 3,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+believe,相信,词表词,6B,Unit 4,Let's be creative!,非黑体(拓展/认读),74,6B Unit 4,,6B Unit 4,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+bookshop,书店,词表词,6B,Unit 4,Let's be creative!,非黑体(拓展/认读),74,6B Unit 4,,5B Unit 3,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+character,字,词表词,6B,Unit 4,Let's be creative!,非黑体(拓展/认读),74,6B Unit 4,,5B Unit 3,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+create,创造；创作,词表词,6B,Unit 4,Let's be creative!,非黑体(拓展/认读),74,6B Unit 4,,6B Unit 4,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+earring,耳环,词表词,6B,Unit 4,Let's be creative!,非黑体(拓展/认读),74,6B Unit 4,,,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+mask,面具,词表词,6B,Unit 4,Let's be creative!,非黑体(拓展/认读),74,6B Unit 4,,4B Unit 2,6B 为新版早期版；早在 4B Unit 2 指令语中见过（视为已见）,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+matchstick,火柴杆，火柴棍,词表词,6B,Unit 4,Let's be creative!,非黑体(拓展/认读),74,6B Unit 4,,6B Unit 4,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+paper-cutting,剪纸,词表词,6B,Unit 4,Let's be creative!,非黑体(拓展/认读),74,6B Unit 4,,6B Unit 4,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+pearl,珍珠,词表词,6B,Unit 4,Let's be creative!,非黑体(拓展/认读),74,6B Unit 4,,,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+puppet,（牵线）木偶；手偶,词表词,6B,Unit 4,Let's be creative!,非黑体(拓展/认读),74,6B Unit 4,,6B Unit 4,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+sculpture,雕塑，雕塑作品,词表词,6B,Unit 4,Let's be creative!,非黑体(拓展/认读),74,6B Unit 4,,6B Unit 4,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+sight,景物，景象,词表词,6B,Unit 4,Let's be creative!,非黑体(拓展/认读),74,6B Unit 4,,6A Unit 3,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+whose,谁的,词表词,6B,Unit 4,Let's be creative!,黑体(课标二级必掌握),74,6B Unit 4,6B Unit 4,3A Unit 6,6B 为新版早期版,can_spell,已学可拼写,词表黑体,早期版/待正式本核对
+amazing,,指令语词(视为已见),6B,Unit 4,Let's be creative!,,74,,,6B Unit 4,仅见于活动指令/栏目名（OCR）,seen_not_spelling,见过不考拼写,课文/指令/专名已见,早期版/待正式本核对
+form,,指令语词(视为已见),6B,Unit 4,Let's be creative!,,74,,,6B Unit 4,仅见于活动指令/栏目名（OCR）,seen_not_spelling,见过不考拼写,课文/指令/专名已见,早期版/待正式本核对
+Kenya,肯尼亚,专有名词,6B,Unit 4,Let's be creative!,,74,,,6B Unit 4,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,早期版/待正式本核对
+traditional,,指令语词(视为已见),6B,Unit 4,Let's be creative!,,74,,,6B Unit 4,仅见于活动指令/栏目名（OCR）,seen_not_spelling,见过不考拼写,课文/指令/专名已见,早期版/待正式本核对
+astronaut,宇航员,词表词,6B,Unit 5,Reach for the stars,黑体(课标二级必掌握),75,6B Unit 5,6B Unit 5,6B Unit 5,6B 为新版早期版,can_spell,已学可拼写,词表黑体,早期版/待正式本核对
+deeply,非常，很深地,词表词,6B,Unit 5,Reach for the stars,非黑体(拓展/认读),75,6B Unit 5,,6B Unit 5,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+detail,细节,词表词,6B,Unit 5,Reach for the stars,非黑体(拓展/认读),75,6B Unit 5,,,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+engineer,工程师；设计师,词表词,6B,Unit 5,Reach for the stars,非黑体(拓展/认读),75,6B Unit 5,,6B Unit 5,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+gas,气体,词表词,6B,Unit 5,Reach for the stars,非黑体(拓展/认读),75,6B Unit 5,,6B Unit 2,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+hardly,几乎不,词表词,6B,Unit 5,Reach for the stars,非黑体(拓展/认读),75,6B Unit 5,,6B Unit 5,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+human,人,词表词,6B,Unit 5,Reach for the stars,非黑体(拓展/认读),75,6B Unit 5,,6B Unit 3,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+lab,实验室,词表词,6B,Unit 5,Reach for the stars,非黑体(拓展/认读),75,6B Unit 5,,6B Unit 5,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+mission,任务,词表词,6B,Unit 5,Reach for the stars,非黑体(拓展/认读),75,6B Unit 5,,6B Unit 5,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+ocean,海洋,词表词,6B,Unit 5,Reach for the stars,非黑体(拓展/认读),75,6B Unit 5,,6B Unit 2,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+planet,行星,词表词,6B,Unit 5,Reach for the stars,非黑体(拓展/认读),75,6B Unit 5,,6B Unit 5,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+possible,可能的,词表词,6B,Unit 5,Reach for the stars,非黑体(拓展/认读),75,6B Unit 5,,6B Unit 5,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+reach,伸手（以触碰某物）,词表词,6B,Unit 5,Reach for the stars,非黑体(拓展/认读),75,6B Unit 5,,6B Unit 5,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+receive,收到,词表词,6B,Unit 5,Reach for the stars,非黑体(拓展/认读),75,6B Unit 5,,6B Unit 5,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+rocket,火箭,词表词,6B,Unit 5,Reach for the stars,非黑体(拓展/认读),75,6B Unit 5,,6B Unit 5,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+rover,行星车,词表词,6B,Unit 5,Reach for the stars,非黑体(拓展/认读),75,6B Unit 5,,6B Unit 5,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+satellite,人造卫星,词表词,6B,Unit 5,Reach for the stars,非黑体(拓展/认读),75,6B Unit 5,,6B Unit 5,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+spaceship,宇宙飞船,词表词,6B,Unit 5,Reach for the stars,非黑体(拓展/认读),75,6B Unit 5,,6B Unit 5,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+spacesuit,航天服，宇航服,词表词,6B,Unit 5,Reach for the stars,非黑体(拓展/认读),75,6B Unit 5,,6B Unit 5,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+surface,表面,词表词,6B,Unit 5,Reach for the stars,非黑体(拓展/认读),75,6B Unit 5,,6B Unit 5,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+taikonaut,（中国的）航天员，宇航员,词表词,6B,Unit 5,Reach for the stars,非黑体(拓展/认读),75,6B Unit 5,,6B Unit 5,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+email,电子邮件,词表词,6B,Unit 6,High flyers,黑体(课标二级必掌握),76,6B Unit 6,6B Unit 6,6B Unit 6,6B 为新版早期版,can_spell,已学可拼写,词表黑体,早期版/待正式本核对
+flyer,飞行员,词表词,6B,Unit 6,High flyers,非黑体(拓展/认读),76,6B Unit 6,,6B Unit 6,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+forever,永远,词表词,6B,Unit 6,High flyers,非黑体(拓展/认读),76,6B Unit 6,,6B Unit 6,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+grade,年级,词表词,6B,Unit 6,High flyers,非黑体(拓展/认读),76,6B Unit 6,,6B Unit 6,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+graduate,毕业,词表词,6B,Unit 6,High flyers,非黑体(拓展/认读),76,6B Unit 6,,6B Unit 6,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+graduation,毕业典礼,词表词,6B,Unit 6,High flyers,非黑体(拓展/认读),76,6B Unit 6,,6B Unit 6,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+growth,成长,词表词,6B,Unit 6,High flyers,非黑体(拓展/认读),76,6B Unit 6,,5B Unit 1,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+gym,体育馆,词表词,6B,Unit 6,High flyers,非黑体(拓展/认读),76,6B Unit 6,,6B Unit 6,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+headmaster,男校长,词表词,6B,Unit 6,High flyers,非黑体(拓展/认读),76,6B Unit 6,,6B Unit 6,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+memory,回忆,词表词,6B,Unit 6,High flyers,非黑体(拓展/认读),76,6B Unit 6,,6B Unit 6,6B 为新版早期版,seen_not_spelling,见过不考拼写,词表非黑体,早期版/待正式本核对
+describe,,指令语词(视为已见),6B,Unit 6,High flyers,,76,,,6B Unit 6,仅见于活动指令/栏目名（OCR）,seen_not_spelling,见过不考拼写,课文/指令/专名已见,早期版/待正式本核对
+di,,指令语词(视为已见),6B,Unit 6,High flyers,,76,,,6B Unit 6,仅见于活动指令/栏目名（OCR）,seen_not_spelling,见过不考拼写,课文/指令/专名已见,早期版/待正式本核对
+among,在……群体中,剧本词(plays),6B,Plays,,,79,,,6B Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,早期版/待正式本核对
+asleep,入睡,剧本词(plays),6B,Plays,,,79,,,6B Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,早期版/待正式本核对
+boring,无趣的，无聊的，乏味的,剧本词(plays),6B,Plays,,,79,,,6B Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,早期版/待正式本核对
+channel,水渠，沟渠,剧本词(plays),6B,Plays,,,79,,,6B Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,早期版/待正式本核对
+Coco,可可,专有名词,6B,Appendix,,,79,,,,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,早期版/待正式本核对
+control,管理，限制,剧本词(plays),6B,Plays,,,79,,,6B Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,早期版/待正式本核对
+differently,不同地，不一样地,剧本词(plays),6B,Plays,,,79,,,6B Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,早期版/待正式本核对
+farming,耕种,剧本词(plays),6B,Plays,,,79,,,6B Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,早期版/待正式本核对
+Jupiter,木星,剧本词(plays),6B,Plays,,,79,,,6B Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,早期版/待正式本核对
+large,大的,剧本词(plays),6B,Plays,,,79,,,,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,早期版/待正式本核对
+Leonardo da Vinci,列奥纳多·达·芬奇,剧本词(plays),6B,Plays,,,79,,,6B Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,早期版/待正式本核对
+Mercury,水星,剧本词(plays),6B,Plays,,,79,,,6B Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,早期版/待正式本核对
+Neptune,海王星,剧本词(plays),6B,Plays,,,79,,,6B Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,早期版/待正式本核对
+official,官员；高级职员,剧本词(plays),6B,Plays,,,79,,,6B Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,早期版/待正式本核对
+Rosie,罗茜,专有名词,6B,Appendix,,,79,,,,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,早期版/待正式本核对
+Saturn,土星,剧本词(plays),6B,Plays,,,79,,,6B Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,早期版/待正式本核对
+Shenzhou-5,神州五号,专有名词,6B,Appendix,,,79,,,,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,早期版/待正式本核对
+Türkiye,土耳其,专有名词,6B,Appendix,,,79,,,,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,早期版/待正式本核对
+Uranus,天王星,剧本词(plays),6B,Plays,,,79,,,6B Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,早期版/待正式本核对
+Venus,金星,剧本词(plays),6B,Plays,,,79,,,6B Plays,附录 Proper nouns / Words in plays，不在单元词表,seen_not_spelling,见过不考拼写,课文/指令/专名已见,早期版/待正式本核对
+beside,在……旁边,课标有但课文未出现,,,,,999,,,,8 册课文与剧本均未检出，保持超纲。维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,unseen,超纲,课文未出现,正式本
+catch,抓住，赶上,课标有但课文未出现,,,,,999,,,,8 册课文与剧本均未检出，保持超纲。维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,unseen,超纲,课文未出现,正式本
+doll,玩具娃娃,课标有但课文未出现,,,,,999,,,,8 册课文与剧本均未检出，保持超纲。维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,unseen,超纲,课文未出现,正式本

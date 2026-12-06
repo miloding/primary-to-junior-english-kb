@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+.env
+.idea/
+.vscode/
+# 教材原件与派生全文，永远不要提交
+*.epub
+*.mp3
+*.wav
+**/ocr*/
+**/page_images/
+textbooks/

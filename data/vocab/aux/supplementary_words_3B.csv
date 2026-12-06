@@ -1,0 +1,44 @@
+﻿type,word,中文,book,备注,edition_status
+proper_noun,Stan,斯坦,3B,OCR,正式本
+proper_noun,Tippi,蒂皮,3B,OCR,正式本
+proper_noun,Rena,雷娜,3B,OCR,正式本
+proper_noun,Abu,阿布,3B,OCR,正式本
+proper_noun,Sally,萨莉,3B,OCR,正式本
+proper_noun,Linda,琳达,3B,OCR,正式本
+proper_noun,Lisa,莉萨,3B,OCR,正式本
+proper_noun,Leon,利昂,3B,OCR,正式本
+proper_noun,Toby,托比,3B,OCR,正式本
+proper_noun,Mufasa,木法沙,3B,OCR,正式本
+proper_noun,Danny,丹尼,3B,OCR,正式本
+proper_noun,Zack,扎克,3B,OCR,正式本
+proper_noun,Zoe,佐伊,3B,OCR,正式本
+proper_noun,Ken,肯,3B,OCR 释义识别差，按常用译名补全,正式本
+proper_noun,Helen,海伦,3B,OCR,正式本
+proper_noun,Mako,真子,3B,OCR,正式本
+proper_noun,Fabre,法布尔,3B,OCR,正式本
+proper_noun,Africa,非洲,3B,OCR,正式本
+proper_noun,London,伦敦,3B,OCR,正式本
+proper_noun,Sydney,悉尼,3B,OCR,正式本
+proper_noun,New York,纽约,3B,OCR,正式本
+plays,fox,狐狸,3B,OCR,正式本
+plays,pot,锅,3B,OCR,正式本
+plays,jump,跳,3B,OCR 释义识别差，按常用译名补全,正式本
+plays,fire,炉火，灶火,3B,OCR,正式本
+plays,king,国王,3B,OCR 释义识别差，按常用译名补全,正式本
+plays,those,那些（that的复数形式）,3B,OCR,正式本
+plays,forest,森林,3B,OCR,正式本
+plays,potato,土豆,3B,OCR 释义识别差，按常用译名补全,正式本
+plays,way,方法,3B,OCR,正式本
+plays,taste,品尝；味道,3B,OCR 释义识别差，按常用译名补全,正式本
+plays,no way,不行,3B,OCR,正式本
+plays,bring,带来,3B,OCR 释义识别差，按常用译名补全,正式本
+plays,afraid,害怕的,3B,OCR 释义识别差，按常用译名补全,正式本
+plays,late,晚的；迟到的,3B,OCR,正式本
+plays,walk,走，行走,3B,OCR,正式本
+plays,tomorrow,明天,3B,OCR,正式本
+plays,away,离开,3B,OCR,正式本
+plays,bad,坏的，糟糕的,3B,OCR 释义识别差，按常用译名补全,正式本
+plays,soup,汤,3B,OCR,正式本
+plays,in front of sb / sth,在某人/某物的前面,3B,OCR,正式本
+plays,village,乡村，村庄,3B,OCR,正式本
+plays,well,井,3B,OCR,正式本

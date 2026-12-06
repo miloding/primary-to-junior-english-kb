@@ -1,0 +1,506 @@
+﻿seq,课标词条,headword,覆盖类别,教材词条,首次册,首次单元,教材黑体,其他相关词条,正文出现,新交际英语预备级,出题身份,出题身份代码,见过册,见过单元,出题说明,edition_status
+1,a / an,a,A 教材黑体词条收录,a (an),3A,Welcome,黑体,a lot(3B Unit 4); a few(5A Unit 1),—,,已学可拼写,can_spell,3A,Welcome,教材黑体词条，可出拼写/默写,正式本
+2,about,about,A 教材黑体词条收录,about,3B,Unit 3,黑体,what about...(3B Unit 3),—,,已学可拼写,can_spell,3B,Unit 3,教材黑体词条，可出拼写/默写,正式本
+3,after,after,A 教材黑体词条收录,after,3B,Unit 4,黑体,,—,,已学可拼写,can_spell,3B,Unit 4,教材黑体词条，可出拼写/默写,正式本
+4,afternoon,afternoon,A 教材黑体词条收录,afternoon,3B,Unit 3,黑体,afternoon tea(3B Unit 3),—,,已学可拼写,can_spell,3B,Unit 3,教材黑体词条，可出拼写/默写,正式本
+5,again,again,A 教材黑体词条收录,again,4A,Unit 2,黑体,,—,,已学可拼写,can_spell,4A,Unit 2,教材黑体词条，可出拼写/默写,正式本
+6,age,age,E 8 册词表均未收录,,,,,,3A 起2次; 5A 起1次; 5B 起6次; 6A 起5次; 6B 起1次,,见过不考拼写,seen_not_spelling,3A,Unit 1,Age: 9。维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,正式本
+7,ago,ago,A 教材黑体词条收录,ago,5B,Unit 4,黑体,,—,,已学可拼写,can_spell,5B,Unit 4,教材黑体词条，可出拼写/默写,正式本
+8,air,air,A 教材黑体词条收录,air,5B,Unit 3,黑体,,—,,已学可拼写,can_spell,5B,Unit 3,教材黑体词条，可出拼写/默写,正式本
+9,all,all,A 教材黑体词条收录,all,3A,Unit 4,黑体,,—,,已学可拼写,can_spell,3A,Unit 4,教材黑体词条，可出拼写/默写,正式本
+10,also,also,A 教材黑体词条收录,also,4A,Unit 2,黑体,,—,,已学可拼写,can_spell,4A,Unit 2,教材黑体词条，可出拼写/默写,正式本
+11,always,always,A 教材黑体词条收录,always,5A,Unit 1,黑体,,—,,已学可拼写,can_spell,5A,Unit 1,教材黑体词条，可出拼写/默写,正式本
+12,and,and,A 教材黑体词条收录,and,3A,Unit 1,黑体,,—,,已学可拼写,can_spell,3A,Unit 1,教材黑体词条，可出拼写/默写,正式本
+13,angry,angry,A 教材黑体词条收录,angry,4B,Unit 2,黑体,,—,,已学可拼写,can_spell,4B,Unit 2,教材黑体词条，可出拼写/默写,正式本
+14,animal,animal,A 教材黑体词条收录,animal,3B,Unit 1,黑体,,—,,已学可拼写,can_spell,3B,Unit 1,教材黑体词条，可出拼写/默写,正式本
+15,answer,answer,A 教材黑体词条收录,answer,3B,Unit 2,黑体,,—,,已学可拼写,can_spell,3B,Unit 2,教材黑体词条，可出拼写/默写,正式本
+16,any,any,A 教材黑体词条收录,any,4A,Unit 3,黑体,,—,,已学可拼写,can_spell,4A,Unit 3,教材黑体词条，可出拼写/默写,正式本
+17,apple,apple,A 教材黑体词条收录,apple,3A,Unit 6,黑体,,—,,已学可拼写,can_spell,3A,Unit 6,教材黑体词条，可出拼写/默写,正式本
+18,arm,arm,A 教材黑体词条收录,arm,3B,Unit 2,黑体,,—,,已学可拼写,can_spell,3B,Unit 2,教材黑体词条，可出拼写/默写,正式本
+19,art,art,A 教材黑体词条收录,art,3B,Unit 6,黑体,,—,,已学可拼写,can_spell,3B,Unit 6,教材黑体词条，可出拼写/默写,正式本
+20,ask,ask,A 教材黑体词条收录,ask,3B,Unit 2,黑体,,—,,已学可拼写,can_spell,3B,Unit 2,教材黑体词条，可出拼写/默写,正式本
+21,astronaut,astronaut,A 教材黑体词条收录,astronaut,6B,Unit 5,黑体,,—,,已学可拼写,can_spell,6B,Unit 5,教材黑体词条，可出拼写/默写,早期版/待正式本核对
+22,at,at,D 只出现在词表的词组/子词条中,look at sb / sth,3A,Unit 2,非黑体,,3A 起13次; 3B 起20次; 4A 起20次; 4B 起48次; 5A 起38次; 5B 起55次; 6A 起26次; 6B 起28次,2下,见过不考拼写,seen_not_spelling,3A,Unit 2,只出现在词组/子词条中，不考该词拼写,正式本
+23,aunt,aunt,A 教材黑体词条收录,aunt,4B,Unit 1,黑体,,—,,已学可拼写,can_spell,4B,Unit 1,教材黑体词条，可出拼写/默写,正式本
+24,autumn,autumn,A 教材黑体词条收录,autumn,4A,Unit 4,黑体,,—,,已学可拼写,can_spell,4A,Unit 4,教材黑体词条，可出拼写/默写,正式本
+25,baby,baby,A 教材黑体词条收录,baby,3A,Unit 4,黑体,,—,,已学可拼写,can_spell,3A,Unit 4,教材黑体词条，可出拼写/默写,正式本
+26,back,back,A 教材黑体词条收录,back,3A,Unit 2,黑体,come back(3A Unit 2),—,,已学可拼写,can_spell,3A,Unit 2,教材黑体词条，可出拼写/默写,正式本
+27,bad,bad,A 教材黑体词条收录,bad,5A,Unit 1,黑体,,—,,已学可拼写,can_spell,5A,Unit 1,教材黑体词条，可出拼写/默写,正式本
+28,bag,bag,A 教材黑体词条收录,bag,3A,Unit 2,黑体,,—,,已学可拼写,can_spell,3A,Unit 2,教材黑体词条，可出拼写/默写,正式本
+29,ball,ball,A 教材黑体词条收录,ball,3A,Unit 6,黑体,,—,,已学可拼写,can_spell,3A,Unit 6,教材黑体词条，可出拼写/默写,正式本
+30,banana,banana,A 教材黑体词条收录,banana,3B,Unit 3,黑体,,—,,已学可拼写,can_spell,3B,Unit 3,教材黑体词条，可出拼写/默写,正式本
+31,basketball,basketball,A 教材黑体词条收录,basketball,3B,Unit 6,黑体,,—,,已学可拼写,can_spell,3B,Unit 6,教材黑体词条，可出拼写/默写,正式本
+32,"be (am, is, are)",be,A 教材黑体词条收录,"be (am, is, are)",3A,Welcome,黑体,,—,,已学可拼写,can_spell,3A,Welcome,教材黑体词条，可出拼写/默写,正式本
+33,beach,beach,A 教材黑体词条收录,beach,4A,Unit 4,黑体,,—,,已学可拼写,can_spell,4A,Unit 4,教材黑体词条，可出拼写/默写,正式本
+34,bear,bear,A 教材黑体词条收录,bear,3B,Unit 1,黑体,,—,,已学可拼写,can_spell,3B,Unit 1,教材黑体词条，可出拼写/默写,正式本
+35,beautiful,beautiful,A 教材黑体词条收录,beautiful,3A,Unit 4,黑体,,—,,已学可拼写,can_spell,3A,Unit 4,教材黑体词条，可出拼写/默写,正式本
+36,because,because,A 教材黑体词条收录,because,4A,Unit 1,黑体,,—,,已学可拼写,can_spell,4A,Unit 1,教材黑体词条，可出拼写/默写,正式本
+37,bed,bed,A 教材黑体词条收录,bed,3A,Unit 6,黑体,,—,,已学可拼写,can_spell,3A,Unit 6,教材黑体词条，可出拼写/默写,正式本
+38,bee,bee,A 教材黑体词条收录,bee,4B,Unit 1,黑体,,—,,已学可拼写,can_spell,4B,Unit 1,教材黑体词条，可出拼写/默写,正式本
+39,before,before,A 教材黑体词条收录,before,5A,Unit 4,黑体,,—,,已学可拼写,can_spell,5A,Unit 4,教材黑体词条，可出拼写/默写,正式本
+40,begin,begin,C 词表只收派生/复合形式,beginning,5A,Unit 2,非黑体,,5A 起1次; 5B 起2次,,见过不考拼写,seen_not_spelling,5A,Unit 2,词表只收派生/复合形式，词干不考拼写,正式本
+41,behind,behind,A 教材黑体词条收录,behind,6B,Unit 1,黑体,,—,,已学可拼写,can_spell,6B,Unit 1,教材黑体词条，可出拼写/默写,早期版/待正式本核对
+42,beside,beside,E 8 册词表均未收录,,,,,,正文未检出,,超纲,unseen,,,8 册课文与剧本均未检出，保持超纲。维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,正式本
+43,best,best,A 教材黑体词条收录,best,3B,Unit 2,黑体,,—,,已学可拼写,can_spell,3B,Unit 2,教材黑体词条，可出拼写/默写,正式本
+44,between,between,E 8 册词表均未收录,,,,,,5A 起3次; 5B 起2次; 6A 起2次; 6B 起4次,,见过不考拼写,seen_not_spelling,5A,Unit 3,维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,正式本
+45,big,big,A 教材黑体词条收录,big,3A,Unit 4,黑体,,—,,已学可拼写,can_spell,3A,Unit 4,教材黑体词条，可出拼写/默写,正式本
+46,bike (=bicycle),bike,A 教材黑体词条收录,bike,4A,Unit 5,黑体,,—,,已学可拼写,can_spell,4A,Unit 5,教材黑体词条，可出拼写/默写,正式本
+47,bird,bird,A 教材黑体词条收录,bird,3A,Unit 4,黑体,bird feeder(6A Unit 4),—,,已学可拼写,can_spell,3A,Unit 4,教材黑体词条，可出拼写/默写,正式本
+48,birthday,birthday,A 教材黑体词条收录,birthday,4A,Unit 4,黑体,,—,,已学可拼写,can_spell,4A,Unit 4,教材黑体词条，可出拼写/默写,正式本
+49,black,black,A 教材黑体词条收录,black,3A,Unit 3,黑体,,—,,已学可拼写,can_spell,3A,Unit 3,教材黑体词条，可出拼写/默写,正式本
+50,blackboard,blackboard,A 教材黑体词条收录,blackboard,6A,Unit 5,黑体,,—,,已学可拼写,can_spell,6A,Unit 5,教材黑体词条，可出拼写/默写,正式本
+51,blue,blue,A 教材黑体词条收录,blue,3A,Unit 3,黑体,,—,,已学可拼写,can_spell,3A,Unit 3,教材黑体词条，可出拼写/默写,正式本
+52,boat,boat,E 8 册词表均未收录,,,,,,5A 起5次; 5B 起3次; 6A 起1次,2上,见过不考拼写,seen_not_spelling,5A,Unit 6,独立词 boat 见于语音练习。维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,正式本
+53,body,body,A 教材黑体词条收录,body,3B,Unit 2,黑体,,—,,已学可拼写,can_spell,3B,Unit 2,教材黑体词条，可出拼写/默写,正式本
+54,book,book,A 教材黑体词条收录,book,3A,Welcome,黑体,,—,,已学可拼写,can_spell,3A,Welcome,教材黑体词条，可出拼写/默写,正式本
+55,box,box,A 教材黑体词条收录,box,3A,Unit 5,黑体,,—,,已学可拼写,can_spell,3A,Unit 5,教材黑体词条，可出拼写/默写,正式本
+56,boy,boy,A 教材黑体词条收录,boy,4B,Unit 3,黑体,,—,,已学可拼写,can_spell,4B,Unit 3,教材黑体词条，可出拼写/默写,正式本
+57,bread,bread,A 教材黑体词条收录,bread,5A,Unit 1,黑体,,—,,已学可拼写,can_spell,5A,Unit 1,教材黑体词条，可出拼写/默写,正式本
+58,breakfast,breakfast,A 教材黑体词条收录,breakfast,3B,Unit 3,黑体,,—,,已学可拼写,can_spell,3B,Unit 3,教材黑体词条，可出拼写/默写,正式本
+59,bring,bring,E 8 册词表均未收录,,,,,,3B 起1次; 4B 起2次; 5A 起7次; 5B 起3次; 6A 起2次; 6B 起6次,,见过不考拼写,seen_not_spelling,3B,Plays,维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,正式本
+60,brother,brother,A 教材黑体词条收录,brother,3A,Unit 5,黑体,,—,,已学可拼写,can_spell,3A,Unit 5,教材黑体词条，可出拼写/默写,正式本
+61,brown,brown,A 教材黑体词条收录,brown,3B,Unit 1,黑体,,—,,已学可拼写,can_spell,3B,Unit 1,教材黑体词条，可出拼写/默写,正式本
+62,bus,bus,A 教材黑体词条收录,bus,4A,Unit 5,黑体,,—,,已学可拼写,can_spell,4A,Unit 5,教材黑体词条，可出拼写/默写,正式本
+63,busy,busy,A 教材黑体词条收录,busy,3B,Unit 6,黑体,,—,,已学可拼写,can_spell,3B,Unit 6,教材黑体词条，可出拼写/默写,正式本
+64,but,but,A 教材黑体词条收录,but,3A,Unit 5,黑体,,—,,已学可拼写,can_spell,3A,Unit 5,教材黑体词条，可出拼写/默写,正式本
+65,buy,buy,A 教材黑体词条收录,buy,5A,Unit 4,黑体,,—,,已学可拼写,can_spell,5A,Unit 4,教材黑体词条，可出拼写/默写,正式本
+66,by,by,A 教材黑体词条收录,by,4A,Unit 3,黑体,,—,,已学可拼写,can_spell,4A,Unit 3,教材黑体词条，可出拼写/默写,正式本
+67,cake,cake,A 教材黑体词条收录,cake,3B,Unit 3,黑体,,—,,已学可拼写,can_spell,3B,Unit 3,教材黑体词条，可出拼写/默写,正式本
+68,call,call,A 教材黑体词条收录,call,3B,Unit 5,黑体,,—,,已学可拼写,can_spell,3B,Unit 5,教材黑体词条，可出拼写/默写,正式本
+69,can,can,A 教材黑体词条收录,can,3A,Unit 3,黑体,,—,,已学可拼写,can_spell,3A,Unit 3,教材黑体词条，可出拼写/默写,正式本
+70,candle,candle,A 教材黑体词条收录,candle,5A,Unit 6,黑体,,—,,已学可拼写,can_spell,5A,Unit 6,教材黑体词条，可出拼写/默写,正式本
+71,candy,candy,A 教材黑体词条收录,candy,5A,Unit 1,黑体,,—,,已学可拼写,can_spell,5A,Unit 1,教材黑体词条，可出拼写/默写,正式本
+72,cap,cap,A 教材黑体词条收录,cap,3A,Unit 5,黑体,,—,,已学可拼写,can_spell,3A,Unit 5,教材黑体词条，可出拼写/默写,正式本
+73,car,car,A 教材黑体词条收录,car,4A,Unit 5,黑体,,—,,已学可拼写,can_spell,4A,Unit 5,教材黑体词条，可出拼写/默写,正式本
+74,card,card,A 教材黑体词条收录,card,3B,Unit 6,黑体,,—,,已学可拼写,can_spell,3B,Unit 6,教材黑体词条，可出拼写/默写,正式本
+75,careful,careful,A 教材黑体词条收录,careful,4A,Unit 6,黑体,carefully(5B Unit 5); be careful(4A Unit 6),—,,已学可拼写,can_spell,4A,Unit 6,教材黑体词条，可出拼写/默写,正式本
+76,cat,cat,A 教材黑体词条收录,cat,3A,Unit 6,黑体,,—,,已学可拼写,can_spell,3A,Unit 6,教材黑体词条，可出拼写/默写,正式本
+77,catch,catch,E 8 册词表均未收录,,,,,,正文未检出,,超纲,unseen,,,8 册课文与剧本均未检出，保持超纲。维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,正式本
+78,chair,chair,A 教材黑体词条收录,chair,3A,Unit 6,黑体,,—,,已学可拼写,can_spell,3A,Unit 6,教材黑体词条，可出拼写/默写,正式本
+79,chicken,chicken,A 教材黑体词条收录,chicken,3B,Unit 3,黑体,,—,,已学可拼写,can_spell,3B,Unit 3,教材黑体词条，可出拼写/默写,正式本
+80,child (pl. children),child,A 教材黑体词条收录,child,3B,Unit 2,黑体,,—,,已学可拼写,can_spell,3B,Unit 2,教材黑体词条，可出拼写/默写,正式本
+81,China,China,E 8 册词表均未收录,,,,,,3A 起1次; 3B 起1次; 4A 起3次; 4B 起3次; 5A 起5次; 5B 起17次; 6A 起31次; 6B 起10次,1下,见过不考拼写,seen_not_spelling,3A,Unit 3,"3A Unit 3  Taizhou, China。维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写",正式本
+82,Chinese,Chinese,D 只出现在词表的词组/子词条中,Chinese knot,3A,Unit 4,非黑体,,3A 起4次; 3B 起4次; 4B 起4次; 5A 起3次; 5B 起8次; 6A 起3次; 6B 起11次,1上、2下,见过不考拼写,seen_not_spelling,3A,Unit 4,只出现在词组/子词条中，不考该词拼写,正式本
+83,chore,chore,A 教材黑体词条收录,chore,4A,Unit 2,黑体,,—,,已学可拼写,can_spell,4A,Unit 2,教材黑体词条，可出拼写/默写,正式本
+84,cinema,cinema,A 教材黑体词条收录,cinema,4A,Unit 6,黑体,,—,,已学可拼写,can_spell,4A,Unit 6,教材黑体词条，可出拼写/默写,正式本
+85,city,city,A 教材黑体词条收录,city,4A,Unit 5,黑体,,—,,已学可拼写,can_spell,4A,Unit 5,教材黑体词条，可出拼写/默写,正式本
+86,class,class,A 教材黑体词条收录,class,3B,Unit 5,黑体,,—,,已学可拼写,can_spell,3B,Unit 5,教材黑体词条，可出拼写/默写,正式本
+87,classroom,classroom,A 教材黑体词条收录,classroom,5A,Unit 4,黑体,,—,,已学可拼写,can_spell,5A,Unit 4,教材黑体词条，可出拼写/默写,正式本
+88,clean,clean,A 教材黑体词条收录,clean,4A,Unit 2,黑体,,—,,已学可拼写,can_spell,4A,Unit 2,教材黑体词条，可出拼写/默写,正式本
+89,clever,clever,A 教材黑体词条收录,clever,4B,Unit 6,黑体,,—,,已学可拼写,can_spell,4B,Unit 6,教材黑体词条，可出拼写/默写,正式本
+90,clock,clock,A 教材黑体词条收录,clock,3B,Unit 5,黑体,,—,,已学可拼写,can_spell,3B,Unit 5,教材黑体词条，可出拼写/默写,正式本
+91,close,close,A 教材黑体词条收录,close,3A,Welcome,黑体,,—,,已学可拼写,can_spell,3A,Welcome,教材黑体词条，可出拼写/默写,正式本
+92,clothes,clothes,A 教材黑体词条收录,clothes,3A,Unit 3,黑体,,—,,已学可拼写,can_spell,3A,Unit 3,教材黑体词条，可出拼写/默写,正式本
+93,cloudy,cloudy,A 教材黑体词条收录,cloudy,4A,Unit 3,黑体,,—,,已学可拼写,can_spell,4A,Unit 3,教材黑体词条，可出拼写/默写,正式本
+94,coat,coat,A 教材黑体词条收录,coat,4A,Unit 3,黑体,,—,,已学可拼写,can_spell,4A,Unit 3,教材黑体词条，可出拼写/默写,正式本
+95,cold,cold,A 教材黑体词条收录,cold,4A,Unit 3,黑体,,—,,已学可拼写,can_spell,4A,Unit 3,教材黑体词条，可出拼写/默写,正式本
+96,colour (AmE color),colour,A 教材黑体词条收录,colour,3A,Unit 3,黑体,colourful(3A Unit 3),—,,已学可拼写,can_spell,3A,Unit 3,教材黑体词条，可出拼写/默写,正式本
+97,come,come,A 教材黑体词条收录,come,3A,Unit 1,黑体,come back(3A Unit 2); come on(3A Unit 5); come true(4B Unit 4),—,,已学可拼写,can_spell,3A,Unit 1,教材黑体词条，可出拼写/默写,正式本
+98,computer,computer,A 教材黑体词条收录,computer,3B,Unit 6,黑体,,—,,已学可拼写,can_spell,3B,Unit 6,教材黑体词条，可出拼写/默写,正式本
+99,cook,cook,A 教材黑体词条收录,cook,4B,Unit 1,黑体,cooking(3A Unit 6),—,,已学可拼写,can_spell,4B,Unit 1,教材黑体词条，可出拼写/默写,正式本
+100,cool,cool,A 教材黑体词条收录,cool,3B,Unit 2,黑体,,—,,已学可拼写,can_spell,3B,Unit 2,教材黑体词条，可出拼写/默写,正式本
+101,cousin,cousin,A 教材黑体词条收录,cousin,5B,Unit 3,黑体,,—,,已学可拼写,can_spell,5B,Unit 3,教材黑体词条，可出拼写/默写,正式本
+102,cow,cow,A 教材黑体词条收录,cow,4A,Unit 2,黑体,,—,,已学可拼写,can_spell,4A,Unit 2,教材黑体词条，可出拼写/默写,正式本
+103,cry,cry,E 8 册词表均未收录,,,,,,4A 起3次; 4B 起4次; 5A 起1次; 6A 起1次; 6B 起2次,,见过不考拼写,seen_not_spelling,4A,Plays,4A 剧本 Little Rabbit (crying)。维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,正式本
+104,cup,cup,E 8 册词表均未收录,,,,,,5B 起1次; 6A 起5次; 6B 起1次,,见过不考拼写,seen_not_spelling,5B,Plays,维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,正式本
+105,cut,cut,A 教材黑体词条收录,cut,4A,Unit 2,黑体,,—,,已学可拼写,can_spell,4A,Unit 2,教材黑体词条，可出拼写/默写,正式本
+106,cute,cute,A 教材黑体词条收录,cute,3B,Unit 1,黑体,,—,,已学可拼写,can_spell,3B,Unit 1,教材黑体词条，可出拼写/默写,正式本
+107,dance,dance,A 教材黑体词条收录,dance,3B,Unit 1,黑体,dancer(4B Unit 3),—,,已学可拼写,can_spell,3B,Unit 1,教材黑体词条，可出拼写/默写,正式本
+108,day,day,A 教材黑体词条收录,day,3A,Welcome,黑体,,—,,已学可拼写,can_spell,3A,Welcome,教材黑体词条，可出拼写/默写,正式本
+109,dear,dear,A 教材黑体词条收录,dear,3A,Unit 1,黑体,,—,,已学可拼写,can_spell,3A,Unit 1,教材黑体词条，可出拼写/默写,正式本
+110,desk,desk,A 教材黑体词条收录,desk,4A,Unit 2,黑体,,—,,已学可拼写,can_spell,4A,Unit 2,教材黑体词条，可出拼写/默写,正式本
+111,difficult,difficult,C 词表只收派生/复合形式,difficulty,5B,Unit 1,非黑体,,6B 起1次,,见过不考拼写,seen_not_spelling,5B,Unit 1,词表只收派生/复合形式，词干不考拼写,正式本
+112,dinner,dinner,A 教材黑体词条收录,dinner,3B,Unit 5,黑体,,—,,已学可拼写,can_spell,3B,Unit 5,教材黑体词条，可出拼写/默写,正式本
+113,dirty,dirty,A 教材黑体词条收录,dirty,4A,Unit 2,黑体,,—,,已学可拼写,can_spell,4A,Unit 2,教材黑体词条，可出拼写/默写,正式本
+114,do,do,A 教材黑体词条收录,do,3A,Unit 1,黑体,to-do list(4A Unit 2),—,,已学可拼写,can_spell,3A,Unit 1,教材黑体词条，可出拼写/默写,正式本
+115,doctor,doctor,A 教材黑体词条收录,doctor,4B,Unit 1,黑体,,—,,已学可拼写,can_spell,4B,Unit 1,教材黑体词条，可出拼写/默写,正式本
+116,dog,dog,A 教材黑体词条收录,dog,3A,Unit 5,黑体,hot dog(3B Unit 3),—,,已学可拼写,can_spell,3A,Unit 5,教材黑体词条，可出拼写/默写,正式本
+117,doll,doll,E 8 册词表均未收录,,,,,,正文未检出,,超纲,unseen,,,8 册课文与剧本均未检出，保持超纲。维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,正式本
+118,door,door,A 教材黑体词条收录,door,3A,Unit 6,黑体,,—,,已学可拼写,can_spell,3A,Unit 6,教材黑体词条，可出拼写/默写,正式本
+119,down,down,D 只出现在词表的词组/子词条中,sit down,3A,Welcome,非黑体,,3A 起1次; 4A 起6次; 4B 起1次; 5A 起10次; 5B 起9次; 6A 起3次; 6B 起7次,1下,见过不考拼写,seen_not_spelling,3A,Welcome,只出现在词组/子词条中，不考该词拼写,正式本
+120,draw,draw,A 教材黑体词条收录,draw,3B,Unit 1,黑体,,—,,已学可拼写,can_spell,3B,Unit 1,教材黑体词条，可出拼写/默写,正式本
+121,dress,dress,A 教材黑体词条收录,dress,4B,Unit 6,黑体,,—,,已学可拼写,can_spell,4B,Unit 6,教材黑体词条，可出拼写/默写,正式本
+122,drink,drink,A 教材黑体词条收录,drink,5A,Unit 4,黑体,,—,,已学可拼写,can_spell,5A,Unit 4,教材黑体词条，可出拼写/默写,正式本
+123,driver,driver,A 教材黑体词条收录,driver,4B,Unit 1,黑体,,—,,已学可拼写,can_spell,4B,Unit 1,教材黑体词条，可出拼写/默写,正式本
+124,duck,duck,E 8 册词表均未收录,,,,,,4A 起1次; 4B 起1次; 5B 起11次; 6B 起1次,1下,见过不考拼写,seen_not_spelling,4A,Plays,4A 剧本角色名 Duck。维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,正式本
+125,ear,ear,A 教材黑体词条收录,ear,3B,Unit 2,黑体,earring(6B Unit 4),—,,已学可拼写,can_spell,3B,Unit 2,教材黑体词条，可出拼写/默写,正式本
+126,early,early,A 教材黑体词条收录,early,3B,Unit 3,黑体,,—,,已学可拼写,can_spell,3B,Unit 3,教材黑体词条，可出拼写/默写,正式本
+127,earth,earth,A 教材黑体词条收录,earth,4B,Unit 4,黑体,,—,,已学可拼写,can_spell,4B,Unit 4,教材黑体词条，可出拼写/默写,正式本
+128,easy,easy,A 教材黑体词条收录,easy,4A,Unit 2,黑体,easily(6A Unit 4),—,,已学可拼写,can_spell,4A,Unit 2,教材黑体词条，可出拼写/默写,正式本
+129,eat,eat,A 教材黑体词条收录,eat,3B,Unit 2,黑体,,—,,已学可拼写,can_spell,3B,Unit 2,教材黑体词条，可出拼写/默写,正式本
+130,egg,egg,A 教材黑体词条收录,egg,3A,Unit 4,黑体,,—,,已学可拼写,can_spell,3A,Unit 4,教材黑体词条，可出拼写/默写,正式本
+131,elephant,elephant,A 教材黑体词条收录,elephant,3B,Unit 1,黑体,,—,,已学可拼写,can_spell,3B,Unit 1,教材黑体词条，可出拼写/默写,正式本
+132,email,email,A 教材黑体词条收录,email,6B,Unit 6,黑体,,—,,已学可拼写,can_spell,6B,Unit 6,教材黑体词条，可出拼写/默写,早期版/待正式本核对
+133,English,English,A 教材黑体词条收录,English,3B,Unit 6,黑体,,—,,已学可拼写,can_spell,3B,Unit 6,教材黑体词条，可出拼写/默写,正式本
+134,evening,evening,A 教材黑体词条收录,evening,3B,Unit 5,黑体,,—,,已学可拼写,can_spell,3B,Unit 5,教材黑体词条，可出拼写/默写,正式本
+135,every,every,A 教材黑体词条收录,every,3B,Unit 3,黑体,,—,,已学可拼写,can_spell,3B,Unit 3,教材黑体词条，可出拼写/默写,正式本
+136,excited,excited,A 教材黑体词条收录,excited,4B,Unit 2,黑体,,—,,已学可拼写,can_spell,4B,Unit 2,教材黑体词条，可出拼写/默写,正式本
+137,exercise,exercise,A 教材黑体词条收录,exercise,5A,Unit 4,黑体,,—,,已学可拼写,can_spell,5A,Unit 4,教材黑体词条，可出拼写/默写,正式本
+138,eye,eye,A 教材黑体词条收录,eye,3B,Unit 2,黑体,,—,,已学可拼写,can_spell,3B,Unit 2,教材黑体词条，可出拼写/默写,正式本
+139,face,face,A 教材黑体词条收录,face,3B,Unit 2,黑体,,—,,已学可拼写,can_spell,3B,Unit 2,教材黑体词条，可出拼写/默写,正式本
+140,family,family,A 教材黑体词条收录,family,3A,Unit 5,黑体,,—,,已学可拼写,can_spell,3A,Unit 5,教材黑体词条，可出拼写/默写,正式本
+141,famous,famous,A 教材黑体词条收录,famous,6A,Unit 3,黑体,,—,,已学可拼写,can_spell,6A,Unit 3,教材黑体词条，可出拼写/默写,正式本
+142,fan,fan,A 教材黑体词条收录,fan,6A,Unit 4,黑体,,—,,已学可拼写,can_spell,6A,Unit 4,教材黑体词条，可出拼写/默写,正式本
+143,far,far,A 教材黑体词条收录,far,4A,Unit 1,黑体,,—,,已学可拼写,can_spell,4A,Unit 1,教材黑体词条，可出拼写/默写,正式本
+144,farm,farm,E 8 册词表均未收录,,,,,,4A 起5次; 4B 起2次; 5A 起3次; 5B 起5次; 6B 起1次,2下,见过不考拼写,seen_not_spelling,4A,Unit 2,维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,正式本
+145,farmer,farmer,A 教材黑体词条收录,farmer,4B,Unit 1,黑体,,—,,已学可拼写,can_spell,4B,Unit 1,教材黑体词条，可出拼写/默写,正式本
+146,fast,fast,A 教材黑体词条收录,fast,3B,Unit 1,黑体,,—,,已学可拼写,can_spell,3B,Unit 1,教材黑体词条，可出拼写/默写,正式本
+147,father (dad),father,A 教材黑体词条收录,dad (father),3A,Unit 5,黑体,daddy(3A Unit 5),—,,已学可拼写,can_spell,3A,Unit 5,教材黑体词条，可出拼写/默写,正式本
+148,favourite (AmE favorite),favourite,A 教材黑体词条收录,favourite,4A,Unit 4,黑体,,—,,已学可拼写,can_spell,4A,Unit 4,教材黑体词条，可出拼写/默写,正式本
+149,feel,feel,A 教材黑体词条收录,feel,4A,Unit 2,黑体,,—,,已学可拼写,can_spell,4A,Unit 2,教材黑体词条，可出拼写/默写,正式本
+150,film,film,A 教材黑体词条收录,film,5B,Unit 1,黑体,,—,,已学可拼写,can_spell,5B,Unit 1,教材黑体词条，可出拼写/默写,正式本
+151,find,find,A 教材黑体词条收录,find,3A,Unit 2,黑体,,—,,已学可拼写,can_spell,3A,Unit 2,教材黑体词条，可出拼写/默写,正式本
+152,fine,fine,A 教材黑体词条收录,fine,6A,Unit 4,黑体,,—,,已学可拼写,can_spell,6A,Unit 4,教材黑体词条，可出拼写/默写,正式本
+153,fire,fire,E 8 册词表均未收录,,,,,,3B 起1次; 4A 起1次; 4B 起4次; 5B 起6次; 6B 起2次,,见过不考拼写,seen_not_spelling,3B,Plays,维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,正式本
+154,fish,fish,A 教材黑体词条收录,fish,3B,Unit 3,黑体,,—,,已学可拼写,can_spell,3B,Unit 3,教材黑体词条，可出拼写/默写,正式本
+155,floor,floor,A 教材黑体词条收录,floor,4A,Unit 2,黑体,,—,,已学可拼写,can_spell,4A,Unit 2,教材黑体词条，可出拼写/默写,正式本
+156,flower,flower,A 教材黑体词条收录,flower,3B,Unit 6,黑体,,—,,已学可拼写,can_spell,3B,Unit 6,教材黑体词条，可出拼写/默写,正式本
+157,fly,fly,A 教材黑体词条收录,fly,4A,Unit 4,黑体,flyer(6B Unit 6),—,,已学可拼写,can_spell,4A,Unit 4,教材黑体词条，可出拼写/默写,正式本
+158,food,food,A 教材黑体词条收录,food,3B,Unit 3,黑体,food group(5A Unit 1),—,,已学可拼写,can_spell,3B,Unit 3,教材黑体词条，可出拼写/默写,正式本
+159,foot (pl. feet),foot,A 教材黑体词条收录,foot,3B,Unit 2,黑体,,—,,已学可拼写,can_spell,3B,Unit 2,教材黑体词条，可出拼写/默写,正式本
+160,football,football,A 教材黑体词条收录,football,3B,Unit 6,黑体,,—,,已学可拼写,can_spell,3B,Unit 6,教材黑体词条，可出拼写/默写,正式本
+161,for,for,A 教材黑体词条收录,for,3A,Unit 2,黑体,,—,,已学可拼写,can_spell,3A,Unit 2,教材黑体词条，可出拼写/默写,正式本
+162,free,free,A 教材黑体词条收录,free,3B,Unit 4,黑体,,—,,已学可拼写,can_spell,3B,Unit 4,教材黑体词条，可出拼写/默写,正式本
+163,friend,friend,A 教材黑体词条收录,friend,3A,Unit 1,黑体,,—,,已学可拼写,can_spell,3A,Unit 1,教材黑体词条，可出拼写/默写,正式本
+164,from,from,A 教材黑体词条收录,from,3A,Unit 1,黑体,,—,,已学可拼写,can_spell,3A,Unit 1,教材黑体词条，可出拼写/默写,正式本
+165,front,front,E 8 册词表均未收录,,,,,,3B 起1次; 5B 起6次; 6A 起2次; 6B 起1次,,见过不考拼写,seen_not_spelling,3B,Plays,维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,正式本
+166,fruit,fruit,A 教材黑体词条收录,fruit,3B,Unit 3,黑体,,—,,已学可拼写,can_spell,3B,Unit 3,教材黑体词条，可出拼写/默写,正式本
+167,game,game,A 教材黑体词条收录,game,3A,Unit 6,黑体,,—,,已学可拼写,can_spell,3A,Unit 6,教材黑体词条，可出拼写/默写,正式本
+168,garden,garden,A 教材黑体词条收录,garden,3B,Unit 4,黑体,,—,,已学可拼写,can_spell,3B,Unit 4,教材黑体词条，可出拼写/默写,正式本
+169,get,get,A 教材黑体词条收录,get,3B,Unit 2,黑体,,—,,已学可拼写,can_spell,3B,Unit 2,教材黑体词条，可出拼写/默写,正式本
+170,gift,gift,A 教材黑体词条收录,gift,4B,Unit 2,黑体,,—,,已学可拼写,can_spell,4B,Unit 2,教材黑体词条，可出拼写/默写,正式本
+171,girl,girl,E 8 册词表均未收录,,,,,,3A 起6次; 3B 起2次; 4A 起1次; 5A 起3次; 5B 起10次; 6B 起3次,1下,见过不考拼写,seen_not_spelling,3A,Plays,维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,正式本
+172,give,give,A 教材黑体词条收录,give,4A,Unit 1,黑体,give up(4A Unit 1),—,,已学可拼写,can_spell,4A,Unit 1,教材黑体词条，可出拼写/默写,正式本
+173,glass,glass,A 教材黑体词条收录,glass,5A,Unit 5,黑体,,—,,已学可拼写,can_spell,5A,Unit 5,教材黑体词条，可出拼写/默写,正式本
+174,go,go,A 教材黑体词条收录,go,3B,Unit 1,黑体,,—,,已学可拼写,can_spell,3B,Unit 1,教材黑体词条，可出拼写/默写,正式本
+175,good,good,A 教材黑体词条收录,good,3A,Welcome,黑体,Good job!(4A Unit 2),—,,已学可拼写,can_spell,3A,Welcome,教材黑体词条，可出拼写/默写,正式本
+176,goodbye (bye),goodbye,A 教材黑体词条收录,goodbye,3A,Welcome,黑体,bye(3A Unit 2),—,,已学可拼写,can_spell,3A,Welcome,教材黑体词条，可出拼写/默写,正式本
+177,grandfather (grandpa),grandfather,A 教材黑体词条收录,grandpa (grandfather),3A,Unit 5,黑体,,—,,已学可拼写,can_spell,3A,Unit 5,教材黑体词条，可出拼写/默写,正式本
+178,grandmother (grandma),grandmother,A 教材黑体词条收录,grandma (grandmother),3A,Unit 5,黑体,,—,,已学可拼写,can_spell,3A,Unit 5,教材黑体词条，可出拼写/默写,正式本
+179,grape,grape,A 教材黑体词条收录,grape,3B,Unit 3,黑体,,—,,已学可拼写,can_spell,3B,Unit 3,教材黑体词条，可出拼写/默写,正式本
+180,grass,grass,A 教材黑体词条收录,grass,4A,Unit 2,黑体,,—,,已学可拼写,can_spell,4A,Unit 2,教材黑体词条，可出拼写/默写,正式本
+181,great,great,A 教材黑体词条收录,great,3A,Unit 1,黑体,,—,,已学可拼写,can_spell,3A,Unit 1,教材黑体词条，可出拼写/默写,正式本
+182,green,green,A 教材黑体词条收录,green,3A,Unit 3,黑体,,—,,已学可拼写,can_spell,3A,Unit 3,教材黑体词条，可出拼写/默写,正式本
+183,hair,hair,A 教材黑体词条收录,hair,3B,Unit 2,黑体,,—,,已学可拼写,can_spell,3B,Unit 2,教材黑体词条，可出拼写/默写,正式本
+184,half,half,A 教材黑体词条收录,half,3B,Unit 5,黑体,,—,,已学可拼写,can_spell,3B,Unit 5,教材黑体词条，可出拼写/默写,正式本
+185,hand,hand,A 教材黑体词条收录,hand,3B,Unit 2,黑体,,—,,已学可拼写,can_spell,3B,Unit 2,教材黑体词条，可出拼写/默写,正式本
+186,happy,happy,A 教材黑体词条收录,happy,3A,Unit 1,黑体,unhappy(5A Unit 3),—,,已学可拼写,can_spell,3A,Unit 1,教材黑体词条，可出拼写/默写,正式本
+187,hard,hard,A 教材黑体词条收录,hard,4A,Unit 1,黑体,,—,,已学可拼写,can_spell,4A,Unit 1,教材黑体词条，可出拼写/默写,正式本
+188,have (has),have,A 教材黑体词条收录,have,3A,Welcome,黑体,,—,,已学可拼写,can_spell,3A,Welcome,教材黑体词条，可出拼写/默写,正式本
+189,he,he,A 教材黑体词条收录,he,3A,Unit 1,黑体,,—,,已学可拼写,can_spell,3A,Unit 1,教材黑体词条，可出拼写/默写,正式本
+190,head,head,A 教材黑体词条收录,head,3B,Unit 2,黑体,,—,,已学可拼写,can_spell,3B,Unit 2,教材黑体词条，可出拼写/默写,正式本
+191,healthy,healthy,A 教材黑体词条收录,healthy,5A,Unit 1,黑体,healthily(5A Unit 4),—,,已学可拼写,can_spell,5A,Unit 1,教材黑体词条，可出拼写/默写,正式本
+192,hear,hear,A 教材黑体词条收录,hear,3B,Unit 2,黑体,,—,,已学可拼写,can_spell,3B,Unit 2,教材黑体词条，可出拼写/默写,正式本
+193,heavy,heavy,A 教材黑体词条收录,heavy,5A,Unit 1,黑体,,—,,已学可拼写,can_spell,5A,Unit 1,教材黑体词条，可出拼写/默写,正式本
+194,hello,hello,A 教材黑体词条收录,hello,3A,Welcome,黑体,,—,,已学可拼写,can_spell,3A,Welcome,教材黑体词条，可出拼写/默写,正式本
+195,help,help,A 教材黑体词条收录,help,3A,Unit 1,黑体,helper(4A Unit 2),—,,已学可拼写,can_spell,3A,Unit 1,教材黑体词条，可出拼写/默写,正式本
+196,helpful,helpful,A 教材黑体词条收录,helpful,4A,Unit 2,黑体,,—,,已学可拼写,can_spell,4A,Unit 2,教材黑体词条，可出拼写/默写,正式本
+197,her,her,A 教材黑体词条收录,her,3B,Unit 5,黑体,,—,,已学可拼写,can_spell,3B,Unit 5,教材黑体词条，可出拼写/默写,正式本
+198,here,here,A 教材黑体词条收录,here,3A,Unit 1,黑体,,—,,已学可拼写,can_spell,3A,Unit 1,教材黑体词条，可出拼写/默写,正式本
+199,hi,hi,A 教材黑体词条收录,hi,3A,Welcome,黑体,,—,,已学可拼写,can_spell,3A,Welcome,教材黑体词条，可出拼写/默写,正式本
+200,hill,hill,A 教材黑体词条收录,hill,5B,Unit 2,黑体,,—,,已学可拼写,can_spell,5B,Unit 2,教材黑体词条，可出拼写/默写,正式本
+201,him,him,A 教材黑体词条收录,him,3B,Unit 1,黑体,,—,,已学可拼写,can_spell,3B,Unit 1,教材黑体词条，可出拼写/默写,正式本
+202,his,his,A 教材黑体词条收录,his,3B,Unit 4,黑体,,—,,已学可拼写,can_spell,3B,Unit 4,教材黑体词条，可出拼写/默写,正式本
+203,holiday,holiday,A 教材黑体词条收录,holiday,5B,Unit 1,黑体,,—,,已学可拼写,can_spell,5B,Unit 1,教材黑体词条，可出拼写/默写,正式本
+204,home,home,A 教材黑体词条收录,home,3A,Unit 6,黑体,care home(5B Unit 2),—,,已学可拼写,can_spell,3A,Unit 6,教材黑体词条，可出拼写/默写,正式本
+205,hometown,hometown,A 教材黑体词条收录,hometown,4B,Unit 5,黑体,,—,,已学可拼写,can_spell,4B,Unit 5,教材黑体词条，可出拼写/默写,正式本
+206,horse,horse,A 教材黑体词条收录,horse,5B,Unit 3,黑体,,—,,已学可拼写,can_spell,5B,Unit 3,教材黑体词条，可出拼写/默写,正式本
+207,hospital,hospital,A 教材黑体词条收录,hospital,4A,Unit 6,黑体,,—,,已学可拼写,can_spell,4A,Unit 6,教材黑体词条，可出拼写/默写,正式本
+208,hot,hot,A 教材黑体词条收录,hot,3B,Unit 3,黑体,hot dog(3B Unit 3),—,,已学可拼写,can_spell,3B,Unit 3,教材黑体词条，可出拼写/默写,正式本
+209,hour,hour,A 教材黑体词条收录,hour,4B,Unit 5,黑体,,—,,已学可拼写,can_spell,4B,Unit 5,教材黑体词条，可出拼写/默写,正式本
+210,house,house,E 8 册词表均未收录,,,,,,3A 起2次; 4A 起7次; 5A 起14次; 5B 起7次; 6A 起5次; 6B 起10次,1下,见过不考拼写,seen_not_spelling,3A,Plays,维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,正式本
+211,how,how,A 教材黑体词条收录,how,3A,Unit 4,黑体,,—,,已学可拼写,can_spell,3A,Unit 4,教材黑体词条，可出拼写/默写,正式本
+212,hungry,hungry,A 教材黑体词条收录,hungry,3A,Unit 4,黑体,,—,,已学可拼写,can_spell,3A,Unit 4,教材黑体词条，可出拼写/默写,正式本
+213,hurry,hurry,A 教材黑体词条收录,hurry,5A,Unit 4,黑体,,—,,已学可拼写,can_spell,5A,Unit 4,教材黑体词条，可出拼写/默写,正式本
+214,hurt,hurt,E 8 册词表均未收录,,,,,,5A 起4次; 5B 起4次; 6A 起1次; 6B 起2次,,见过不考拼写,seen_not_spelling,5A,Plays,5A （U6 之后的语音练习）单词 hurt。维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,正式本
+215,I,I,A 教材黑体词条收录,I,3A,Welcome,黑体,,—,,已学可拼写,can_spell,3A,Welcome,教材黑体词条，可出拼写/默写,正式本
+216,ice,ice,A 教材黑体词条收录,ice,3B,Unit 4,黑体,,—,,已学可拼写,can_spell,3B,Unit 4,教材黑体词条，可出拼写/默写,正式本
+217,ice cream,ice cream,A 教材黑体词条收录,ice cream,4A,Unit 3,黑体,,—,,已学可拼写,can_spell,4A,Unit 3,教材黑体词条，可出拼写/默写,正式本
+218,idea,idea,A 教材黑体词条收录,idea,3B,Unit 6,黑体,,—,,已学可拼写,can_spell,3B,Unit 6,教材黑体词条，可出拼写/默写,正式本
+219,ill,ill,A 教材黑体词条收录,ill,4A,Unit 1,黑体,,—,,已学可拼写,can_spell,4A,Unit 1,教材黑体词条，可出拼写/默写,正式本
+220,in,in,A 教材黑体词条收录,in,3A,Unit 2,黑体,,—,,已学可拼写,can_spell,3A,Unit 2,教材黑体词条，可出拼写/默写,正式本
+221,interesting,interesting,A 教材黑体词条收录,interesting,3B,Unit 4,黑体,,—,,已学可拼写,can_spell,3B,Unit 4,教材黑体词条，可出拼写/默写,正式本
+222,internet,internet,E 8 册词表均未收录,,,,,,6A 起2次; 6B 起1次,,见过不考拼写,seen_not_spelling,6A,Unit 4,维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,正式本
+223,it,it,A 教材黑体词条收录,it,3A,Unit 2,黑体,,—,,已学可拼写,can_spell,3A,Unit 2,教材黑体词条，可出拼写/默写,正式本
+224,its,its,A 教材黑体词条收录,its,5B,Unit 5,黑体,,—,,已学可拼写,can_spell,5B,Unit 5,教材黑体词条，可出拼写/默写,正式本
+225,job,job,A 教材黑体词条收录,job,4A,Unit 2,黑体,Good job!(4A Unit 2),—,,已学可拼写,can_spell,4A,Unit 2,教材黑体词条，可出拼写/默写,正式本
+226,juice,juice,A 教材黑体词条收录,juice,3B,Unit 3,黑体,,—,,已学可拼写,can_spell,3B,Unit 3,教材黑体词条，可出拼写/默写,正式本
+227,jump,jump,A 教材黑体词条收录,jump,4A,Unit 1,黑体,,—,,已学可拼写,can_spell,4A,Unit 1,教材黑体词条，可出拼写/默写,正式本
+228,keep,keep,A 教材黑体词条收录,keep,4A,Unit 1,黑体,keeper(4B Unit 5),—,,已学可拼写,can_spell,4A,Unit 1,教材黑体词条，可出拼写/默写,正式本
+229,kid,kid,A 教材黑体词条收录,kid,3A,Unit 2,黑体,,—,,已学可拼写,can_spell,3A,Unit 2,教材黑体词条，可出拼写/默写,正式本
+230,kind,kind,A 教材黑体词条收录,kind,4A,Unit 1,黑体,,—,,已学可拼写,can_spell,4A,Unit 1,教材黑体词条，可出拼写/默写,正式本
+231,kitchen,kitchen,A 教材黑体词条收录,kitchen,3A,Unit 6,黑体,,—,,已学可拼写,can_spell,3A,Unit 6,教材黑体词条，可出拼写/默写,正式本
+232,kite,kite,A 教材黑体词条收录,kite,3B,Unit 4,黑体,,—,,已学可拼写,can_spell,3B,Unit 4,教材黑体词条，可出拼写/默写,正式本
+233,know,know,A 教材黑体词条收录,know,3A,Unit 1,黑体,,—,,已学可拼写,can_spell,3A,Unit 1,教材黑体词条，可出拼写/默写,正式本
+234,lake,lake,A 教材黑体词条收录,lake,6A,Unit 3,黑体,,—,,已学可拼写,can_spell,6A,Unit 3,教材黑体词条，可出拼写/默写,正式本
+235,last,last,E 8 册词表均未收录,,,,,,4A 起1次; 4B 起1次; 5A 起1次; 5B 起20次; 6A 起10次; 6B 起9次,,见过不考拼写,seen_not_spelling,4A,Plays,4A 剧本 at last。维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,正式本
+236,late,late,A 教材黑体词条收录,late,5A,Unit 4,黑体,,—,,已学可拼写,can_spell,5A,Unit 4,教材黑体词条，可出拼写/默写,正式本
+237,learn,learn,A 教材黑体词条收录,learn,3B,Unit 4,黑体,,—,,已学可拼写,can_spell,3B,Unit 4,教材黑体词条，可出拼写/默写,正式本
+238,left,left,A 教材黑体词条收录,left,4A,Unit 6,黑体,,—,,已学可拼写,can_spell,4A,Unit 6,教材黑体词条，可出拼写/默写,正式本
+239,leg,leg,A 教材黑体词条收录,leg,3B,Unit 2,黑体,,—,,已学可拼写,can_spell,3B,Unit 2,教材黑体词条，可出拼写/默写,正式本
+240,lesson,lesson,A 教材黑体词条收录,lesson,3B,Unit 6,黑体,,—,,已学可拼写,can_spell,3B,Unit 6,教材黑体词条，可出拼写/默写,正式本
+241,let,let,A 教材黑体词条收录,let's = let us,3A,Unit 1,黑体,,—,,已学可拼写,can_spell,3A,Unit 1,教材黑体词条，可出拼写/默写,正式本
+242,letter,letter,A 教材黑体词条收录,letter,5A,Unit 1,黑体,,—,,已学可拼写,can_spell,5A,Unit 1,教材黑体词条，可出拼写/默写,正式本
+243,library,library,A 教材黑体词条收录,library,4A,Unit 6,黑体,,—,,已学可拼写,can_spell,4A,Unit 6,教材黑体词条，可出拼写/默写,正式本
+244,light,light,A 教材黑体词条收录,light,4B,Unit 1,黑体,,—,,已学可拼写,can_spell,4B,Unit 1,教材黑体词条，可出拼写/默写,正式本
+245,like,like,A 教材黑体词条收录,like,3A,Unit 6,黑体,,—,,已学可拼写,can_spell,3A,Unit 6,教材黑体词条，可出拼写/默写,正式本
+246,lion,lion,A 教材黑体词条收录,lion,3B,Unit 1,黑体,,—,,已学可拼写,can_spell,3B,Unit 1,教材黑体词条，可出拼写/默写,正式本
+247,listen,listen,A 教材黑体词条收录,listen,3A,Welcome,黑体,,—,,已学可拼写,can_spell,3A,Welcome,教材黑体词条，可出拼写/默写,正式本
+248,little,little,A 教材黑体词条收录,little,3A,Unit 4,黑体,,—,,已学可拼写,can_spell,3A,Unit 4,教材黑体词条，可出拼写/默写,正式本
+249,live,live,A 教材黑体词条收录,live,4A,Unit 5,黑体,,—,,已学可拼写,can_spell,4A,Unit 5,教材黑体词条，可出拼写/默写,正式本
+250,long,long,A 教材黑体词条收录,long,3B,Unit 2,黑体,,—,,已学可拼写,can_spell,3B,Unit 2,教材黑体词条，可出拼写/默写,正式本
+251,look,look,A 教材黑体词条收录,look,3A,Unit 2,黑体,,—,,已学可拼写,can_spell,3A,Unit 2,教材黑体词条，可出拼写/默写,正式本
+252,lot,lot,A 教材黑体词条收录,lot,3B,Unit 4,黑体,a lot(3B Unit 4),—,,已学可拼写,can_spell,3B,Unit 4,教材黑体词条，可出拼写/默写,正式本
+253,love,love,A 教材黑体词条收录,love,3A,Unit 5,黑体,,—,,已学可拼写,can_spell,3A,Unit 5,教材黑体词条，可出拼写/默写,正式本
+254,lovely,lovely,A 教材黑体词条收录,lovely,4B,Unit 5,黑体,,—,,已学可拼写,can_spell,4B,Unit 5,教材黑体词条，可出拼写/默写,正式本
+255,lunch,lunch,A 教材黑体词条收录,lunch,3B,Unit 3,黑体,,—,,已学可拼写,can_spell,3B,Unit 3,教材黑体词条，可出拼写/默写,正式本
+256,make,make,A 教材黑体词条收录,make,3A,Unit 4,黑体,,—,,已学可拼写,can_spell,3A,Unit 4,教材黑体词条，可出拼写/默写,正式本
+257,man (pl. men),man,A 教材黑体词条收录,man,3B,Unit 4,黑体,,—,,已学可拼写,can_spell,3B,Unit 4,教材黑体词条，可出拼写/默写,正式本
+258,many,many,A 教材黑体词条收录,many,3A,Unit 3,黑体,,—,,已学可拼写,can_spell,3A,Unit 3,教材黑体词条，可出拼写/默写,正式本
+259,map,map,E 8 册词表均未收录,,,,,,4A 起6次; 5B 起1次; 6A 起2次,,见过不考拼写,seen_not_spelling,4A,Unit 6,维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,正式本
+260,"maths (=mathematics, AmE math)",maths,A 教材黑体词条收录,maths,3B,Unit 6,黑体,,—,,已学可拼写,can_spell,3B,Unit 6,教材黑体词条，可出拼写/默写,正式本
+261,may,may,A 教材黑体词条收录,may,4A,Unit 2,黑体,,—,,已学可拼写,can_spell,4A,Unit 2,教材黑体词条，可出拼写/默写,正式本
+262,me,me,A 教材黑体词条收录,me,3A,Unit 1,黑体,,—,,已学可拼写,can_spell,3A,Unit 1,教材黑体词条，可出拼写/默写,正式本
+263,meat,meat,A 教材黑体词条收录,meat,3B,Unit 3,黑体,,—,,已学可拼写,can_spell,3B,Unit 3,教材黑体词条，可出拼写/默写,正式本
+264,meet,meet,A 教材黑体词条收录,meet,3A,Unit 1,黑体,,—,,已学可拼写,can_spell,3A,Unit 1,教材黑体词条，可出拼写/默写,正式本
+265,middle,middle,A 教材黑体词条收录,middle,6A,Unit 4,黑体,,—,,已学可拼写,can_spell,6A,Unit 4,教材黑体词条，可出拼写/默写,正式本
+266,milk,milk,A 教材黑体词条收录,milk,3B,Unit 3,黑体,,—,,已学可拼写,can_spell,3B,Unit 3,教材黑体词条，可出拼写/默写,正式本
+267,minute,minute,A 教材黑体词条收录,minute,4A,Unit 5,黑体,,—,,已学可拼写,can_spell,4A,Unit 5,教材黑体词条，可出拼写/默写,正式本
+268,Miss,Miss,E 8 册词表均未收录,,,,,,3A 起1次; 4B 起4次; 5A 起2次; 5B 起1次; 6A 起3次; 6B 起1次,,见过不考拼写,seen_not_spelling,5A,Unit 4,5A Unit 4  Miss Wang。维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,正式本
+269,money,money,A 教材黑体词条收录,money,4A,Unit 1,黑体,pocket money(6A Unit 1),—,,已学可拼写,can_spell,4A,Unit 1,教材黑体词条，可出拼写/默写,正式本
+270,monkey,monkey,A 教材黑体词条收录,monkey,3B,Unit 1,黑体,,—,,已学可拼写,can_spell,3B,Unit 1,教材黑体词条，可出拼写/默写,正式本
+271,month,month,A 教材黑体词条收录,month,4A,Unit 1,黑体,,—,,已学可拼写,can_spell,4A,Unit 1,教材黑体词条，可出拼写/默写,正式本
+272,moon,moon,E 8 册词表均未收录,,,,,,5A 起8次; 6B 起8次,,见过不考拼写,seen_not_spelling,5A,Unit 5,维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,正式本
+273,morning,morning,A 教材黑体词条收录,morning,3A,Welcome,黑体,,—,,已学可拼写,can_spell,3A,Welcome,教材黑体词条，可出拼写/默写,正式本
+274,mother (mum AmE mom),mother,A 教材黑体词条收录,mum (mother),3A,Unit 5,黑体,mummy(3A Unit 5),—,,已学可拼写,can_spell,3A,Unit 5,教材黑体词条，可出拼写/默写,正式本
+275,mouse (pl. mice),mouse,E 8 册词表均未收录,,,,,,3A 起6次; 4A 起1次; 5B 起1次,1下,见过不考拼写,seen_not_spelling,3A,Plays,3A 剧本角色名 Mouse。维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,正式本
+276,mouth,mouth,A 教材黑体词条收录,mouth,3B,Unit 2,黑体,,—,,已学可拼写,can_spell,3B,Unit 2,教材黑体词条，可出拼写/默写,正式本
+277,move,move,A 教材黑体词条收录,move,3B,Unit 1,黑体,movement(6B Unit 2),—,,已学可拼写,can_spell,3B,Unit 1,教材黑体词条，可出拼写/默写,正式本
+278,Mr (AmE Mr.),Mr,A 教材黑体词条收录,Mr,4B,Unit 6,黑体,,—,,已学可拼写,can_spell,4B,Unit 6,教材黑体词条，可出拼写/默写,正式本
+279,Mrs (AmE Mrs.),Mrs,E 8 册词表均未收录,,,,,,5B 起12次,,见过不考拼写,seen_not_spelling,5B,Plays,5B 剧本 Mrs Phelps。维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,正式本
+280,Ms (AmE Ms.),Ms,A 教材黑体词条收录,Ms,3A,Welcome,黑体,,—,,已学可拼写,can_spell,3A,Welcome,教材黑体词条，可出拼写/默写,正式本
+281,much,much,A 教材黑体词条收录,much,3B,Unit 3,黑体,very much(3B Unit 3),—,,已学可拼写,can_spell,3B,Unit 3,教材黑体词条，可出拼写/默写,正式本
+282,music,music,A 教材黑体词条收录,music,3B,Unit 6,黑体,musical(5A Unit 3),—,,已学可拼写,can_spell,3B,Unit 6,教材黑体词条，可出拼写/默写,正式本
+283,must,must,E 8 册词表均未收录,,,,,,3A 起2次; 4A 起1次; 5A 起1次; 6A 起2次; 6B 起3次,,见过不考拼写,seen_not_spelling,3A,Plays,维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,正式本
+284,my,my,A 教材黑体词条收录,my,3A,Welcome,黑体,,—,,已学可拼写,can_spell,3A,Welcome,教材黑体词条，可出拼写/默写,正式本
+285,name,name,A 教材黑体词条收录,name,3A,Welcome,黑体,,—,,已学可拼写,can_spell,3A,Welcome,教材黑体词条，可出拼写/默写,正式本
+286,near,near,A 教材黑体词条收录,near,4A,Unit 5,黑体,,—,,已学可拼写,can_spell,4A,Unit 5,教材黑体词条，可出拼写/默写,正式本
+287,never,never,A 教材黑体词条收录,never,4A,Unit 1,黑体,,—,,已学可拼写,can_spell,4A,Unit 1,教材黑体词条，可出拼写/默写,正式本
+288,new,new,A 教材黑体词条收录,new,3A,Unit 1,黑体,,—,,已学可拼写,can_spell,3A,Unit 1,教材黑体词条，可出拼写/默写,正式本
+289,next,next,A 教材黑体词条收录,next,4B,Unit 2,黑体,,—,,已学可拼写,can_spell,4B,Unit 2,教材黑体词条，可出拼写/默写,正式本
+290,nice,nice,A 教材黑体词条收录,nice,3A,Welcome,黑体,nicely(6B Unit 1),—,,已学可拼写,can_spell,3A,Welcome,教材黑体词条，可出拼写/默写,正式本
+291,night,night,A 教材黑体词条收录,night,4B,Unit 1,黑体,night owl(4B Unit 1),—,,已学可拼写,can_spell,4B,Unit 1,教材黑体词条，可出拼写/默写,正式本
+292,no,no,A 教材黑体词条收录,no,3A,Unit 1,黑体,,—,,已学可拼写,can_spell,3A,Unit 1,教材黑体词条，可出拼写/默写,正式本
+293,noodle,noodle,A 教材黑体词条收录,noodles,3B,Unit 3,黑体,,—,,已学可拼写,can_spell,3B,Unit 3,教材黑体词条，可出拼写/默写,正式本
+294,nose,nose,A 教材黑体词条收录,nose,3B,Unit 2,黑体,,—,,已学可拼写,can_spell,3B,Unit 2,教材黑体词条，可出拼写/默写,正式本
+295,not,not,A 教材黑体词条收录,not,3A,Unit 2,黑体,,—,,已学可拼写,can_spell,3A,Unit 2,教材黑体词条，可出拼写/默写,正式本
+296,now,now,A 教材黑体词条收录,now,3A,Unit 1,黑体,,—,,已学可拼写,can_spell,3A,Unit 1,教材黑体词条，可出拼写/默写,正式本
+297,nurse,nurse,A 教材黑体词条收录,nurse,4B,Unit 1,黑体,,—,,已学可拼写,can_spell,4B,Unit 1,教材黑体词条，可出拼写/默写,正式本
+298,o'clock,o'clock,A 教材黑体词条收录,o'clock,3B,Unit 5,黑体,,—,,已学可拼写,can_spell,3B,Unit 5,教材黑体词条，可出拼写/默写,正式本
+299,of,of,D 只出现在词表的词组/子词条中,take care of sb / sth,3A,Unit 2,非黑体,,3A 起5次; 3B 起17次; 4A 起27次; 4B 起17次; 5A 起61次; 5B 起76次; 6A 起80次; 6B 起99次,1下,见过不考拼写,seen_not_spelling,3A,Unit 2,只出现在词组/子词条中，不考该词拼写,正式本
+300,off,off,A 教材黑体词条收录,off,5A,Unit 2,黑体,take off(5A Unit 2),—,,已学可拼写,can_spell,5A,Unit 2,教材黑体词条，可出拼写/默写,正式本
+301,often,often,A 教材黑体词条收录,often,4B,Unit 1,黑体,,—,,已学可拼写,can_spell,4B,Unit 1,教材黑体词条，可出拼写/默写,正式本
+302,OK,OK,A 教材黑体词条收录,OK,3A,Unit 1,黑体,,—,,已学可拼写,can_spell,3A,Unit 1,教材黑体词条，可出拼写/默写,正式本
+303,old,old,A 教材黑体词条收录,old,3B,Unit 6,黑体,,—,,已学可拼写,can_spell,3B,Unit 6,教材黑体词条，可出拼写/默写,正式本
+304,on,on,A 教材黑体词条收录,on,3A,Unit 5,黑体,,—,,已学可拼写,can_spell,3A,Unit 5,教材黑体词条，可出拼写/默写,正式本
+305,open,open,A 教材黑体词条收录,open,3A,Welcome,黑体,openly(5A Unit 3),—,,已学可拼写,can_spell,3A,Welcome,教材黑体词条，可出拼写/默写,正式本
+306,or,or,A 教材黑体词条收录,or,4A,Unit 3,黑体,,—,,已学可拼写,can_spell,4A,Unit 3,教材黑体词条，可出拼写/默写,正式本
+307,orange,orange,A 教材黑体词条收录,orange,3A,Unit 3,黑体,,—,,已学可拼写,can_spell,3A,Unit 3,教材黑体词条，可出拼写/默写,正式本
+308,our,our,A 教材黑体词条收录,our,3A,Unit 1,黑体,,—,,已学可拼写,can_spell,3A,Unit 1,教材黑体词条，可出拼写/默写,正式本
+309,out,out,A 教材黑体词条收录,out,3B,Unit 1,黑体,,—,,已学可拼写,can_spell,3B,Unit 1,教材黑体词条，可出拼写/默写,正式本
+310,over,over,A 教材黑体词条收录,over,5A,Unit 2,黑体,,—,,已学可拼写,can_spell,5A,Unit 2,教材黑体词条，可出拼写/默写,正式本
+311,pair,pair,A 教材黑体词条收录,pair,5B,Unit 3,黑体,,—,,已学可拼写,can_spell,5B,Unit 3,教材黑体词条，可出拼写/默写,正式本
+312,panda,panda,A 教材黑体词条收录,panda,3B,Unit 1,黑体,,—,,已学可拼写,can_spell,3B,Unit 1,教材黑体词条，可出拼写/默写,正式本
+313,paper,paper,A 教材黑体词条收录,paper,4B,Unit 4,黑体,,—,,已学可拼写,can_spell,4B,Unit 4,教材黑体词条，可出拼写/默写,正式本
+314,parent,parent,A 教材黑体词条收录,parent,5A,Unit 3,黑体,,—,,已学可拼写,can_spell,5A,Unit 3,教材黑体词条，可出拼写/默写,正式本
+315,park,park,A 教材黑体词条收录,park,3B,Unit 6,黑体,parking(6B Unit 1),—,,已学可拼写,can_spell,3B,Unit 6,教材黑体词条，可出拼写/默写,正式本
+316,party,party,A 教材黑体词条收录,party,4B,Unit 6,黑体,,—,,已学可拼写,can_spell,4B,Unit 6,教材黑体词条，可出拼写/默写,正式本
+317,PE (=physical education),PE,E 8 册词表均未收录,,,,,,5A 起1次; 6A 起2次; 6B 起1次,2下,见过不考拼写,seen_not_spelling,5A,Plays,维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,正式本
+318,pen,pen,A 教材黑体词条收录,pen,3A,Unit 2,黑体,,—,,已学可拼写,can_spell,3A,Unit 2,教材黑体词条，可出拼写/默写,正式本
+319,pencil,pencil,A 教材黑体词条收录,pencil,3A,Unit 2,黑体,pencil case(3A Unit 2),—,,已学可拼写,can_spell,3A,Unit 2,教材黑体词条，可出拼写/默写,正式本
+320,people,people,A 教材黑体词条收录,people,3A,Unit 5,黑体,,—,,已学可拼写,can_spell,3A,Unit 5,教材黑体词条，可出拼写/默写,正式本
+321,pet,pet,A 教材黑体词条收录,pet,5A,Unit 5,黑体,,—,,已学可拼写,can_spell,5A,Unit 5,教材黑体词条，可出拼写/默写,正式本
+322,phone,phone,A 教材黑体词条收录,phone,6A,Unit 4,黑体,,—,,已学可拼写,can_spell,6A,Unit 4,教材黑体词条，可出拼写/默写,正式本
+323,photo (=photograph),photo,A 教材黑体词条收录,photo,3A,Unit 5,黑体,,—,,已学可拼写,can_spell,3A,Unit 5,教材黑体词条，可出拼写/默写,正式本
+324,piano,piano,A 教材黑体词条收录,piano,3B,Unit 6,黑体,,—,,已学可拼写,can_spell,3B,Unit 6,教材黑体词条，可出拼写/默写,正式本
+325,picture,picture,A 教材黑体词条收录,picture,3A,Unit 3,黑体,,—,,已学可拼写,can_spell,3A,Unit 3,教材黑体词条，可出拼写/默写,正式本
+326,pig,pig,A 教材黑体词条收录,pig,4A,Unit 2,黑体,,—,,已学可拼写,can_spell,4A,Unit 2,教材黑体词条，可出拼写/默写,正式本
+327,ping-pong,ping-pong,A 教材黑体词条收录,ping-pong,4A,Unit 1,黑体,,—,,已学可拼写,can_spell,4A,Unit 1,教材黑体词条，可出拼写/默写,正式本
+328,pink,pink,A 教材黑体词条收录,pink,3A,Unit 3,黑体,,—,,已学可拼写,can_spell,3A,Unit 3,教材黑体词条，可出拼写/默写,正式本
+329,place,place,A 教材黑体词条收录,place,4A,Unit 5,黑体,,—,,已学可拼写,can_spell,4A,Unit 5,教材黑体词条，可出拼写/默写,正式本
+330,plane,plane,A 教材黑体词条收录,plane,4A,Unit 5,黑体,,—,,已学可拼写,can_spell,4A,Unit 5,教材黑体词条，可出拼写/默写,正式本
+331,plant,plant,A 教材黑体词条收录,plant,3B,Unit 4,黑体,,—,,已学可拼写,can_spell,3B,Unit 4,教材黑体词条，可出拼写/默写,正式本
+332,play,play,A 教材黑体词条收录,play,3A,Unit 1,黑体,player(4A Unit 1); playful(5B Unit 2),—,,已学可拼写,can_spell,3A,Unit 1,教材黑体词条，可出拼写/默写,正式本
+333,playground,playground,A 教材黑体词条收录,playground,5B,Unit 2,黑体,,—,,已学可拼写,can_spell,5B,Unit 2,教材黑体词条，可出拼写/默写,正式本
+334,please,please,A 教材黑体词条收录,please,3A,Unit 2,黑体,,—,,已学可拼写,can_spell,3A,Unit 2,教材黑体词条，可出拼写/默写,正式本
+335,police,police,A 教材黑体词条收录,police,4B,Unit 1,黑体,police officer(4B Unit 1); police station(4B Unit 1),—,,已学可拼写,can_spell,4B,Unit 1,教材黑体词条，可出拼写/默写,正式本
+336,potato,potato,A 教材黑体词条收录,potato,5A,Unit 1,黑体,,—,,已学可拼写,can_spell,5A,Unit 1,教材黑体词条，可出拼写/默写,正式本
+337,put,put,A 教材黑体词条收录,put,3A,Unit 6,黑体,,—,,已学可拼写,can_spell,3A,Unit 6,教材黑体词条，可出拼写/默写,正式本
+338,question,question,A 教材黑体词条收录,question,3B,Unit 4,黑体,,—,,已学可拼写,can_spell,3B,Unit 4,教材黑体词条，可出拼写/默写,正式本
+339,quiet,quiet,A 教材黑体词条收录,quiet,6B,Unit 1,黑体,quietly(6B Unit 1),—,,已学可拼写,can_spell,6B,Unit 1,教材黑体词条，可出拼写/默写,早期版/待正式本核对
+340,rabbit,rabbit,A 教材黑体词条收录,rabbit,5A,Unit 3,黑体,,—,,已学可拼写,can_spell,5A,Unit 3,教材黑体词条，可出拼写/默写,正式本
+341,rain,rain,A 教材黑体词条收录,rain,4A,Unit 3,黑体,rainy(4A Unit 3),—,,已学可拼写,can_spell,4A,Unit 3,教材黑体词条，可出拼写/默写,正式本
+342,read,read,A 教材黑体词条收录,read,3A,Welcome,黑体,,—,,已学可拼写,can_spell,3A,Welcome,教材黑体词条，可出拼写/默写,正式本
+343,red,red,A 教材黑体词条收录,red,3A,Unit 3,黑体,,—,,已学可拼写,can_spell,3A,Unit 3,教材黑体词条，可出拼写/默写,正式本
+344,rice,rice,A 教材黑体词条收录,rice,3B,Unit 3,黑体,,—,,已学可拼写,can_spell,3B,Unit 3,教材黑体词条，可出拼写/默写,正式本
+345,right,right,A 教材黑体词条收录,right,3A,Unit 3,黑体,,—,,已学可拼写,can_spell,3A,Unit 3,教材黑体词条，可出拼写/默写,正式本
+346,river,river,A 教材黑体词条收录,river,5B,Unit 4,黑体,,—,,已学可拼写,can_spell,5B,Unit 4,教材黑体词条，可出拼写/默写,正式本
+347,robot,robot,A 教材黑体词条收录,robot,3B,Unit 4,黑体,,—,,已学可拼写,can_spell,3B,Unit 4,教材黑体词条，可出拼写/默写,正式本
+348,room,room,A 教材黑体词条收录,room,3A,Unit 6,黑体,living room(3A Unit 6); dining room(3A Unit 6),—,,已学可拼写,can_spell,3A,Unit 6,教材黑体词条，可出拼写/默写,正式本
+349,ruler,ruler,A 教材黑体词条收录,ruler,3A,Unit 2,黑体,,—,,已学可拼写,can_spell,3A,Unit 2,教材黑体词条，可出拼写/默写,正式本
+350,run,run,A 教材黑体词条收录,run,3A,Unit 6,黑体,runny(6A Unit 5),—,,已学可拼写,can_spell,3A,Unit 6,教材黑体词条，可出拼写/默写,正式本
+351,sad,sad,A 教材黑体词条收录,sad,4B,Unit 2,黑体,,—,,已学可拼写,can_spell,4B,Unit 2,教材黑体词条，可出拼写/默写,正式本
+352,safe,safe,A 教材黑体词条收录,safe,4B,Unit 1,黑体,,—,,已学可拼写,can_spell,4B,Unit 1,教材黑体词条，可出拼写/默写,正式本
+353,say,say,A 教材黑体词条收录,say,3A,Welcome,黑体,,—,,已学可拼写,can_spell,3A,Welcome,教材黑体词条，可出拼写/默写,正式本
+354,school,school,A 教材黑体词条收录,school,3A,Welcome,黑体,,—,,已学可拼写,can_spell,3A,Welcome,教材黑体词条，可出拼写/默写,正式本
+355,schoolbag,schoolbag,A 教材黑体词条收录,schoolbag,3A,Unit 2,黑体,,—,,已学可拼写,can_spell,3A,Unit 2,教材黑体词条，可出拼写/默写,正式本
+356,science,science,A 教材黑体词条收录,science,3B,Unit 6,黑体,science fiction(5B Unit 3),—,,已学可拼写,can_spell,3B,Unit 6,教材黑体词条，可出拼写/默写,正式本
+357,sea,sea,A 教材黑体词条收录,sea,4A,Unit 4,黑体,,—,,已学可拼写,can_spell,4A,Unit 4,教材黑体词条，可出拼写/默写,正式本
+358,season,season,A 教材黑体词条收录,season,4A,Unit 4,黑体,,—,,已学可拼写,can_spell,4A,Unit 4,教材黑体词条，可出拼写/默写,正式本
+359,see,see,A 教材黑体词条收录,see,3A,Unit 3,黑体,,—,,已学可拼写,can_spell,3A,Unit 3,教材黑体词条，可出拼写/默写,正式本
+360,sell,sell,A 教材黑体词条收录,sell,5A,Unit 4,黑体,,—,,已学可拼写,can_spell,5A,Unit 4,教材黑体词条，可出拼写/默写,正式本
+361,share,share,A 教材黑体词条收录,share,3A,Unit 6,黑体,,—,,已学可拼写,can_spell,3A,Unit 6,教材黑体词条，可出拼写/默写,正式本
+362,she,she,A 教材黑体词条收录,she,3A,Unit 1,黑体,,—,,已学可拼写,can_spell,3A,Unit 1,教材黑体词条，可出拼写/默写,正式本
+363,sheep (pl. sheep),sheep,E 8 册词表均未收录,,,,,,5B 起1次; 6A 起19次,2下,见过不考拼写,seen_not_spelling,5B,Plays,5B 剧本角色名 Sheep。维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,正式本
+364,ship,ship,A 教材黑体词条收录,ship,4A,Unit 5,黑体,,—,,已学可拼写,can_spell,4A,Unit 5,教材黑体词条，可出拼写/默写,正式本
+365,shirt,shirt,A 教材黑体词条收录,shirt,4B,Unit 6,黑体,,—,,已学可拼写,can_spell,4B,Unit 6,教材黑体词条，可出拼写/默写,正式本
+366,shoe,shoe,A 教材黑体词条收录,shoe,3B,Unit 1,黑体,,—,,已学可拼写,can_spell,3B,Unit 1,教材黑体词条，可出拼写/默写,正式本
+367,shop,shop,A 教材黑体词条收录,shop,5A,Unit 2,黑体,,—,,已学可拼写,can_spell,5A,Unit 2,教材黑体词条，可出拼写/默写,正式本
+368,short,short,A 教材黑体词条收录,short,3B,Unit 1,黑体,,—,,已学可拼写,can_spell,3B,Unit 1,教材黑体词条，可出拼写/默写,正式本
+369,shorts,shorts,A 教材黑体词条收录,shorts,4B,Unit 6,黑体,,—,,已学可拼写,can_spell,4B,Unit 6,教材黑体词条，可出拼写/默写,正式本
+370,should,should,A 教材黑体词条收录,should,4B,Unit 2,黑体,,—,,已学可拼写,can_spell,4B,Unit 2,教材黑体词条，可出拼写/默写,正式本
+371,show,show,A 教材黑体词条收录,show,3A,Unit 4,黑体,,—,,已学可拼写,can_spell,3A,Unit 4,教材黑体词条，可出拼写/默写,正式本
+372,sing,sing,A 教材黑体词条收录,sing,3A,Unit 1,黑体,,—,,已学可拼写,can_spell,3A,Unit 1,教材黑体词条，可出拼写/默写,正式本
+373,sister,sister,A 教材黑体词条收录,sister,3A,Unit 5,黑体,,—,,已学可拼写,can_spell,3A,Unit 5,教材黑体词条，可出拼写/默写,正式本
+374,sit,sit,A 教材黑体词条收录,sit,3A,Welcome,黑体,sit down(3A Welcome),—,,已学可拼写,can_spell,3A,Welcome,教材黑体词条，可出拼写/默写,正式本
+375,skirt,skirt,A 教材黑体词条收录,skirt,4B,Unit 6,黑体,,—,,已学可拼写,can_spell,4B,Unit 6,教材黑体词条，可出拼写/默写,正式本
+376,sleep,sleep,A 教材黑体词条收录,sleep,4B,Unit 4,黑体,sleepy(5A Unit 1),—,,已学可拼写,can_spell,4B,Unit 4,教材黑体词条，可出拼写/默写,正式本
+377,slow,slow,A 教材黑体词条收录,slow,5A,Unit 1,黑体,slowly(4B Unit 3),—,,已学可拼写,can_spell,5A,Unit 1,教材黑体词条，可出拼写/默写,正式本
+378,small,small,A 教材黑体词条收录,small,3B,Unit 1,黑体,,—,,已学可拼写,can_spell,3B,Unit 1,教材黑体词条，可出拼写/默写,正式本
+379,snow,snow,A 教材黑体词条收录,snow,4A,Unit 3,黑体,snowy(3B Unit 2),—,,已学可拼写,can_spell,4A,Unit 3,教材黑体词条，可出拼写/默写,正式本
+380,so,so,A 教材黑体词条收录,so,3A,Unit 3,黑体,,—,,已学可拼写,can_spell,3A,Unit 3,教材黑体词条，可出拼写/默写,正式本
+381,sock,sock,E 8 册词表均未收录,,,,,,4B 起1次,,见过不考拼写,seen_not_spelling,4B,Unit 6,4B Unit 6  wearing socks。维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,正式本
+382,some,some,A 教材黑体词条收录,some,3B,Unit 6,黑体,,—,,已学可拼写,can_spell,3B,Unit 6,教材黑体词条，可出拼写/默写,正式本
+383,sometimes,sometimes,A 教材黑体词条收录,sometimes,4A,Unit 2,黑体,,—,,已学可拼写,can_spell,4A,Unit 2,教材黑体词条，可出拼写/默写,正式本
+384,song,song,A 教材黑体词条收录,song,3A,Unit 1,黑体,,—,,已学可拼写,can_spell,3A,Unit 1,教材黑体词条，可出拼写/默写,正式本
+385,sorry,sorry,E 8 册词表均未收录,,,,,,3A 起1次; 3B 起3次; 4B 起3次; 5A 起2次; 5B 起1次; 6A 起2次; 6B 起2次,1下、2下,见过不考拼写,seen_not_spelling,3A,Plays,3A 剧本（Goldilocks）I’m sorry。维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,正式本
+386,soup,soup,A 教材黑体词条收录,soup,5A,Unit 1,黑体,,—,,已学可拼写,can_spell,5A,Unit 1,教材黑体词条，可出拼写/默写,正式本
+387,space,space,A 教材黑体词条收录,space,5A,Unit 5,黑体,,—,,已学可拼写,can_spell,5A,Unit 5,教材黑体词条，可出拼写/默写,正式本
+388,speak,speak,A 教材黑体词条收录,speak,6A,Unit 6,黑体,,—,,已学可拼写,can_spell,6A,Unit 6,教材黑体词条，可出拼写/默写,正式本
+389,sport,sport,A 教材黑体词条收录,sport,4A,Unit 1,黑体,,—,,已学可拼写,can_spell,4A,Unit 1,教材黑体词条，可出拼写/默写,正式本
+390,spring,spring,A 教材黑体词条收录,spring,4A,Unit 4,黑体,,—,,已学可拼写,can_spell,4A,Unit 4,教材黑体词条，可出拼写/默写,正式本
+391,stand,stand,A 教材黑体词条收录,stand,3A,Welcome,黑体,stand up(3A Welcome),—,,已学可拼写,can_spell,3A,Welcome,教材黑体词条，可出拼写/默写,正式本
+392,star,star,A 教材黑体词条收录,star,4A,Unit 1,黑体,,—,,已学可拼写,can_spell,4A,Unit 1,教材黑体词条，可出拼写/默写,正式本
+393,stop,stop,A 教材黑体词条收录,stop,3B,Unit 2,黑体,,—,,已学可拼写,can_spell,3B,Unit 2,教材黑体词条，可出拼写/默写,正式本
+394,story,story,A 教材黑体词条收录,story,3A,Unit 5,黑体,,—,,已学可拼写,can_spell,3A,Unit 5,教材黑体词条，可出拼写/默写,正式本
+395,street,street,A 教材黑体词条收录,street,4B,Unit 2,黑体,,—,,已学可拼写,can_spell,4B,Unit 2,教材黑体词条，可出拼写/默写,正式本
+396,strong,strong,A 教材黑体词条收录,strong,3B,Unit 1,黑体,,—,,已学可拼写,can_spell,3B,Unit 1,教材黑体词条，可出拼写/默写,正式本
+397,student,student,A 教材黑体词条收录,student,4B,Unit 5,黑体,,—,,已学可拼写,can_spell,4B,Unit 5,教材黑体词条，可出拼写/默写,正式本
+398,study,study,A 教材黑体词条收录,study,3B,Unit 4,黑体,,—,,已学可拼写,can_spell,3B,Unit 4,教材黑体词条，可出拼写/默写,正式本
+399,subject,subject,A 教材黑体词条收录,subject,3B,Unit 6,黑体,,—,,已学可拼写,can_spell,3B,Unit 6,教材黑体词条，可出拼写/默写,正式本
+400,summer,summer,A 教材黑体词条收录,summer,4A,Unit 4,黑体,summer camp(5B Unit 1),—,,已学可拼写,can_spell,4A,Unit 4,教材黑体词条，可出拼写/默写,正式本
+401,sun,sun,A 教材黑体词条收录,sun,3A,Unit 6,黑体,,—,,已学可拼写,can_spell,3A,Unit 6,教材黑体词条，可出拼写/默写,正式本
+402,sunny,sunny,A 教材黑体词条收录,sunny,4A,Unit 3,黑体,,—,,已学可拼写,can_spell,4A,Unit 3,教材黑体词条，可出拼写/默写,正式本
+403,supermarket,supermarket,A 教材黑体词条收录,supermarket,4A,Unit 6,黑体,,—,,已学可拼写,can_spell,4A,Unit 6,教材黑体词条，可出拼写/默写,正式本
+404,sure,sure,A 教材黑体词条收录,sure,3B,Unit 6,黑体,,—,,已学可拼写,can_spell,3B,Unit 6,教材黑体词条，可出拼写/默写,正式本
+405,sweater,sweater,A 教材黑体词条收录,sweater,4B,Unit 6,黑体,,—,,已学可拼写,can_spell,4B,Unit 6,教材黑体词条，可出拼写/默写,正式本
+406,sweep,sweep,A 教材黑体词条收录,sweep,4A,Unit 2,黑体,,—,,已学可拼写,can_spell,4A,Unit 2,教材黑体词条，可出拼写/默写,正式本
+407,swim,swim,A 教材黑体词条收录,swim,3B,Unit 4,黑体,,—,,已学可拼写,can_spell,3B,Unit 4,教材黑体词条，可出拼写/默写,正式本
+408,table,table,A 教材黑体词条收录,table,3A,Unit 6,黑体,,—,,已学可拼写,can_spell,3A,Unit 6,教材黑体词条，可出拼写/默写,正式本
+409,tail,tail,A 教材黑体词条收录,tail,6B,Unit 3,黑体,,—,,已学可拼写,can_spell,6B,Unit 3,教材黑体词条，可出拼写/默写,早期版/待正式本核对
+410,take,take,D 只出现在词表的词组/子词条中,take care of sb / sth,3A,Unit 2,非黑体,take off(5A Unit 2),3A 起6次; 4A 起11次; 4B 起8次; 5A 起22次; 5B 起11次; 6A 起22次; 6B 起21次,,见过不考拼写,seen_not_spelling,3A,Unit 2,只出现在词组/子词条中，不考该词拼写,正式本
+411,talk,talk,A 教材黑体词条收录,talk,3B,Unit 2,黑体,,—,,已学可拼写,can_spell,3B,Unit 2,教材黑体词条，可出拼写/默写,正式本
+412,tall,tall,A 教材黑体词条收录,tall,3B,Unit 1,黑体,,—,,已学可拼写,can_spell,3B,Unit 1,教材黑体词条，可出拼写/默写,正式本
+413,taxi,taxi,A 教材黑体词条收录,taxi,4B,Unit 1,黑体,,—,,已学可拼写,can_spell,4B,Unit 1,教材黑体词条，可出拼写/默写,正式本
+414,tea,tea,A 教材黑体词条收录,tea,3B,Unit 3,黑体,afternoon tea(3B Unit 3),—,,已学可拼写,can_spell,3B,Unit 3,教材黑体词条，可出拼写/默写,正式本
+415,teacher,teacher,A 教材黑体词条收录,teacher,4A,Unit 3,黑体,,—,,已学可拼写,can_spell,4A,Unit 3,教材黑体词条，可出拼写/默写,正式本
+416,tell,tell,A 教材黑体词条收录,tell,3B,Unit 5,黑体,,—,,已学可拼写,can_spell,3B,Unit 5,教材黑体词条，可出拼写/默写,正式本
+417,thank,thank,A 教材黑体词条收录,thank,3A,Unit 1,黑体,,—,,已学可拼写,can_spell,3A,Unit 1,教材黑体词条，可出拼写/默写,正式本
+418,that,that,A 教材黑体词条收录,that,3A,Unit 2,黑体,,—,,已学可拼写,can_spell,3A,Unit 2,教材黑体词条，可出拼写/默写,正式本
+419,the,the,A 教材黑体词条收录,the,3A,Unit 1,黑体,,—,,已学可拼写,can_spell,3A,Unit 1,教材黑体词条，可出拼写/默写,正式本
+420,their,their,A 教材黑体词条收录,their,3A,Unit 6,黑体,,—,,已学可拼写,can_spell,3A,Unit 6,教材黑体词条，可出拼写/默写,正式本
+421,them,them,A 教材黑体词条收录,them,3B,Unit 1,黑体,,—,,已学可拼写,can_spell,3B,Unit 1,教材黑体词条，可出拼写/默写,正式本
+422,then,then,A 教材黑体词条收录,then,3B,Unit 3,黑体,,—,,已学可拼写,can_spell,3B,Unit 3,教材黑体词条，可出拼写/默写,正式本
+423,there,there,A 教材黑体词条收录,there,3A,Unit 2,黑体,,—,,已学可拼写,can_spell,3A,Unit 2,教材黑体词条，可出拼写/默写,正式本
+424,these,these,A 教材黑体词条收录,these,3B,Unit 4,黑体,,—,,已学可拼写,can_spell,3B,Unit 4,教材黑体词条，可出拼写/默写,正式本
+425,they,they,A 教材黑体词条收录,they,3A,Unit 1,黑体,,—,,已学可拼写,can_spell,3A,Unit 1,教材黑体词条，可出拼写/默写,正式本
+426,thin,thin,A 教材黑体词条收录,thin,4B,Unit 4,黑体,,—,,已学可拼写,can_spell,4B,Unit 4,教材黑体词条，可出拼写/默写,正式本
+427,think,think,A 教材黑体词条收录,think,3A,Unit 6,黑体,,—,,已学可拼写,can_spell,3A,Unit 6,教材黑体词条，可出拼写/默写,正式本
+428,this,this,A 教材黑体词条收录,this,3A,Unit 2,黑体,,—,,已学可拼写,can_spell,3A,Unit 2,教材黑体词条，可出拼写/默写,正式本
+429,those,those,E 8 册词表均未收录,,,,,,3B 起1次; 4B 起2次; 5A 起2次; 6B 起1次,,见过不考拼写,seen_not_spelling,3B,Plays,维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,正式本
+430,tidy,tidy,A 教材黑体词条收录,tidy,4A,Unit 2,黑体,,—,,已学可拼写,can_spell,4A,Unit 2,教材黑体词条，可出拼写/默写,正式本
+431,tiger,tiger,A 教材黑体词条收录,tiger,3B,Unit 1,黑体,,—,,已学可拼写,can_spell,3B,Unit 1,教材黑体词条，可出拼写/默写,正式本
+432,time,time,A 教材黑体词条收录,time,3B,Unit 3,黑体,,—,,已学可拼写,can_spell,3B,Unit 3,教材黑体词条，可出拼写/默写,正式本
+433,tired,tired,A 教材黑体词条收录,tired,4A,Unit 2,黑体,,—,,已学可拼写,can_spell,4A,Unit 2,教材黑体词条，可出拼写/默写,正式本
+434,to,to,A 教材黑体词条收录,to,3A,Welcome,黑体,to-do list(4A Unit 2),—,,已学可拼写,can_spell,3A,Welcome,教材黑体词条，可出拼写/默写,正式本
+435,today,today,A 教材黑体词条收录,today,3A,Unit 3,黑体,,—,,已学可拼写,can_spell,3A,Unit 3,教材黑体词条，可出拼写/默写,正式本
+436,toilet,toilet,A 教材黑体词条收录,toilet,6B,Unit 1,黑体,,—,,已学可拼写,can_spell,6B,Unit 1,教材黑体词条，可出拼写/默写,早期版/待正式本核对
+437,tomato,tomato,A 教材黑体词条收录,tomato,3B,Unit 3,黑体,,—,,已学可拼写,can_spell,3B,Unit 3,教材黑体词条，可出拼写/默写,正式本
+438,tomorrow,tomorrow,A 教材黑体词条收录,tomorrow,4A,Unit 6,黑体,,—,,已学可拼写,can_spell,4A,Unit 6,教材黑体词条，可出拼写/默写,正式本
+439,too,too,A 教材黑体词条收录,too,3A,Unit 1,黑体,,—,,已学可拼写,can_spell,3A,Unit 1,教材黑体词条，可出拼写/默写,正式本
+440,top,top,A 教材黑体词条收录,top,5A,Unit 4,黑体,,—,,已学可拼写,can_spell,5A,Unit 4,教材黑体词条，可出拼写/默写,正式本
+441,toy,toy,A 教材黑体词条收录,toy,3A,Unit 6,黑体,,—,,已学可拼写,can_spell,3A,Unit 6,教材黑体词条，可出拼写/默写,正式本
+442,train,train,A 教材黑体词条收录,train,4A,Unit 5,黑体,,—,,已学可拼写,can_spell,4A,Unit 5,教材黑体词条，可出拼写/默写,正式本
+443,travel,travel,A 教材黑体词条收录,travel,4A,Unit 5,黑体,traveller(6A Unit 3),—,,已学可拼写,can_spell,4A,Unit 5,教材黑体词条，可出拼写/默写,正式本
+444,tree,tree,A 教材黑体词条收录,tree,3B,Unit 3,黑体,,—,,已学可拼写,can_spell,3B,Unit 3,教材黑体词条，可出拼写/默写,正式本
+445,trousers,trousers,A 教材黑体词条收录,trousers,4B,Unit 6,黑体,,—,,已学可拼写,can_spell,4B,Unit 6,教材黑体词条，可出拼写/默写,正式本
+446,try,try,A 教材黑体词条收录,try,4A,Unit 1,黑体,,—,,已学可拼写,can_spell,4A,Unit 1,教材黑体词条，可出拼写/默写,正式本
+447,turn,turn,A 教材黑体词条收录,turn,4A,Unit 3,黑体,turn on(4A Unit 3); turn into(5A Unit 2),—,,已学可拼写,can_spell,4A,Unit 3,教材黑体词条，可出拼写/默写,正式本
+448,TV (=television),TV,B 教材词表收录，但为非黑体,TV,4A,Unit 3,非黑体,,3B 起1次; 4A 起1次; 5A 起2次; 6A 起4次; 6B 起1次,,见过不考拼写,seen_not_spelling,4A,Unit 3,教材词表为非黑体，只要求认读,正式本
+449,umbrella,umbrella,A 教材黑体词条收录,umbrella,3A,Unit 3,黑体,,—,,已学可拼写,can_spell,3A,Unit 3,教材黑体词条，可出拼写/默写,正式本
+450,uncle,uncle,A 教材黑体词条收录,uncle,4B,Unit 1,黑体,,—,,已学可拼写,can_spell,4B,Unit 1,教材黑体词条，可出拼写/默写,正式本
+451,under,under,A 教材黑体词条收录,under,3A,Unit 6,黑体,,—,,已学可拼写,can_spell,3A,Unit 6,教材黑体词条，可出拼写/默写,正式本
+452,up,up,D 只出现在词表的词组/子词条中,stand up,3A,Welcome,非黑体,grow up(3B Unit 4); give up(4A Unit 1); warm up(4A Unit 2),3A 第-1页起30次; 3B 起35次; 4A 起35次; 4B 起23次; 5A 起67次; 5B 起64次; 6A 起58次; 6B 起19次,2上、2下,见过不考拼写,seen_not_spelling,3A,Welcome,只出现在词组/子词条中，不考该词拼写,正式本
+453,us,us,A 教材黑体词条收录,let's = let us,3A,Unit 1,黑体,,—,,已学可拼写,can_spell,3A,Unit 1,教材黑体词条，可出拼写/默写,正式本
+454,use,use,A 教材黑体词条收录,use,4B,Unit 1,黑体,useful(5A Unit 2),—,,已学可拼写,can_spell,4B,Unit 1,教材黑体词条，可出拼写/默写,正式本
+455,vegetable,vegetable,A 教材黑体词条收录,vegetable,3B,Unit 3,黑体,,—,,已学可拼写,can_spell,3B,Unit 3,教材黑体词条，可出拼写/默写,正式本
+456,very,very,A 教材黑体词条收录,very,3B,Unit 3,黑体,very much(3B Unit 3),—,,已学可拼写,can_spell,3B,Unit 3,教材黑体词条，可出拼写/默写,正式本
+457,visit,visit,A 教材黑体词条收录,visit,3B,Unit 6,黑体,,—,,已学可拼写,can_spell,3B,Unit 6,教材黑体词条，可出拼写/默写,正式本
+458,wait,wait,E 8 册词表均未收录,,,,,,4A 起1次; 4B 起1次; 5A 起7次; 5B 起3次; 6A 起3次; 6B 起6次,2上,见过不考拼写,seen_not_spelling,4A,Unit 4,维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,正式本
+459,wake,wake,A 教材黑体词条收录,wake,6B,Unit 1,黑体,,—,,已学可拼写,can_spell,6B,Unit 1,教材黑体词条，可出拼写/默写,早期版/待正式本核对
+460,walk,walk,E 8 册词表均未收录,,,,,,3B 起3次; 4A 起5次; 4B 起1次; 5A 起8次; 5B 起7次; 6A 起6次; 6B 起6次,,见过不考拼写,seen_not_spelling,3B,Unit 5,维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,正式本
+461,wall,wall,A 教材黑体词条收录,wall,4A,Unit 2,黑体,,—,,已学可拼写,can_spell,4A,Unit 2,教材黑体词条，可出拼写/默写,正式本
+462,want,want,A 教材黑体词条收录,want,3A,Unit 3,黑体,,—,,已学可拼写,can_spell,3A,Unit 3,教材黑体词条，可出拼写/默写,正式本
+463,warm,warm,A 教材黑体词条收录,warm,4A,Unit 2,黑体,warm up(4A Unit 2),—,,已学可拼写,can_spell,4A,Unit 2,教材黑体词条，可出拼写/默写,正式本
+464,wash,wash,A 教材黑体词条收录,wash,4A,Unit 2,黑体,,—,,已学可拼写,can_spell,4A,Unit 2,教材黑体词条，可出拼写/默写,正式本
+465,watch,watch,A 教材黑体词条收录,watch,3B,Unit 4,黑体,,—,,已学可拼写,can_spell,3B,Unit 4,教材黑体词条，可出拼写/默写,正式本
+466,water,water,A 教材黑体词条收录,water,4A,Unit 2,黑体,,—,,已学可拼写,can_spell,4A,Unit 2,教材黑体词条，可出拼写/默写,正式本
+467,way,way,A 教材黑体词条收录,way,4A,Unit 5,黑体,,—,,已学可拼写,can_spell,4A,Unit 5,教材黑体词条，可出拼写/默写,正式本
+468,we,we,A 教材黑体词条收录,we,3A,Unit 1,黑体,,—,,已学可拼写,can_spell,3A,Unit 1,教材黑体词条，可出拼写/默写,正式本
+469,wear,wear,A 教材黑体词条收录,wear,4A,Unit 5,黑体,,—,,已学可拼写,can_spell,4A,Unit 5,教材黑体词条，可出拼写/默写,正式本
+470,weather,weather,A 教材黑体词条收录,weather,4A,Unit 3,黑体,,—,,已学可拼写,can_spell,4A,Unit 3,教材黑体词条，可出拼写/默写,正式本
+471,week,week,A 教材黑体词条收录,week,3B,Unit 3,黑体,,—,,已学可拼写,can_spell,3B,Unit 3,教材黑体词条，可出拼写/默写,正式本
+472,welcome,welcome,A 教材黑体词条收录,welcome,3A,Welcome,黑体,,—,,已学可拼写,can_spell,3A,Welcome,教材黑体词条，可出拼写/默写,正式本
+473,well,well,A 教材黑体词条收录,well,3B,Unit 2,黑体,,—,,已学可拼写,can_spell,3B,Unit 2,教材黑体词条，可出拼写/默写,正式本
+474,what,what,A 教材黑体词条收录,what,3A,Welcome,黑体,what about...(3B Unit 3),—,,已学可拼写,can_spell,3A,Welcome,教材黑体词条，可出拼写/默写,正式本
+475,when,when,A 教材黑体词条收录,when,3B,Unit 4,黑体,,—,,已学可拼写,can_spell,3B,Unit 4,教材黑体词条，可出拼写/默写,正式本
+476,where,where,A 教材黑体词条收录,where,3A,Unit 5,黑体,,—,,已学可拼写,can_spell,3A,Unit 5,教材黑体词条，可出拼写/默写,正式本
+477,which,which,A 教材黑体词条收录,which,3B,Unit 1,黑体,,—,,已学可拼写,can_spell,3B,Unit 1,教材黑体词条，可出拼写/默写,正式本
+478,white,white,A 教材黑体词条收录,white,3B,Unit 1,黑体,,—,,已学可拼写,can_spell,3B,Unit 1,教材黑体词条，可出拼写/默写,正式本
+479,who,who,A 教材黑体词条收录,who,3A,Unit 4,黑体,,—,,已学可拼写,can_spell,3A,Unit 4,教材黑体词条，可出拼写/默写,正式本
+480,whose,whose,A 教材黑体词条收录,whose,6B,Unit 4,黑体,,—,,已学可拼写,can_spell,6B,Unit 4,教材黑体词条，可出拼写/默写,早期版/待正式本核对
+481,why,why,A 教材黑体词条收录,why,3B,Unit 3,黑体,,—,,已学可拼写,can_spell,3B,Unit 3,教材黑体词条，可出拼写/默写,正式本
+482,will,will,A 教材黑体词条收录,will,4B,Unit 4,黑体,,—,,已学可拼写,can_spell,4B,Unit 4,教材黑体词条，可出拼写/默写,正式本
+483,win,win,A 教材黑体词条收录,win,4B,Unit 3,黑体,,—,,已学可拼写,can_spell,4B,Unit 3,教材黑体词条，可出拼写/默写,正式本
+484,window,window,A 教材黑体词条收录,window,6A,Unit 4,黑体,,—,,已学可拼写,can_spell,6A,Unit 4,教材黑体词条，可出拼写/默写,正式本
+485,windy,windy,A 教材黑体词条收录,windy,4A,Unit 3,黑体,,—,,已学可拼写,can_spell,4A,Unit 3,教材黑体词条，可出拼写/默写,正式本
+486,winter,winter,A 教材黑体词条收录,winter,4A,Unit 4,黑体,,—,,已学可拼写,can_spell,4A,Unit 4,教材黑体词条，可出拼写/默写,正式本
+487,wish,wish,A 教材黑体词条收录,wish,4A,Unit 6,黑体,,—,,已学可拼写,can_spell,4A,Unit 6,教材黑体词条，可出拼写/默写,正式本
+488,with,with,A 教材黑体词条收录,with,3A,Unit 1,黑体,,—,,已学可拼写,can_spell,3A,Unit 1,教材黑体词条，可出拼写/默写,正式本
+489,woman (pl. women),woman,A 教材黑体词条收录,woman,4A,Unit 6,黑体,,—,,已学可拼写,can_spell,4A,Unit 6,教材黑体词条，可出拼写/默写,正式本
+490,wonderful,wonderful,E 8 册词表均未收录,,,,,,4A 起3次; 5B 起4次; 6A 起10次; 6B 起3次,,见过不考拼写,seen_not_spelling,4A,Unit 2,维护者 2026-11-28 裁定：课标二级有、教材词表未收；按课文/剧本首次出现的单元算见过，可进阅读，不考拼写,正式本
+491,word,word,A 教材黑体词条收录,word,3B,Unit 1,黑体,,—,,已学可拼写,can_spell,3B,Unit 1,教材黑体词条，可出拼写/默写,正式本
+492,work,work,A 教材黑体词条收录,work,3B,Unit 2,黑体,,—,,已学可拼写,can_spell,3B,Unit 2,教材黑体词条，可出拼写/默写,正式本
+493,worker,worker,A 教材黑体词条收录,worker,4B,Unit 1,黑体,,—,,已学可拼写,can_spell,4B,Unit 1,教材黑体词条，可出拼写/默写,正式本
+494,world,world,A 教材黑体词条收录,world,3A,Unit 3,黑体,,—,,已学可拼写,can_spell,3A,Unit 3,教材黑体词条，可出拼写/默写,正式本
+495,worry,worry,A 教材黑体词条收录,worry,3A,Unit 5,黑体,worried(4B Unit 2),—,,已学可拼写,can_spell,3A,Unit 5,教材黑体词条，可出拼写/默写,正式本
+496,write,write,A 教材黑体词条收录,write,3A,Welcome,黑体,writer(4B Unit 1),—,,已学可拼写,can_spell,3A,Welcome,教材黑体词条，可出拼写/默写,正式本
+497,wrong,wrong,A 教材黑体词条收录,wrong,4B,Unit 6,黑体,,—,,已学可拼写,can_spell,4B,Unit 6,教材黑体词条，可出拼写/默写,正式本
+498,year,year,A 教材黑体词条收录,year,4A,Unit 1,黑体,,—,,已学可拼写,can_spell,4A,Unit 1,教材黑体词条，可出拼写/默写,正式本
+499,yellow,yellow,A 教材黑体词条收录,yellow,3A,Unit 3,黑体,,—,,已学可拼写,can_spell,3A,Unit 3,教材黑体词条，可出拼写/默写,正式本
+500,yes,yes,A 教材黑体词条收录,yes,3A,Unit 2,黑体,,—,,已学可拼写,can_spell,3A,Unit 2,教材黑体词条，可出拼写/默写,正式本
+501,yesterday,yesterday,A 教材黑体词条收录,yesterday,5B,Unit 2,黑体,,—,,已学可拼写,can_spell,5B,Unit 2,教材黑体词条，可出拼写/默写,正式本
+502,you,you,A 教材黑体词条收录,you,3A,Unit 1,黑体,,—,,已学可拼写,can_spell,3A,Unit 1,教材黑体词条，可出拼写/默写,正式本
+503,young,young,A 教材黑体词条收录,young,6A,Unit 3,黑体,,—,,已学可拼写,can_spell,6A,Unit 3,教材黑体词条，可出拼写/默写,正式本
+504,your,your,A 教材黑体词条收录,your,3A,Welcome,黑体,,—,,已学可拼写,can_spell,3A,Welcome,教材黑体词条，可出拼写/默写,正式本
+505,zoo,zoo,A 教材黑体词条收录,zoo,3B,Unit 1,黑体,,—,,已学可拼写,can_spell,3B,Unit 1,教材黑体词条，可出拼写/默写,正式本

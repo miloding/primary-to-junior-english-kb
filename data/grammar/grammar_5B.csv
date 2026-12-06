@@ -1,0 +1,28 @@
+﻿grammar_id,book,unit,语法点,核心句型,要求层级,来源板块,先修(prerequisite),出题提示,edition_status
+5B-U1-1,5B,Unit 1,一般过去时 be 动词 was / were,I / He / It was…. We / They were….,核心,In focus + Tips,3A-U1-1,本套书一般过去时起点；was/were 与主语一致,正式本
+5B-U1-2,5B,Unit 1,was / were 否定 wasn't / weren't / was not,… was not …. / We were not + 形容词/短语 + ….,核心,In focus / Speed up,5B-U1-1,,正式本
+5B-U1-3,5B,Unit 1,could 表示过去能力（感知）,We could + 动词原形.,感知,Start up,4A-U1-1,could 为本单元词表词,正式本
+5B-U1-4,5B,Unit 1,实义动词过去式（感知：规则 + 不规则）,主语 + 动词过去式. / 主语 + didn't + 动词原形 + …. / 主语 + learnt to + 动词原形.,感知(预习 U2),Start up / In focus 活动3 / Speed up,5B-U1-1,didn't + 动词原形初步感知,正式本
+5B-U1-5,5B,Unit 1,过去时间状语 last year / yesterday / at age…,last year / yesterday / last week,核心,In focus / Wrap up,5B-U1-1,,正式本
+5B-U2-1,5B,Unit 2,一般过去时实义动词：规则变化 +ed / 辅音+y → ied,hurry → hurried; wait → waited; slow → slowed,核心,In focus + Tips,5B-U1-4,+ed 规则：直接加 / 去 e 加 d / 辅音+y 变 i 加 ed / 双写,正式本
+5B-U2-2,5B,Unit 2,一般过去时不规则动词,say → said; go → went; see → saw; come → came,核心,In focus + Tips,5B-U2-1,不规则动词表需要专门记忆,正式本
+5B-U2-3,5B,Unit 2,特殊疑问句 Where did you go? / What did … do?,Where / What did + 主语 + 动词原形?,核心(感知→U3/U4 强化),Start up / In focus 活动4,5B-U2-1,did 后动词还原,正式本
+5B-U2-4,5B,Unit 2,过去时间状语 yesterday / last Sunday,"Yesterday, 主语 + 过去式 + …. / Last + 时间名词, 主语 + 过去式 + ….",核心,In focus 活动4,5B-U1-5,,正式本
+5B-U2-5,5B,Unit 2,一般现在时 vs 一般过去时（诗歌中对比，感知）,The + 名词 + (that) + 主语 + 动词 + is….,感知,Speed up,5B-U2-2,cutest 最高级首次感知（6A U3 系统学）,正式本
+5B-U3-1,5B,Unit 3,"一般过去时一般疑问句 Did you…? — Yes, I did. / No, I didn't.","Did you + 动词原形? — Yes, we did. / No, I didn't.",核心,In focus + Wrap up,5B-U2-3; 3B-U3-2,Do you…? → Did you…? 对比转换,正式本
+5B-U3-2,5B,Unit 3,"Were there…? — No, there weren't. / Was there…?","Were there + 复数? — Yes, there were. / No, there weren't.",核心,In focus + Wrap up,4B-U5-2; 5B-U1-1,There be 的过去式,正式本
+5B-U3-3,5B,Unit 3,一般过去时叙述（书评）,Mary was…. She lost…. She found….,复现,Speed up,5B-U2-2,,正式本
+5B-U3-4,5B,Unit 3,一般现在时 vs 一般过去时（对比）,It comes every week. / Our library only came once a month.,核心(对比),Start up,5B-U3-1; 4B-U1-2,时间状语决定时态,正式本
+5B-U4-1,5B,Unit 4,一般过去时特殊疑问句 What / How / When did…?,What did + 主语 + 动词原形…? / How did…?,核心,In focus,5B-U3-1,,正式本
+5B-U4-2,5B,Unit 4,不规则过去式（续）,eat → ate; bring → brought; find → found; buy → bought; dig → dug,核心,Start up / Speed up,5B-U2-2,,正式本
+5B-U4-3,5B,Unit 4,… years ago / at that time / from the … Dynasty,"over 1,000 years ago / at that time",核心,Start up,5B-U1-5,ago 为本单元黑体词,正式本
+5B-U4-4,5B,Unit 4,一般现在时陈述客观事实（感知）,It looks (just) like + 名词. / No one + 动词-s + ….,感知,Start up,4B-U5-4,,正式本
+5B-U5-1,5B,Unit 5,一般过去时问答综合 Where did you put it? — I put it on….,Where did you put + 物? — I put it + 介词短语.,核心,In focus,5B-U4-1,put 过去式不变——易错点,正式本
+5B-U5-2,5B,Unit 5,Where was it? — It was on….,Where was it? — It was on + 名词.,核心,In focus,5B-U1-1; 3A-U6-1,,正式本
+5B-U5-3,5B,Unit 5,"Did you see…? — No, I didn't.","Did you see + 宾格代词? — No, I didn't.",核心,In focus,5B-U3-1,,正式本
+5B-U5-4,5B,Unit 5,现在进行时 / 一般过去时 / 一般现在时在同一语篇中,What are you doing? — I'm looking for…. / I can't find….,复现,Start up,4B-U2-1; 5B-U5-1,时态综合辨析,正式本
+5B-U5-5,5B,Unit 5,"副词 carefully / 过去式 stole, came, showed（叙述）",I looked around the house carefully.,核心(复现),In focus 活动3 / Speed up,5A-U1-5,,正式本
+5B-U6-1,5B,Unit 6,一般现在时与一般过去时对比（变化）,It took… in the past. But now it takes…. （过去 vs 现在对比）,核心,In focus,5B-U3-4,then / in the past ↔ now,正式本
+5B-U6-2,5B,Unit 6,一般过去时叙述行程 left / got / had / told,We left Beijing in the morning and got to Xi'an in time for….,核心,In focus,5B-U2-2,leave → left; get → got; have → had; tell → told,正式本
+5B-U6-3,5B,Unit 6,be going to（复现）/ 书信格式,We are going to + 地点 / 动词 + 时间.,复现,Start up,5A-U4-1,一封信里三种时态并存,正式本
+5B-U6-4,5B,Unit 6,一般过去时人物故事 gave up / moved / broke,主语 + gave up / moved / broke + …. （一般过去时人物故事）,复现,Speed up,5B-U4-2,,正式本

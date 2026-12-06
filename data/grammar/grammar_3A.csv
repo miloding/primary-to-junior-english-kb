@@ -1,0 +1,37 @@
+﻿grammar_id,book,unit,语法点,核心句型,要求层级,来源板块,先修(prerequisite),出题提示,edition_status
+3A-W-1,3A,Welcome,问候与道别,Hi! / Hello! / Good morning! / Goodbye. / Have a nice day!,核心(交际用语),Welcome 页面,—,情景交际选择/连线；不考语法形式,正式本
+3A-W-2,3A,Welcome,I'm + 名字；询问姓名 What's your name?,I'm…. / My name is…. / What's your name?,核心,Welcome 页面,—,I'm = I am 此时只作整体感知；My/your 物主代词首次出现,正式本
+3A-W-3,3A,Welcome,课堂指令（祈使句，动词原形开头）,Stand up! / Sit down! / Open your book! / Close your book!,感知,Welcome 页面,—,"图文匹配/听做；不要求说出""祈使句""术语",正式本
+3A-U1-1,3A,Unit 1,人称代词主格 I / he / she / we + be 动词（am / is / are）,I'm…. / He's…. / She's…. / We're….,核心,In focus + Tips + Check it,3A-W-2,"he/she 区分（看图选 He's/She's）；be 动词与主语搭配 I-am, he/she-is, we-are",正式本
+3A-U1-2,3A,Unit 1,be 动词缩写形式,I'm = I am; She's = She is; He's = He is; We're = We are,核心,Tips,3A-U1-1,缩写与完整形式互换（连线/填空）,正式本
+3A-U1-3,3A,Unit 1,用 be 动词表达年龄,I'm + 数字. / She's + 数字.,核心,Start up / Speed up,3A-U1-1,数字此时只学到 nine（Unit 4 才系统学 1–12），出题可用 nine 或已学数字,正式本
+3A-U1-4,3A,Unit 1,be from 表示来自,We're from + 地点.,感知,Start up / Fuel up,3A-U1-1,the UK / the US 为专有名词,正式本
+3A-U1-5,3A,Unit 1,Let's + 动词原形（提议）,Let's play. / Let's be friends! / Let's help.,感知(高频),Get ready 歌曲 / Speed up,3A-W-3,后接动词原形；Unit 3/6 继续高频出现,正式本
+3A-U1-6,3A,Unit 1,副词 too（也，句末）,"…, too.",感知,Start up,3A-U1-1,"Unit 2 Is it a + 名词, too? 再现",正式本
+3A-U1-7,3A,Unit 1,交际用语：Nice to meet you. / Here you are. / Thank you.,Nice to meet you. / Here you are. — Thank you.,核心(交际用语),Get ready / Speed up,3A-W-1,情景交际,正式本
+3A-U2-1,3A,Unit 2,特殊疑问句 What's this / that? 及回答 It's a / an + 名词,What's this? — It's a book. / What's that? — It's an eraser.,核心,In focus + Check it,3A-W-2,this(近)/that(远)看图选择；It's = It is,正式本
+3A-U2-2,3A,Unit 2,不定冠词 a / an,a + 辅音开头名词；an + 元音开头名词,核心,Speed up / Hit it big,3A-U2-1,an 只出现在 eraser（以及 Unit 6 的 an apple）；出题词汇限 an eraser / an apple / an umbrella(U3),正式本
+3A-U2-3,3A,Unit 2,一般疑问句 Is it…? 及肯定/否定回答,"Is it a…? — Yes, it is. / No, it isn't.",核心,In focus + Check it,3A-U2-1,isn't = is not；回答必须用 it（不用 this）,正式本
+3A-U2-4,3A,Unit 2,Is this your…? 及物主代词 my / your,"Is this your + 名词? — Yes, it is. / No, it isn't. It's my + 名词.",感知→核心,Speed up,3A-U2-3; 3A-W-2,问句用 this，答句用 it,正式本
+3A-U2-5,3A,Unit 2,祈使句 Look at…! / Take care of…! / Come back!,Look at + 名词! / Take care of your….,感知,Speed up / Fuel up,3A-W-3,please 礼貌用语,正式本
+3A-U3-1,3A,Unit 3,询问颜色 What colour is it? — It's + 颜色,What colour is it? — It's red.,核心,In focus + Check it,3A-U2-1,重点对比：It's red.（形容词，不加 a）vs It's a pen.（名词，加 a）——经典易错点,正式本
+3A-U3-3,3A,Unit 3,want + 名词（想要）,I want a + 名词.,感知,Start up,3A-U2-2,第一人称单数，不涉及三单,正式本
+3A-U3-4,3A,Unit 3,情态动词 can 初步感知（Can you…? / can see）,Can you + 动词原形? / What colours can you + 动词原形?,感知,Start up / Speed up,3A-U2-1,四上 Unit 1 才把 can/can't 作为核心语法（见教参 Scope and sequence）,正式本
+3A-U3-5,3A,Unit 3,名词复数感知（colours）/ So many…!,So many colours!,感知,Speed up,—,为 Unit 4 How many + 复数 铺垫,正式本
+3A-U4-1,3A,Unit 4,询问数量 How many + 可数名词复数? 及回答,How many + 复数名词? — One / Two… / Twelve. (Only one + 单数!),核心,In focus + Check it,3A-U3-5,How many 后必须用复数；回答 one 时名词用单数,正式本
+3A-U4-2,3A,Unit 4,名词单数变复数（加 -s；baby→babies）,pencil→pencils；egg→eggs；baby→babies,核心,Speed up / Start up,3A-U4-1,本册只出现规则变化：+s，以及 baby→babies；不考 -es / 不规则,正式本
+3A-U4-3,3A,Unit 4,基数词 1–12,one … twelve,核心,Get ready + Check it,3A-U1-3,数字单词拼写；与阿拉伯数字匹配,正式本
+3A-U4-4,3A,Unit 4,Who can…? / Let me…（感知）,Who can + 动词原形…? / Let me + 动词原形 + ….,感知,Start up / Speed up,3A-U3-4,不作核心考点,正式本
+3A-U4-5,3A,Unit 4,This is a…（介绍物品）,This is a + 名词.,复现,Start up,3A-U2-1,与 U5 This is my… 衔接,正式本
+3A-U5-1,3A,Unit 5,指示代词 this / that 介绍人物,This is my…. / That is my…. (That's = That is),核心,In focus + Check it,3A-U2-1; 3A-U4-5,this 近 / that 远；Unit 2 用于物，Unit 5 用于人,正式本
+3A-U5-2,3A,Unit 5,询问人物 Who is this / that?,Who is that? — That is my grandma. / Who's this?,核心,In focus + Check it,3A-U5-1,对比：What's this?（问物） vs Who's this?（问人）——重点辨析,正式本
+3A-U5-3,3A,Unit 5,He is / She is + 家庭成员,He is my…. / She is my….,核心(复现),Speed up 活动2,3A-U1-1,he/she 与家庭成员性别对应,正式本
+3A-U5-4,3A,Unit 5,否定祈使句 Don't…! / 感知 We can help.,Don't worry! / We can help!,感知,Speed up,3A-W-3; 3A-U3-4,,正式本
+3A-U5-5,3A,Unit 5,Where's…? It's in…（提前感知）,Where's + 名词? — It's in + 介词短语.,感知(预习 U6),Fuel up 韵句,3A-U2-1,Unit 6 核心句型的提前出现,正式本
+3A-U5-6,3A,Unit 5,I love…（动词 love + 宾语）,I love my family. / I love you.,感知,Speed up / Hit it big,3A-U3-3,,正式本
+3A-U6-1,3A,Unit 6,询问位置 Where is / Where's…? 及回答,Where's + 物/人? — It's / She's / He's in / on / under the….,核心,In focus + Check it,3A-U5-5; 3A-U1-1,回答时用代词 it / he / she 替代主语（人称代词指代练习）,正式本
+3A-U6-2,3A,Unit 6,方位介词 in / on / under + the + 名词,in the box / on the chair / under the bed,核心,In focus,3A-U6-1,看图选介词；注意介词后名词前用 the,正式本
+3A-U6-3,3A,Unit 6,名词所有格 's（感知）,Susu's toy / Bobo's first balloon / Amy's schoolbag,感知,散见各单元,3A-U2-4,注意区分 's = is（She's）与所有格 's（Susu's）,正式本
+3A-U6-4,3A,Unit 6,Where are…?（复数感知）/ 形容词作定语 the black cat,Where are the + 复数名词? — The + 形容词 + 名词 + is on the + 名词.,感知,Start up 活动3,3A-U4-2; 3A-U3-1,are 与复数；颜色词作定语,正式本
+3A-U6-5,3A,Unit 6,祈使句 Put … in the…,Put + 物 + in the + 房间.,感知,Speed up 活动2,3A-W-3; 3A-U6-2,,正式本
+3A-U6-6,3A,Unit 6,物主代词 our / their（感知）,This is our / their + 名词. / our / their + 形容词 + 名词,感知,Speed up,3A-U2-4,物主代词体系：my / your / our / their（his / her 本册未作为词表词出现）,正式本
