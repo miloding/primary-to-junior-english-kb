@@ -1,0 +1,9 @@
+﻿book,unit_id,unit,title,vocab_entries,bold_core,words,phrases,proper_nouns,abbr,grammar_topic,pronunciation_focus,vocab_topic,order_key,vocab_from_primary_list,source_status,edition_status
+7B,7B-U1,Unit 1,Animal Friends,48,30,34,10,4,0,Wh- questions; Adjectives; Plurals,"a/eɪ/, /æ/; ai/eɪ/; ay/eɪ/; al/ɔː/; aw/ɔː/; Unstressed words",,110,22,native_text,正式本
+7B,7B-U2,Unit 2,"No Rules, No Order",59,38,41,13,4,1,Imperatives; Modal verbs,"e/iː/, /e/; ea/iː/, /e/; ee/iː/; ear/ɪə/, /eə/; Sentence stress (1)",,111,20,native_text,正式本
+7B,7B-U3,Unit 3,Keep Fit,55,36,45,9,1,0,Possessive pronouns; Adverbs of frequency,"i/aɪ/, /ɪ/; ie/aɪ/, /iː/; y/aɪ/, /i/, /j/; Stress patterns",,112,9,native_text,正式本
+7B,7B-U4,Unit 4,Eat Well,60,48,48,10,2,0,Alternative questions; …,"o/əʊ/, /ɒ/, /ʌ/; oa/əʊ/; oo/uː/, /ʊ/; ou/aʊ/; ow/əʊ/, /aʊ/",,113,11,native_text,正式本
+7B,7B-U5,Unit 5,Here and Now,64,33,40,16,7,1,Present continuous tense (1),"u/juː/, /uː/, /ʌ/; Sentence stress (2)",,114,16,native_text,正式本
+7B,7B-U6,Unit 6,Rain or Shine,62,37,43,14,5,0,Present continuous tense (2),"ar/ɑː/; er/ɜː/; ir/ɜː/; or/ɔː/, /ɜː/; ur/ɜː/; Rhythm",,115,20,native_text,正式本
+7B,7B-U7,Unit 7,A Day to Remember,52,35,44,8,0,0,Simple past tense (1),"c/k/, /s/; ck/k/; g/ɡ/, /dʒ/; x/ks/; Contractions in negative forms",,116,10,native_text,正式本
+7B,7B-U8,Unit 8,Once upon a Time,65,35,45,19,1,0,Simple past tense (2),"ch/tʃ/; ph/f/; sh/ʃ/; th/θ/, /ð/; wh/w/, /h/; Assimilation",,117,6,native_text,正式本

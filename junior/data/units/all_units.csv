@@ -1,0 +1,48 @@
+﻿book,unit_id,unit,title,vocab_entries,bold_core,words,phrases,proper_nouns,abbr,grammar_topic,pronunciation_focus,vocab_topic,order_key,vocab_from_primary_list,source_status,edition_status
+7A,7A-S1,Starter Unit 1,Hello!,21,7,9,1,6,5,,26 letters,,100,45,native_text,正式本
+7A,7A-S2,Starter Unit 2,Keep Tidy!,5,4,4,1,0,0,,"a, e, i, o, u (1)",,101,50,native_text,正式本
+7A,7A-S3,Starter Unit 3,Welcome!,9,7,8,1,0,0,,"a, e, i, o, u (2)",,102,39,native_text,正式本
+7A,7A-U1,Unit 1,You and Me,47,16,19,12,14,2,Simple present tense (be); Subject pronouns,"/iː/, /ɪ/; /e/, /æ/; Contractions",,103,50,native_text,正式本
+7A,7A-U2,Unit 2,We’re Family!,41,16,19,10,12,0,Simple present tense (do); Possessive (’s),"/ɜː/, /ə/; /ʌ/, /ɑː/; Word stress (1)",,104,48,native_text,正式本
+7A,7A-U3,Unit 3,My School,44,28,30,13,1,0,There be structure; Prepositions of position,"/ɔː/, /ɒ/; /uː/, /ʊ/; Word stress (2)",,105,29,native_text,正式本
+7A,7A-U4,Unit 4,My Favourite Subject,35,23,22,6,4,3,"Conjunctions (and, but, because)","/eɪ/, /aɪ/, /ɔɪ/; /əʊ/, /aʊ/; /ɪə/, /eə/, /ʊə/; Linking",,106,24,native_text,正式本
+7A,7A-U5,Unit 5,Fun Clubs,40,26,28,8,4,0,… (can),"/p/, /b/; /t/, /d/; /k/, /ɡ/; /f/, /v/; Incomplete plosion",,107,21,native_text,正式本
+7A,7A-U6,Unit 6,A Day in the Life,44,25,29,11,4,0,Time expressions; Wh- questions,"/s/, /z/; /ʃ/, /ʒ/; /tʃ/, /dʒ/; /θ/, /ð/; Sentence stress",,108,15,native_text,正式本
+7A,7A-U7,Unit 7,Happy Birthday!,43,30,31,5,7,0,Ordinal numbers; Wh- questions review,"/h/, /r/, /l/, /m/, /n/, /ŋ/, /w/, /j/; Intonation",,109,22,native_text,正式本
+7B,7B-U1,Unit 1,Animal Friends,48,30,34,10,4,0,Wh- questions; Adjectives; Plurals,"a/eɪ/, /æ/; ai/eɪ/; ay/eɪ/; al/ɔː/; aw/ɔː/; Unstressed words",,110,22,native_text,正式本
+7B,7B-U2,Unit 2,"No Rules, No Order",59,38,41,13,4,1,Imperatives; Modal verbs,"e/iː/, /e/; ea/iː/, /e/; ee/iː/; ear/ɪə/, /eə/; Sentence stress (1)",,111,20,native_text,正式本
+7B,7B-U3,Unit 3,Keep Fit,55,36,45,9,1,0,Possessive pronouns; Adverbs of frequency,"i/aɪ/, /ɪ/; ie/aɪ/, /iː/; y/aɪ/, /i/, /j/; Stress patterns",,112,9,native_text,正式本
+7B,7B-U4,Unit 4,Eat Well,60,48,48,10,2,0,Alternative questions; …,"o/əʊ/, /ɒ/, /ʌ/; oa/əʊ/; oo/uː/, /ʊ/; ou/aʊ/; ow/əʊ/, /aʊ/",,113,11,native_text,正式本
+7B,7B-U5,Unit 5,Here and Now,64,33,40,16,7,1,Present continuous tense (1),"u/juː/, /uː/, /ʌ/; Sentence stress (2)",,114,16,native_text,正式本
+7B,7B-U6,Unit 6,Rain or Shine,62,37,43,14,5,0,Present continuous tense (2),"ar/ɑː/; er/ɜː/; ir/ɜː/; or/ɔː/, /ɜː/; ur/ɜː/; Rhythm",,115,20,native_text,正式本
+7B,7B-U7,Unit 7,A Day to Remember,52,35,44,8,0,0,Simple past tense (1),"c/k/, /s/; ck/k/; g/ɡ/, /dʒ/; x/ks/; Contractions in negative forms",,116,10,native_text,正式本
+7B,7B-U8,Unit 8,Once upon a Time,65,35,45,19,1,0,Simple past tense (2),"ch/tʃ/; ph/f/; sh/ʃ/; th/θ/, /ð/; wh/w/, /h/; Assimilation",,117,6,native_text,正式本
+8A,8A-U1,Unit 1,Happy Holiday,77,45,55,10,12,0,Indefinite pronouns; …,"/iː/, /ɪ/, /i/, /e/, /æ/; rhythm",Words related to holiday,118,7,native_text,正式本
+8A,8A-U2,Unit 2,Home Sweet Home,62,41,49,13,0,0,Can / …,"/ɔː/, /ɒ/, /uː/, /ʊ/, /ɑː/, /ʌ/; Sense groups and pauses",Words related to home,119,8,native_text,正式本
+8A,8A-U3,Unit 3,Same or Different?,75,44,54,11,8,2,Comparatives with -(i)er and more; as ... as,"/ɜː/, /ə/; intonation",Words related to comparison,120,1,native_text,正式本
+8A,8A-U4,Unit 4,Amazing Plants and Animals,70,39,55,12,2,1,Superlatives with -(i)est and most,"/eɪ/, /aɪ/, /ɔɪ/, /bl/, /kl/, /ɡl/, /br/, /kr/, /ɡr/; Sentence stress","Noun suffixes (-ance, -(t)ion, -ness, -ity)",121,4,native_text,正式本
+8A,8A-U5,Unit 5,What a Delicious Meal!,68,33,50,16,2,0,Exclamatory sentences; countable / uncountable nouns,"/əʊ/, /aʊ/, /ɪə/, /eə/, /ʊə/, /sk/, /st/, /sp/, /str/; Intonation and pauses",,122,3,native_text,正式本
+8A,8A-U6,Unit 6,Plan for Yourself,60,42,46,11,2,1,…; infinitives as objects,"/h/, /w/, /θ/, /ð/, /k/, /kw/, /ʃ/, /ʒ/; weak forms",,123,2,native_text,正式本
+8A,8A-U7,Unit 7,When Tomorrow Comes,73,45,59,9,5,0,Simple future tense (will),"/n/, /ŋ/, /ŋk/, /ŋɡ/, /tʃ/, /dʒ/, /f/, /r/; Intonation",,124,0,native_text,正式本
+8A,8A-U8,Unit 8,Let’s Communicate!,70,38,51,17,2,0,…,"/-pl/, /-bl/, /-kl/, /-ɡl/, /-tl/, /-dl/, /-fn/, /-vn/ …",,125,1,native_text,正式本
+8B,8B-U1,Unit 1,Time to Relax,59,33,40,13,6,0,…,,Collocations related to free-time activities,126,1,native_text,正式本
+8B,8B-U2,Unit 2,Stay Healthy,87,52,66,14,7,0,"… (should, could); Reflexive pronouns",,"Words describing health problems; Word endings (-self / -selves, -less, -ache)",127,3,native_text,正式本
+8B,8B-U3,Unit 3,Growing Up,81,42,50,30,1,0,"Conjunctions (although, until, so that)",,Positive and negative adjectives about feelings and emotions,128,2,native_text,正式本
+8B,8B-U4,Unit 4,The Wonders of Nature,82,34,58,5,19,0,… / adverbs (review); Large numbers; How + adjective / adverb,,Opposite words,129,2,native_text,正式本
+8B,8B-U5,Unit 5,Nature’s Temper,73,32,57,12,4,0,Past continuous tense,,,130,2,native_text,正式本
+8B,8B-U6,Unit 6,Crossing Cultures,72,32,55,9,8,0,Conjunctions (so …),,,131,3,native_text,正式本
+8B,8B-U7,Unit 7,A Good Read,89,31,51,8,30,0,Present perfect tense,,,132,2,native_text,正式本
+8B,8B-U8,Unit 8,Making a Difference,60,34,43,13,4,0,"Present perfect tense (since, for)",,,133,2,native_text,正式本
+9A,9A-U1,Unit 1,The Changing World,55,27,50,3,2,0,…,,Compound words; Words related to changes,134,1,native_text,正式本
+9A,9A-U2,Unit 2,Inspiring People,73,39,51,5,16,1,It is / was … (of / for sb) to do …,,"Suffixes (-ist, -er, -ian); Words related to professions",135,0,native_text,正式本
+9A,9A-U3,Unit 3,Smart Learning,54,26,41,9,3,1,…,,Collocations related to learning,136,1,native_text,正式本
+9A,9A-U4,Unit 4,Our Memory,64,30,51,10,3,0,…,,Words related to memory,137,2,native_text,正式本
+9A,9A-U5,Unit 5,Power of Ideas,76,27,56,9,10,1,…,,,138,0,native_text,正式本
+9A,9A-U6,Unit 6,Beyond Earth,44,15,35,6,3,0,…,,,139,2,native_text,正式本
+9A,9A-U7,Unit 7,Feel the Rhythm,61,25,47,8,6,0,…,,,140,0,native_text,正式本
+9A,9A-U8,Unit 8,More than a Game,57,21,42,10,5,0,Subject-verb agreement,,,141,0,native_text,正式本
+9B,9B-U1,Unit 1,Let’s Celebrate!,54,,33,7,14,0,简单句、并列句和主从复合句（目录人工核对，中文概括）,,与节日有关的词汇,142,0,scan_draft(目录已人工核对),待核对(非官方扫描件)
+9B,9B-U2,Unit 2,A Look into the Past,59,,40,8,11,0,用情态动词表达可能性（目录人工核对，中文概括）,,名词和动词同形；与历史文物和遗址有关的词汇,143,0,scan_draft(目录已人工核对),待核对(非官方扫描件)
+9B,9B-U3,Unit 3,A Taste of Art,55,,37,6,12,0,复习不定式作宾语、状语和宾语补足语（目录人工核对，中文概括）,,与艺术有关的词汇,144,0,scan_draft(目录已人工核对),待核对(非官方扫描件)
+9B,9B-U4,Unit 4,"Reduce, Reuse, Recycle",34,,29,5,0,0,复习状语从句和宾语从句（目录人工核对，中文概括）,,与污染及解决方法有关的词汇,145,0,scan_draft(目录已人工核对),待核对(非官方扫描件)
+9B,9B-U5,Unit 5,Open to New Beginnings,45,,37,5,3,0,复习不同时态（目录人工核对，中文概括）,,与毕业和计划有关的词汇；构词法,146,0,scan_draft(目录已人工核对),待核对(非官方扫描件)

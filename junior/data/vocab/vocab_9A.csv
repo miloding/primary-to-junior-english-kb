@@ -1,0 +1,485 @@
+﻿id,book,unit_id,unit,unit_title,word,entry_type,pos,meaning_zh,forms_note,is_bold_core,bold_inferred,curriculum_2022,curriculum_entry,primary_3A_6B_learned,primary_first,primary_status,junior_first,is_junior_recurrence,listed_in,exam_status,exam_status_cn,status,edition_status
+9A-U1-001,9A,9A-U1,Unit 1,The Changing World,bring about,phrase,,带来；引起,,N,,短语(不适用),,N,,,9A-U1,N,9A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U1-002,9A,9A-U1,Unit 1,The Changing World,rough,word,adj.,崎岖的,,N,,课标外,,N,,,9A-U1,N,9A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U1-003,9A,9A-U1,Unit 1,The Changing World,be covered with,phrase,,被......覆盖,,N,,短语(不适用),,N,,,9A-U1,N,9A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U1-004,9A,9A-U1,Unit 1,The Changing World,sandstorm,word,n.,沙尘暴,,N,,课标外,,N,,,9A-U1,N,9A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U1-005,9A,9A-U1,Unit 1,The Changing World,shortage,word,n.,短缺,,Y,,课标外,,N,,,9A-U1,N,9A-U1,can_spell,已学可拼写,ok,正式本
+9A-U1-006,9A,9A-U1,Unit 1,The Changing World,farmland,word,n.,耕地,,N,,课标外,,N,,,9A-U1,N,9A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U1-007,9A,9A-U1,Unit 1,The Changing World,lack,word,n.,缺乏,,N,,课标外,,N,,,9A-U1,N,9A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U1-008,9A,9A-U1,Unit 1,The Changing World,bush,word,n.,灌木,,N,,课标外,,N,,,9A-U1,N,9A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U1-009,9A,9A-U1,Unit 1,The Changing World,root,word,n.,根,,N,,课标外,,Y,4B Unit 4,seen_not_spelling,9A-U1,N,9A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U1-010,9A,9A-U1,Unit 1,The Changing World,soil,word,n.,土壤,,Y,,初中新增1095,soil,N,,,9A-U1,N,9A-U1,can_spell,已学可拼写,ok,正式本
+9A-U1-011,9A,9A-U1,Unit 1,The Changing World,sandy,word,adj.,铺满沙子的；含沙的,,Y,,课标外,,N,,,9A-U1,N,9A-U1,can_spell,已学可拼写,ok,正式本
+9A-U1-012,9A,9A-U1,Unit 1,The Changing World,government,word,n.,政府,,Y,,初中新增1095,government,N,,,9A-U1,N,9A-U1,can_spell,已学可拼写,ok,正式本
+9A-U1-013,9A,9A-U1,Unit 1,The Changing World,support,word,n. & v.,支持,,Y,,初中新增1095,support,N,,,9A-U1,N,9A-U1,can_spell,已学可拼写,ok,正式本
+9A-U1-014,9A,9A-U1,Unit 1,The Changing World,corn,word,n.,玉米；谷物,,Y,,初中新增1095,corn,Y,3B Unit 3,seen_not_spelling,9A-U1,N,9A-U1,can_spell,已学可拼写,ok,正式本
+9A-U1-015,9A,9A-U1,Unit 1,The Changing World,high-tech,word,adj.,高科技的,,N,,课标外,,N,,,9A-U1,N,9A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U1-016,9A,9A-U1,Unit 1,The Changing World,greenhouse,word,n.,温室,,N,,课标外,,N,,,9A-U1,N,9A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U1-017,9A,9A-U1,Unit 1,The Changing World,highway,word,n.,公路,,N,,课标外,,Y,6B Unit 2,seen_not_spelling,9A-U1,N,9A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U1-018,9A,9A-U1,Unit 1,The Changing World,railway,word,n.,铁路,,Y,,初中新增1095,railway,N,,,9A-U1,N,9A-U1,can_spell,已学可拼写,ok,正式本
+9A-U1-019,9A,9A-U1,Unit 1,The Changing World,attraction,word,n.,向往的地方；吸引力,,N,,课标外,,N,,,9A-U1,N,9A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U1-020,9A,9A-U1,Unit 1,The Changing World,product,word,n.,产品,,Y,,初中新增1095,product,N,,,9A-U1,N,9A-U1,can_spell,已学可拼写,ok,正式本
+9A-U1-021,9A,9A-U1,Unit 1,The Changing World,greatly,word,adv.,大大地；非常,,Y,,课标派生词,great,N,,,9A-U1,N,9A-U1,can_spell,已学可拼写,ok,正式本
+9A-U1-022,9A,9A-U1,Unit 1,The Changing World,socialist,word,adj. / n.,adj. 社会主义的 n. 社会主义者,,Y,,课标派生词,social,N,,,9A-U1,N,9A-U1,can_spell,已学可拼写,ok,正式本
+9A-U1-023,9A,9A-U1,Unit 1,The Changing World,e-payment,word,n.,电子支付,,N,,课标外,,N,,,9A-U1,N,9A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U1-024,9A,9A-U1,Unit 1,The Changing World,housing,word,n.,住房；住宅,,Y,,课标派生词,house,N,,,9A-U1,N,9A-U1,can_spell,已学可拼写,ok,正式本
+9A-U1-025,9A,9A-U1,Unit 1,The Changing World,digital,word,adj.,数字的,,Y,,初中新增1095,digital,N,,,9A-U1,N,9A-U1,can_spell,已学可拼写,ok,正式本
+9A-U1-026,9A,9A-U1,Unit 1,The Changing World,audio,word,adj. / n.,adj. 音频的 n. 音频,,N,,课标外,,N,,,9A-U1,N,9A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U1-027,9A,9A-U1,Unit 1,The Changing World,dirt,word,n.,泥土；尘土,,Y,,课标外,,N,,,9A-U1,N,9A-U1,can_spell,已学可拼写,ok,正式本
+9A-U1-028,9A,9A-U1,Unit 1,The Changing World,track,word,n.,小路；轨道,,N,,课标外,,N,,,9A-U1,N,9A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U1-029,9A,9A-U1,Unit 1,The Changing World,wide,word,adj.,宽的；宽阔的,,Y,,初中新增1095,wide,Y,6A Unit 3,seen_not_spelling,9A-U1,N,9A-U1,can_spell,已学可拼写,ok,正式本
+9A-U1-030,9A,9A-U1,Unit 1,The Changing World,tunnel,word,n.,隧道；地下通道,,N,,课标外,,N,,,9A-U1,N,9A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U1-031,9A,9A-U1,Unit 1,The Changing World,link,word,n. / v.,n. 交通路线；联系 v. 连接,,N,,课标外,,N,,,9A-U1,N,9A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U1-032,9A,9A-U1,Unit 1,The Changing World,port,word,n.,港口城市；港口,,N,,课标外,,N,,,9A-U1,N,9A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U1-033,9A,9A-U1,Unit 1,The Changing World,capital,word,n.,首都,,Y,,初中新增1095,capital,N,,,9A-U1,N,9A-U1,can_spell,已学可拼写,ok,正式本
+9A-U1-034,9A,9A-U1,Unit 1,The Changing World,complete,word,v. / adj.,v. 完成；结束 adj. 完全的；彻底的,,Y,,初中新增1095,complete,Y,5A Unit 4,seen_not_spelling,9A-U1,N,9A-U1,can_spell,已学可拼写,ok,正式本
+9A-U1-035,9A,9A-U1,Unit 1,The Changing World,Kenyan,word,n. / adj.,n. 肯尼亚人 adj. 肯尼亚的；肯尼亚人的,,N,,课标外,,N,,,9A-U1,N,9A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U1-036,9A,9A-U1,Unit 1,The Changing World,convenient,word,adj.,方便的,,Y,,初中新增1095,convenient,N,,,9A-U1,N,9A-U1,can_spell,已学可拼写,ok,正式本
+9A-U1-037,9A,9A-U1,Unit 1,The Changing World,business,word,n.,生意；商业,,Y,,初中新增1095,business,N,,,9A-U1,N,9A-U1,can_spell,已学可拼写,ok,正式本
+9A-U1-038,9A,9A-U1,Unit 1,The Changing World,ease,word,n.,容易；自在,,Y,,课标外,,N,,,9A-U1,N,9A-U1,can_spell,已学可拼写,ok,正式本
+9A-U1-039,9A,9A-U1,Unit 1,The Changing World,with ease,phrase,,轻而易举地,,N,,短语(不适用),,N,,,9A-U1,N,9A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U1-040,9A,9A-U1,Unit 1,The Changing World,lorry,word,n.,卡车,,N,,课标外,,N,,,9A-U1,N,9A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U1-041,9A,9A-U1,Unit 1,The Changing World,manager,word,n.,经理,,Y,,课标派生词,manage,N,,,9A-U1,N,9A-U1,can_spell,已学可拼写,ok,正式本
+9A-U1-042,9A,9A-U1,Unit 1,The Changing World,comment,word,n. & v.,评论；批评,,N,,课标外,,N,,,9A-U1,N,9A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U1-043,9A,9A-U1,Unit 1,The Changing World,conclusion,word,n.,总结,,N,,课标外,,N,,,9A-U1,N,9A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U1-044,9A,9A-U1,Unit 1,The Changing World,rail,word,n.,铁路,,N,,课标外,,N,,,9A-U1,N,9A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U1-045,9A,9A-U1,Unit 1,The Changing World,narrow,word,adj.,狭窄的,,Y,,初中新增1095,narrow,N,,,9A-U1,N,9A-U1,can_spell,已学可拼写,ok,正式本
+9A-U1-046,9A,9A-U1,Unit 1,The Changing World,villager,word,n.,村民,,Y,,课标派生词,village,N,,,9A-U1,N,9A-U1,can_spell,已学可拼写,ok,正式本
+9A-U1-047,9A,9A-U1,Unit 1,The Changing World,the Olympics,proper_noun,,奥林匹克运动会,(=the Olympic Games),Y,,专名(不适用),,N,,,9A-U1,N,9A-U1,can_spell,已学可拼写,ok,正式本
+9A-U1-048,9A,9A-U1,Unit 1,The Changing World,lead,word,v. / n.,v. 带领；过（某种生活） n. 领先地位；主角,,Y,,初中新增1095,lead,N,,,9A-U1,N,9A-U1,can_spell,已学可拼写,ok,正式本
+9A-U1-049,9A,9A-U1,Unit 1,The Changing World,man-made,word,adj.,人造的；非天然的,,N,,课标外,,N,,,9A-U1,N,9A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U1-050,9A,9A-U1,Unit 1,The Changing World,miracle,word,n.,奇迹,,N,,课标外,,N,,,9A-U1,N,9A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U1-051,9A,9A-U1,Unit 1,The Changing World,junior,word,adj.,初级的；低年级的,,Y,,初中新增1095,junior,N,,,9A-U1,N,9A-U1,can_spell,已学可拼写,ok,正式本
+9A-U1-052,9A,9A-U1,Unit 1,The Changing World,flat,word,n.,公寓,,Y,,初中新增1095,flat,Y,5A Unit 2,seen_not_spelling,9A-U1,N,9A-U1,can_spell,已学可拼写,ok,正式本
+9A-U1-053,9A,9A-U1,Unit 1,The Changing World,discussion,word,n.,讨论,,Y,,课标派生词,discuss,N,,,9A-U1,N,9A-U1,can_spell,已学可拼写,ok,正式本
+9A-U1-054,9A,9A-U1,Unit 1,The Changing World,aspect,word,n.,方面,,N,,课标外,,N,,,9A-U1,N,9A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U1-055,9A,9A-U1,Unit 1,The Changing World,Mombasa,proper_noun,,蒙巴萨（肯尼亚城市）,,N,,专名(不适用),,N,,,9A-U1,N,9A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U2-001,9A,9A-U2,Unit 2,Inspiring People,inspiring,word,adj.,鼓舞人心的；激励的,,N,,课标外,,N,,,9A-U2,N,9A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U2-002,9A,9A-U2,Unit 2,Inspiring People,admire,word,v.,钦佩；赞赏,,Y,,初中新增1095,admire,N,,,9A-U2,N,9A-U2,can_spell,已学可拼写,ok,正式本
+9A-U2-003,9A,9A-U2,Unit 2,Inspiring People,historian,word,n.,历史学家,,Y,,课标外,,N,,,9A-U2,N,9A-U2,can_spell,已学可拼写,ok,正式本
+9A-U2-004,9A,9A-U2,Unit 2,Inspiring People,chemist,word,n.,化学家,,Y,,课标外,,N,,,9A-U2,N,9A-U2,can_spell,已学可拼写,ok,正式本
+9A-U2-005,9A,9A-U2,Unit 2,Inspiring People,physicist,word,n.,物理学家,,Y,,课标外,,N,,,9A-U2,N,9A-U2,can_spell,已学可拼写,ok,正式本
+9A-U2-006,9A,9A-U2,Unit 2,Inspiring People,hunger,word,n.,饥饿,,Y,,课标外,,N,,,9A-U2,N,9A-U2,can_spell,已学可拼写,ok,正式本
+9A-U2-007,9A,9A-U2,Unit 2,Inspiring People,chemistry,word,n.,化学,,Y,,初中新增1095,chemistry,N,,,9A-U2,N,9A-U2,can_spell,已学可拼写,ok,正式本
+9A-U2-008,9A,9A-U2,Unit 2,Inspiring People,drop out (of sth),phrase,,辍学；退出,,N,,短语(不适用),,N,,,9A-U2,N,9A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U2-009,9A,9A-U2,Unit 2,Inspiring People,calendar,word,n.,日历,,Y,,初中新增1095,calendar,N,,,9A-U2,N,9A-U2,can_spell,已学可拼写,ok,正式本
+9A-U2-010,9A,9A-U2,Unit 2,Inspiring People,discovery,word,n.,发现,,Y,,课标外,,N,,,9A-U2,N,9A-U2,can_spell,已学可拼写,ok,正式本
+9A-U2-011,9A,9A-U2,Unit 2,Inspiring People,century,word,n.,世纪,,Y,,初中新增1095,century,N,,,9A-U2,N,9A-U2,can_spell,已学可拼写,ok,正式本
+9A-U2-012,9A,9A-U2,Unit 2,Inspiring People,wounded,word,adj.,受伤的；负伤的,,Y,,课标派生词,wound,N,,,9A-U2,N,9A-U2,can_spell,已学可拼写,ok,正式本
+9A-U2-013,9A,9A-U2,Unit 2,Inspiring People,British,word,adj. / n.,adj. 英国的；英国人的 n. 英国人,,N,,课标外,,Y,5B Unit 3,seen_not_spelling,9A-U2,N,9A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U2-014,9A,9A-U2,Unit 2,Inspiring People,airport,word,n.,机场,,Y,,初中新增1095,airport,N,,,9A-U2,N,9A-U2,can_spell,已学可拼写,ok,正式本
+9A-U2-015,9A,9A-U2,Unit 2,Inspiring People,nation,word,n.,国家；民族,,Y,,初中新增1095,nation,Y,5B Unit 3,seen_not_spelling,9A-U2,N,9A-U2,can_spell,已学可拼写,ok,正式本
+9A-U2-016,9A,9A-U2,Unit 2,Inspiring People,spread,word,n. / v.,n. 传播；散布 v. 传播；散布,,Y,,初中新增1095,spread,N,,,9A-U2,N,9A-U2,can_spell,已学可拼写,ok,正式本
+9A-U2-017,9A,9A-U2,Unit 2,Inspiring People,disease,word,n.,疾病,,Y,,初中新增1095,disease,N,,,9A-U2,N,9A-U2,can_spell,已学可拼写,ok,正式本
+9A-U2-018,9A,9A-U2,Unit 2,Inspiring People,pioneer,word,n.,先驱；先锋,,Y,,初中新增1095,pioneer,N,,,9A-U2,N,9A-U2,can_spell,已学可拼写,ok,正式本
+9A-U2-019,9A,9A-U2,Unit 2,Inspiring People,admirable,word,adj.,令人钦佩的,,Y,,课标派生词,admire,N,,,9A-U2,N,9A-U2,can_spell,已学可拼写,ok,正式本
+9A-U2-020,9A,9A-U2,Unit 2,Inspiring People,pyramid,word,n.,金字塔,,N,,课标外,,N,,,9A-U2,N,9A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U2-021,9A,9A-U2,Unit 2,Inspiring People,balance,word,n. / v.,n. 平衡 v. 保持平衡,,Y,,初中新增1095,balance,N,,,9A-U2,N,9A-U2,can_spell,已学可拼写,ok,正式本
+9A-U2-022,9A,9A-U2,Unit 2,Inspiring People,courage,word,n.,勇气；胆量,,Y,,初中新增1095,courage,N,,,9A-U2,N,9A-U2,can_spell,已学可拼写,ok,正式本
+9A-U2-023,9A,9A-U2,Unit 2,Inspiring People,wisdom,word,n.,智慧；学问,,Y,,课标外,,N,,,9A-U2,N,9A-U2,can_spell,已学可拼写,ok,正式本
+9A-U2-024,9A,9A-U2,Unit 2,Inspiring People,live,word,adj.,现场直播的,,N,,二级505,live,Y,4A Unit 5,can_spell,9A-U2,N,9A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U2-025,9A,9A-U2,Unit 2,Inspiring People,look up to sb,phrase,,钦佩；仰慕,,N,,短语(不适用),,N,,,9A-U2,N,9A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U2-026,9A,9A-U2,Unit 2,Inspiring People,brave,word,adj. / v.,adj. 勇敢的；无畏的 v. 勇敢面对；经受（困难）,,Y,,初中新增1095,brave,N,,,9A-U2,N,9A-U2,can_spell,已学可拼写,ok,正式本
+9A-U2-027,9A,9A-U2,Unit 2,Inspiring People,necessary,word,adj.,必要的；必需的,,Y,,初中新增1095,necessary,N,,,9A-U2,N,9A-U2,can_spell,已学可拼写,ok,正式本
+9A-U2-028,9A,9A-U2,Unit 2,Inspiring People,seed,word,n.,种子,,N,,课标外,,Y,4B Unit 4,seen_not_spelling,9A-U2,N,9A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U2-029,9A,9A-U2,Unit 2,Inspiring People,childhood,word,n.,童年,,N,,课标外,,N,,,9A-U2,N,9A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U2-030,9A,9A-U2,Unit 2,Inspiring People,dynasty,word,n.,朝代；王朝,,N,,课标外,,N,,,9A-U2,N,9A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U2-031,9A,9A-U2,Unit 2,Inspiring People,western,word,adj.,西方的；西部的,,Y,,课标外,,N,,,9A-U2,N,9A-U2,can_spell,已学可拼写,ok,正式本
+9A-U2-032,9A,9A-U2,Unit 2,Inspiring People,region,word,n.,区域；地区,,N,,课标外,,N,,,9A-U2,N,9A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U2-033,9A,9A-U2,Unit 2,Inspiring People,scientific,word,adj.,科学（上）的,,Y,,课标外,,N,,,9A-U2,N,9A-U2,can_spell,已学可拼写,ok,正式本
+9A-U2-034,9A,9A-U2,Unit 2,Inspiring People,biologist,word,n.,生物学家,,N,,课标外,,N,,,9A-U2,N,9A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U2-035,9A,9A-U2,Unit 2,Inspiring People,whole,word,adj.,所有的；完全的,,Y,,初中新增1095,whole,N,,,9A-U2,N,9A-U2,can_spell,已学可拼写,ok,正式本
+9A-U2-036,9A,9A-U2,Unit 2,Inspiring People,bank,word,n.,库；银行,,Y,,初中新增1095,bank,N,,,9A-U2,N,9A-U2,can_spell,已学可拼写,ok,正式本
+9A-U2-037,9A,9A-U2,Unit 2,Inspiring People,forever,word,adv.,永远,,Y,,初中新增1095,forever,Y,6B Unit 6,seen_not_spelling,9A-U2,N,9A-U2,can_spell,已学可拼写,ok,正式本
+9A-U2-038,9A,9A-U2,Unit 2,Inspiring People,radio,word,n.,无线电；收音机,,Y,,初中新增1095,radio,N,,,9A-U2,N,9A-U2,can_spell,已学可拼写,ok,正式本
+9A-U2-039,9A,9A-U2,Unit 2,Inspiring People,leave behind,phrase,,留下；遗留,,N,,短语(不适用),,N,,,9A-U2,N,9A-U2 | 9B-U4,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U2-040,9A,9A-U2,Unit 2,Inspiring People,collection,word,n.,收集物；收藏品,,Y,,课标派生词,collect,N,,,9A-U2,N,9A-U2,can_spell,已学可拼写,ok,正式本
+9A-U2-041,9A,9A-U2,Unit 2,Inspiring People,live on,phrase,,继续存在；继续活着,,N,,短语(不适用),,N,,,9A-U2,N,9A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U2-042,9A,9A-U2,Unit 2,Inspiring People,exploration,word,n.,探索,,Y,,课标派生词,explore,N,,,9A-U2,N,9A-U2,can_spell,已学可拼写,ok,正式本
+9A-U2-043,9A,9A-U2,Unit 2,Inspiring People,universe,word,n.,宇宙,,Y,,初中新增1095,universe,N,,,9A-U2,N,9A-U2,can_spell,已学可拼写,ok,正式本
+9A-U2-044,9A,9A-U2,Unit 2,Inspiring People,socialism,word,n.,社会主义,,Y,,初中新增1095,socialism,N,,,9A-U2,N,9A-U2,can_spell,已学可拼写,ok,正式本
+9A-U2-045,9A,9A-U2,Unit 2,Inspiring People,hole,word,n.,洞；孔,,Y,,初中新增1095,hole,Y,5B Unit 4,seen_not_spelling,9A-U2,N,9A-U2,can_spell,已学可拼写,ok,正式本
+9A-U2-046,9A,9A-U2,Unit 2,Inspiring People,daughter,word,n.,女儿,,Y,,初中新增1095,daughter,Y,5B Unit 4,seen_not_spelling,9A-U2,N,9A-U2,can_spell,已学可拼写,ok,正式本
+9A-U2-047,9A,9A-U2,Unit 2,Inspiring People,herself,word,pron.,她自己；她本人,,Y,,初中新增1095,herself,N,,,9A-U2,N,9A-U2,can_spell,已学可拼写,ok,正式本
+9A-U2-048,9A,9A-U2,Unit 2,Inspiring People,flight,word,n.,飞行；航班,,Y,,课标外,,N,,,9A-U2,N,9A-U2,can_spell,已学可拼写,ok,正式本
+9A-U2-049,9A,9A-U2,Unit 2,Inspiring People,woodwork,word,n.,木工手艺,,N,,课标外,,N,,,9A-U2,N,9A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U2-050,9A,9A-U2,Unit 2,Inspiring People,inventor,word,n.,发明家,,Y,,课标外,,Y,6A Unit 4,seen_not_spelling,9A-U2,N,9A-U2,can_spell,已学可拼写,ok,正式本
+9A-U2-051,9A,9A-U2,Unit 2,Inspiring People,above all,phrase,,最重要的是；尤其是,,N,,短语(不适用),,N,,,9A-U2,N,9A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U2-052,9A,9A-U2,Unit 2,Inspiring People,thinker,word,n.,思想家,,Y,,课标派生词,think,N,,,9A-U2,N,9A-U2,can_spell,已学可拼写,ok,正式本
+9A-U2-053,9A,9A-U2,Unit 2,Inspiring People,period,word,n.,时期；一段时间,,Y,,初中新增1095,period,N,,,9A-U2,N,9A-U2,can_spell,已学可拼写,ok,正式本
+9A-U2-054,9A,9A-U2,Unit 2,Inspiring People,kindness,word,n.,善良,,Y,,课标派生词,kind,N,,,9A-U2,N,9A-U2,can_spell,已学可拼写,ok,正式本
+9A-U2-055,9A,9A-U2,Unit 2,Inspiring People,mankind,word,n.,人类,,N,,课标外,,N,,,9A-U2,N,9A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U2-056,9A,9A-U2,Unit 2,Inspiring People,belief,word,n.,信念；看法,,N,,课标外,,N,,,9A-U2,N,9A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U2-057,9A,9A-U2,Unit 2,Inspiring People,Michael Faraday,proper_noun,,迈克尔 · 法拉第,,N,,专名(不适用),,N,,,9A-U2,N,9A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U2-058,9A,9A-U2,Unit 2,Inspiring People,Marie Curie,proper_noun,,玛丽 · 居里,,N,,专名(不适用),,N,,,9A-U2,N,9A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U2-059,9A,9A-U2,Unit 2,Inspiring People,Nobel Prize,proper_noun,,诺贝尔奖,,N,,专名(不适用),,N,,,9A-U2,N,9A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U2-060,9A,9A-U2,Unit 2,Inspiring People,Isaac Newton,proper_noun,,艾萨克 · 牛顿,,N,,专名(不适用),,N,,,9A-U2,N,9A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U2-061,9A,9A-U2,Unit 2,Inspiring People,Isambard Brunel,proper_noun,,伊桑巴德 · 布鲁内尔,,N,,专名(不适用),,N,,,9A-U2,N,9A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U2-062,9A,9A-U2,Unit 2,Inspiring People,Alan Turing,proper_noun,,阿兰 · 图灵,,N,,专名(不适用),,N,,,9A-U2,N,9A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U2-063,9A,9A-U2,Unit 2,Inspiring People,I. M. Pei,proper_noun,,贝聿铭,,N,,专名(不适用),,N,,,9A-U2,N,9A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U2-064,9A,9A-U2,Unit 2,Inspiring People,Louvre Museum,proper_noun,,卢浮宫博物馆,,N,,专名(不适用),,N,,,9A-U2,N,9A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U2-065,9A,9A-U2,Unit 2,Inspiring People,Confucius,proper_noun,,孔子,,N,,专名(不适用),,N,,,9A-U2,N,9A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U2-066,9A,9A-U2,Unit 2,Inspiring People,Victor Hugo,proper_noun,,维克多 · 雨果,,N,,专名(不适用),,N,,,9A-U2,N,9A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U2-067,9A,9A-U2,Unit 2,Inspiring People,the Silk Road,proper_noun,,丝绸之路,,N,,专名(不适用),,Y,5B Appendix,seen_not_spelling,9A-U2,N,9A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U2-068,9A,9A-U2,Unit 2,Inspiring People,the Western Regions,proper_noun,,西域,,N,,专名(不适用),,N,,,9A-U2,N,9A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U2-069,9A,9A-U2,Unit 2,Inspiring People,Irène,proper_noun,,艾琳,,N,,专名(不适用),,N,,,9A-U2,N,9A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U2-070,9A,9A-U2,Unit 2,Inspiring People,Amelia Earhart,proper_noun,,阿梅莉亚 · 埃尔哈特,,N,,专名(不适用),,N,,,9A-U2,N,9A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U2-071,9A,9A-U2,Unit 2,Inspiring People,Atlantic Ocean,proper_noun,,大西洋,,N,,专名(不适用),,N,,,9A-U2,N,9A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U2-072,9A,9A-U2,Unit 2,Inspiring People,BCE,abbr,,公元前,,N,,课标外,,N,,,9A-U2,N,9A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U2-073,9A,9A-U2,Unit 2,Inspiring People,the Warring States Period,proper_noun,,战国时期,,N,,专名(不适用),,N,,,9A-U2,N,9A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U3-001,9A,9A-U3,Unit 3,Smart Learning,learner,word,n.,学习者,,Y,,课标派生词,learn,N,,,9A-U3,N,9A-U3,can_spell,已学可拼写,ok,正式本
+9A-U3-002,9A,9A-U3,Unit 3,Smart Learning,flashcard,word,n.,（用于学习的）卡片；抽认卡,,N,,课标外,,N,,,9A-U3,N,9A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U3-003,9A,9A-U3,Unit 3,Smart Learning,project,word,n.,专题研究；项目,,Y,,初中新增1095,project,N,,,9A-U3,N,9A-U3,can_spell,已学可拼写,ok,正式本
+9A-U3-004,9A,9A-U3,Unit 3,Smart Learning,website,word,n.,网站,,Y,,初中新增1095,website,N,,,9A-U3,N,9A-U3,can_spell,已学可拼写,ok,正式本
+9A-U3-005,9A,9A-U3,Unit 3,Smart Learning,hands-on,word,adj.,动手的；实际操作的,,N,,课标外,,N,,,9A-U3,N,9A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U3-006,9A,9A-U3,Unit 3,Smart Learning,experiment,word,n.,实验；试验,,N,,课标外,,N,,,9A-U3,N,9A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U3-007,9A,9A-U3,Unit 3,Smart Learning,look up,phrase,,查阅；检查,,N,,短语(不适用),,N,,,9A-U3,N,9A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U3-008,9A,9A-U3,Unit 3,Smart Learning,dictionary,word,n.,词典；字典,,Y,,初中新增1095,dictionary,N,,,9A-U3,N,9A-U3,can_spell,已学可拼写,ok,正式本
+9A-U3-009,9A,9A-U3,Unit 3,Smart Learning,aloud,word,adv.,出声地；大声地,,Y,,初中新增1095,aloud,N,,,9A-U3,N,9A-U3,can_spell,已学可拼写,ok,正式本
+9A-U3-010,9A,9A-U3,Unit 3,Smart Learning,dialogue,word,n.,对话；对白,(=dialog),Y,,初中新增1095,dialogue (AmE dialog),N,,,9A-U3,N,9A-U3,can_spell,已学可拼写,ok,正式本
+9A-U3-011,9A,9A-U3,Unit 3,Smart Learning,general,word,adj.,总的；大体的,,Y,,初中新增1095,general,N,,,9A-U3,N,9A-U3,can_spell,已学可拼写,ok,正式本
+9A-U3-012,9A,9A-U3,Unit 3,Smart Learning,in general,phrase,,总的来说；通常,,N,,短语(不适用),,N,,,9A-U3,N,9A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U3-013,9A,9A-U3,Unit 3,Smart Learning,suit,word,v. / n.,v. 适合；有利于 n. 套装,,Y,,初中新增1095,suit,N,,,9A-U3,N,9A-U3,can_spell,已学可拼写,ok,正式本
+9A-U3-014,9A,9A-U3,Unit 3,Smart Learning,speed,word,n. / v.,n. 速度 v. 加速；促进,,Y,,初中新增1095,speed,Y,3A Unit 1,seen_not_spelling,9A-U3,N,9A-U3,can_spell,已学可拼写,ok,正式本
+9A-U3-015,9A,9A-U3,Unit 3,Smart Learning,grammar,word,n.,语法,,Y,,初中新增1095,grammar,N,,,9A-U3,N,9A-U3,can_spell,已学可拼写,ok,正式本
+9A-U3-016,9A,9A-U3,Unit 3,Smart Learning,podcast,word,n.,播客,,N,,课标外,,N,,,9A-U3,N,9A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U3-017,9A,9A-U3,Unit 3,Smart Learning,zero,word,num.,零；最低程度,,Y,,初中新增1095,zero,N,,,9A-U3,N,9A-U3,can_spell,已学可拼写,ok,正式本
+9A-U3-018,9A,9A-U3,Unit 3,Smart Learning,come across,phrase,,（偶然）遇见；发现,,N,,短语(不适用),,N,,,9A-U3,N,9A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U3-019,9A,9A-U3,Unit 3,Smart Learning,step by step,phrase,,逐步地；循序渐进地,,N,,短语(不适用),,N,,,9A-U3,N,9A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U3-020,9A,9A-U3,Unit 3,Smart Learning,build up,phrase,,增加；加强；创建,,N,,短语(不适用),,N,,,9A-U3,N,9A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U3-021,9A,9A-U3,Unit 3,Smart Learning,actively,word,adv.,积极地,,Y,,课标派生词,active,N,,,9A-U3,N,9A-U3,can_spell,已学可拼写,ok,正式本
+9A-U3-022,9A,9A-U3,Unit 3,Smart Learning,enjoyable,word,adj.,有乐趣的；使人快乐的,,Y,,课标派生词,enjoy,N,,,9A-U3,N,9A-U3,can_spell,已学可拼写,ok,正式本
+9A-U3-023,9A,9A-U3,Unit 3,Smart Learning,strategy,word,n.,策略,,N,,课标外,,N,,,9A-U3,N,9A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U3-024,9A,9A-U3,Unit 3,Smart Learning,suggest,word,v.,建议；提议,,Y,,初中新增1095,suggest,N,,,9A-U3,N,9A-U3,can_spell,已学可拼写,ok,正式本
+9A-U3-025,9A,9A-U3,Unit 3,Smart Learning,method,word,n.,方法,,Y,,初中新增1095,method,N,,,9A-U3,N,9A-U3,can_spell,已学可拼写,ok,正式本
+9A-U3-026,9A,9A-U3,Unit 3,Smart Learning,summarize,word,v.,总结；概括,(=summarise),N,,课标外,,N,,,9A-U3,N,9A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U3-027,9A,9A-U3,Unit 3,Smart Learning,growth,word,n.,成长；增加,,Y,,课标外,,Y,6B Unit 6,seen_not_spelling,9A-U3,N,9A-U3,can_spell,已学可拼写,ok,正式本
+9A-U3-028,9A,9A-U3,Unit 3,Smart Learning,mindset,word,n.,观念模式,,N,,课标外,,N,,,9A-U3,N,9A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U3-029,9A,9A-U3,Unit 3,Smart Learning,material,word,n.,材料,,Y,,初中新增1095,material,Y,6A Unit 4,seen_not_spelling,9A-U3,N,9A-U3,can_spell,已学可拼写,ok,正式本
+9A-U3-030,9A,9A-U3,Unit 3,Smart Learning,in part,phrase,,在某种程度上；部分地,,N,,短语(不适用),,N,,,9A-U3,N,9A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U3-031,9A,9A-U3,Unit 3,Smart Learning,guidance,word,n.,指导,,Y,,课标外,,N,,,9A-U3,N,9A-U3,can_spell,已学可拼写,ok,正式本
+9A-U3-032,9A,9A-U3,Unit 3,Smart Learning,feedback,word,n.,反馈的意见,,N,,课标外,,N,,,9A-U3,N,9A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U3-033,9A,9A-U3,Unit 3,Smart Learning,addition,word,n.,添加；加法,,N,,课标外,,N,,,9A-U3,N,9A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U3-034,9A,9A-U3,Unit 3,Smart Learning,in addition,phrase,,另外；此外,,N,,短语(不适用),,N,,,9A-U3,N,9A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U3-035,9A,9A-U3,Unit 3,Smart Learning,resource,word,n.,资源；资料,,N,,课标外,,N,,,9A-U3,N,9A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U3-036,9A,9A-U3,Unit 3,Smart Learning,textbook,word,n.,教科书；课本,,N,,课标外,,N,,,9A-U3,N,9A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U3-037,9A,9A-U3,Unit 3,Smart Learning,advantage,word,n.,优势；优点,,Y,,初中新增1095,advantage,N,,,9A-U3,N,9A-U3,can_spell,已学可拼写,ok,正式本
+9A-U3-038,9A,9A-U3,Unit 3,Smart Learning,take advantage of,phrase,,利用,,N,,短语(不适用),,N,,,9A-U3,N,9A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U3-039,9A,9A-U3,Unit 3,Smart Learning,efficiently,word,adv.,效率高地,,N,,课标外,,N,,,9A-U3,N,9A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U3-040,9A,9A-U3,Unit 3,Smart Learning,valley,word,n.,山谷；溪谷,,N,,课标外,,N,,,9A-U3,N,9A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U3-041,9A,9A-U3,Unit 3,Smart Learning,pronunciation,word,n.,发音；读音,,Y,,课标外,,N,,,9A-U3,N,9A-U3,can_spell,已学可拼写,ok,正式本
+9A-U3-042,9A,9A-U3,Unit 3,Smart Learning,click,word,v.,（用鼠标或在触摸板上）点击；（使）发出咔嗒声,,Y,,初中新增1095,click,N,,,9A-U3,N,9A-U3,can_spell,已学可拼写,ok,正式本
+9A-U3-043,9A,9A-U3,Unit 3,Smart Learning,newspaper,word,n.,报纸,,Y,,初中新增1095,newspaper,Y,5A Unit 2,seen_not_spelling,9A-U3,N,9A-U3,can_spell,已学可拼写,ok,正式本
+9A-U3-044,9A,9A-U3,Unit 3,Smart Learning,magazine,word,n.,杂志；期刊,,Y,,初中新增1095,magazine,N,,,9A-U3,N,9A-U3,can_spell,已学可拼写,ok,正式本
+9A-U3-045,9A,9A-U3,Unit 3,Smart Learning,shelf,word,n.,（墙壁、书橱等的）架子；搁板,(pl. shelves),Y,,初中新增1095,shelf (pl. shelves),N,,,9A-U3,N,9A-U3,can_spell,已学可拼写,ok,正式本
+9A-U3-046,9A,9A-U3,Unit 3,Smart Learning,open up,phrase,,打开；开放,,N,,短语(不适用),,N,,,9A-U3,N,9A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U3-047,9A,9A-U3,Unit 3,Smart Learning,print,word,n. / v.,n. 印刷品 v. 打印,,Y,,初中新增1095,print,N,,,9A-U3,N,9A-U3,can_spell,已学可拼写,ok,正式本
+9A-U3-048,9A,9A-U3,Unit 3,Smart Learning,e-book,word,n.,电子书,,N,,课标外,,N,,,9A-U3,N,9A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U3-049,9A,9A-U3,Unit 3,Smart Learning,schoolwork,word,n.,学校作业,,N,,课标外,,N,,,9A-U3,N,9A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U3-050,9A,9A-U3,Unit 3,Smart Learning,recent,word,adj.,最近的；最新的,,Y,,初中新增1095,recent,N,,,9A-U3,N,9A-U3,can_spell,已学可拼写,ok,正式本
+9A-U3-051,9A,9A-U3,Unit 3,Smart Learning,Frank,proper_noun,,弗兰克,,N,,专名(不适用),,Y,5A Unit 5,seen_not_spelling,9A-U3,N,9A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U3-052,9A,9A-U3,Unit 3,Smart Learning,HSK,abbr,,汉语水平考试,,N,,课标外,,N,,,9A-U3,N,9A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U3-053,9A,9A-U3,Unit 3,Smart Learning,Cathy,proper_noun,,凯茜,,N,,专名(不适用),,N,,,9A-U3,N,9A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U3-054,9A,9A-U3,Unit 3,Smart Learning,Terry,proper_noun,,特里；特丽,,N,,专名(不适用),,N,,,9A-U3,N,9A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U4-001,9A,9A-U4,Unit 4,Our Memory,position,word,n. / v.,n. 位置；地方 v. 安置；使处于,,Y,,初中新增1095,position,N,,,9A-U4,N,9A-U4,can_spell,已学可拼写,ok,正式本
+9A-U4-002,9A,9A-U4,Unit 4,Our Memory,sadness,word,n.,悲伤,,Y,,课标外,,N,,,9A-U4,N,9A-U4,can_spell,已学可拼写,ok,正式本
+9A-U4-003,9A,9A-U4,Unit 4,Our Memory,run out (of sth),phrase,,用完；耗尽,,N,,短语(不适用),,N,,,9A-U4,N,9A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U4-004,9A,9A-U4,Unit 4,Our Memory,lecture,word,n.,讲座；讲课,,N,,课标外,,N,,,9A-U4,N,9A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U4-005,9A,9A-U4,Unit 4,Our Memory,react,word,v.,作出反应；回应,,Y,,课标外,,N,,,9A-U4,N,9A-U4,can_spell,已学可拼写,ok,正式本
+9A-U4-006,9A,9A-U4,Unit 4,Our Memory,mix up,phrase,,混淆；弄乱,,N,,短语(不适用),,N,,,9A-U4,N,9A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U4-007,9A,9A-U4,Unit 4,Our Memory,put sth to good use,phrase,,有效使用（或利用）某物,,N,,短语(不适用),,N,,,9A-U4,N,9A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U4-008,9A,9A-U4,Unit 4,Our Memory,brain,word,n.,脑；智力,,Y,,初中新增1095,brain,N,,,9A-U4,N,9A-U4,can_spell,已学可拼写,ok,正式本
+9A-U4-009,9A,9A-U4,Unit 4,Our Memory,chain,word,n.,链条,,N,,课标外,,N,,,9A-U4,N,9A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U4-010,9A,9A-U4,Unit 4,Our Memory,stable,word,adj.,稳定的；稳固的,,N,,课标外,,N,,,9A-U4,N,9A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U4-011,9A,9A-U4,Unit 4,Our Memory,retell,word,v.,复述,,Y,,课标外,,N,,,9A-U4,N,9A-U4,can_spell,已学可拼写,ok,正式本
+9A-U4-012,9A,9A-U4,Unit 4,Our Memory,memorize,word,v.,记住；记忆,(=memorise),N,,课标外,,N,,,9A-U4,N,9A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U4-013,9A,9A-U4,Unit 4,Our Memory,tick,word,v. / n.,v. 给......打钩 n. 对号；钩号,,N,,课标外,,N,,,9A-U4,N,9A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U4-014,9A,9A-U4,Unit 4,Our Memory,grandson,word,n.,孙子；外孙,,Y,,课标外,,N,,,9A-U4,N,9A-U4,can_spell,已学可拼写,ok,正式本
+9A-U4-015,9A,9A-U4,Unit 4,Our Memory,go through,phrase,,经历；仔细察看,,N,,短语(不适用),,N,,,9A-U4,N,9A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U4-016,9A,9A-U4,Unit 4,Our Memory,happen to,phrase,,发生于；使遭遇,,N,,短语(不适用),,N,,,9A-U4,N,9A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U4-017,9A,9A-U4,Unit 4,Our Memory,keep (...) in mind,phrase,,记在心中；记住,,N,,短语(不适用),,N,,,9A-U4,N,9A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U4-018,9A,9A-U4,Unit 4,Our Memory,case,word,n.,情况；事实,,Y,,初中新增1095,case,N,,,9A-U4,N,9A-U4,can_spell,已学可拼写,ok,正式本
+9A-U4-019,9A,9A-U4,Unit 4,Our Memory,in sb's case,phrase,,就某人的情况而言,,N,,短语(不适用),,N,,,9A-U4,N,9A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U4-020,9A,9A-U4,Unit 4,Our Memory,opera,word,n.,歌剧；歌剧团,,Y,,初中新增1095,opera,Y,4B Unit 2,seen_not_spelling,9A-U4,N,9A-U4,can_spell,已学可拼写,ok,正式本
+9A-U4-021,9A,9A-U4,Unit 4,Our Memory,picnic,word,n.,野餐,,Y,,初中新增1095,picnic,Y,4A Unit 5,seen_not_spelling,9A-U4,N,9A-U4,can_spell,已学可拼写,ok,正式本
+9A-U4-022,9A,9A-U4,Unit 4,Our Memory,pardon,word,v. / interj.,v. 原谅 interj. 请再说一遍；抱歉,,Y,,初中新增1095,pardon,N,,,9A-U4,N,9A-U4,can_spell,已学可拼写,ok,正式本
+9A-U4-023,9A,9A-U4,Unit 4,Our Memory,gunshot,word,n.,枪声；（射出的）炮弹,,N,,课标外,,N,,,9A-U4,N,9A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U4-024,9A,9A-U4,Unit 4,Our Memory,grown-up,word,adj.,成年的,,N,,课标外,,Y,5B Plays,seen_not_spelling,9A-U4,N,9A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U4-025,9A,9A-U4,Unit 4,Our Memory,recall,word,v.,回忆起；回想起,,Y,,课标外,,N,,,9A-U4,N,9A-U4,can_spell,已学可拼写,ok,正式本
+9A-U4-026,9A,9A-U4,Unit 4,Our Memory,grapevine,word,n.,葡萄藤；葡萄树,,N,,课标外,,N,,,9A-U4,N,9A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U4-027,9A,9A-U4,Unit 4,Our Memory,boost,word,v. / n.,v. 促进；使增长 n. 帮助；增长,,N,,课标外,,N,,,9A-U4,N,9A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U4-028,9A,9A-U4,Unit 4,Our Memory,to start with,phrase,,首先,,N,,短语(不适用),,N,,,9A-U4,N,9A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U4-029,9A,9A-U4,Unit 4,Our Memory,short-term,word,adj.,短期的,,N,,课标派生词,short+term,N,,,9A-U4,N,9A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U4-030,9A,9A-U4,Unit 4,Our Memory,long-term,word,adj.,长期的,,N,,课标派生词,long+term,N,,,9A-U4,N,9A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U4-031,9A,9A-U4,Unit 4,Our Memory,technique,word,n.,技巧,,N,,课标外,,N,,,9A-U4,N,9A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U4-032,9A,9A-U4,Unit 4,Our Memory,passage,word,n.,段落；走廊,,Y,,初中新增1095,passage,N,,,9A-U4,N,9A-U4,can_spell,已学可拼写,ok,正式本
+9A-U4-033,9A,9A-U4,Unit 4,Our Memory,likely,word,adv. / adj.,adv. 很可能 adj. 可能的,,Y,,初中新增1095,likely,N,,,9A-U4,N,9A-U4,can_spell,已学可拼写,ok,正式本
+9A-U4-034,9A,9A-U4,Unit 4,Our Memory,wear out,phrase,,使疲乏；磨损,,N,,短语(不适用),,N,,,9A-U4,N,9A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U4-035,9A,9A-U4,Unit 4,Our Memory,discuss,word,v.,讨论；谈论；商量,,Y,,初中新增1095,discuss,Y,6B Unit 1,seen_not_spelling,9A-U4,N,9A-U4,can_spell,已学可拼写,ok,正式本
+9A-U4-036,9A,9A-U4,Unit 4,Our Memory,image,word,n.,图像；形象,,N,,课标外,,N,,,9A-U4,N,9A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U4-037,9A,9A-U4,Unit 4,Our Memory,graph,word,n.,图；图表,,N,,课标外,,N,,,9A-U4,N,9A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U4-038,9A,9A-U4,Unit 4,Our Memory,organize,word,v.,处理；组织,(=organise),Y,,初中新增1095,organise (AmE organize),N,,,9A-U4,N,9A-U4,can_spell,已学可拼写,ok,正式本
+9A-U4-039,9A,9A-U4,Unit 4,Our Memory,view,word,v. / n.,v. 看；观看 n. 观点；视野,,Y,,初中新增1095,view,Y,6A Unit 6,seen_not_spelling,9A-U4,N,9A-U4,can_spell,已学可拼写,ok,正式本
+9A-U4-040,9A,9A-U4,Unit 4,Our Memory,effective,word,adj.,有效的,,Y,,课标外,,N,,,9A-U4,N,9A-U4,can_spell,已学可拼写,ok,正式本
+9A-U4-041,9A,9A-U4,Unit 4,Our Memory,engine,word,n.,发动机,,N,,课标外,,N,,,9A-U4,N,9A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U4-042,9A,9A-U4,Unit 4,Our Memory,fuel,word,n.,燃料,,N,,课标外,,Y,3A Unit 1,seen_not_spelling,9A-U4,N,9A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U4-043,9A,9A-U4,Unit 4,Our Memory,anxiety,word,n.,焦虑；担心,,Y,,课标外,,N,,,9A-U4,N,9A-U4,can_spell,已学可拼写,ok,正式本
+9A-U4-044,9A,9A-U4,Unit 4,Our Memory,address,word,n.,地址,,Y,,初中新增1095,address,N,,,9A-U4,N,9A-U4,can_spell,已学可拼写,ok,正式本
+9A-U4-045,9A,9A-U4,Unit 4,Our Memory,password,word,n.,密码；口令,,N,,课标外,,N,,,9A-U4,N,9A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U4-046,9A,9A-U4,Unit 4,Our Memory,account,word,n.,账户；账目,,Y,,初中新增1095,account,N,,,9A-U4,N,9A-U4,can_spell,已学可拼写,ok,正式本
+9A-U4-047,9A,9A-U4,Unit 4,Our Memory,increase,word,n. / v.,n. 增长 v. 增加,,Y,,初中新增1095,increase,N,,,9A-U4,N,9A-U4,can_spell,已学可拼写,ok,正式本
+9A-U4-048,9A,9A-U4,Unit 4,Our Memory,blood,word,n.,血,,Y,,初中新增1095,blood,N,,,9A-U4,N,9A-U4,can_spell,已学可拼写,ok,正式本
+9A-U4-049,9A,9A-U4,Unit 4,Our Memory,wound,word,n. / v.,n. 伤口；创伤 v. 使受伤,,Y,,初中新增1095,wound,N,,,9A-U4,N,9A-U4,can_spell,已学可拼写,ok,正式本
+9A-U4-050,9A,9A-U4,Unit 4,Our Memory,mall,word,n.,购物商场,,Y,,初中新增1095,mall,N,,,9A-U4,N,9A-U4,can_spell,已学可拼写,ok,正式本
+9A-U4-051,9A,9A-U4,Unit 4,Our Memory,notebook,word,n.,笔记本；笔记本电脑,,Y,,初中新增1095,notebook,Y,6B Unit 1,seen_not_spelling,9A-U4,N,9A-U4,can_spell,已学可拼写,ok,正式本
+9A-U4-052,9A,9A-U4,Unit 4,Our Memory,squirrel,word,n.,松鼠,,N,,课标外,,Y,6B Unit 3,seen_not_spelling,9A-U4,N,9A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U4-053,9A,9A-U4,Unit 4,Our Memory,nut,word,n.,坚果,,Y,,课标外,,Y,5A Unit 1,seen_not_spelling,9A-U4,N,9A-U4,can_spell,已学可拼写,ok,正式本
+9A-U4-054,9A,9A-U4,Unit 4,Our Memory,wild,word,adj.,野生的；自然生长的,,Y,,初中新增1095,wild,Y,6B Unit 1,seen_not_spelling,9A-U4,N,9A-U4,can_spell,已学可拼写,ok,正式本
+9A-U4-055,9A,9A-U4,Unit 4,Our Memory,dolphin,word,n.,海豚,,N,,课标外,,Y,6B Unit 3,seen_not_spelling,9A-U4,N,9A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U4-056,9A,9A-U4,Unit 4,Our Memory,recognize,word,v.,辨认出；认可,(=recognise),Y,,初中新增1095,recognise (AmE recognize),N,,,9A-U4,N,9A-U4,can_spell,已学可拼写,ok,正式本
+9A-U4-057,9A,9A-U4,Unit 4,Our Memory,outline,word,n. / v.,n. 纲要 v. 概述,,N,,课标外,,N,,,9A-U4,N,9A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U4-058,9A,9A-U4,Unit 4,Our Memory,divide,word,v.,（把......）分成,,Y,,初中新增1095,divide,N,,,9A-U4,N,9A-U4,can_spell,已学可拼写,ok,正式本
+9A-U4-059,9A,9A-U4,Unit 4,Our Memory,divide sth into,phrase,,把某物分为,,N,,短语(不适用),,N,,,9A-U4,N,9A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U4-060,9A,9A-U4,Unit 4,Our Memory,fully,word,adv.,完全地,,Y,,课标外,,N,,,9A-U4,N,9A-U4,can_spell,已学可拼写,ok,正式本
+9A-U4-061,9A,9A-U4,Unit 4,Our Memory,one-size-fits-all,word,adj.,通用的,,N,,课标外,,N,,,9A-U4,N,9A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U4-062,9A,9A-U4,Unit 4,Our Memory,Rick,proper_noun,,里克,,N,,专名(不适用),,N,,,9A-U4,N,9A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U4-063,9A,9A-U4,Unit 4,Our Memory,Johnny,proper_noun,,约翰尼,,N,,专名(不适用),,N,,,9A-U4,N,9A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U4-064,9A,9A-U4,Unit 4,Our Memory,Bob,proper_noun,,鲍勃,,N,,专名(不适用),,N,,,9A-U4,N,9A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U5-001,9A,9A-U5,Unit 5,Power of Ideas,invention,word,n.,发明；创造,,Y,,课标派生词,invent,Y,6A Unit 4,seen_not_spelling,9A-U5,N,9A-U5,can_spell,已学可拼写,ok,正式本
+9A-U5-002,9A,9A-U5,Unit 5,Power of Ideas,camera,word,n.,照相机；摄影机,,Y,,初中新增1095,camera,N,,,9A-U5,N,9A-U5,can_spell,已学可拼写,ok,正式本
+9A-U5-003,9A,9A-U5,Unit 5,Power of Ideas,laptop,word,n.,笔记本电脑,,N,,初中新增1095,laptop,N,,,9A-U5,N,9A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U5-004,9A,9A-U5,Unit 5,Power of Ideas,high-speed train,phrase,,高速列车,,N,,短语(不适用),,N,,,9A-U5,N,9A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U5-005,9A,9A-U5,Unit 5,Power of Ideas,super,word,adj.,超级的；顶好的,,N,,课标外,,N,,,9A-U5,N,9A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U5-006,9A,9A-U5,Unit 5,Power of Ideas,sunglasses,word,n.,墨镜,,N,,课标外,,N,,,9A-U5,N,9A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U5-007,9A,9A-U5,Unit 5,Power of Ideas,button,word,n.,按钮；扣子,,N,,课标外,,N,,,9A-U5,N,9A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U5-008,9A,9A-U5,Unit 5,Power of Ideas,itself,word,pron.,它自己,,Y,,初中新增1095,itself,N,,,9A-U5,N,9A-U5,can_spell,已学可拼写,ok,正式本
+9A-U5-009,9A,9A-U5,Unit 5,Power of Ideas,hundreds (of ...),phrase,,许多；大量,,N,,短语(不适用),,N,,,9A-U5,N,9A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U5-010,9A,9A-U5,Unit 5,Power of Ideas,printer,word,n.,打印机；印刷公司,,Y,,课标派生词,print,N,,,9A-U5,N,9A-U5,can_spell,已学可拼写,ok,正式本
+9A-U5-011,9A,9A-U5,Unit 5,Power of Ideas,produce,word,v.,生产；繁育,,Y,,初中新增1095,produce,N,,,9A-U5,N,9A-U5,can_spell,已学可拼写,ok,正式本
+9A-U5-012,9A,9A-U5,Unit 5,Power of Ideas,file,word,n.,（计算机的）文件；文件夹,,N,,课标外,,N,,,9A-U5,N,9A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U5-013,9A,9A-U5,Unit 5,Power of Ideas,plastic,word,n. / adj.,n. 塑料 adj. 塑料的,,Y,,初中新增1095,plastic,Y,5A Unit 2,seen_not_spelling,9A-U5,N,9A-U5,can_spell,已学可拼写,ok,正式本
+9A-U5-014,9A,9A-U5,Unit 5,Power of Ideas,invent,word,v.,发明；编造,,Y,,初中新增1095,invent,N,,,9A-U5,N,9A-U5,can_spell,已学可拼写,ok,正式本
+9A-U5-015,9A,9A-U5,Unit 5,Power of Ideas,telephone,word,n.,电话,,N,,课标外,,N,,,9A-U5,N,9A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U5-016,9A,9A-U5,Unit 5,Power of Ideas,suppose,word,v.,认为；推断,,Y,,初中新增1095,suppose,N,,,9A-U5,N,9A-U5,can_spell,已学可拼写,ok,正式本
+9A-U5-017,9A,9A-U5,Unit 5,Power of Ideas,be supposed to do / be sth,phrase,,应当做（某事）或是（某物）,,N,,短语(不适用),,N,,,9A-U5,N,9A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U5-018,9A,9A-U5,Unit 5,Power of Ideas,wheel,word,n.,车轮；轮子,,Y,,初中新增1095,wheel,Y,4A Unit 6,seen_not_spelling,9A-U5,N,9A-U5,can_spell,已学可拼写,ok,正式本
+9A-U5-019,9A,9A-U5,Unit 5,Power of Ideas,eastern,word,adj.,东部的；东方的,,N,,课标外,,Y,6B Unit 2,seen_not_spelling,9A-U5,N,9A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U5-020,9A,9A-U5,Unit 5,Power of Ideas,layer,word,n.,层；表层,,N,,课标外,,N,,,9A-U5,N,9A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U5-021,9A,9A-U5,Unit 5,Power of Ideas,frozen,word,adj.,冻硬的；冰封的,,N,,课标外,,N,,,9A-U5,N,9A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U5-022,9A,9A-U5,Unit 5,Power of Ideas,melt,word,v.,（使）融化；逐渐消失,,N,,课标外,,N,,,9A-U5,N,9A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U5-023,9A,9A-U5,Unit 5,Power of Ideas,pipe,word,n.,管道；管子；烟斗,,N,,课标外,,N,,,9A-U5,N,9A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U5-024,9A,9A-U5,Unit 5,Power of Ideas,tourism,word,n.,旅游业,,Y,,课标外,,N,,,9A-U5,N,9A-U5,can_spell,已学可拼写,ok,正式本
+9A-U5-025,9A,9A-U5,Unit 5,Power of Ideas,economic,word,adj.,经济的；经济学的,,N,,课标外,,N,,,9A-U5,N,9A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U5-026,9A,9A-U5,Unit 5,Power of Ideas,gain,word,v.,获得；取得,,N,,课标外,,N,,,9A-U5,N,9A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U5-027,9A,9A-U5,Unit 5,Power of Ideas,reality,word,n.,现实；事实,,Y,,课标外,,N,,,9A-U5,N,9A-U5,can_spell,已学可拼写,ok,正式本
+9A-U5-028,9A,9A-U5,Unit 5,Power of Ideas,papermaking,word,n.,造纸工艺；造纸业,,N,,课标外,,N,,,9A-U5,N,9A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U5-029,9A,9A-U5,Unit 5,Power of Ideas,responsible,word,adj.,作为原因的；有责任的,,Y,,初中新增1095,responsible,N,,,9A-U5,N,9A-U5,can_spell,已学可拼写,ok,正式本
+9A-U5-030,9A,9A-U5,Unit 5,Power of Ideas,responsible for sth,phrase,,引起某事,,N,,短语(不适用),,N,,,9A-U5,N,9A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U5-031,9A,9A-U5,Unit 5,Power of Ideas,rapid,word,adj.,迅速的；瞬间的,,Y,,初中新增1095,rapid,N,,,9A-U5,N,9A-U5,can_spell,已学可拼写,ok,正式本
+9A-U5-032,9A,9A-U5,Unit 5,Power of Ideas,shape,word,v. / n.,v. 塑造 n. 形状,,Y,,初中新增1095,shape,Y,5A Unit 5,seen_not_spelling,9A-U5,N,9A-U5,can_spell,已学可拼写,ok,正式本
+9A-U5-033,9A,9A-U5,Unit 5,Power of Ideas,bronze,word,n.,青铜,,N,,课标外,,N,,,9A-U5,N,9A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U5-034,9A,9A-U5,Unit 5,Power of Ideas,ware,word,n.,制品；陶器,,N,,课标外,,N,,,9A-U5,N,9A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U5-035,9A,9A-U5,Unit 5,Power of Ideas,stone,word,n.,石头；岩石,,Y,,初中新增1095,stone,Y,3B Unit 1,seen_not_spelling,9A-U5,N,9A-U5,can_spell,已学可拼写,ok,正式本
+9A-U5-036,9A,9A-U5,Unit 5,Power of Ideas,jute,word,n.,黄麻纤维,,N,,课标外,,N,,,9A-U5,N,9A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U5-037,9A,9A-U5,Unit 5,Power of Ideas,fibre,word,n.,纤维；纤维素,(=fiber),N,,课标外,,N,,,9A-U5,N,9A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U5-038,9A,9A-U5,Unit 5,Power of Ideas,expensive,word,adj.,昂贵的；价格高的,,Y,,初中新增1095,expensive,Y,5B Unit 4,seen_not_spelling,9A-U5,N,9A-U5,can_spell,已学可拼写,ok,正式本
+9A-U5-039,9A,9A-U5,Unit 5,Power of Ideas,officer,word,n.,官员；军官,,Y,,初中新增1095,officer,N,,,9A-U5,N,9A-U5,can_spell,已学可拼写,ok,正式本
+9A-U5-040,9A,9A-U5,Unit 5,Power of Ideas,workshop,word,n.,作坊；讲习班,,N,,课标外,,N,,,9A-U5,N,9A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U5-041,9A,9A-U5,Unit 5,Power of Ideas,none,word,pron.,没有一个；毫无,,Y,,初中新增1095,none,N,,,9A-U5,N,9A-U5,can_spell,已学可拼写,ok,正式本
+9A-U5-042,9A,9A-U5,Unit 5,Power of Ideas,ideal,word,adj. / n.,adj. 理想的；最合适的 n. 理想；完美的人（或事物）,,N,,课标外,,N,,,9A-U5,N,9A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U5-043,9A,9A-U5,Unit 5,Power of Ideas,bark,word,n.,树皮,,N,,课标外,,N,,,8B-U8,Y,8B-U8 | 9A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U5-044,9A,9A-U5,Unit 5,Power of Ideas,certain,word,adj. / pron.,adj. 某些；确定的 pron. （不提及人或事物的名称时用）某些,,Y,,初中新增1095,certain,N,,,9A-U5,N,9A-U5,can_spell,已学可拼写,ok,正式本
+9A-U5-045,9A,9A-U5,Unit 5,Power of Ideas,suitable,word,adj.,合适的；适宜的,,Y,,课标派生词,suit,N,,,9A-U5,N,9A-U5,can_spell,已学可拼写,ok,正式本
+9A-U5-046,9A,9A-U5,Unit 5,Power of Ideas,liquid,word,n. / adj.,n. 液体 adj. 液体的,,N,,课标外,,N,,,9A-U5,N,9A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U5-047,9A,9A-U5,Unit 5,Power of Ideas,cheap,word,adj. / adv.,adj. 便宜的 adv. 低廉地,,Y,,初中新增1095,cheap,N,,,9A-U5,N,9A-U5,can_spell,已学可拼写,ok,正式本
+9A-U5-048,9A,9A-U5,Unit 5,Power of Ideas,creation,word,n.,创造；作品,,N,,课标派生词,create,N,,,9A-U5,N,9A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U5-049,9A,9A-U5,Unit 5,Power of Ideas,later on,phrase,,后来；其后,,N,,短语(不适用),,N,,,9A-U5,N,9A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U5-050,9A,9A-U5,Unit 5,Power of Ideas,speed up,phrase,,（使）加速,,N,,短语(不适用),,N,,,9A-U5,N,9A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U5-051,9A,9A-U5,Unit 5,Power of Ideas,Arab,word,adj. / n.,adj. 阿拉伯的 n. 阿拉伯人,,N,,课标外,,N,,,9A-U5,N,9A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U5-052,9A,9A-U5,Unit 5,Power of Ideas,result in,phrase,,造成；导致,,N,,短语(不适用),,N,,,9A-U5,N,9A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U5-053,9A,9A-U5,Unit 5,Power of Ideas,lead to,phrase,,导致；造成,,N,,短语(不适用),,N,,,9A-U5,N,9A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U5-054,9A,9A-U5,Unit 5,Power of Ideas,birth,word,n.,诞生；出现,,Y,,初中新增1095,birth,N,,,9A-U5,N,9A-U5,can_spell,已学可拼写,ok,正式本
+9A-U5-055,9A,9A-U5,Unit 5,Power of Ideas,rapidly,word,adv.,迅速地；快速地,,Y,,课标派生词,rapid,N,,,9A-U5,N,9A-U5,can_spell,已学可拼写,ok,正式本
+9A-U5-056,9A,9A-U5,Unit 5,Power of Ideas,afford,word,v.,买得起；能做,,Y,,初中新增1095,afford,N,,,9A-U5,N,9A-U5,can_spell,已学可拼写,ok,正式本
+9A-U5-057,9A,9A-U5,Unit 5,Power of Ideas,company,word,n.,公司；陪伴,,Y,,初中新增1095,company,N,,,9A-U5,N,9A-U5,can_spell,已学可拼写,ok,正式本
+9A-U5-058,9A,9A-U5,Unit 5,Power of Ideas,sticky,word,adj.,黏（性）的；闷热的,,N,,课标外,,N,,,9A-U5,N,9A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U5-059,9A,9A-U5,Unit 5,Power of Ideas,songbook,word,n.,歌曲集,,N,,课标外,,N,,,9A-U5,N,9A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U5-060,9A,9A-U5,Unit 5,Power of Ideas,production,word,n.,生产；制作,,Y,,课标派生词,product,N,,,9A-U5,N,9A-U5,can_spell,已学可拼写,ok,正式本
+9A-U5-061,9A,9A-U5,Unit 5,Power of Ideas,gradually,word,adv.,逐渐地；逐步地,,N,,课标外,,N,,,9A-U5,N,9A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U5-062,9A,9A-U5,Unit 5,Power of Ideas,widely,word,adv.,广泛地；普遍地,,Y,,课标派生词,wide,N,,,9A-U5,N,9A-U5,can_spell,已学可拼写,ok,正式本
+9A-U5-063,9A,9A-U5,Unit 5,Power of Ideas,be looking to do sth,phrase,,试图找到做某事的方法,,N,,短语(不适用),,N,,,9A-U5,N,9A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U5-064,9A,9A-U5,Unit 5,Power of Ideas,glider,word,n.,滑翔机,,N,,课标外,,N,,,9A-U5,N,9A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U5-065,9A,9A-U5,Unit 5,Power of Ideas,3D,word,adj. / n.,adj. 三维的 n. 三维,,N,,课标外,,N,,,9A-U5,N,9A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U5-066,9A,9A-U5,Unit 5,Power of Ideas,Guglielmo Marconi,proper_noun,,古列尔莫 · 马科尼,,N,,专名(不适用),,N,,,9A-U5,N,9A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U5-067,9A,9A-U5,Unit 5,Power of Ideas,Alexander Bell,proper_noun,,亚历山大 · 贝尔,,N,,专名(不适用),,N,,,9A-U5,N,9A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U5-068,9A,9A-U5,Unit 5,Power of Ideas,Europe,proper_noun,,欧洲,,N,,专名(不适用),,N,,,9A-U5,N,9A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U5-069,9A,9A-U5,Unit 5,Power of Ideas,Lhasa,proper_noun,,拉萨（中国城市）,,N,,专名(不适用),,N,,,9A-U5,N,9A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U5-070,9A,9A-U5,Unit 5,Power of Ideas,Tanggula Pass,proper_noun,,唐古拉山口,,N,,专名(不适用),,N,,,9A-U5,N,9A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U5-071,9A,9A-U5,Unit 5,Power of Ideas,CE,abbr,,公元,,N,,课标外,,N,,,9A-U5,N,9A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U5-072,9A,9A-U5,Unit 5,Power of Ideas,Oakland,proper_noun,,奥克兰（美国城市）,,N,,专名(不适用),,N,,,9A-U5,N,9A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U5-073,9A,9A-U5,Unit 5,Power of Ideas,Spencer Silver,proper_noun,,斯潘塞 · 西尔弗,,N,,专名(不适用),,N,,,9A-U5,N,9A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U5-074,9A,9A-U5,Unit 5,Power of Ideas,Arthur Fry,proper_noun,,亚瑟 · 弗赖伊,,N,,专名(不适用),,N,,,9A-U5,N,9A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U5-075,9A,9A-U5,Unit 5,Power of Ideas,Orville Wright,proper_noun,,奥维尔 · 赖特,,N,,专名(不适用),,N,,,9A-U5,N,9A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U5-076,9A,9A-U5,Unit 5,Power of Ideas,Wilbur Wright,proper_noun,,威尔伯 · 赖特,,N,,专名(不适用),,N,,,9A-U5,N,9A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U6-001,9A,9A-U6,Unit 6,Beyond Earth,beyond,word,prep. / adv.,prep. 超出；在......较远的一边 adv. 在（或向）更远处,,N,,课标外,,N,,,9A-U6,N,9A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U6-002,9A,9A-U6,Unit 6,Beyond Earth,mission,word,n.,任务；使命,,N,,课标派生词,miss,Y,6B Unit 5,seen_not_spelling,9A-U6,N,9A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U6-003,9A,9A-U6,Unit 6,Beyond Earth,telescope,word,n.,望远镜,,N,,课标外,,N,,,9A-U6,N,9A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U6-004,9A,9A-U6,Unit 6,Beyond Earth,rover,word,n.,探测器；漫游者,,N,,课标外,,Y,6B Unit 5,seen_not_spelling,9A-U6,N,9A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U6-005,9A,9A-U6,Unit 6,Beyond Earth,manned,word,adj.,载人的；需人操作的,,N,,课标派生词,man,N,,,9A-U6,N,9A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U6-006,9A,9A-U6,Unit 6,Beyond Earth,launch,word,v. & n.,发射；发起,,N,,课标外,,N,,,9A-U6,N,9A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U6-007,9A,9A-U6,Unit 6,Beyond Earth,weightless,word,adj.,失重的；无重量的,,Y,,课标派生词,weight,N,,,9A-U6,N,9A-U6,can_spell,已学可拼写,ok,正式本
+9A-U6-008,9A,9A-U6,Unit 6,Beyond Earth,movement,word,n.,活动；运动,,Y,,课标派生词,move,Y,6B Unit 2,seen_not_spelling,9A-U6,N,9A-U6,can_spell,已学可拼写,ok,正式本
+9A-U6-009,9A,9A-U6,Unit 6,Beyond Earth,asleep,word,adj.,睡着（的）,,Y,,初中新增1095,asleep,Y,6B Plays,seen_not_spelling,9A-U6,N,9A-U6,can_spell,已学可拼写,ok,正式本
+9A-U6-010,9A,9A-U6,Unit 6,Beyond Earth,fall asleep,phrase,,入睡,,N,,短语(不适用),,N,,,9A-U6,N,9A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U6-011,9A,9A-U6,Unit 6,Beyond Earth,tie,word,v. / n.,v. 系上；束紧 n. 领带,,Y,,初中新增1095,tie,N,,,9A-U6,N,9A-U6,can_spell,已学可拼写,ok,正式本
+9A-U6-012,9A,9A-U6,Unit 6,Beyond Earth,geology,word,n.,地质；地质学,,N,,课标外,,N,,,9A-U6,N,9A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U6-013,9A,9A-U6,Unit 6,Beyond Earth,satellite,word,n.,人造卫星；卫星,,N,,课标外,,Y,6B Unit 5,seen_not_spelling,9A-U6,N,9A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U6-014,9A,9A-U6,Unit 6,Beyond Earth,crazy,word,adj.,疯狂的；不理智的,,Y,,初中新增1095,crazy,N,,,9A-U6,N,9A-U6,can_spell,已学可拼写,ok,正式本
+9A-U6-015,9A,9A-U6,Unit 6,Beyond Earth,human being,phrase,,人；人类,,N,,短语(不适用),,N,,,9A-U6,N,9A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U6-016,9A,9A-U6,Unit 6,Beyond Earth,require,word,v.,要求；需要,,Y,,初中新增1095,require,N,,,9A-U6,N,9A-U6,can_spell,已学可拼写,ok,正式本
+9A-U6-017,9A,9A-U6,Unit 6,Beyond Earth,cancel,word,v.,取消；终止,,Y,,初中新增1095,cancel,N,,,9A-U6,N,9A-U6,can_spell,已学可拼写,ok,正式本
+9A-U6-018,9A,9A-U6,Unit 6,Beyond Earth,publish,word,v.,刊登；出版,,Y,,初中新增1095,publish,N,,,9A-U6,N,9A-U6,can_spell,已学可拼写,ok,正式本
+9A-U6-019,9A,9A-U6,Unit 6,Beyond Earth,rocket,word,n.,火箭,,Y,,初中新增1095,rocket,Y,6B Unit 5,seen_not_spelling,9A-U6,N,9A-U6,can_spell,已学可拼写,ok,正式本
+9A-U6-020,9A,9A-U6,Unit 6,Beyond Earth,exoplanet,word,n.,系外行星,,N,,课标外,,N,,,9A-U6,N,9A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U6-021,9A,9A-U6,Unit 6,Beyond Earth,solar,word,adj.,太阳的；太阳能的,,N,,课标外,,N,,,9A-U6,N,9A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U6-022,9A,9A-U6,Unit 6,Beyond Earth,god,word,n.,神,,Y,,初中新增1095,god,N,,,9A-U6,N,9A-U6,can_spell,已学可拼写,ok,正式本
+9A-U6-023,9A,9A-U6,Unit 6,Beyond Earth,mysterious,word,adj.,神秘的；奇怪的,,N,,课标外,,N,,,9A-U6,N,9A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U6-024,9A,9A-U6,Unit 6,Beyond Earth,spacecraft,word,n.,宇宙飞船,(pl. spacecraft),N,,课标外,,N,,,9A-U6,N,9A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U6-025,9A,9A-U6,Unit 6,Beyond Earth,in case,phrase,,以防万一,,N,,短语(不适用),,N,,,9A-U6,N,9A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U6-026,9A,9A-U6,Unit 6,Beyond Earth,board,word,n.,板；牌子,,Y,,初中新增1095,board,N,,,9A-U6,N,9A-U6,can_spell,已学可拼写,ok,正式本
+9A-U6-027,9A,9A-U6,Unit 6,Beyond Earth,on board,phrase,,在船（或火车、飞机）上,,N,,短语(不适用),,N,,,9A-U6,N,9A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U6-028,9A,9A-U6,Unit 6,Beyond Earth,billion,word,num.,十亿,,N,,课标派生词,bill,N,,,9A-U6,N,9A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U6-029,9A,9A-U6,Unit 6,Beyond Earth,trillion,word,num.,万亿；兆,,N,,课标外,,N,,,9A-U6,N,9A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U6-030,9A,9A-U6,Unit 6,Beyond Earth,cooperate,word,v.,合作；协作,,Y,,初中新增1095,cooperate,N,,,9A-U6,N,9A-U6,can_spell,已学可拼写,ok,正式本
+9A-U6-031,9A,9A-U6,Unit 6,Beyond Earth,cooperate with,phrase,,与......合作,,N,,短语(不适用),,N,,,9A-U6,N,9A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U6-032,9A,9A-U6,Unit 6,Beyond Earth,galaxy,word,n.,星系,,N,,课标外,,N,,,9A-U6,N,9A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U6-033,9A,9A-U6,Unit 6,Beyond Earth,set foot on,phrase,,访问；参观（某地）,,N,,短语(不适用),,N,,,9A-U6,N,9A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U6-034,9A,9A-U6,Unit 6,Beyond Earth,imagination,word,n.,想象；想象力,,N,,课标派生词,imagine,N,,,9A-U6,N,9A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U6-035,9A,9A-U6,Unit 6,Beyond Earth,expectation,word,n.,期望；希望,,N,,课标派生词,expect,N,,,9A-U6,N,9A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U6-036,9A,9A-U6,Unit 6,Beyond Earth,craft,word,n.,技艺；工艺飞行器；船,(pl. craft),N,,课标外,,N,,,9A-U6,N,9A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U6-037,9A,9A-U6,Unit 6,Beyond Earth,spaceship,word,n.,（航天）飞船,,N,,课标外,,Y,6B Unit 5,seen_not_spelling,9A-U6,N,9A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U6-038,9A,9A-U6,Unit 6,Beyond Earth,survey,word,n.,测绘；民意调查,,Y,,初中新增1095,survey,Y,5A Unit 4,seen_not_spelling,9A-U6,N,9A-U6,can_spell,已学可拼写,ok,正式本
+9A-U6-039,9A,9A-U6,Unit 6,Beyond Earth,crowded,word,adj.,人（太）多的；拥挤的,,Y,,初中新增1095,crowded,N,,,9A-U6,N,9A-U6,can_spell,已学可拼写,ok,正式本
+9A-U6-040,9A,9A-U6,Unit 6,Beyond Earth,operate,word,v.,操作；运行,,Y,,初中新增1095,operate,N,,,9A-U6,N,9A-U6,can_spell,已学可拼写,ok,正式本
+9A-U6-041,9A,9A-U6,Unit 6,Beyond Earth,Mars,word,n.,火星,,N,,课标外,,Y,5A Unit 5,seen_not_spelling,9A-U6,N,9A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U6-042,9A,9A-U6,Unit 6,Beyond Earth,Voyager 1,proper_noun,,旅行者号探测器,,N,,专名(不适用),,N,,,9A-U6,N,9A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U6-043,9A,9A-U6,Unit 6,Beyond Earth,Proxima Centauri,proper_noun,,比邻星,,N,,专名(不适用),,N,,,9A-U6,N,9A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U6-044,9A,9A-U6,Unit 6,Beyond Earth,Ann,proper_noun,,安,,N,,专名(不适用),,N,,,9A-U6,N,9A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U7-001,9A,9A-U7,Unit 7,Feel the Rhythm,rhythm,word,n.,节奏；韵律,,N,,课标外,,Y,6B Unit 2,seen_not_spelling,9A-U7,N,9A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U7-002,9A,9A-U7,Unit 7,Feel the Rhythm,folk,word,adj. / n.,adj. 民间的 n. 民间音乐；各位,(pl. folks),Y,,初中新增1095,folk,N,,,9A-U7,N,9A-U7,can_spell,已学可拼写,ok,正式本
+9A-U7-003,9A,9A-U7,Unit 7,Feel the Rhythm,classical,word,adj.,古典音乐的；古典的,,N,,课标派生词,classic,N,,,9A-U7,N,9A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U7-004,9A,9A-U7,Unit 7,Feel the Rhythm,pop,word,n. / v.,n. 流行音乐 v. 蹦出,,N,,课标外,,N,,,9A-U7,N,9A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U7-005,9A,9A-U7,Unit 7,Feel the Rhythm,jazz,word,n.,爵士乐,,N,,课标外,,N,,,9A-U7,N,9A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U7-006,9A,9A-U7,Unit 7,Feel the Rhythm,rap,word,n. / v.,n. 说唱乐 v. 表演说唱乐,,N,,课标外,,N,,,9A-U7,N,9A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U7-007,9A,9A-U7,Unit 7,Feel the Rhythm,traditional,word,adj.,传统的；习俗的,,Y,,课标派生词,tradition,Y,6B Unit 4,seen_not_spelling,9A-U7,N,9A-U7,can_spell,已学可拼写,ok,正式本
+9A-U7-008,9A,9A-U7,Unit 7,Feel the Rhythm,dance to,phrase,,随着跳舞,,N,,短语(不适用),,N,,,9A-U7,N,9A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U7-009,9A,9A-U7,Unit 7,Feel the Rhythm,sing along to,phrase,,随着唱,,N,,短语(不适用),,N,,,9A-U7,N,9A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U7-010,9A,9A-U7,Unit 7,Feel the Rhythm,lyric,word,n. / adj.,n. 歌词 adj. 抒情的,,N,,课标外,,N,,,9A-U7,N,9A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U7-011,9A,9A-U7,Unit 7,Feel the Rhythm,electric,word,adj.,电的；令人激动的,,Y,,初中新增1095,electric,N,,,9A-U7,N,9A-U7,can_spell,已学可拼写,ok,正式本
+9A-U7-012,9A,9A-U7,Unit 7,Feel the Rhythm,electric guitar,phrase,,电吉他,,N,,短语(不适用),,N,,,9A-U7,N,9A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U7-013,9A,9A-U7,Unit 7,Feel the Rhythm,keyboard,word,n.,电子琴；键盘,,Y,,初中新增1095,keyboard,N,,,9A-U7,N,9A-U7,can_spell,已学可拼写,ok,正式本
+9A-U7-014,9A,9A-U7,Unit 7,Feel the Rhythm,trumpet,word,n.,小号；喇叭,,N,,课标外,,N,,,9A-U7,N,9A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U7-015,9A,9A-U7,Unit 7,Feel the Rhythm,style,word,n.,风格；方式,,Y,,初中新增1095,style,N,,,9A-U7,N,9A-U7 | 9B-U2,can_spell,已学可拼写,ok,正式本
+9A-U7-016,9A,9A-U7,Unit 7,Feel the Rhythm,piece,word,n.,一首；一篇,,N,,初中新增1095,piece,N,,,7B-U7,Y,7B-U7 | 9A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U7-017,9A,9A-U7,Unit 7,Feel the Rhythm,performance,word,n.,演出；表演,,Y,,课标派生词,perform,N,,,9A-U7,N,9A-U7,can_spell,已学可拼写,ok,正式本
+9A-U7-018,9A,9A-U7,Unit 7,Feel the Rhythm,golden,word,adj.,金色的,,Y,,课标外,,N,,,9A-U7,N,9A-U7,can_spell,已学可拼写,ok,正式本
+9A-U7-019,9A,9A-U7,Unit 7,Feel the Rhythm,lover,word,n.,情人；爱好者,,Y,,课标外,,N,,,9A-U7,N,9A-U7,can_spell,已学可拼写,ok,正式本
+9A-U7-020,9A,9A-U7,Unit 7,Feel the Rhythm,romantic,word,adj.,浪漫的；爱情的,,N,,课标外,,N,,,9A-U7,N,9A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U7-021,9A,9A-U7,Unit 7,Feel the Rhythm,performer,word,n.,演奏者；表演者,,Y,,课标派生词,perform,N,,,9A-U7,N,9A-U7,can_spell,已学可拼写,ok,正式本
+9A-U7-022,9A,9A-U7,Unit 7,Feel the Rhythm,purple,word,n. / adj.,n. 紫色 adj. 紫色的,,Y,,初中新增1095,purple,Y,3A Unit 3,seen_not_spelling,9A-U7,N,9A-U7,can_spell,已学可拼写,ok,正式本
+9A-U7-023,9A,9A-U7,Unit 7,Feel the Rhythm,gifted,word,adj.,有天赋的,,Y,,课标派生词,gift,N,,,9A-U7,N,9A-U7,can_spell,已学可拼写,ok,正式本
+9A-U7-024,9A,9A-U7,Unit 7,Feel the Rhythm,poet,word,n.,诗人,,Y,,初中新增1095,poet,N,,,9A-U7,N,9A-U7,can_spell,已学可拼写,ok,正式本
+9A-U7-025,9A,9A-U7,Unit 7,Feel the Rhythm,policewoman,word,n.,女警察,(pl. policewomen),Y,,初中新增1095,policeman / policewoman (pl. policemen / policewomen),N,,,9A-U7,N,9A-U7,can_spell,已学可拼写,ok,正式本
+9A-U7-026,9A,9A-U7,Unit 7,Feel the Rhythm,deaf,word,adj.,聋的,,Y,,初中新增1095,deaf,N,,,9A-U7,N,9A-U7,can_spell,已学可拼写,ok,正式本
+9A-U7-027,9A,9A-U7,Unit 7,Feel the Rhythm,composer,word,n.,作曲家,,N,,课标外,,N,,,9A-U7,N,9A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U7-028,9A,9A-U7,Unit 7,Feel the Rhythm,electronic,word,adj.,电子的,,N,,初中新增1095,electronic,N,,,9A-U7,N,9A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U7-029,9A,9A-U7,Unit 7,Feel the Rhythm,download,word,v. / n.,v. 下载 n. 已下载的数据资料,,Y,,初中新增1095,download,Y,6B Unit 1,seen_not_spelling,9A-U7,N,9A-U7,can_spell,已学可拼写,ok,正式本
+9A-U7-030,9A,9A-U7,Unit 7,Feel the Rhythm,rating,word,n.,评分；等级,,N,,课标外,,N,,,9A-U7,N,9A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U7-031,9A,9A-U7,Unit 7,Feel the Rhythm,hats off (to sb),phrase,,（向某人）表示敬佩,,N,,短语(不适用),,N,,,9A-U7,N,9A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U7-032,9A,9A-U7,Unit 7,Feel the Rhythm,genius,word,n.,天才人物；天赋,,N,,课标外,,N,,,9A-U7,N,9A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U7-033,9A,9A-U7,Unit 7,Feel the Rhythm,pianist,word,n.,钢琴家；钢琴演奏者,,Y,,课标外,,N,,,9A-U7,N,9A-U7,can_spell,已学可拼写,ok,正式本
+9A-U7-034,9A,9A-U7,Unit 7,Feel the Rhythm,outdo,word,v.,胜过,,N,,课标外,,N,,,9A-U7,N,9A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U7-035,9A,9A-U7,Unit 7,Feel the Rhythm,widen,word,v.,拓宽；（使）扩展,,Y,,课标外,,N,,,9A-U7,N,9A-U7,can_spell,已学可拼写,ok,正式本
+9A-U7-036,9A,9A-U7,Unit 7,Feel the Rhythm,soul,word,n.,真挚情感；灵魂,,N,,课标外,,N,,,9A-U7,N,9A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U7-037,9A,9A-U7,Unit 7,Feel the Rhythm,look down on,phrase,,轻视；蔑视,,N,,短语(不适用),,N,,,9A-U7,N,9A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U7-038,9A,9A-U7,Unit 7,Feel the Rhythm,Polish,word,adj. / n.,adj. 波兰的 n. 波兰人；波兰语,,N,,课标外,,N,,,9A-U7,N,9A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U7-039,9A,9A-U7,Unit 7,Feel the Rhythm,characteristic,word,n. / adj.,n. 特征；品质 adj. 典型的；独特的,,Y,,初中新增1095,characteristic,N,,,9A-U7,N,9A-U7,can_spell,已学可拼写,ok,正式本
+9A-U7-040,9A,9A-U7,Unit 7,Feel the Rhythm,proudly,word,adv.,自豪地；壮观地,,Y,,课标派生词,proud,N,,,9A-U7,N,9A-U7,can_spell,已学可拼写,ok,正式本
+9A-U7-041,9A,9A-U7,Unit 7,Feel the Rhythm,funeral,word,n.,葬礼,,N,,课标外,,N,,,9A-U7,N,9A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U7-042,9A,9A-U7,Unit 7,Feel the Rhythm,young and old,phrase,,老老少少,,N,,短语(不适用),,N,,,9A-U7,N,9A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U7-043,9A,9A-U7,Unit 7,Feel the Rhythm,profession,word,n.,职业；行业,,N,,课标外,,N,,,9A-U7,N,9A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U7-044,9A,9A-U7,Unit 7,Feel the Rhythm,contribution,word,n.,贡献；捐款,,N,,课标外,,N,,,9A-U7,N,9A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U7-045,9A,9A-U7,Unit 7,Feel the Rhythm,cartoon,word,n.,动画片；漫画,,Y,,初中新增1095,cartoon,N,,,9A-U7,N,9A-U7,can_spell,已学可拼写,ok,正式本
+9A-U7-046,9A,9A-U7,Unit 7,Feel the Rhythm,fair,word,adj. / n.,adj. 公平的；合理的 n. 露天游乐场；集市,,Y,,初中新增1095,fair,Y,4B Unit 5,seen_not_spelling,9A-U7,N,9A-U7,can_spell,已学可拼写,ok,正式本
+9A-U7-047,9A,9A-U7,Unit 7,Feel the Rhythm,fair and square,phrase,,光明正大,,N,,短语(不适用),,N,,,9A-U7,N,9A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U7-048,9A,9A-U7,Unit 7,Feel the Rhythm,tape,word,n.,磁带；录像带,,Y,,初中新增1095,tape,N,,,9A-U7,N,9A-U7,can_spell,已学可拼写,ok,正式本
+9A-U7-049,9A,9A-U7,Unit 7,Feel the Rhythm,tap,word,v. / n.,v. 用（手指或脚）打节拍；轻敲 n. 水龙头；轻拍,,Y,,初中新增1095,tap,N,,,9A-U7,N,9A-U7,can_spell,已学可拼写,ok,正式本
+9A-U7-050,9A,9A-U7,Unit 7,Feel the Rhythm,tap one's feet,phrase,,用脚打节拍,,N,,短语(不适用),,N,,,9A-U7,N,9A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U7-051,9A,9A-U7,Unit 7,Feel the Rhythm,champion,word,n. / v.,n. 冠军 v. 捍卫,,Y,,初中新增1095,champion,N,,,9A-U7,N,9A-U7,can_spell,已学可拼写,ok,正式本
+9A-U7-052,9A,9A-U7,Unit 7,Feel the Rhythm,flowing,word,adj.,流畅的；松散的,,N,,课标外,,N,,,9A-U7,N,9A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U7-053,9A,9A-U7,Unit 7,Feel the Rhythm,finger,word,n.,手指,,Y,,初中新增1095,finger,N,,,9A-U7,N,9A-U7,can_spell,已学可拼写,ok,正式本
+9A-U7-054,9A,9A-U7,Unit 7,Feel the Rhythm,schoolmate,word,n.,同学,,N,,课标外,,N,,,9A-U7,N,9A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U7-055,9A,9A-U7,Unit 7,Feel the Rhythm,nowadays,word,adv.,现在；目前,,N,,课标外,,N,,,9A-U7,N,9A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U7-056,9A,9A-U7,Unit 7,Feel the Rhythm,Clarice,proper_noun,,克拉丽斯,,N,,专名(不适用),,N,,,9A-U7,N,9A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U7-057,9A,9A-U7,Unit 7,Feel the Rhythm,Debbie,proper_noun,,黛比,,N,,专名(不适用),,N,,,9A-U7,N,9A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U7-058,9A,9A-U7,Unit 7,Feel the Rhythm,Frédéric Chopin,proper_noun,,弗雷德里克 · 肖邦,,N,,专名(不适用),,N,,,9A-U7,N,9A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U7-059,9A,9A-U7,Unit 7,Feel the Rhythm,Robert Schumann,proper_noun,,罗伯特 · 舒曼,,N,,专名(不适用),,N,,,9A-U7,N,9A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U7-060,9A,9A-U7,Unit 7,Feel the Rhythm,Poland,proper_noun,,波兰,,N,,专名(不适用),,N,,,9A-U7,N,9A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U7-061,9A,9A-U7,Unit 7,Feel the Rhythm,Vienna,proper_noun,,维也纳（奥地利首都）,,N,,专名(不适用),,N,,,9A-U7,N,9A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U8-001,9A,9A-U8,Unit 8,More than a Game,pull-up,word,n.,引体向上,,N,,课标派生词,pull+up,N,,,9A-U8,N,9A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U8-002,9A,9A-U8,Unit 8,More than a Game,relay,word,n.,接力赛,,N,,课标外,,N,,,9A-U8,N,9A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U8-003,9A,9A-U8,Unit 8,More than a Game,shot-put,word,n.,推铅球,,N,,课标外,,N,,,9A-U8,N,9A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U8-004,9A,9A-U8,Unit 8,More than a Game,boxing,word,n.,拳击（运动）,,N,,课标外,,N,,,9A-U8,N,9A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U8-005,9A,9A-U8,Unit 8,More than a Game,competition,word,n.,比赛；竞赛,,Y,,课标外,,N,,,9A-U8,N,9A-U8,can_spell,已学可拼写,ok,正式本
+9A-U8-006,9A,9A-U8,Unit 8,More than a Game,tryout,word,n.,预赛；选拔赛,,N,,课标外,,N,,,9A-U8,N,9A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U8-007,9A,9A-U8,Unit 8,More than a Game,handoff,word,n.,递传,,N,,课标外,,N,,,9A-U8,N,9A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U8-008,9A,9A-U8,Unit 8,More than a Game,baton,word,n.,接力棒,,N,,课标外,,N,,,9A-U8,N,9A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U8-009,9A,9A-U8,Unit 8,More than a Game,judge,word,n. / v.,n. 裁判员；法官 v. 判断；认定,,Y,,初中新增1095,judge,N,,,9A-U8,N,9A-U8,can_spell,已学可拼写,ok,正式本
+9A-U8-010,9A,9A-U8,Unit 8,More than a Game,runner,word,n.,参加赛跑的人,,Y,,课标派生词,run,N,,,9A-U8,N,9A-U8,can_spell,已学可拼写,ok,正式本
+9A-U8-011,9A,9A-U8,Unit 8,More than a Game,take the lead,phrase,,带头（做某事）,,N,,短语(不适用),,N,,,9A-U8,N,9A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U8-012,9A,9A-U8,Unit 8,More than a Game,smooth,word,adj.,顺利的；光滑的,,Y,,初中新增1095,smooth,N,,,9A-U8,N,9A-U8,can_spell,已学可拼写,ok,正式本
+9A-U8-013,9A,9A-U8,Unit 8,More than a Game,make up ground on sb/sth,phrase,,逼近正在向前的人或物,,N,,短语(不适用),,N,,,9A-U8,N,9A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U8-014,9A,9A-U8,Unit 8,More than a Game,catch up with,phrase,,赶上；追上（某人）,,N,,短语(不适用),,N,,,9A-U8,N,9A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U8-015,9A,9A-U8,Unit 8,More than a Game,figure,word,n. / v.,n. （冰上动作的）花样；数字；人物 v. 认为,,N,,课标外,,N,,,9A-U8,N,9A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U8-016,9A,9A-U8,Unit 8,More than a Game,figure skating,phrase,,花样滑冰,,N,,短语(不适用),,N,,,9A-U8,N,9A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U8-017,9A,9A-U8,Unit 8,More than a Game,amaze,word,v.,使惊奇；使惊诧,,Y,,课标外,,N,,,9A-U8,N,9A-U8,can_spell,已学可拼写,ok,正式本
+9A-U8-018,9A,9A-U8,Unit 8,More than a Game,truly,word,adv.,真正地；诚恳地,,Y,,课标外,,N,,,9A-U8,N,9A-U8,can_spell,已学可拼写,ok,正式本
+9A-U8-019,9A,9A-U8,Unit 8,More than a Game,swimming,word,n.,游泳,,N,,课标派生词,swim,N,,,9A-U8,N,9A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U8-020,9A,9A-U8,Unit 8,More than a Game,anyway,word,adv.,无论如何；不管怎样,,Y,,初中新增1095,anyway,N,,,9A-U8,N,9A-U8,can_spell,已学可拼写,ok,正式本
+9A-U8-021,9A,9A-U8,Unit 8,More than a Game,ceremony,word,n.,典礼；仪式,,N,,课标外,,N,,,9A-U8,N,9A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U8-022,9A,9A-U8,Unit 8,More than a Game,neither,word,conj. / adv.,conj. 两者都不 adv. 也不,,Y,,初中新增1095,neither,N,,,9A-U8,N,9A-U8,can_spell,已学可拼写,ok,正式本
+9A-U8-023,9A,9A-U8,Unit 8,More than a Game,nor,word,conj. & adv.,也不,,Y,,初中新增1095,nor,N,,,9A-U8,N,9A-U8,can_spell,已学可拼写,ok,正式本
+9A-U8-024,9A,9A-U8,Unit 8,More than a Game,neither ... nor ...,phrase,,既不......也不......,,N,,短语(不适用),,N,,,9A-U8,N,9A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U8-025,9A,9A-U8,Unit 8,More than a Game,try out,phrase,,参加选拔；试用,,N,,短语(不适用),,N,,,9A-U8,N,9A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U8-026,9A,9A-U8,Unit 8,More than a Game,unique,word,adj.,独一无二的；罕见的,,N,,课标外,,N,,,9A-U8,N,9A-U8 | 9B-U2,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U8-027,9A,9A-U8,Unit 8,More than a Game,bouldering,word,n.,攀岩,,N,,课标外,,N,,,9A-U8,N,9A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U8-028,9A,9A-U8,Unit 8,More than a Game,compete,word,v.,参加比赛；竞争,,Y,,初中新增1095,compete,N,,,9A-U8,N,9A-U8,can_spell,已学可拼写,ok,正式本
+9A-U8-029,9A,9A-U8,Unit 8,More than a Game,compete against,phrase,,与......竞争,,N,,短语(不适用),,N,,,9A-U8,N,9A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U8-030,9A,9A-U8,Unit 8,More than a Game,mascot,word,n.,吉祥物,,N,,课标外,,N,,,9A-U8,N,9A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U8-031,9A,9A-U8,Unit 8,More than a Game,motto,word,n.,口号；格言,,N,,课标外,,N,,,9A-U8,N,9A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U8-032,9A,9A-U8,Unit 8,More than a Game,dramatic,word,adj.,激动人心的；出乎意料的,,Y,,课标外,,N,,,9A-U8,N,9A-U8,can_spell,已学可拼写,ok,正式本
+9A-U8-033,9A,9A-U8,Unit 8,More than a Game,freestyle,word,n.,自由式体育比赛,,N,,课标外,,N,,,9A-U8,N,9A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U8-034,9A,9A-U8,Unit 8,More than a Game,talented,word,adj.,有才能的；天才的,,Y,,课标派生词,talent,N,,,9A-U8,N,9A-U8,can_spell,已学可拼写,ok,正式本
+9A-U8-035,9A,9A-U8,Unit 8,More than a Game,in wonder,phrase,,惊奇地,,N,,短语(不适用),,N,,,9A-U8,N,9A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U8-036,9A,9A-U8,Unit 8,More than a Game,set a record,phrase,,创造纪录,,N,,短语(不适用),,N,,,9A-U8,N,9A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U8-037,9A,9A-U8,Unit 8,More than a Game,gold,word,n. / adj.,n. 金；金牌；金色 adj. 金质的；金色的,,Y,,初中新增1095,gold,Y,6A Unit 1,seen_not_spelling,9A-U8,N,9A-U8,can_spell,已学可拼写,ok,正式本
+9A-U8-038,9A,9A-U8,Unit 8,More than a Game,medal,word,n.,奖章；勋章,,Y,,初中新增1095,medal,N,,,9A-U8,N,9A-U8,can_spell,已学可拼写,ok,正式本
+9A-U8-039,9A,9A-U8,Unit 8,More than a Game,reform,word,n.,改革；变革,,N,,课标外,,N,,,9A-U8,N,9A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U8-040,9A,9A-U8,Unit 8,More than a Game,reform and opening-up,phrase,,改革开放,,N,,短语(不适用),,N,,,9A-U8,N,9A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U8-041,9A,9A-U8,Unit 8,More than a Game,worldwide,word,adj. / adv.,adj. 世界范围的 adv. 在全世界；世界各地,,N,,课标外,,N,,,9A-U8,N,9A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U8-042,9A,9A-U8,Unit 8,More than a Game,citizen,word,n.,市民；公民,,Y,,初中新增1095,citizen,N,,,9A-U8,N,9A-U8,can_spell,已学可拼写,ok,正式本
+9A-U8-043,9A,9A-U8,Unit 8,More than a Game,pride,word,n.,自豪（感）；骄傲,,Y,,初中新增1095,pride,N,,,9A-U8,N,9A-U8,can_spell,已学可拼写,ok,正式本
+9A-U8-044,9A,9A-U8,Unit 8,More than a Game,harmony,word,n.,和谐；和睦,,N,,课标外,,N,,,9A-U8,N,9A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U8-045,9A,9A-U8,Unit 8,More than a Game,deeply,word,adv.,深深地；非常,,Y,,课标派生词,deep,Y,6B Unit 5,seen_not_spelling,9A-U8,N,9A-U8,can_spell,已学可拼写,ok,正式本
+9A-U8-046,9A,9A-U8,Unit 8,More than a Game,master,word,n. / v.,n. 能手 v. 掌握；精通,,Y,,初中新增1095,master,N,,,9A-U8,N,9A-U8,can_spell,已学可拼写,ok,正式本
+9A-U8-047,9A,9A-U8,Unit 8,More than a Game,satisfy,word,v.,使（某人）满意,,Y,,初中新增1095,satisfy,N,,,9A-U8,N,9A-U8,can_spell,已学可拼写,ok,正式本
+9A-U8-048,9A,9A-U8,Unit 8,More than a Game,Greek,word,adj. / n.,adj. 希腊的；希腊人的 n. 古希腊人；希腊人,,N,,课标外,,N,,,9A-U8,N,9A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U8-049,9A,9A-U8,Unit 8,More than a Game,Roman,word,adj. / n.,adj. 古罗马的；罗马的 n. 罗马人；罗马字体,,N,,课标外,,N,,,9A-U8,N,9A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U8-050,9A,9A-U8,Unit 8,More than a Game,drown,word,v.,（使）淹死；（使）溺毙,,N,,课标外,,N,,,9A-U8,N,9A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U8-051,9A,9A-U8,Unit 8,More than a Game,cheer,word,n. / v.,n. 喝彩声 v. 欢呼,,Y,,初中新增1095,cheer,N,,,9A-U8,N,9A-U8,can_spell,已学可拼写,ok,正式本
+9A-U8-052,9A,9A-U8,Unit 8,More than a Game,crowd,word,n.,人群；观众,,Y,,课标外,,N,,,9A-U8,N,9A-U8,can_spell,已学可拼写,ok,正式本
+9A-U8-053,9A,9A-U8,Unit 8,More than a Game,Bing Dwen Dwen,proper_noun,,冰墩墩,,N,,专名(不适用),,N,,,9A-U8,N,9A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U8-054,9A,9A-U8,Unit 8,More than a Game,Usain Bolt,proper_noun,,尤塞恩 · 博尔特,,N,,专名(不适用),,N,,,9A-U8,N,9A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U8-055,9A,9A-U8,Unit 8,More than a Game,Greece,proper_noun,,希腊,,N,,专名(不适用),,N,,,9A-U8,N,9A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U8-056,9A,9A-U8,Unit 8,More than a Game,Eric Moussambani,proper_noun,,埃里克 · 穆桑巴尼,,N,,专名(不适用),,N,,,9A-U8,N,9A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+9A-U8-057,9A,9A-U8,Unit 8,More than a Game,Equatorial Guinea,proper_noun,,赤道几内亚,,N,,专名(不适用),,N,,,9A-U8,N,9A-U8,seen_not_spelling,见过不考拼写,ok,正式本

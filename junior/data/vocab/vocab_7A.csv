@@ -1,0 +1,330 @@
+﻿id,book,unit_id,unit,unit_title,word,entry_type,pos,meaning_zh,forms_note,is_bold_core,bold_inferred,curriculum_2022,curriculum_entry,primary_3A_6B_learned,primary_first,primary_status,junior_first,is_junior_recurrence,listed_in,exam_status,exam_status_cn,status,edition_status
+7A-S1-001,7A,7A-S1,Starter Unit 1,Hello!,unit,word,n.,单元,,Y,,初中新增1095,unit,Y,5A Unit 5,seen_not_spelling,7A-S1,N,7A-S1,can_spell,已学可拼写,ok,正式本
+7A-S1-002,7A,7A-S1,Starter Unit 1,Hello!,starter unit,phrase,,过渡单元,,N,,短语(不适用),,N,,,7A-S1,N,7A-S1,seen_not_spelling,见过不考拼写,ok,正式本
+7A-S1-003,7A,7A-S1,Starter Unit 1,Hello!,section,word,n.,部分；地区,,N,,课标外,,N,,,7A-S1,N,7A-S1,seen_not_spelling,见过不考拼写,ok,正式本
+7A-S1-004,7A,7A-S1,Starter Unit 1,Hello!,greet,word,v.,招呼；问候,,Y,,初中新增1095,greet,N,,,7A-S1,N,7A-S1,can_spell,已学可拼写,ok,正式本
+7A-S1-005,7A,7A-S1,Starter Unit 1,Hello!,oh,word,interj.,哦；啊,,N,,课标外,,Y,3A Unit 1,seen_not_spelling,7A-S1,N,7A-S1,seen_not_spelling,见过不考拼写,ok,正式本
+7A-S1-006,7A,7A-S1,Starter Unit 1,Hello!,everyone,word,pron.,每人；所有人,,Y,,初中新增1095,everybody / everyone,Y,3A Unit 1,seen_not_spelling,7A-S1,N,7A-S1,can_spell,已学可拼写,ok,正式本
+7A-S1-007,7A,7A-S1,Starter Unit 1,Hello!,start,word,v.,开始；着手,,Y,,初中新增1095,start,Y,3A Unit 1,seen_not_spelling,7A-S1,N,7A-S1,can_spell,已学可拼写,ok,正式本
+7A-S1-008,7A,7A-S1,Starter Unit 1,Hello!,conversation,word,n.,谈话；交谈,,Y,,初中新增1095,conversation,N,,,7A-S1,N,7A-S1,can_spell,已学可拼写,ok,正式本
+7A-S1-009,7A,7A-S1,Starter Unit 1,Hello!,spell,word,v.,用字母拼；拼写,,Y,,初中新增1095,spell,N,,,7A-S1,N,7A-S1,can_spell,已学可拼写,ok,正式本
+7A-S1-010,7A,7A-S1,Starter Unit 1,Hello!,bell,word,n.,铃（声）；钟（声）,,Y,,初中新增1095,bell,Y,5A Unit 6,seen_not_spelling,7A-S1,N,7A-S1,can_spell,已学可拼写,ok,正式本
+7A-S1-011,7A,7A-S1,Starter Unit 1,Hello!,Helen,proper_noun,,海伦,,N,,专名(不适用),,Y,3B Unit 2,seen_not_spelling,7A-S1,N,7A-S1,seen_not_spelling,见过不考拼写,ok,正式本
+7A-S1-012,7A,7A-S1,Starter Unit 1,Hello!,Ella,proper_noun,,埃拉,,N,,专名(不适用),,N,,,7A-S1,N,7A-S1,seen_not_spelling,见过不考拼写,ok,正式本
+7A-S1-013,7A,7A-S1,Starter Unit 1,Hello!,Emma,proper_noun,,埃玛,,N,,专名(不适用),,N,,,7A-S1,N,7A-S1,seen_not_spelling,见过不考拼写,ok,正式本
+7A-S1-014,7A,7A-S1,Starter Unit 1,Hello!,Peter,proper_noun,,彼得,,N,,专名(不适用),,N,,,7A-S1,N,7A-S1,seen_not_spelling,见过不考拼写,ok,正式本
+7A-S1-015,7A,7A-S1,Starter Unit 1,Hello!,Brown,proper_noun,,布朗,,N,,专名(不适用),,Y,3B Unit 1,can_spell,7A-S1,N,7A-S1,seen_not_spelling,见过不考拼写,ok,正式本
+7A-S1-016,7A,7A-S1,Starter Unit 1,Hello!,PRC,abbr,,中华人民共和国,,N,,课标外,,N,,,7A-S1,N,7A-S1,seen_not_spelling,见过不考拼写,ok,正式本
+7A-S1-017,7A,7A-S1,Starter Unit 1,Hello!,PLA,abbr,,中国人民解放军,,N,,课标外,,N,,,7A-S1,N,7A-S1,seen_not_spelling,见过不考拼写,ok,正式本
+7A-S1-018,7A,7A-S1,Starter Unit 1,Hello!,VR,abbr,,虚拟现实,,N,,课标外,,N,,,7A-S1,N,7A-S1,seen_not_spelling,见过不考拼写,ok,正式本
+7A-S1-019,7A,7A-S1,Starter Unit 1,Hello!,WHO,abbr,,世界卫生组织,,N,,二级505,Who,Y,3A Unit 4,can_spell,7A-S1,N,7A-S1,seen_not_spelling,见过不考拼写,ok,正式本
+7A-S1-020,7A,7A-S1,Starter Unit 1,Hello!,UN,abbr,,联合国,,N,,课标外,,N,,,7A-S1,N,7A-S1,seen_not_spelling,见过不考拼写,ok,正式本
+7A-S1-021,7A,7A-S1,Starter Unit 1,Hello!,Miller,proper_noun,,米勒,,N,,专名(不适用),,N,,,7A-S1,N,7A-S1,seen_not_spelling,见过不考拼写,ok,正式本
+7A-S2-001,7A,7A-S2,Starter Unit 2,Keep Tidy!,bottle,word,n.,瓶子,,Y,,初中新增1095,bottle,Y,5A Unit 1,seen_not_spelling,7A-S2,N,7A-S2,can_spell,已学可拼写,ok,正式本
+7A-S2-002,7A,7A-S2,Starter Unit 2,Keep Tidy!,eraser,word,n.,橡皮,,Y,,初中新增1095,eraser,Y,3A Unit 2,seen_not_spelling,7A-S2,N,7A-S2,can_spell,已学可拼写,ok,正式本
+7A-S2-003,7A,7A-S2,Starter Unit 2,Keep Tidy!,key,word,n.,钥匙；关键,,Y,,初中新增1095,key,Y,5A Unit 3,seen_not_spelling,7A-S2,N,7A-S2,can_spell,已学可拼写,ok,正式本
+7A-S2-004,7A,7A-S2,Starter Unit 2,Keep Tidy!,thing,word,n.,东西；事情,,Y,,初中新增1095,thing,Y,3A Unit 2,seen_not_spelling,7A-S2,N,7A-S2,can_spell,已学可拼写,ok,正式本
+7A-S2-005,7A,7A-S2,Starter Unit 2,Keep Tidy!,You're welcome.,phrase,,别客气；不用谢。,,N,,短语(不适用),,N,,,7A-S2,N,7A-S2,seen_not_spelling,见过不考拼写,ok,正式本
+7A-S3-001,7A,7A-S3,Starter Unit 3,Welcome!,fun,word,n. / adj.,n. 乐趣；快乐 adj. 有趣的；使人快乐的,,Y,,初中新增1095,fun,Y,3A Unit 3,seen_not_spelling,7A-S3,N,7A-S3,can_spell,已学可拼写,ok,正式本
+7A-S3-002,7A,7A-S3,Starter Unit 3,Welcome!,yard,word,n.,院子；园圃,,Y,,初中新增1095,yard,Y,4A Unit 2,seen_not_spelling,7A-S3,N,7A-S3,can_spell,已学可拼写,ok,正式本
+7A-S3-003,7A,7A-S3,Starter Unit 3,Welcome!,carrot,word,n.,胡萝卜,,Y,,初中新增1095,carrot,Y,3B Unit 3,seen_not_spelling,7A-S3,N,7A-S3,can_spell,已学可拼写,ok,正式本
+7A-S3-004,7A,7A-S3,Starter Unit 3,Welcome!,goose,word,n.,鹅,(pl. geese/ɡiːs/),N,,课标外,,N,,,7A-S3,N,7A-S3,seen_not_spelling,见过不考拼写,ok,正式本
+7A-S3-005,7A,7A-S3,Starter Unit 3,Welcome!,count,word,v.,数数,,Y,,初中新增1095,count,Y,3A Unit 4,seen_not_spelling,7A-S3,N,7A-S3,can_spell,已学可拼写,ok,正式本
+7A-S3-006,7A,7A-S3,Starter Unit 3,Welcome!,another,word,adj. & pron.,另一；又一（人或事物）,,Y,,初中新增1095,another,Y,5B Unit 5,seen_not_spelling,7A-S3,N,7A-S3,can_spell,已学可拼写,ok,正式本
+7A-S3-007,7A,7A-S3,Starter Unit 3,Welcome!,else,word,adv.,其他的；别的,,Y,,初中新增1095,else,N,,,7A-S3,N,7A-S3,can_spell,已学可拼写,ok,正式本
+7A-S3-008,7A,7A-S3,Starter Unit 3,Welcome!,circle,word,v. / n.,v. 圈出 n. 圆形；圆圈,,Y,,初中新增1095,circle,Y,3A Unit 1,seen_not_spelling,7A-S3,N,7A-S3,can_spell,已学可拼写,ok,正式本
+7A-S3-009,7A,7A-S3,Starter Unit 3,Welcome!,look at,phrase,,看；瞧,,N,,短语(不适用),,N,,,7A-S3,N,7A-S3,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U1-001,7A,7A-U1,Unit 1,You and Me,make friends,phrase,,交朋友,,N,,短语(不适用),,N,,,7A-U1,N,7A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U1-002,7A,7A-U1,Unit 1,You and Me,get to know,phrase,,认识；了解,,N,,短语(不适用),,N,,,7A-U1,N,7A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U1-003,7A,7A-U1,Unit 1,You and Me,each,word,adj. & pron.,每个；各自,,Y,,初中新增1095,each,Y,5A Unit 2,seen_not_spelling,7A-U1,N,7A-U1,can_spell,已学可拼写,ok,正式本
+7A-U1-004,7A,7A-U1,Unit 1,You and Me,other,word,pron. / adj.,pron. 另外的人（或物） adj. 另外的；其他的,,Y,,初中新增1095,other,N,,,7A-U1,N,7A-U1,can_spell,已学可拼写,ok,正式本
+7A-U1-005,7A,7A-U1,Unit 1,You and Me,each other,phrase,,互相；彼此,,N,,短语(不适用),,Y,3A Plays,seen_not_spelling,7A-U1,N,7A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U1-006,7A,7A-U1,Unit 1,You and Me,full,word,adj.,完整的；满的,,Y,,初中新增1095,full,Y,5B Unit 2,seen_not_spelling,7A-U1,N,7A-U1,can_spell,已学可拼写,ok,正式本
+7A-U1-007,7A,7A-U1,Unit 1,You and Me,full name,phrase,,全名,,N,,短语(不适用),,N,,,7A-U1,N,7A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U1-008,7A,7A-U1,Unit 1,You and Me,grade,word,n.,年级；等级,,Y,,初中新增1095,grade,Y,6B Unit 6,seen_not_spelling,7A-U1,N,7A-U1,can_spell,已学可拼写,ok,正式本
+7A-U1-009,7A,7A-U1,Unit 1,You and Me,last name,phrase,,姓氏,,N,,短语(不适用),,N,,,7A-U1,N,7A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U1-010,7A,7A-U1,Unit 1,You and Me,classmate,word,n.,同班同学,,Y,,初中新增1095,classmate,N,,,7A-U1,N,7A-U1,can_spell,已学可拼写,ok,正式本
+7A-U1-011,7A,7A-U1,Unit 1,You and Me,class teacher,phrase,,班主任,,N,,短语(不适用),,N,,,7A-U1,N,7A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U1-012,7A,7A-U1,Unit 1,You and Me,first name,phrase,,名字,,N,,短语(不适用),,N,,,7A-U1,N,7A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U1-013,7A,7A-U1,Unit 1,You and Me,mistake,word,n.,错误；失误,,Y,,初中新增1095,mistake,N,,,7A-U1,N,7A-U1,can_spell,已学可拼写,ok,正式本
+7A-U1-014,7A,7A-U1,Unit 1,You and Me,country,word,n.,国家,,Y,,初中新增1095,country,Y,3B Unit 4,seen_not_spelling,7A-U1,N,7A-U1,can_spell,已学可拼写,ok,正式本
+7A-U1-015,7A,7A-U1,Unit 1,You and Me,same,word,adj.,相同的,,Y,,初中新增1095,same,Y,4B Unit 1,seen_not_spelling,7A-U1,N,7A-U1,can_spell,已学可拼写,ok,正式本
+7A-U1-016,7A,7A-U1,Unit 1,You and Me,twin,word,n. / adj.,n. 双胞胎之一 adj. 双胞胎之一的,,N,,课标外,,Y,3A Unit 1,seen_not_spelling,7A-U1,N,7A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U1-017,7A,7A-U1,Unit 1,You and Me,pot,word,n.,锅,,Y,,初中新增1095,pot,Y,5B Unit 4,seen_not_spelling,7A-U1,N,7A-U1,can_spell,已学可拼写,ok,正式本
+7A-U1-018,7A,7A-U1,Unit 1,You and Me,tofu,word,n.,豆腐,,Y,,初中新增1095,tofu,N,,,7A-U1,N,7A-U1,can_spell,已学可拼写,ok,正式本
+7A-U1-019,7A,7A-U1,Unit 1,You and Me,need,word,v. & n.,需要,,Y,,初中新增1095,need,Y,3B Unit 5,seen_not_spelling,7A-U1,N,7A-U1,can_spell,已学可拼写,ok,正式本
+7A-U1-020,7A,7A-U1,Unit 1,You and Me,parrot,word,n.,鹦鹉,,N,,课标外,,Y,6B Unit 2,seen_not_spelling,7A-U1,N,7A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U1-021,7A,7A-U1,Unit 1,You and Me,guitar,word,n.,吉他,,Y,,初中新增1095,guitar,Y,5B Unit 2,seen_not_spelling,7A-U1,N,7A-U1,can_spell,已学可拼写,ok,正式本
+7A-U1-022,7A,7A-U1,Unit 1,You and Me,tennis,word,n.,网球；网球运动,,Y,,初中新增1095,tennis,N,,,7A-U1,N,7A-U1,can_spell,已学可拼写,ok,正式本
+7A-U1-023,7A,7A-U1,Unit 1,You and Me,play the guitar,phrase,,弹吉他,,N,,短语(不适用),,N,,,7A-U1,N,7A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U1-024,7A,7A-U1,Unit 1,You and Me,would,word,modal v.,想（用于礼貌地邀请或向某人提供某物）；将会,,Y,,初中新增1095,would,Y,5B Unit 3,seen_not_spelling,7A-U1,N,7A-U1,can_spell,已学可拼写,ok,正式本
+7A-U1-025,7A,7A-U1,Unit 1,You and Me,would ('d) like to,phrase,,表示愿意、喜欢,,N,,短语(不适用),,N,,,7A-U1,N,7A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U1-026,7A,7A-U1,Unit 1,You and Me,information,word,n.,信息；消息,,Y,,初中新增1095,information,Y,6B Unit 1,seen_not_spelling,7A-U1,N,7A-U1,can_spell,已学可拼写,ok,正式本
+7A-U1-027,7A,7A-U1,Unit 1,You and Me,hobby,word,n.,业余爱好,,Y,,初中新增1095,hobby,Y,3B Unit 4,seen_not_spelling,7A-U1,N,7A-U1,can_spell,已学可拼写,ok,正式本
+7A-U1-028,7A,7A-U1,Unit 1,You and Me,re,word,prep.,（用于回复电子邮件）关于；事由,,N,,课标外,,N,,,7A-U1,N,7A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U1-029,7A,7A-U1,Unit 1,You and Me,Green,proper_noun,,格林,,N,,专名(不适用),,Y,3A Unit 3,can_spell,7A-U1,N,7A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U1-030,7A,7A-U1,Unit 1,You and Me,UK,abbr,,英国,,N,,课标外,,N,,,7A-U1,N,7A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U1-031,7A,7A-U1,Unit 1,You and Me,US,abbr,,美国,,N,,二级505,us,N,,,7A-U1,N,7A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U1-032,7A,7A-U1,Unit 1,You and Me,Smith,proper_noun,,史密斯,,N,,专名(不适用),,N,,,7A-U1,N,7A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U1-033,7A,7A-U1,Unit 1,You and Me,Lisa,proper_noun,,莉萨,,N,,专名(不适用),,Y,3B Unit 4,seen_not_spelling,7A-U1,N,7A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U1-034,7A,7A-U1,Unit 1,You and Me,Tom,proper_noun,,汤姆,,N,,专名(不适用),,Y,3A Unit 2,seen_not_spelling,7A-U1,N,7A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U1-035,7A,7A-U1,Unit 1,You and Me,hot pot,phrase,,火锅,,N,,短语(不适用),,N,,,7A-U1,N,7A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U1-036,7A,7A-U1,Unit 1,You and Me,Sally,proper_noun,,萨莉,,N,,专名(不适用),,Y,3B Unit 4,seen_not_spelling,7A-U1,N,7A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U1-037,7A,7A-U1,Unit 1,You and Me,Wood,proper_noun,,伍德,,N,,专名(不适用),,N,,,7A-U1,N,7A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U1-038,7A,7A-U1,Unit 1,You and Me,Sydney,proper_noun,,悉尼（澳大利亚城市）,,N,,专名(不适用),,Y,3B Unit 5,seen_not_spelling,7A-U1,N,7A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U1-039,7A,7A-U1,Unit 1,You and Me,Australia,proper_noun,,澳大利亚,,N,,专名(不适用),,Y,4B Unit 5,seen_not_spelling,7A-U1,N,7A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U1-040,7A,7A-U1,Unit 1,You and Me,Mapo tofu,phrase,,麻婆豆腐,,N,,短语(不适用),,N,,,7A-U1,N,7A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U1-041,7A,7A-U1,Unit 1,You and Me,Beijing roast duck,phrase,,北京烤鸭,,N,,短语(不适用),,N,,,7A-U1,N,7A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U1-042,7A,7A-U1,Unit 1,You and Me,Singapore,proper_noun,,新加坡,,N,,专名(不适用),,Y,4A Unit 4,seen_not_spelling,7A-U1,N,7A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U1-043,7A,7A-U1,Unit 1,You and Me,the Great Wall,proper_noun,,长城,,N,,专名(不适用),,N,,,7A-U1,N,7A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U1-044,7A,7A-U1,Unit 1,You and Me,Pauline,proper_noun,,保利娜,,N,,专名(不适用),,N,,,7A-U1,N,7A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U1-045,7A,7A-U1,Unit 1,You and Me,Lee,proper_noun,,李,,N,,专名(不适用),,N,,,7A-U1,N,7A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U1-046,7A,7A-U1,Unit 1,You and Me,Coco,proper_noun,,科科,,N,,专名(不适用),,Y,6B Appendix,seen_not_spelling,7A-U1,N,7A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U1-047,7A,7A-U1,Unit 1,You and Me,London,proper_noun,,伦敦（英国首都）,,N,,专名(不适用),,Y,3B Unit 5,seen_not_spelling,7A-U1,N,7A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U2-001,7A,7A-U2,Unit 2,We’re Family!,mean,word,v.,意思是；打算,,Y,,初中新增1095,mean,Y,5B Unit 1,seen_not_spelling,7A-U2,N,7A-U2 | 8B-U3,can_spell,已学可拼写,ok,正式本
+7A-U2-002,7A,7A-U2,Unit 2,We’re Family!,husband,word,n.,丈夫,,Y,,初中新增1095,husband,N,,,7A-U2,N,7A-U2,can_spell,已学可拼写,ok,正式本
+7A-U2-003,7A,7A-U2,Unit 2,We’re Family!,bat,word,n.,球棒；球拍,,Y,,初中新增1095,bat,Y,3B Unit 1,seen_not_spelling,7A-U2,N,7A-U2,can_spell,已学可拼写,ok,正式本
+7A-U2-004,7A,7A-U2,Unit 2,We’re Family!,ping-pong bat,phrase,,乒乓球拍,,N,,短语(不适用),,N,,,7A-U2,N,7A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U2-005,7A,7A-U2,Unit 2,We’re Family!,play ping-pong,phrase,,打乒乓球,,N,,短语(不适用),,N,,,7A-U2,N,7A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U2-006,7A,7A-U2,Unit 2,We’re Family!,together,word,adv.,在一起；共同,,Y,,初中新增1095,together,Y,3A Unit 1,seen_not_spelling,7A-U2,N,7A-U2,can_spell,已学可拼写,ok,正式本
+7A-U2-007,7A,7A-U2,Unit 2,We’re Family!,every day,phrase,,每天,,N,,短语(不适用),,N,,,7A-U2,N,7A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U2-008,7A,7A-U2,Unit 2,We’re Family!,spend,word,v.,花（时间、钱等）,,Y,,初中新增1095,spend,Y,6A Unit 1,seen_not_spelling,7A-U2,N,7A-U2,can_spell,已学可拼写,ok,正式本
+7A-U2-009,7A,7A-U2,Unit 2,We’re Family!,a lot of / lots of,phrase,,大量；许多,,N,,短语(不适用),,N,,,7A-U2,N,7A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U2-010,7A,7A-U2,Unit 2,We’re Family!,hey,word,interj.,嘿；喂,,N,,课标外,,Y,3B Unit 2,seen_not_spelling,7A-U2,N,7A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U2-011,7A,7A-U2,Unit 2,We’re Family!,really,word,adv.,非常；确实；真正地,,Y,,初中新增1095,really,Y,5B Unit 4,seen_not_spelling,7A-U2,N,7A-U2,can_spell,已学可拼写,ok,正式本
+7A-U2-012,7A,7A-U2,Unit 2,We’re Family!,member,word,n.,成员；会员,,Y,,初中新增1095,member,Y,3B Unit 5,seen_not_spelling,7A-U2,N,7A-U2,can_spell,已学可拼写,ok,正式本
+7A-U2-013,7A,7A-U2,Unit 2,We’re Family!,activity,word,n.,活动,,Y,,初中新增1095,activity,Y,3B Unit 5,seen_not_spelling,7A-U2,N,7A-U2,can_spell,已学可拼写,ok,正式本
+7A-U2-014,7A,7A-U2,Unit 2,We’re Family!,chess,word,n.,国际象棋,,Y,,初中新增1095,chess,N,,,7A-U2,N,7A-U2,can_spell,已学可拼写,ok,正式本
+7A-U2-015,7A,7A-U2,Unit 2,We’re Family!,Chinese chess,phrase,,中国象棋,,N,,短语(不适用),,N,,,7A-U2,N,7A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U2-016,7A,7A-U2,Unit 2,We’re Family!,a lot,phrase,,很；非常,,N,,短语(不适用),,Y,3B Unit 4,seen_not_spelling,7A-U2,N,7A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U2-017,7A,7A-U2,Unit 2,We’re Family!,grandparent,word,n.,祖父（母）；外祖父（母）,,N,,课标外,,N,,,7A-U2,N,7A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U2-018,7A,7A-U2,Unit 2,We’re Family!,funny,word,adj.,好笑的；奇怪的,,Y,,初中新增1095,funny,Y,5A Unit 3,seen_not_spelling,7A-U2,N,7A-U2,can_spell,已学可拼写,ok,正式本
+7A-U2-019,7A,7A-U2,Unit 2,We’re Family!,laugh,word,v. / n.,v. 笑；发笑 n. 笑声,,Y,,初中新增1095,laugh,Y,4B Unit 2,seen_not_spelling,7A-U2,N,7A-U2,can_spell,已学可拼写,ok,正式本
+7A-U2-020,7A,7A-U2,Unit 2,We’re Family!,different,word,adj.,不同的,,Y,,初中新增1095,different,Y,3B Unit 2,seen_not_spelling,7A-U2,N,7A-U2,can_spell,已学可拼写,ok,正式本
+7A-U2-021,7A,7A-U2,Unit 2,We’re Family!,have fun,phrase,,玩得高兴,,N,,短语(不适用),,N,,,7A-U2,N,7A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U2-022,7A,7A-U2,Unit 2,We’re Family!,hat,word,n.,帽子,,Y,,初中新增1095,hat,Y,3B Unit 1,seen_not_spelling,7A-U2,N,7A-U2,can_spell,已学可拼写,ok,正式本
+7A-U2-023,7A,7A-U2,Unit 2,We’re Family!,handsome,word,adj.,英俊的,,Y,,初中新增1095,handsome,N,,,7A-U2,N,7A-U2,can_spell,已学可拼写,ok,正式本
+7A-U2-024,7A,7A-U2,Unit 2,We’re Family!,knee,word,n.,膝；膝盖,,Y,,初中新增1095,knee,N,,,7A-U2,N,7A-U2,can_spell,已学可拼写,ok,正式本
+7A-U2-025,7A,7A-U2,Unit 2,We’re Family!,at night,phrase,,在夜晚,,N,,短语(不适用),,N,,,7A-U2,N,7A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U2-026,7A,7A-U2,Unit 2,We’re Family!,grandchild,word,n.,（外）孙子；（外）孙女,(pl. grandchildren /ˈɡrænˌtʃɪldrən/),N,,课标外,,N,,,7A-U2,N,7A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U2-027,7A,7A-U2,Unit 2,We’re Family!,son,word,n.,儿子,,Y,,初中新增1095,son,N,,,7A-U2,N,7A-U2,can_spell,已学可拼写,ok,正式本
+7A-U2-028,7A,7A-U2,Unit 2,We’re Family!,listen to,phrase,,听；倾听,,N,,短语(不适用),,N,,,7A-U2,N,7A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U2-029,7A,7A-U2,Unit 2,We’re Family!,next to,phrase,,紧邻；在......近旁,,N,,短语(不适用),,Y,3A Plays,seen_not_spelling,7A-U2,N,7A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U2-030,7A,7A-U2,Unit 2,We’re Family!,David,proper_noun,,戴维,,N,,专名(不适用),,Y,3A Unit 1,seen_not_spelling,7A-U2,N,7A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U2-031,7A,7A-U2,Unit 2,We’re Family!,Jim,proper_noun,,吉姆,,N,,专名(不适用),,N,,,7A-U2,N,7A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U2-032,7A,7A-U2,Unit 2,We’re Family!,Kate,proper_noun,,凯特,,N,,专名(不适用),,N,,,7A-U2,N,7A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U2-033,7A,7A-U2,Unit 2,We’re Family!,Lily,proper_noun,,莉莉,,N,,专名(不适用),,N,,,7A-U2,N,7A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U2-034,7A,7A-U2,Unit 2,We’re Family!,Ireland,proper_noun,,爱尔兰,,N,,专名(不适用),,N,,,7A-U2,N,7A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U2-035,7A,7A-U2,Unit 2,We’re Family!,Fred,proper_noun,,弗雷德,,N,,专名(不适用),,N,,,7A-U2,N,7A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U2-036,7A,7A-U2,Unit 2,We’re Family!,Sam,proper_noun,,萨姆,,N,,专名(不适用),,Y,3A Welcome,seen_not_spelling,7A-U2,N,7A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U2-037,7A,7A-U2,Unit 2,We’re Family!,Jane,proper_noun,,简,,N,,专名(不适用),,Y,4A Unit 6,seen_not_spelling,7A-U2,N,7A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U2-038,7A,7A-U2,Unit 2,We’re Family!,Jack,proper_noun,,杰克,,N,,专名(不适用),,N,,,7A-U2,N,7A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U2-039,7A,7A-U2,Unit 2,We’re Family!,Sarah,proper_noun,,萨拉,,N,,专名(不适用),,Y,3A Unit 1,seen_not_spelling,7A-U2,N,7A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U2-040,7A,7A-U2,Unit 2,We’re Family!,Oscar,proper_noun,,奥斯卡,,N,,专名(不适用),,N,,,7A-U2,N,7A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U2-041,7A,7A-U2,Unit 2,We’re Family!,Lucy,proper_noun,,露西,,N,,专名(不适用),,N,,,7A-U2,N,7A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U3-001,7A,7A-U3,Unit 3,My School,hall,word,n.,礼堂；大厅,,Y,,初中新增1095,hall,N,,,7A-U3,N,7A-U3,can_spell,已学可拼写,ok,正式本
+7A-U3-002,7A,7A-U3,Unit 3,My School,dining hall,phrase,,餐厅,,Y,,短语(不适用),,N,,,7A-U3,N,7A-U3,can_spell,已学可拼写,ok,正式本
+7A-U3-003,7A,7A-U3,Unit 3,My School,in front of,phrase,,在......前面,,N,,短语(不适用),,N,,,7A-U3,N,7A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U3-004,7A,7A-U3,Unit 3,My School,building,word,n.,建筑物；房子,,Y,,初中新增1095,building,Y,5B Unit 3,seen_not_spelling,7A-U3,N,7A-U3,can_spell,已学可拼写,ok,正式本
+7A-U3-005,7A,7A-U3,Unit 3,My School,in the middle of,phrase,,在......中间,,N,,短语(不适用),,N,,,7A-U3,N,7A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U3-006,7A,7A-U3,Unit 3,My School,across,word,adv. & prep.,在（......）对面；横过,,Y,,初中新增1095,across,Y,4A Unit 1,seen_not_spelling,7A-U3,N,7A-U3,can_spell,已学可拼写,ok,正式本
+7A-U3-007,7A,7A-U3,Unit 3,My School,across from,phrase,,在对面,,N,,短语(不适用),,N,,,7A-U3,N,7A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U3-008,7A,7A-U3,Unit 3,My School,centre,word,n.,中心；中央,(= center),Y,,初中新增1095,centre (AmE center),Y,4A Unit 6,seen_not_spelling,7A-U3,N,7A-U3,can_spell,已学可拼写,ok,正式本
+7A-U3-009,7A,7A-U3,Unit 3,My School,gym,word,n.,体育馆，健身房；（尤指学校的）体育活动,(= gymnasium /dʒɪmˈneɪziəm/),Y,,初中新增1095,gym (=gymnasium),Y,6B Unit 6,seen_not_spelling,7A-U3,N,7A-U3,can_spell,已学可拼写,ok,正式本
+7A-U3-010,7A,7A-U3,Unit 3,My School,field,word,n.,场地；田地,,Y,,初中新增1095,field,Y,4B Unit 1,seen_not_spelling,7A-U3,N,7A-U3,can_spell,已学可拼写,ok,正式本
+7A-U3-011,7A,7A-U3,Unit 3,My School,sports field,phrase,,运动场,,N,,短语(不适用),,N,,,7A-U3,N,7A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U3-012,7A,7A-U3,Unit 3,My School,office,word,n.,办公室,,Y,,初中新增1095,office,N,,,7A-U3,N,7A-U3,can_spell,已学可拼写,ok,正式本
+7A-U3-013,7A,7A-U3,Unit 3,My School,large,word,adj.,大的；大号的,,Y,,初中新增1095,large,Y,6B Plays,seen_not_spelling,7A-U3,N,7A-U3,can_spell,已学可拼写,ok,正式本
+7A-U3-014,7A,7A-U3,Unit 3,My School,special,word,adj.,特别的；特殊的,,Y,,初中新增1095,special,Y,4B Unit 5,seen_not_spelling,7A-U3,N,7A-U3,can_spell,已学可拼写,ok,正式本
+7A-U3-015,7A,7A-U3,Unit 3,My School,smart,word,adj.,智能的；聪明的,,Y,,初中新增1095,smart,Y,3A Welcome,seen_not_spelling,7A-U3,N,7A-U3,can_spell,已学可拼写,ok,正式本
+7A-U3-016,7A,7A-U3,Unit 3,My School,whiteboard,word,n.,白板；白色书写板,,N,,课标外,,N,,,7A-U3,N,7A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U3-017,7A,7A-U3,Unit 3,My School,put up,phrase,,张贴；搭建；举起,,N,,短语(不适用),,N,,,7A-U3,N,7A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U3-018,7A,7A-U3,Unit 3,My School,important,word,adj.,重要的,,Y,,初中新增1095,important,Y,3B Unit 2,seen_not_spelling,7A-U3,N,7A-U3,can_spell,已学可拼写,ok,正式本
+7A-U3-019,7A,7A-U3,Unit 3,My School,notice,word,n. / v.,n. 通知；注意 v. 注意到；意识到,,Y,,初中新增1095,notice,N,,,7A-U3,N,7A-U3,can_spell,已学可拼写,ok,正式本
+7A-U3-020,7A,7A-U3,Unit 3,My School,locker,word,n.,有锁存物柜；寄物柜,,Y,,课标派生词,lock,N,,,7A-U3,N,7A-U3,can_spell,已学可拼写,ok,正式本
+7A-U3-021,7A,7A-U3,Unit 3,My School,drawer,word,n.,抽屉,,N,,课标派生词,draw,N,,,7A-U3,N,7A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U3-022,7A,7A-U3,Unit 3,My School,at the back (of),phrase,,在（......）后面,,N,,短语(不适用),,N,,,7A-U3,N,7A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U3-023,7A,7A-U3,Unit 3,My School,corner,word,n.,角；墙角；街角,,Y,,初中新增1095,corner,N,,,7A-U3,N,7A-U3,can_spell,已学可拼写,ok,正式本
+7A-U3-024,7A,7A-U3,Unit 3,My School,bookcase,word,n.,书架；书柜,,N,,课标外,,N,,,7A-U3,N,7A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U3-025,7A,7A-U3,Unit 3,My School,screen,word,n.,屏幕；银幕,,Y,,初中新增1095,screen,N,,,7A-U3,N,7A-U3 | 7B-U7,can_spell,已学可拼写,ok,正式本
+7A-U3-026,7A,7A-U3,Unit 3,My School,at school,phrase,,在学校,,N,,短语(不适用),,N,,,7A-U3,N,7A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U3-027,7A,7A-U3,Unit 3,My School,different from,phrase,,与......不一样,,N,,短语(不适用),,N,,,7A-U3,N,7A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U3-028,7A,7A-U3,Unit 3,My School,modern,word,adj.,现代的；当代的,,Y,,初中新增1095,modern,N,,,7A-U3,N,7A-U3,can_spell,已学可拼写,ok,正式本
+7A-U3-029,7A,7A-U3,Unit 3,My School,do exercises,phrase,,做体操,,N,,短语(不适用),,N,,,7A-U3,N,7A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U3-030,7A,7A-U3,Unit 3,My School,amazing,word,adj.,令人惊奇（惊喜或惊叹）的,,Y,,初中新增1095,amazing,Y,6B Unit 4,seen_not_spelling,7A-U3,N,7A-U3,can_spell,已学可拼写,ok,正式本
+7A-U3-031,7A,7A-U3,Unit 3,My School,raise,word,v.,使升高；提高,,Y,,初中新增1095,raise,N,,,7A-U3,N,7A-U3,can_spell,已学可拼写,ok,正式本
+7A-U3-032,7A,7A-U3,Unit 3,My School,flag,word,n.,旗；旗帜,,Y,,初中新增1095,flag,N,,,7A-U3,N,7A-U3,can_spell,已学可拼写,ok,正式本
+7A-U3-033,7A,7A-U3,Unit 3,My School,most,word,adj. & pron. / adv.,adj. & pron. 大多数； adv. 最最多；最大,,Y,,初中新增1095,most,Y,5B Unit 2,seen_not_spelling,7A-U3,N,7A-U3,can_spell,已学可拼写,ok,正式本
+7A-U3-034,7A,7A-U3,Unit 3,My School,change,word,v. & n.,改变；变化,,Y,,初中新增1095,change,Y,5A Unit 1,seen_not_spelling,7A-U3,N,7A-U3,can_spell,已学可拼写,ok,正式本
+7A-U3-035,7A,7A-U3,Unit 3,My School,seat,word,n.,座位,,Y,,初中新增1095,seat,Y,5A Unit 2,seen_not_spelling,7A-U3,N,7A-U3,can_spell,已学可拼写,ok,正式本
+7A-U3-036,7A,7A-U3,Unit 3,My School,delicious,word,adj.,美味的；可口的,,Y,,初中新增1095,delicious,N,,,7A-U3,N,7A-U3,can_spell,已学可拼写,ok,正式本
+7A-U3-037,7A,7A-U3,Unit 3,My School,How about ...?,phrase,,......怎么样？,,N,,短语(不适用),,N,,,7A-U3,N,7A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U3-038,7A,7A-U3,Unit 3,My School,yours,word,pron.,（通常写作 Yours ，用于书信结尾的签名前）你的；您的,,Y,,初中新增1095,yours,Y,5A Unit 2,seen_not_spelling,7A-U3,N,7A-U3,can_spell,已学可拼写,ok,正式本
+7A-U3-039,7A,7A-U3,Unit 3,My School,send,word,v.,发送；邮寄,,Y,,初中新增1095,send,N,,,7A-U3,N,7A-U3,can_spell,已学可拼写,ok,正式本
+7A-U3-040,7A,7A-U3,Unit 3,My School,similar,word,adj.,类似的；相像的,,Y,,初中新增1095,similar,Y,5A Unit 3,seen_not_spelling,7A-U3,N,7A-U3,can_spell,已学可拼写,ok,正式本
+7A-U3-041,7A,7A-U3,Unit 3,My School,similar to,phrase,,和......相似,,N,,短语(不适用),,N,,,7A-U3,N,7A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U3-042,7A,7A-U3,Unit 3,My School,sound,word,v. / n.,v. 听起来；好像 n. 声音；响声,,Y,,初中新增1095,sound,Y,4B Unit 1,seen_not_spelling,7A-U3,N,7A-U3,can_spell,已学可拼写,ok,正式本
+7A-U3-043,7A,7A-U3,Unit 3,My School,bye for now,phrase,,再见,,N,,短语(不适用),,N,,,7A-U3,N,7A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U3-044,7A,7A-U3,Unit 3,My School,Flora,proper_noun,,弗洛拉,,N,,专名(不适用),,N,,,7A-U3,N,7A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U4-001,7A,7A-U4,Unit 4,My Favourite Subject,biology,word,n.,生物学,,Y,,初中新增1095,biology,N,,,7A-U4,N,7A-U4,can_spell,已学可拼写,ok,正式本
+7A-U4-002,7A,7A-U4,Unit 4,My Favourite Subject,IT,abbr,,信息技术,(= information technology /tekˈnɒlədʒi/),N,,二级505,it,Y,3A Unit 2,can_spell,7A-U4,N,7A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U4-003,7A,7A-U4,Unit 4,My Favourite Subject,geography,word,n.,地理（学）,,Y,,初中新增1095,geography,N,,,7A-U4,N,7A-U4,can_spell,已学可拼写,ok,正式本
+7A-U4-004,7A,7A-U4,Unit 4,My Favourite Subject,history,word,n.,历史；历史课,,Y,,初中新增1095,history,Y,5B Unit 3,seen_not_spelling,7A-U4,N,7A-U4,can_spell,已学可拼写,ok,正式本
+7A-U4-005,7A,7A-U4,Unit 4,My Favourite Subject,boring,word,adj.,乏味的；令人生厌的,,Y,,初中新增1095,boring,Y,6B Plays,seen_not_spelling,7A-U4,N,7A-U4,can_spell,已学可拼写,ok,正式本
+7A-U4-006,7A,7A-U4,Unit 4,My Favourite Subject,useful,word,adj.,有用的；有益的,,Y,,课标外,,Y,5A Unit 2,seen_not_spelling,7A-U4,N,7A-U4,can_spell,已学可拼写,ok,正式本
+7A-U4-007,7A,7A-U4,Unit 4,My Favourite Subject,exciting,word,adj.,令人激动的；使人兴奋的,,Y,,初中新增1095,exciting,N,,,7A-U4,N,7A-U4,can_spell,已学可拼写,ok,正式本
+7A-U4-008,7A,7A-U4,Unit 4,My Favourite Subject,past,word,n. / adj. / prep.,n. 过去；过去的事情 adj. 过去的 prep. 在......之后,,Y,,初中新增1095,past,Y,3B Unit 5,seen_not_spelling,7A-U4,N,7A-U4,can_spell,已学可拼写,ok,正式本
+7A-U4-009,7A,7A-U4,Unit 4,My Favourite Subject,good with,phrase,,善于应付......的,,N,,短语(不适用),,N,,,7A-U4,N,7A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U4-010,7A,7A-U4,Unit 4,My Favourite Subject,number,word,n.,数字；号码,,Y,,初中新增1095,number,Y,3A Unit 4,seen_not_spelling,7A-U4,N,7A-U4,can_spell,已学可拼写,ok,正式本
+7A-U4-011,7A,7A-U4,Unit 4,My Favourite Subject,help sb with,phrase,,帮助某人做（某事）,,N,,短语(不适用),,N,,,7A-U4,N,7A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U4-012,7A,7A-U4,Unit 4,My Favourite Subject,reason,word,n.,原因；理由,,Y,,初中新增1095,reason,Y,6A Unit 2,seen_not_spelling,7A-U4,N,7A-U4,can_spell,已学可拼写,ok,正式本
+7A-U4-013,7A,7A-U4,Unit 4,My Favourite Subject,good at,phrase,,擅长,,N,,短语(不适用),,N,,,7A-U4,N,7A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U4-014,7A,7A-U4,Unit 4,My Favourite Subject,remember,word,v.,记住；记起,,Y,,初中新增1095,remember,Y,4A Unit 1,seen_not_spelling,7A-U4,N,7A-U4,can_spell,已学可拼写,ok,正式本
+7A-U4-015,7A,7A-U4,Unit 4,My Favourite Subject,as,word,prep. / conj.,prep. 如同；作为 conj. 当......时；由于,,Y,,初中新增1095,as,N,,,7A-U4,N,7A-U4,can_spell,已学可拼写,ok,正式本
+7A-U4-016,7A,7A-U4,Unit 4,My Favourite Subject,AM,abbr,,上午,(= a.m.),Y,,二级505,"be (am, is, are)",Y,3A Welcome,can_spell,7A-U4,N,7A-U4,can_spell,已学可拼写,ok,正式本
+7A-U4-017,7A,7A-U4,Unit 4,My Favourite Subject,PM,abbr,,下午；午后,(= p.m.),Y,,初中新增1095,p.m.,N,,,7A-U4,N,7A-U4,can_spell,已学可拼写,ok,正式本
+7A-U4-018,7A,7A-U4,Unit 4,My Favourite Subject,French,word,n. / adj.,n. 法语 adj. 法国的；法国人的；法语的,,N,,课标外,,N,,,7A-U4,N,7A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U4-019,7A,7A-U4,Unit 4,My Favourite Subject,excellent,word,adj.,优秀的；极好的,,Y,,初中新增1095,excellent,N,,,7A-U4,N,7A-U4,can_spell,已学可拼写,ok,正式本
+7A-U4-020,7A,7A-U4,Unit 4,My Favourite Subject,instrument,word,n.,乐器；器械；工具,,Y,,初中新增1095,instrument,Y,6A Unit 4,seen_not_spelling,7A-U4,N,7A-U4,can_spell,已学可拼写,ok,正式本
+7A-U4-021,7A,7A-U4,Unit 4,My Favourite Subject,singer,word,n.,歌手,,Y,,课标派生词,sing,N,,,7A-U4,N,7A-U4,can_spell,已学可拼写,ok,正式本
+7A-U4-022,7A,7A-U4,Unit 4,My Favourite Subject,future,word,n.,将来；未来,,Y,,初中新增1095,future,Y,5A Unit 5,seen_not_spelling,7A-U4,N,7A-U4,can_spell,已学可拼写,ok,正式本
+7A-U4-023,7A,7A-U4,Unit 4,My Favourite Subject,in the future,phrase,,将来；未来,,N,,短语(不适用),,N,,,7A-U4,N,7A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U4-024,7A,7A-U4,Unit 4,My Favourite Subject,term,word,n.,学期,,Y,,初中新增1095,term,N,,,7A-U4,N,7A-U4,can_spell,已学可拼写,ok,正式本
+7A-U4-025,7A,7A-U4,Unit 4,My Favourite Subject,work out,phrase,,计算出；解决,,N,,短语(不适用),,N,,,7A-U4,N,7A-U4 | 7B-U3,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U4-026,7A,7A-U4,Unit 4,My Favourite Subject,problem,word,n.,难题；困难,,Y,,初中新增1095,problem,Y,5A Unit 1,seen_not_spelling,7A-U4,N,7A-U4,can_spell,已学可拼写,ok,正式本
+7A-U4-027,7A,7A-U4,Unit 4,My Favourite Subject,in class,phrase,,在课堂上,,N,,短语(不适用),,N,,,7A-U4,N,7A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U4-028,7A,7A-U4,Unit 4,My Favourite Subject,magic,word,n. / adj.,n. 魔法；魔力；魔术 adj. 有魔力的；有神奇力量的,,Y,,初中新增1095,magic,Y,4B Unit 3,seen_not_spelling,7A-U4,N,7A-U4,can_spell,已学可拼写,ok,正式本
+7A-U4-029,7A,7A-U4,Unit 4,My Favourite Subject,life,word,n.,生活；生命,,Y,,初中新增1095,life (pl. lives),Y,4B Unit 1,seen_not_spelling,7A-U4,N,7A-U4,can_spell,已学可拼写,ok,正式本
+7A-U4-030,7A,7A-U4,Unit 4,My Favourite Subject,scientist,word,n.,科学家,,Y,,初中新增1095,scientist,Y,4B Unit 1,seen_not_spelling,7A-U4,N,7A-U4,can_spell,已学可拼写,ok,正式本
+7A-U4-031,7A,7A-U4,Unit 4,My Favourite Subject,both,word,pron. & adj.,两个；两个都,,Y,,初中新增1095,both,Y,5A Unit 3,seen_not_spelling,7A-U4,N,7A-U4,can_spell,已学可拼写,ok,正式本
+7A-U4-032,7A,7A-U4,Unit 4,My Favourite Subject,Baker,proper_noun,,贝克,,N,,专名(不适用),,N,,,7A-U4,N,7A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U4-033,7A,7A-U4,Unit 4,My Favourite Subject,Mike,proper_noun,,迈克,,N,,专名(不适用),,Y,4A Plays,seen_not_spelling,7A-U4,N,7A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U4-034,7A,7A-U4,Unit 4,My Favourite Subject,Davis,proper_noun,,戴维斯,,N,,专名(不适用),,N,,,7A-U4,N,7A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U4-035,7A,7A-U4,Unit 4,My Favourite Subject,Canada,proper_noun,,加拿大,,N,,专名(不适用),,Y,4A Unit 1,seen_not_spelling,7A-U4,N,7A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U5-001,7A,7A-U5,Unit 5,Fun Clubs,club,word,n.,俱乐部；社团,,Y,,初中新增1095,club,Y,3B Unit 6,seen_not_spelling,7A-U5,N,7A-U5,can_spell,已学可拼写,ok,正式本
+7A-U5-002,7A,7A-U5,Unit 5,Fun Clubs,join,word,v.,参加；加入,,Y,,初中新增1095,join,Y,4A Unit 4,seen_not_spelling,7A-U5,N,7A-U5,can_spell,已学可拼写,ok,正式本
+7A-U5-003,7A,7A-U5,Unit 5,Fun Clubs,choose,word,v.,选择；挑选,,Y,,初中新增1095,choose,Y,5A Unit 1,seen_not_spelling,7A-U5,N,7A-U5,can_spell,已学可拼写,ok,正式本
+7A-U5-004,7A,7A-U5,Unit 5,Fun Clubs,drama,word,n.,戏剧；戏剧表演,,Y,,初中新增1095,drama,Y,4B Unit 5,seen_not_spelling,7A-U5,N,7A-U5,can_spell,已学可拼写,ok,正式本
+7A-U5-005,7A,7A-U5,Unit 5,Fun Clubs,play Chinese chess,phrase,,下中国象棋,,N,,短语(不适用),,N,,,7A-U5,N,7A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U5-006,7A,7A-U5,Unit 5,Fun Clubs,feeling,word,n.,感觉；情感,,Y,,初中新增1095,feeling,Y,4B Unit 2,seen_not_spelling,7A-U5,N,7A-U5,can_spell,已学可拼写,ok,正式本
+7A-U5-007,7A,7A-U5,Unit 5,Fun Clubs,news,word,n.,消息；新闻,,Y,,初中新增1095,news,N,,,7A-U5,N,7A-U5,can_spell,已学可拼写,ok,正式本
+7A-U5-008,7A,7A-U5,Unit 5,Fun Clubs,musical,word,adj.,音乐的；有音乐天赋的,,Y,,课标派生词,music,Y,5A Unit 3,seen_not_spelling,7A-U5,N,7A-U5,can_spell,已学可拼写,ok,正式本
+7A-U5-009,7A,7A-U5,Unit 5,Fun Clubs,musical instrument,phrase,,乐器,,N,,短语(不适用),,N,,,7A-U5,N,7A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U5-010,7A,7A-U5,Unit 5,Fun Clubs,exactly,word,adv.,正是如此；准确地,,Y,,初中新增1095,exactly,N,,,7A-U5,N,7A-U5,can_spell,已学可拼写,ok,正式本
+7A-U5-011,7A,7A-U5,Unit 5,Fun Clubs,violin,word,n.,小提琴,,Y,,初中新增1095,violin,N,,,7A-U5,N,7A-U5,can_spell,已学可拼写,ok,正式本
+7A-U5-012,7A,7A-U5,Unit 5,Fun Clubs,drum,word,n.,鼓,,N,,课标外,,Y,6A Unit 4,seen_not_spelling,7A-U5,N,7A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U5-013,7A,7A-U5,Unit 5,Fun Clubs,ability,word,n.,能力；才能,,Y,,初中新增1095,ability,Y,4A Unit 1,seen_not_spelling,7A-U5,N,7A-U5,can_spell,已学可拼写,ok,正式本
+7A-U5-014,7A,7A-U5,Unit 5,Fun Clubs,paint,word,v. / n.,v. 用颜料画；在......上 n. 油漆；涂料刷油漆,,Y,,初中新增1095,paint,Y,3A Unit 3,seen_not_spelling,7A-U5,N,7A-U5,can_spell,已学可拼写,ok,正式本
+7A-U5-015,7A,7A-U5,Unit 5,Fun Clubs,climb,word,v.,攀登；爬,,Y,,初中新增1095,climb,Y,5B Unit 6,seen_not_spelling,7A-U5,N,7A-U5,can_spell,已学可拼写,ok,正式本
+7A-U5-016,7A,7A-U5,Unit 5,Fun Clubs,even,word,adv.,甚至；连；愈加,,Y,,初中新增1095,even,N,,,7A-U5,N,7A-U5,can_spell,已学可拼写,ok,正式本
+7A-U5-017,7A,7A-U5,Unit 5,Fun Clubs,more,word,adj. & pron.,更多（的）,,Y,,初中新增1095,more,Y,4B Unit 5,seen_not_spelling,7A-U5,N,7A-U5,can_spell,已学可拼写,ok,正式本
+7A-U5-018,7A,7A-U5,Unit 5,Fun Clubs,act,word,v. / n.,v. 扮演；行动 n. （戏剧等）一幕；行动,,Y,,初中新增1095,act,Y,4B Unit 3,seen_not_spelling,7A-U5,N,7A-U5,can_spell,已学可拼写,ok,正式本
+7A-U5-019,7A,7A-U5,Unit 5,Fun Clubs,act out,phrase,,表演,,N,,短语(不适用),,N,,,7A-U5,N,7A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U5-020,7A,7A-U5,Unit 5,Fun Clubs,at home,phrase,,在家里,,N,,短语(不适用),,N,,,7A-U5,N,7A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U5-021,7A,7A-U5,Unit 5,Fun Clubs,interested,word,adj.,感兴趣的,,Y,,课标派生词,interest,Y,6A Unit 3,seen_not_spelling,7A-U5,N,7A-U5,can_spell,已学可拼写,ok,正式本
+7A-U5-022,7A,7A-U5,Unit 5,Fun Clubs,interested in,phrase,,对......感兴趣,,N,,短语(不适用),,N,,,7A-U5,N,7A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U5-023,7A,7A-U5,Unit 5,Fun Clubs,nature,word,n.,自然界；大自然,,Y,,初中新增1095,nature,Y,5B Unit 3,seen_not_spelling,7A-U5,N,7A-U5,can_spell,已学可拼写,ok,正式本
+7A-U5-024,7A,7A-U5,Unit 5,Fun Clubs,hike,word,v. & n.,远足；徒步旅行,,Y,,初中新增1095,hike,N,,,7A-U5,N,7A-U5,can_spell,已学可拼写,ok,正式本
+7A-U5-025,7A,7A-U5,Unit 5,Fun Clubs,beef,word,n.,牛肉,,Y,,初中新增1095,beef,Y,3B Unit 3,seen_not_spelling,7A-U5,N,7A-U5,can_spell,已学可拼写,ok,正式本
+7A-U5-026,7A,7A-U5,Unit 5,Fun Clubs,soon,word,adv.,不久；很快,,Y,,初中新增1095,soon,Y,3B Unit 6,seen_not_spelling,7A-U5,N,7A-U5,can_spell,已学可拼写,ok,正式本
+7A-U5-027,7A,7A-U5,Unit 5,Fun Clubs,than,word,prep. & conj.,（用以引出比较的第二部分）比,,Y,,初中新增1095,than,Y,6A Unit 2,seen_not_spelling,7A-U5,N,7A-U5,can_spell,已学可拼写,ok,正式本
+7A-U5-028,7A,7A-U5,Unit 5,Fun Clubs,more than,phrase,,多于,,N,,短语(不适用),,N,,,7A-U5,N,7A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U5-029,7A,7A-U5,Unit 5,Fun Clubs,mind,word,n.,头脑；心思,,Y,,初中新增1095,mind,N,,,7A-U5,N,7A-U5,can_spell,已学可拼写,ok,正式本
+7A-U5-030,7A,7A-U5,Unit 5,Fun Clubs,fall,word,v. & n. / n.,v. & n. 进入；掉落；跌倒 n. （美式）秋天,,Y,,初中新增1095,fall,Y,5B Unit 1,seen_not_spelling,7A-U5,N,7A-U5,can_spell,已学可拼写,ok,正式本
+7A-U5-031,7A,7A-U5,Unit 5,Fun Clubs,fall in love with,phrase,,爱上......,,N,,短语(不适用),,N,,,7A-U5,N,7A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U5-032,7A,7A-U5,Unit 5,Fun Clubs,take photos,phrase,,拍照,,N,,短语(不适用),,N,,,7A-U5,N,7A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U5-033,7A,7A-U5,Unit 5,Fun Clubs,collect,word,v.,收集；采集,,Y,,初中新增1095,collect,N,,,7A-U5,N,7A-U5,can_spell,已学可拼写,ok,正式本
+7A-U5-034,7A,7A-U5,Unit 5,Fun Clubs,insect,word,n.,昆虫,,Y,,初中新增1095,insect,Y,3B Unit 4,seen_not_spelling,7A-U5,N,7A-U5,can_spell,已学可拼写,ok,正式本
+7A-U5-035,7A,7A-U5,Unit 5,Fun Clubs,discover,word,v.,发现；发觉,,Y,,初中新增1095,discover,N,,,7A-U5,N,7A-U5,can_spell,已学可拼写,ok,正式本
+7A-U5-036,7A,7A-U5,Unit 5,Fun Clubs,wildlife,word,n.,野生动物；野生生物,,N,,课标外,,N,,,7A-U5,N,7A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U5-037,7A,7A-U5,Unit 5,Fun Clubs,Linda,proper_noun,,琳达,,N,,专名(不适用),,Y,3B Unit 1,seen_not_spelling,7A-U5,N,7A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U5-038,7A,7A-U5,Unit 5,Fun Clubs,Alice,proper_noun,,爱丽丝,,N,,专名(不适用),,N,,,7A-U5,N,7A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U5-039,7A,7A-U5,Unit 5,Fun Clubs,Bill,proper_noun,,比尔,,N,,专名(不适用),,N,,,7A-U5,N,7A-U5 | 7B-U4,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U5-040,7A,7A-U5,Unit 5,Fun Clubs,Jenny,proper_noun,,珍妮,,N,,专名(不适用),,N,,,7A-U5,N,7A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U6-001,7A,7A-U6,Unit 6,A Day in the Life,make use of,phrase,,使用......；利用......,,N,,短语(不适用),,N,,,7A-U6,N,7A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U6-002,7A,7A-U6,Unit 6,A Day in the Life,quarter,word,n.,一刻钟；四等份之一,,Y,,初中新增1095,quarter,N,,,7A-U6,N,7A-U6,can_spell,已学可拼写,ok,正式本
+7A-U6-003,7A,7A-U6,Unit 6,A Day in the Life,shower,word,n. / v.,n. 淋浴；淋浴器；阵雨 v. 洗淋浴,,Y,,初中新增1095,shower,N,,,7A-U6,N,7A-U6,can_spell,已学可拼写,ok,正式本
+7A-U6-004,7A,7A-U6,Unit 6,A Day in the Life,take a shower,phrase,,淋浴,,N,,短语(不适用),,N,,,7A-U6,N,7A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U6-005,7A,7A-U6,Unit 6,A Day in the Life,get dressed,phrase,,穿衣服,,N,,短语(不适用),,N,,,7A-U6,N,7A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U6-006,7A,7A-U6,Unit 6,A Day in the Life,brush,word,v. / n.,v. （用刷子）刷 n. 刷子；画笔,,Y,,初中新增1095,brush,Y,4B Unit 1,seen_not_spelling,7A-U6,N,7A-U6,can_spell,已学可拼写,ok,正式本
+7A-U6-007,7A,7A-U6,Unit 6,A Day in the Life,tooth,word,n.,牙齿,(pl. teeth/tiːθ/),Y,,初中新增1095,tooth (pl. teeth),Y,6A Unit 4,seen_not_spelling,7A-U6,N,7A-U6,can_spell,已学可拼写,ok,正式本
+7A-U6-008,7A,7A-U6,Unit 6,A Day in the Life,duty,word,n.,值班；职责,,Y,,初中新增1095,duty,N,,,7A-U6,N,7A-U6,can_spell,已学可拼写,ok,正式本
+7A-U6-009,7A,7A-U6,Unit 6,A Day in the Life,on duty,phrase,,值班,,N,,短语(不适用),,N,,,7A-U6,N,7A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U6-010,7A,7A-U6,Unit 6,A Day in the Life,usually,word,adv.,通常地；一般地,,Y,,课标派生词,usual,N,,,7A-U6,N,7A-U6,can_spell,已学可拼写,ok,正式本
+7A-U6-011,7A,7A-U6,Unit 6,A Day in the Life,get up,phrase,,起床；站起,,N,,短语(不适用),,N,,,7A-U6,N,7A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U6-012,7A,7A-U6,Unit 6,A Day in the Life,reporter,word,n.,记者,,Y,,课标派生词,report,N,,,7A-U6,N,7A-U6,can_spell,已学可拼写,ok,正式本
+7A-U6-013,7A,7A-U6,Unit 6,A Day in the Life,around,word,adv. & prep.,大约；环绕；到处,,Y,,初中新增1095,around,Y,3A Unit 4,seen_not_spelling,7A-U6,N,7A-U6,can_spell,已学可拼写,ok,正式本
+7A-U6-014,7A,7A-U6,Unit 6,A Day in the Life,homework,word,n.,家庭作业,,Y,,初中新增1095,homework,Y,3B Unit 5,seen_not_spelling,7A-U6,N,7A-U6,can_spell,已学可拼写,ok,正式本
+7A-U6-015,7A,7A-U6,Unit 6,A Day in the Life,go to bed,phrase,,上床睡觉,,N,,短语(不适用),,N,,,7A-U6,N,7A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U6-016,7A,7A-U6,Unit 6,A Day in the Life,saying,word,n.,谚语；格言,,N,,课标外,,N,,,7A-U6,N,7A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U6-017,7A,7A-U6,Unit 6,A Day in the Life,rise,word,v. / n.,v. 起床；升起；增长 n. 增加；增强,,Y,,初中新增1095,rise,N,,,7A-U6,N,7A-U6,can_spell,已学可拼写,ok,正式本
+7A-U6-018,7A,7A-U6,Unit 6,A Day in the Life,stay,word,v.,停留；保持,,Y,,初中新增1095,stay,Y,3B Unit 4,seen_not_spelling,7A-U6,N,7A-U6,can_spell,已学可拼写,ok,正式本
+7A-U6-019,7A,7A-U6,Unit 6,A Day in the Life,routine,word,n.,常规,,N,,课标外,,N,,,7A-U6,N,7A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U6-020,7A,7A-U6,Unit 6,A Day in the Life,restaurant,word,n.,餐馆；餐厅,,Y,,初中新增1095,restaurant,Y,4A Unit 6,seen_not_spelling,7A-U6,N,7A-U6,can_spell,已学可拼写,ok,正式本
+7A-U6-021,7A,7A-U6,Unit 6,A Day in the Life,housework,word,n.,家务劳动,,Y,,初中新增1095,housework,N,,,7A-U6,N,7A-U6,can_spell,已学可拼写,ok,正式本
+7A-U6-022,7A,7A-U6,Unit 6,A Day in the Life,while,word,n. / conj.,n. 一段时间；一会儿 conj. 在......期间；当......的时候,,Y,,初中新增1095,while,N,,,7A-U6,N,7A-U6,can_spell,已学可拼写,ok,正式本
+7A-U6-023,7A,7A-U6,Unit 6,A Day in the Life,weekend,word,n.,周末,,Y,,初中新增1095,weekend,Y,6B Unit 3,seen_not_spelling,7A-U6,N,7A-U6,can_spell,已学可拼写,ok,正式本
+7A-U6-024,7A,7A-U6,Unit 6,A Day in the Life,at weekends,phrase,,在周末,,N,,短语(不适用),,N,,,7A-U6,N,7A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U6-025,7A,7A-U6,Unit 6,A Day in the Life,daily,word,adj.,每日的；日常的,,Y,,初中新增1095,daily,N,,,7A-U6,N,7A-U6,can_spell,已学可拼写,ok,正式本
+7A-U6-026,7A,7A-U6,Unit 6,A Day in the Life,daily routine,phrase,,日常生活,,N,,短语(不适用),,N,,,7A-U6,N,7A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U6-027,7A,7A-U6,Unit 6,A Day in the Life,only,word,adv.,只；仅,,Y,,初中新增1095,only,Y,3A Unit 4,seen_not_spelling,7A-U6,N,7A-U6,can_spell,已学可拼写,ok,正式本
+7A-U6-028,7A,7A-U6,Unit 6,A Day in the Life,break,word,n. / v.,n. 休息；间断 v. （使）破碎；损坏,,Y,,初中新增1095,break,Y,5B Unit 6,seen_not_spelling,7A-U6,N,7A-U6,can_spell,已学可拼写,ok,正式本
+7A-U6-029,7A,7A-U6,Unit 6,A Day in the Life,Finnish,word,n. / adj.,n. 芬兰语 adj. 芬兰的；芬兰人的；芬兰语的,,N,,课标外,,N,,,7A-U6,N,7A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U6-030,7A,7A-U6,Unit 6,A Day in the Life,finish,word,v.,结束；完成,,Y,,初中新增1095,finish,N,,,7A-U6,N,7A-U6,can_spell,已学可拼写,ok,正式本
+7A-U6-031,7A,7A-U6,Unit 6,A Day in the Life,hockey,word,n.,曲棍球,,N,,课标外,,N,,,7A-U6,N,7A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U6-032,7A,7A-U6,Unit 6,A Day in the Life,ice hockey,phrase,,冰球运动；冰上曲棍球,,N,,短语(不适用),,N,,,7A-U6,N,7A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U6-033,7A,7A-U6,Unit 6,A Day in the Life,already,word,adv.,已经；早已,,Y,,初中新增1095,already,N,,,7A-U6,N,7A-U6,can_spell,已学可拼写,ok,正式本
+7A-U6-034,7A,7A-U6,Unit 6,A Day in the Life,dark,word,adj.,昏暗的；深色的,,Y,,初中新增1095,dark,Y,6A Unit 5,seen_not_spelling,7A-U6,N,7A-U6,can_spell,已学可拼写,ok,正式本
+7A-U6-035,7A,7A-U6,Unit 6,A Day in the Life,outside,word,adv. & prep. / adj.,adv. & prep. 在（......）外面 adj. 外面的,,Y,,初中新增1095,outside,Y,4A Unit 2,seen_not_spelling,7A-U6,N,7A-U6,can_spell,已学可拼写,ok,正式本
+7A-U6-036,7A,7A-U6,Unit 6,A Day in the Life,part,word,n.,部分,,Y,,初中新增1095,part,Y,3B Unit 2,seen_not_spelling,7A-U6,N,7A-U6,can_spell,已学可拼写,ok,正式本
+7A-U6-037,7A,7A-U6,Unit 6,A Day in the Life,everyday,word,adj.,每天的；日常的,,Y,,初中新增1095,everyday,N,,,7A-U6,N,7A-U6,can_spell,已学可拼写,ok,正式本
+7A-U6-038,7A,7A-U6,Unit 6,A Day in the Life,prepare,word,v.,把......预备好；准备,,Y,,初中新增1095,prepare,N,,,7A-U6,N,7A-U6,can_spell,已学可拼写,ok,正式本
+7A-U6-039,7A,7A-U6,Unit 6,A Day in the Life,prepare sth for,phrase,,为......把某物准备好,,N,,短语(不适用),,N,,,7A-U6,N,7A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U6-040,7A,7A-U6,Unit 6,A Day in the Life,Timo,proper_noun,,蒂莫,,N,,专名(不适用),,N,,,7A-U6,N,7A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U6-041,7A,7A-U6,Unit 6,A Day in the Life,Halla,proper_noun,,哈拉,,N,,专名(不适用),,N,,,7A-U6,N,7A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U6-042,7A,7A-U6,Unit 6,A Day in the Life,Helsinki,proper_noun,,赫尔辛基（芬兰首都）,,N,,专名(不适用),,N,,,7A-U6,N,7A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U6-043,7A,7A-U6,Unit 6,A Day in the Life,Finland,proper_noun,,芬兰,,N,,专名(不适用),,N,,,7A-U6,N,7A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U6-044,7A,7A-U6,Unit 6,A Day in the Life,home economics,phrase,,家政学；家庭经济学,,N,,短语(不适用),,N,,,7A-U6,N,7A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U7-001,7A,7A-U7,Unit 7,Happy Birthday!,celebrate,word,v.,庆祝；庆贺,,Y,,初中新增1095,celebrate,Y,5A Unit 5,seen_not_spelling,7A-U7,N,7A-U7,can_spell,已学可拼写,ok,正式本
+7A-U7-002,7A,7A-U7,Unit 7,Happy Birthday!,surprise,word,n. / v.,n. 惊奇；惊讶 v. 使感到意外,,Y,,初中新增1095,surprise,Y,5B Unit 6,seen_not_spelling,7A-U7,N,7A-U7,can_spell,已学可拼写,ok,正式本
+7A-U7-003,7A,7A-U7,Unit 7,Happy Birthday!,something,word,pron.,某事；某物,,Y,,初中新增1095,something,Y,3B Unit 6,seen_not_spelling,7A-U7,N,7A-U7,can_spell,已学可拼写,ok,正式本
+7A-U7-004,7A,7A-U7,Unit 7,Happy Birthday!,sale,word,n.,出售；销售,,Y,,初中新增1095,sale,N,,,7A-U7,N,7A-U7,can_spell,已学可拼写,ok,正式本
+7A-U7-005,7A,7A-U7,Unit 7,Happy Birthday!,kilo,word,n.,千克；公斤,"(= kilogram, kilogramme /ˈkɪləɡræm/)(pl.kilos)",Y,,初中新增1095,kilo (=kilogram),N,,,7A-U7,N,7A-U7,can_spell,已学可拼写,ok,正式本
+7A-U7-006,7A,7A-U7,Unit 7,Happy Birthday!,yogurt,word,n.,酸奶,(= yoghurt),Y,,初中新增1095,yogurt,N,,,7A-U7,N,7A-U7,can_spell,已学可拼写,ok,正式本
+7A-U7-007,7A,7A-U7,Unit 7,Happy Birthday!,total,word,n. / adj.,n. 总数；合计 adj. 总的；全体的,,Y,,初中新增1095,total,N,,,7A-U7,N,7A-U7,can_spell,已学可拼写,ok,正式本
+7A-U7-008,7A,7A-U7,Unit 7,Happy Birthday!,price,word,n.,价格,,Y,,初中新增1095,price,N,,,7A-U7,N,7A-U7,can_spell,已学可拼写,ok,正式本
+7A-U7-009,7A,7A-U7,Unit 7,Happy Birthday!,balloon,word,n.,气球,,Y,,初中新增1095,balloon,Y,3A Unit 3,seen_not_spelling,7A-U7,N,7A-U7,can_spell,已学可拼写,ok,正式本
+7A-U7-010,7A,7A-U7,Unit 7,Happy Birthday!,chocolate,word,n.,巧克力,,Y,,初中新增1095,chocolate,Y,5A Unit 1,seen_not_spelling,7A-U7,N,7A-U7,can_spell,已学可拼写,ok,正式本
+7A-U7-011,7A,7A-U7,Unit 7,Happy Birthday!,pizza,word,n.,比萨饼,,Y,,初中新增1095,pizza,N,,,7A-U7,N,7A-U7,can_spell,已学可拼写,ok,正式本
+7A-U7-012,7A,7A-U7,Unit 7,Happy Birthday!,list,word,n. / v.,n. 名单；清单 v. 列表；列清单,,Y,,初中新增1095,list,Y,3B Unit 3,seen_not_spelling,7A-U7,N,7A-U7,can_spell,已学可拼写,ok,正式本
+7A-U7-013,7A,7A-U7,Unit 7,Happy Birthday!,own,word,adj. & pron.,自己的；本人的,,Y,,初中新增1095,own,Y,4A Unit 6,seen_not_spelling,7A-U7,N,7A-U7,can_spell,已学可拼写,ok,正式本
+7A-U7-014,7A,7A-U7,Unit 7,Happy Birthday!,example,word,n.,例子；范例,,Y,,初中新增1095,example,N,,,7A-U7,N,7A-U7,can_spell,已学可拼写,ok,正式本
+7A-U7-015,7A,7A-U7,Unit 7,Happy Birthday!,for example,phrase,,例如,,N,,短语(不适用),,N,,,7A-U7,N,7A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U7-016,7A,7A-U7,Unit 7,Happy Birthday!,language,word,n.,语言,,Y,,初中新增1095,language,N,,,7A-U7,N,7A-U7,can_spell,已学可拼写,ok,正式本
+7A-U7-017,7A,7A-U7,Unit 7,Happy Birthday!,international,word,adj.,国际的,,Y,,初中新增1095,international,N,,,7A-U7,N,7A-U7,can_spell,已学可拼写,ok,正式本
+7A-U7-018,7A,7A-U7,Unit 7,Happy Birthday!,mark,word,v. / n.,v. 做记号；纪念；打分 n. 记号,,Y,,初中新增1095,mark,N,,,7A-U7,N,7A-U7,can_spell,已学可拼写,ok,正式本
+7A-U7-019,7A,7A-U7,Unit 7,Happy Birthday!,national,word,adj.,国家的；民族的,,Y,,课标派生词,nation,N,,,7A-U7,N,7A-U7,can_spell,已学可拼写,ok,正式本
+7A-U7-020,7A,7A-U7,Unit 7,Happy Birthday!,found,word,v.,创建；创立,,Y,,初中新增1095,found,N,,,7A-U7,N,7A-U7,can_spell,已学可拼写,ok,正式本
+7A-U7-021,7A,7A-U7,Unit 7,Happy Birthday!,meaningful,word,adj.,有意义的；重要的,,Y,,课标派生词,meaning,N,,,7A-U7,N,7A-U7,can_spell,已学可拼写,ok,正式本
+7A-U7-022,7A,7A-U7,Unit 7,Happy Birthday!,make a wish,phrase,,许愿,,N,,短语(不适用),,N,,,7A-U7,N,7A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U7-023,7A,7A-U7,Unit 7,Happy Birthday!,celebration,word,n.,庆典；庆祝（活动）,,Y,,课标派生词,celebrate,Y,5A Unit 6,seen_not_spelling,7A-U7,N,7A-U7,can_spell,已学可拼写,ok,正式本
+7A-U7-024,7A,7A-U7,Unit 7,Happy Birthday!,post,word,n. / v.,n. 帖子；邮政 v. 邮寄；发布,,Y,,初中新增1095,post,N,,,7A-U7,N,7A-U7,can_spell,已学可拼写,ok,正式本
+7A-U7-025,7A,7A-U7,Unit 7,Happy Birthday!,contact,word,n. / v.,n. 联系；接触 v. 联系；联络,,N,,课标外,,Y,6B Unit 1,seen_not_spelling,7A-U7,N,7A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U7-026,7A,7A-U7,Unit 7,Happy Birthday!,symbol,word,n.,象征；符号,,Y,,初中新增1095,symbol,N,,,7A-U7,N,7A-U7,can_spell,已学可拼写,ok,正式本
+7A-U7-027,7A,7A-U7,Unit 7,Happy Birthday!,take a photo,phrase,,拍照,,N,,短语(不适用),,N,,,7A-U7,N,7A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U7-028,7A,7A-U7,Unit 7,Happy Birthday!,village,word,n.,村庄；村镇,,Y,,初中新增1095,village,Y,6B Unit 3,seen_not_spelling,7A-U7,N,7A-U7,can_spell,已学可拼写,ok,正式本
+7A-U7-029,7A,7A-U7,Unit 7,Happy Birthday!,grow,word,v.,成长；长大；增长,,Y,,初中新增1095,grow,Y,3B Unit 4,seen_not_spelling,7A-U7,N,7A-U7,can_spell,已学可拼写,ok,正式本
+7A-U7-030,7A,7A-U7,Unit 7,Happy Birthday!,blow,word,v.,吹；刮,,Y,,初中新增1095,blow,Y,4A Unit 3,seen_not_spelling,7A-U7,N,7A-U7,can_spell,已学可拼写,ok,正式本
+7A-U7-031,7A,7A-U7,Unit 7,Happy Birthday!,blow out,phrase,,吹灭,,N,,短语(不适用),,N,,,7A-U7,N,7A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U7-032,7A,7A-U7,Unit 7,Happy Birthday!,enjoy,word,v.,享受......的乐趣；喜欢,,Y,,初中新增1095,enjoy,Y,4A Unit 3,seen_not_spelling,7A-U7,N,7A-U7,can_spell,已学可拼写,ok,正式本
+7A-U7-033,7A,7A-U7,Unit 7,Happy Birthday!,height,word,n.,身高；高度,,Y,,初中新增1095,height,N,,,7A-U7,N,7A-U7,can_spell,已学可拼写,ok,正式本
+7A-U7-034,7A,7A-U7,Unit 7,Happy Birthday!,later,word,adv. & adj.,以后（的）；后来（的）,,Y,,初中新增1095,later,Y,4A Unit 3,seen_not_spelling,7A-U7,N,7A-U7,can_spell,已学可拼写,ok,正式本
+7A-U7-035,7A,7A-U7,Unit 7,Happy Birthday!,next time,phrase,,下次,,N,,短语(不适用),,N,,,7A-U7,N,7A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U7-036,7A,7A-U7,Unit 7,Happy Birthday!,whom,word,pron.,谁；什么人,,Y,,初中新增1095,whom,N,,,7A-U7,N,7A-U7,can_spell,已学可拼写,ok,正式本
+7A-U7-037,7A,7A-U7,Unit 7,Happy Birthday!,William Shakespeare,proper_noun,,威廉 · 莎士比亚,,N,,专名(不适用),,N,,,7A-U7,N,7A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U7-038,7A,7A-U7,Unit 7,Happy Birthday!,Florence Nightingale,proper_noun,,弗洛伦斯 · 南丁格尔,,N,,专名(不适用),,N,,,7A-U7,N,7A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U7-039,7A,7A-U7,Unit 7,Happy Birthday!,National Day,proper_noun,,国庆节,,N,,专名(不适用),,Y,3A Unit 3,seen_not_spelling,7A-U7,N,7A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U7-040,7A,7A-U7,Unit 7,Happy Birthday!,CPC Founding Day,proper_noun,,中国共产党建党纪念日,,N,,专名(不适用),,N,,,7A-U7,N,7A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U7-041,7A,7A-U7,Unit 7,Happy Birthday!,PLA Day,proper_noun,,中国人民解放军建军节,,N,,专名(不适用),,N,,,7A-U7,N,7A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U7-042,7A,7A-U7,Unit 7,Happy Birthday!,Judy,proper_noun,,朱迪,,N,,专名(不适用),,N,,,7A-U7,N,7A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+7A-U7-043,7A,7A-U7,Unit 7,Happy Birthday!,Clark,proper_noun,,克拉克,,N,,专名(不适用),,N,,,7A-U7,N,7A-U7,seen_not_spelling,见过不考拼写,ok,正式本

@@ -1,0 +1,63 @@
+﻿id,unit_id,entry_type,word,meaning_zh,note,edition_status
+7A-S1-011,7A-S1,proper_noun,Helen,海伦,,正式本
+7A-S1-012,7A-S1,proper_noun,Ella,埃拉,,正式本
+7A-S1-013,7A-S1,proper_noun,Emma,埃玛,,正式本
+7A-S1-014,7A-S1,proper_noun,Peter,彼得,,正式本
+7A-S1-015,7A-S1,proper_noun,Brown,布朗,,正式本
+7A-S1-016,7A-S1,abbr,PRC,中华人民共和国,,正式本
+7A-S1-017,7A-S1,abbr,PLA,中国人民解放军,,正式本
+7A-S1-018,7A-S1,abbr,VR,虚拟现实,,正式本
+7A-S1-019,7A-S1,abbr,WHO,世界卫生组织,,正式本
+7A-S1-020,7A-S1,abbr,UN,联合国,,正式本
+7A-S1-021,7A-S1,proper_noun,Miller,米勒,,正式本
+7A-U1-029,7A-U1,proper_noun,Green,格林,,正式本
+7A-U1-030,7A-U1,abbr,UK,英国,,正式本
+7A-U1-031,7A-U1,abbr,US,美国,,正式本
+7A-U1-032,7A-U1,proper_noun,Smith,史密斯,,正式本
+7A-U1-033,7A-U1,proper_noun,Lisa,莉萨,,正式本
+7A-U1-034,7A-U1,proper_noun,Tom,汤姆,,正式本
+7A-U1-036,7A-U1,proper_noun,Sally,萨莉,,正式本
+7A-U1-037,7A-U1,proper_noun,Wood,伍德,,正式本
+7A-U1-038,7A-U1,proper_noun,Sydney,悉尼（澳大利亚城市）,,正式本
+7A-U1-039,7A-U1,proper_noun,Australia,澳大利亚,,正式本
+7A-U1-042,7A-U1,proper_noun,Singapore,新加坡,,正式本
+7A-U1-043,7A-U1,proper_noun,the Great Wall,长城,,正式本
+7A-U1-044,7A-U1,proper_noun,Pauline,保利娜,,正式本
+7A-U1-045,7A-U1,proper_noun,Lee,李,,正式本
+7A-U1-046,7A-U1,proper_noun,Coco,科科,,正式本
+7A-U1-047,7A-U1,proper_noun,London,伦敦（英国首都）,,正式本
+7A-U2-030,7A-U2,proper_noun,David,戴维,,正式本
+7A-U2-031,7A-U2,proper_noun,Jim,吉姆,,正式本
+7A-U2-032,7A-U2,proper_noun,Kate,凯特,,正式本
+7A-U2-033,7A-U2,proper_noun,Lily,莉莉,,正式本
+7A-U2-034,7A-U2,proper_noun,Ireland,爱尔兰,,正式本
+7A-U2-035,7A-U2,proper_noun,Fred,弗雷德,,正式本
+7A-U2-036,7A-U2,proper_noun,Sam,萨姆,,正式本
+7A-U2-037,7A-U2,proper_noun,Jane,简,,正式本
+7A-U2-038,7A-U2,proper_noun,Jack,杰克,,正式本
+7A-U2-039,7A-U2,proper_noun,Sarah,萨拉,,正式本
+7A-U2-040,7A-U2,proper_noun,Oscar,奥斯卡,,正式本
+7A-U2-041,7A-U2,proper_noun,Lucy,露西,,正式本
+7A-U3-044,7A-U3,proper_noun,Flora,弗洛拉,,正式本
+7A-U4-002,7A-U4,abbr,IT,信息技术,,正式本
+7A-U4-016,7A-U4,abbr,AM,上午,,正式本
+7A-U4-017,7A-U4,abbr,PM,下午；午后,,正式本
+7A-U4-032,7A-U4,proper_noun,Baker,贝克,,正式本
+7A-U4-033,7A-U4,proper_noun,Mike,迈克,,正式本
+7A-U4-034,7A-U4,proper_noun,Davis,戴维斯,,正式本
+7A-U4-035,7A-U4,proper_noun,Canada,加拿大,,正式本
+7A-U5-037,7A-U5,proper_noun,Linda,琳达,,正式本
+7A-U5-038,7A-U5,proper_noun,Alice,爱丽丝,,正式本
+7A-U5-039,7A-U5,proper_noun,Bill,比尔,,正式本
+7A-U5-040,7A-U5,proper_noun,Jenny,珍妮,,正式本
+7A-U6-040,7A-U6,proper_noun,Timo,蒂莫,,正式本
+7A-U6-041,7A-U6,proper_noun,Halla,哈拉,,正式本
+7A-U6-042,7A-U6,proper_noun,Helsinki,赫尔辛基（芬兰首都）,,正式本
+7A-U6-043,7A-U6,proper_noun,Finland,芬兰,,正式本
+7A-U7-037,7A-U7,proper_noun,William Shakespeare,威廉 · 莎士比亚,,正式本
+7A-U7-038,7A-U7,proper_noun,Florence Nightingale,弗洛伦斯 · 南丁格尔,,正式本
+7A-U7-039,7A-U7,proper_noun,National Day,国庆节,,正式本
+7A-U7-040,7A-U7,proper_noun,CPC Founding Day,中国共产党建党纪念日,,正式本
+7A-U7-041,7A-U7,proper_noun,PLA Day,中国人民解放军建军节,,正式本
+7A-U7-042,7A-U7,proper_noun,Judy,朱迪,,正式本
+7A-U7-043,7A-U7,proper_noun,Clark,克拉克,,正式本

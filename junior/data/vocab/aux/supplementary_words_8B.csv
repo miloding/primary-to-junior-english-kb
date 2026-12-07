@@ -1,0 +1,80 @@
+﻿id,unit_id,entry_type,word,meaning_zh,note,edition_status
+8B-U1-054,8B-U1,proper_noun,Luca,卢卡,,正式本
+8B-U1-055,8B-U1,proper_noun,Bruno,布鲁诺,,正式本
+8B-U1-056,8B-U1,proper_noun,India,印度,,正式本
+8B-U1-057,8B-U1,proper_noun,Maya,马娅,,正式本
+8B-U1-058,8B-U1,proper_noun,Badal,巴达尔,,正式本
+8B-U1-059,8B-U1,proper_noun,Mogao Caves,莫高窟,,正式本
+8B-U2-081,8B-U2,proper_noun,Ben,本,,正式本
+8B-U2-082,8B-U2,proper_noun,Nancy,南希,,正式本
+8B-U2-083,8B-U2,proper_noun,Jeff,杰夫,,正式本
+8B-U2-084,8B-U2,proper_noun,James,詹姆斯,,正式本
+8B-U2-085,8B-U2,proper_noun,Allen,艾伦,,正式本
+8B-U2-086,8B-U2,proper_noun,Kelly,凯莉,,正式本
+8B-U2-087,8B-U2,proper_noun,Cooper,库珀,,正式本
+8B-U3-081,8B-U3,proper_noun,Thompson,汤普森,,正式本
+8B-U4-064,8B-U4,proper_noun,Nile River,尼罗河,,正式本
+8B-U4-065,8B-U4,proper_noun,Angel Falls,安赫尔瀑布,,正式本
+8B-U4-066,8B-U4,proper_noun,Mount Qomolangma,珠穆朗玛峰,,正式本
+8B-U4-067,8B-U4,proper_noun,Dead Sea,死海,,正式本
+8B-U4-068,8B-U4,proper_noun,Sahara Desert,撒哈拉沙漠,,正式本
+8B-U4-069,8B-U4,proper_noun,Mariana Trench,马里亚纳海沟,,正式本
+8B-U4-070,8B-U4,proper_noun,Titanic,泰坦尼克号,,正式本
+8B-U4-071,8B-U4,proper_noun,Yangtze River,长江,,正式本
+8B-U4-072,8B-U4,proper_noun,Egypt,埃及,,正式本
+8B-U4-073,8B-U4,proper_noun,Taklimakan Desert,塔克拉玛干沙漠,,正式本
+8B-U4-074,8B-U4,proper_noun,Mount Kilimanjaro,乞力马扎罗山,,正式本
+8B-U4-075,8B-U4,proper_noun,Inga Falls,英加瀑布,,正式本
+8B-U4-076,8B-U4,proper_noun,East African Rift Valley,东非大裂谷,,正式本
+8B-U4-077,8B-U4,proper_noun,Victoria Falls,维多利亚瀑布,,正式本
+8B-U4-078,8B-U4,proper_noun,George Mallory,乔治·马洛里,,正式本
+8B-U4-079,8B-U4,proper_noun,Siberia,西伯利亚,,正式本
+8B-U4-080,8B-U4,proper_noun,Lake Baikal,贝加尔湖,,正式本
+8B-U4-081,8B-U4,proper_noun,Belgium,比利时,,正式本
+8B-U4-082,8B-U4,proper_noun,Great Barrier Reef,大堡礁,,正式本
+8B-U5-070,8B-U5,proper_noun,Tilly,蒂莉,,正式本
+8B-U5-071,8B-U5,proper_noun,Phuket,普吉岛,,正式本
+8B-U5-072,8B-U5,proper_noun,Indonesia,印度尼西亚,,正式本
+8B-U5-073,8B-U5,proper_noun,Japan,日本,,正式本
+8B-U6-065,8B-U6,proper_noun,Ji-Hoon,智勋（朝鲜或韩国人名）,,正式本
+8B-U6-066,8B-U6,proper_noun,Kaito,海斗（日本人名）,,正式本
+8B-U6-067,8B-U6,proper_noun,Marie,玛丽,,正式本
+8B-U6-068,8B-U6,proper_noun,Türkiye,土耳其,,正式本
+8B-U6-069,8B-U6,proper_noun,Mexico,墨西哥,,正式本
+8B-U6-070,8B-U6,proper_noun,Peru,秘鲁,,正式本
+8B-U6-071,8B-U6,proper_noun,Germany,德国,,正式本
+8B-U6-072,8B-U6,proper_noun,Paris,巴黎（法国首都）,,正式本
+8B-U7-060,8B-U7,proper_noun,Journey to the West,《西游记》,书名,正式本
+8B-U7-061,8B-U7,proper_noun,Harry Potter and the Philosopher's Stone,《哈利 · 波特与魔法石》,书名,正式本
+8B-U7-062,8B-U7,proper_noun,The Time Machine,《时间机器》,书名,正式本
+8B-U7-063,8B-U7,proper_noun,The Final Problem,《最后一案》,书名,正式本
+8B-U7-064,8B-U7,proper_noun,The Three-Body Problem,《三体》,书名,正式本
+8B-U7-065,8B-U7,proper_noun,Around the World in Eighty Days,《八十天环游地球》,书名,正式本
+8B-U7-066,8B-U7,proper_noun,Sherlock Holmes,夏洛克 · 福尔摩斯,,正式本
+8B-U7-067,8B-U7,proper_noun,The Romance of the Three Kingdoms,《三国演义》,书名,正式本
+8B-U7-068,8B-U7,proper_noun,Oliver Twist,《雾都孤儿》,书名,正式本
+8B-U7-069,8B-U7,proper_noun,Charles Dickens,查尔斯 · 狄更斯,,正式本
+8B-U7-070,8B-U7,proper_noun,Alice's Adventures in Wonderland,《爱丽丝梦游仙境》,书名,正式本
+8B-U7-071,8B-U7,proper_noun,Lewis Carroll,刘易斯 · 卡罗尔,,正式本
+8B-U7-072,8B-U7,proper_noun,The Little Prince,《小王子》,书名,正式本
+8B-U7-073,8B-U7,proper_noun,The Little Match Girl,《卖火柴的小女孩》,书名,正式本
+8B-U7-074,8B-U7,proper_noun,Outlaws of the Marsh,《水浒传》,书名,正式本
+8B-U7-075,8B-U7,proper_noun,The Adventures of Tom Sawyer,《汤姆 · 索亚历险记》,书名,正式本
+8B-U7-076,8B-U7,proper_noun,My Childhood,《童年》,书名,正式本
+8B-U7-077,8B-U7,proper_noun,The Wonderful Wizard of Oz,《绿野仙踪》,书名,正式本
+8B-U7-078,8B-U7,proper_noun,A Dream of Red Mansions,《红楼梦》,书名,正式本
+8B-U7-079,8B-U7,proper_noun,Treasure Island,《金银岛》,书名,正式本
+8B-U7-080,8B-U7,proper_noun,Red Star over China,《红星照耀中国》,书名,正式本
+8B-U7-081,8B-U7,proper_noun,The Secret Garden,《秘密花园》,书名,正式本
+8B-U7-082,8B-U7,proper_noun,Frances Hodgson Burnett,弗朗西丝 ·霍奇森·伯内特,,正式本
+8B-U7-083,8B-U7,proper_noun,Lennox,伦诺克斯,,正式本
+8B-U7-084,8B-U7,proper_noun,Craven,克雷文,,正式本
+8B-U7-085,8B-U7,proper_noun,Dickon,迪康,,正式本
+8B-U7-086,8B-U7,proper_noun,Colin,科林,,正式本
+8B-U7-087,8B-U7,proper_noun,The Old Man and the Sea,《老人与海》,书名,正式本
+8B-U7-088,8B-U7,proper_noun,Ernest Hemingway,欧内斯特·海明威,,正式本
+8B-U7-089,8B-U7,proper_noun,Pulitzer Prize,普利策奖,,正式本
+8B-U8-057,8B-U8,proper_noun,Robert,罗伯特,,正式本
+8B-U8-058,8B-U8,proper_noun,Argentina,阿根廷,,正式本
+8B-U8-059,8B-U8,proper_noun,Blue Sky Rescue,蓝天救援队,,正式本
+8B-U8-060,8B-U8,proper_noun,Philippines,菲律宾,,正式本

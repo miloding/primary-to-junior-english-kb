@@ -1,0 +1,11 @@
+﻿book,unit_id,unit,title,vocab_entries,bold_core,words,phrases,proper_nouns,abbr,grammar_topic,pronunciation_focus,vocab_topic,order_key,vocab_from_primary_list,source_status,edition_status
+7A,7A-S1,Starter Unit 1,Hello!,21,7,9,1,6,5,,26 letters,,100,45,native_text,正式本
+7A,7A-S2,Starter Unit 2,Keep Tidy!,5,4,4,1,0,0,,"a, e, i, o, u (1)",,101,50,native_text,正式本
+7A,7A-S3,Starter Unit 3,Welcome!,9,7,8,1,0,0,,"a, e, i, o, u (2)",,102,39,native_text,正式本
+7A,7A-U1,Unit 1,You and Me,47,16,19,12,14,2,Simple present tense (be); Subject pronouns,"/iː/, /ɪ/; /e/, /æ/; Contractions",,103,50,native_text,正式本
+7A,7A-U2,Unit 2,We’re Family!,41,16,19,10,12,0,Simple present tense (do); Possessive (’s),"/ɜː/, /ə/; /ʌ/, /ɑː/; Word stress (1)",,104,48,native_text,正式本
+7A,7A-U3,Unit 3,My School,44,28,30,13,1,0,There be structure; Prepositions of position,"/ɔː/, /ɒ/; /uː/, /ʊ/; Word stress (2)",,105,29,native_text,正式本
+7A,7A-U4,Unit 4,My Favourite Subject,35,23,22,6,4,3,"Conjunctions (and, but, because)","/eɪ/, /aɪ/, /ɔɪ/; /əʊ/, /aʊ/; /ɪə/, /eə/, /ʊə/; Linking",,106,24,native_text,正式本
+7A,7A-U5,Unit 5,Fun Clubs,40,26,28,8,4,0,… (can),"/p/, /b/; /t/, /d/; /k/, /ɡ/; /f/, /v/; Incomplete plosion",,107,21,native_text,正式本
+7A,7A-U6,Unit 6,A Day in the Life,44,25,29,11,4,0,Time expressions; Wh- questions,"/s/, /z/; /ʃ/, /ʒ/; /tʃ/, /dʒ/; /θ/, /ð/; Sentence stress",,108,15,native_text,正式本
+7A,7A-U7,Unit 7,Happy Birthday!,43,30,31,5,7,0,Ordinal numbers; Wh- questions review,"/h/, /r/, /l/, /m/, /n/, /ŋ/, /w/, /j/; Intonation",,109,22,native_text,正式本

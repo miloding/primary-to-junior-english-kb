@@ -1,0 +1,113 @@
+﻿gid,book,level,num,heading,parent_h1,topic,primary_strand(小学语法线序号),junior_strand(初中新增语法线),linked_units(同册目录Grammar),status,edition_status
+GA-7A-01,7A,1,一,词类（Parts of Speech）,,词类总览,,,,native_text,正式本
+GA-7A-02,7A,1,二,名词（Nouns）,,名词,3,,7A-U1,native_text,正式本
+GA-7A-03,7A,2,二.1,名词的种类,名词（Nouns）,名词,3,,7A-U1,native_text,正式本
+GA-7A-04,7A,2,二.2,名词的可数性,名词（Nouns）,名词,3,,7A-U1,native_text,正式本
+GA-7A-05,7A,2,二.3,名词所有格,名词（Nouns）,代词与所有格,2,,,native_text,正式本
+GA-7A-06,7A,1,三,冠词（Articles）,,冠词,3,,,native_text,正式本
+GA-7A-07,7A,2,三.1,定冠词,冠词（Articles）,冠词,3,,,native_text,正式本
+GA-7A-08,7A,2,三.2,不定冠词,冠词（Articles）,冠词,3,,,native_text,正式本
+GA-7A-09,7A,2,三.3,零冠词,冠词（Articles）,冠词,3,,,native_text,正式本
+GA-7A-10,7A,1,四,代词（Pronouns）,,代词,2,,7A-U1,native_text,正式本
+GA-7A-11,7A,2,四.1,人称代词,代词（Pronouns）,代词,2,,7A-U1,native_text,正式本
+GA-7A-12,7A,2,四.2,形容词性物主代词,代词（Pronouns）,代词,2,,7A-U1,native_text,正式本
+GA-7A-13,7A,2,四.3,指示代词,代词（Pronouns）,代词,2,,7A-U1,native_text,正式本
+GA-7A-14,7A,1,五,数词（Numerals）,,数词,4,,7A-U7,native_text,正式本
+GA-7A-15,7A,2,五.1,基数词,数词（Numerals）,数词,4,,7A-U7,native_text,正式本
+GA-7A-16,7A,2,五.2,序数词,数词（Numerals）,数词,4,,7A-U7,native_text,正式本
+GA-7A-17,7A,1,六,动词（Verbs）,,动词,9,,7A-U2,native_text,正式本
+GA-7A-18,7A,2,六.1,系动词,动词（Verbs）,动词,9,,7A-U2,native_text,正式本
+GA-7A-19,7A,2,六.2,实义动词,动词（Verbs）,动词,9,,7A-U2,native_text,正式本
+GA-7A-20,7A,2,六.3,助动词,动词（Verbs）,动词,9,,7A-U2,native_text,正式本
+GA-7A-21,7A,2,六.4,情态动词,动词（Verbs）,情态动词,15,,7A-U5,native_text,正式本
+GA-7A-22,7A,1,七,介词（Prepositions）,,介词,7,,7A-U3,native_text,正式本
+GA-7A-23,7A,2,七.1,表示时间的介词,介词（Prepositions）,介词,7,,7A-U3,native_text,正式本
+GA-7A-24,7A,2,七.2,表示地点的介词,介词（Prepositions）,介词,7,,7A-U3,native_text,正式本
+GA-7A-25,7A,2,七.3,与其他词的连用,介词（Prepositions）,介词,7,,7A-U3,native_text,正式本
+GA-7A-26,7A,1,八,一般现在时（Simple Present Tense）,,一般现在时,9,,7A-U1 | 7A-U2,native_text,正式本
+GA-7A-27,7A,2,八.1,一般现在时的意义,一般现在时（Simple Present Tense）,一般现在时,9,,7A-U1 | 7A-U2,native_text,正式本
+GA-7A-28,7A,2,八.2,一般现在时的构成,一般现在时（Simple Present Tense）,一般现在时,9,,7A-U1 | 7A-U2,native_text,正式本
+GA-7A-29,7A,1,九,句子种类（Sentence Types）,,句子种类,18,,7A-U6 | 7A-U7,native_text,正式本
+GA-7A-30,7A,2,九.1,陈述句,句子种类（Sentence Types）,陈述句,18,,,native_text,正式本
+GA-7A-31,7A,2,九.2,疑问句,句子种类（Sentence Types）,疑问句,18,,7A-U6 | 7A-U7,native_text,正式本
+GA-7A-32,7A,1,十,存现句（There be Structure）,,there be 句型,17,,7A-U3,native_text,正式本
+GA-7B-01,7B,1,一,名词（Nouns）,,名词,3,,7B-U1 | 7B-U3 | 7B-U4,native_text,正式本
+GA-7B-02,7B,2,一.1,可数名词和不可数名词,名词（Nouns）,名词,3,,7B-U1 | 7B-U3 | 7B-U4,native_text,正式本
+GA-7B-03,7B,2,一.2,名词复数,名词（Nouns）,名词,3,,7B-U1 | 7B-U3 | 7B-U4,native_text,正式本
+GA-7B-04,7B,1,二,形容词（Adjectives）,,形容词与副词,5,,7B-U1 | 7B-U3,native_text,正式本
+GA-7B-05,7B,2,二.1,用作定语,形容词（Adjectives）,形容词与副词,5,,7B-U1 | 7B-U3,native_text,正式本
+GA-7B-06,7B,2,二.2,用作表语，置于系动词之后,形容词（Adjectives）,动词,1,,,native_text,正式本
+GA-7B-07,7B,2,二.3,用作补语,形容词（Adjectives）,形容词与副词,5,,7B-U1 | 7B-U3,native_text,正式本
+GA-7B-08,7B,1,三,副词（Adverbs）,,形容词与副词,5,,7B-U1 | 7B-U3,native_text,正式本
+GA-7B-09,7B,2,三.1,副词的用法和意义,副词（Adverbs）,形容词与副词,5,,7B-U1 | 7B-U3,native_text,正式本
+GA-7B-10,7B,2,三.2,频度副词,副词（Adverbs）,形容词与副词,5,,7B-U1 | 7B-U3,native_text,正式本
+GA-7B-11,7B,1,四,情态动词（Modal Verbs）,,情态动词,15,,7B-U2,native_text,正式本
+GA-7B-12,7B,2,四.1,can 和could 的用法,情态动词（Modal Verbs）,情态动词,15,,7B-U2,native_text,正式本
+GA-7B-13,7B,2,四.2,may 的用法,情态动词（Modal Verbs）,情态动词,15,,7B-U2,native_text,正式本
+GA-7B-14,7B,2,四.3,must 的用法,情态动词（Modal Verbs）,情态动词,15,,7B-U2,native_text,正式本
+GA-7B-15,7B,2,四.4,have to 的用法,情态动词（Modal Verbs）,情态动词,15,,7B-U2,native_text,正式本
+GA-7B-16,7B,1,五,物主代词（Possessive Pronouns）,,代词,2,,7B-U3,native_text,正式本
+GA-7B-17,7B,1,六,现在进行时（Present Continuous Tense）,,现在进行时,10,,7B-U5 | 7B-U6,native_text,正式本
+GA-7B-18,7B,2,六.1,现在进行时的意义,现在进行时（Present Continuous Tense）,现在进行时,10,,7B-U5 | 7B-U6,native_text,正式本
+GA-7B-19,7B,2,六.2,现在进行时的构成,现在进行时（Present Continuous Tense）,现在进行时,10,,7B-U5 | 7B-U6,native_text,正式本
+GA-7B-20,7B,2,六.3,动词-ing 形式的构成,现在进行时（Present Continuous Tense）,动词,9,,,native_text,正式本
+GA-7B-21,7B,1,七,一般过去时（Simple Past Tense）,,一般过去时,11,,7B-U7 | 7B-U8,native_text,正式本
+GA-7B-22,7B,2,七.1,一般过去时的意义,一般过去时（Simple Past Tense）,一般过去时,11,,7B-U7 | 7B-U8,native_text,正式本
+GA-7B-23,7B,2,七.2,一般过去时的构成,一般过去时（Simple Past Tense）,一般过去时,11,,7B-U7 | 7B-U8,native_text,正式本
+GA-7B-24,7B,2,七.3,动词过去式的构成,一般过去时（Simple Past Tense）,动词,9,,,native_text,正式本
+GA-7B-25,7B,1,八,句子种类（Sentence Types）,,句子种类,18,,7B-U1 | 7B-U4,native_text,正式本
+GA-7B-26,7B,2,八.1,祈使句（Imperative Sentences）,句子种类（Sentence Types）,祈使句,19,,7B-U2,native_text,正式本
+GA-7B-27,7B,2,八.2,选择疑问句（Alternative Questions）,句子种类（Sentence Types）,疑问句,18,,7B-U1 | 7B-U4,native_text,正式本
+GA-8A-01,8A,1,一,不定代词（Indefinite Pronouns）,,代词,2,J01 不定代词与复合不定代词,8A-U1,native_text,正式本
+GA-8A-02,8A,2,一.1,some 和any,不定代词（Indefinite Pronouns）,代词,2,J01 不定代词与复合不定代词,8A-U1,native_text,正式本
+GA-8A-03,8A,2,一.2,many 和much,不定代词（Indefinite Pronouns）,代词,2,J01 不定代词与复合不定代词,8A-U1,native_text,正式本
+GA-8A-04,8A,2,一.3,few 与a few; little 和a little,不定代词（Indefinite Pronouns）,代词,2,J01 不定代词与复合不定代词,8A-U1,native_text,正式本
+GA-8A-05,8A,2,一.4,复合不定代词,不定代词（Indefinite Pronouns）,代词,2,J01 不定代词与复合不定代词,8A-U1,native_text,正式本
+GA-8A-06,8A,1,二,形容词和副词的比较级与最高级（Comparative and Superlative Forms,,比较级与最高级,6,,8A-U3 | 8A-U4,native_text,正式本
+GA-8A-07,8A,2,二.1,形容词和副词的比较级和最高级的构成,形容词和副词的比较级与最高级（Comparative and Superlative Forms,比较级与最高级,6,,8A-U3 | 8A-U4,native_text,正式本
+GA-8A-08,8A,2,二.2,形容词和副词的比较级和最高级的用法,形容词和副词的比较级与最高级（Comparative and Superlative Forms,比较级与最高级,6,,8A-U3 | 8A-U4,native_text,正式本
+GA-8A-09,8A,2,二.3,“as + 形容词或副词原形 + as”句型,形容词和副词的比较级与最高级（Comparative and Superlative Forms,形容词与副词,5,,,native_text,正式本
+GA-8A-10,8A,1,三,情态动词  （Modal Verbs）,,情态动词,15,,8A-U2,native_text,正式本
+GA-8A-11,8A,1,四,一般将来时  （Simple Future Tense）,,将来时,12,,8A-U6 | 8A-U7,native_text,正式本
+GA-8A-12,8A,1,五,句子种类（Sentence Types）,,句子种类,18,,8A-U5,native_text,正式本
+GA-8A-13,8A,1,六,句子的成分（Parts of a Sentence）,,句子成分与基本句型,,J07 句子成分与五种基本句型,,native_text,正式本
+GA-8A-14,8A,1,七,简单句的五种基本句型（Five Kinds of Simple Sentences）,,句子成分与基本句型,,J07 句子成分与五种基本句型,,native_text,正式本
+GA-8B-01,8B,1,一,反身代词（Reflexive Pronouns）,,代词,2,J02 反身代词,8B-U2,native_text,正式本
+GA-8B-02,8B,1,二,情态动词（Modal Verbs）,,情态动词,15,,8B-U2,native_text,正式本
+GA-8B-03,8B,1,三,过去进行时（Past Continuous Tense）,,过去进行时,,J04 过去进行时,8B-U5,native_text,正式本
+GA-8B-04,8B,2,三.1,过去进行时的构成和基本用法,过去进行时（Past Continuous Tense）,过去进行时,,J04 过去进行时,8B-U5,native_text,正式本
+GA-8B-05,8B,2,三.2,一般过去时与过去进行时用法的比较,过去进行时（Past Continuous Tense）,一般过去时,11,,,native_text,正式本
+GA-8B-06,8B,1,四,现在完成时（Present Perfect Tense）,,现在完成时,,J05 现在完成时,8B-U7 | 8B-U8,native_text,正式本
+GA-8B-07,8B,2,四.1,现在完成时的构成和基本用法,现在完成时（Present Perfect Tense）,现在完成时,,J05 现在完成时,8B-U7 | 8B-U8,native_text,正式本
+GA-8B-08,8B,2,四.2,现在完成时和一般过去时的区别,现在完成时（Present Perfect Tense）,一般过去时,11,,,native_text,正式本
+GA-8B-09,8B,1,五,动词不定式（Infinitives）,,动词不定式,16,J08 非谓语动词（不定式）,8B-U1,native_text,正式本
+GA-8B-10,8B,2,五.1,动词不定式的构成,动词不定式（Infinitives）,动词不定式,16,J08 非谓语动词（不定式）,8B-U1,native_text,正式本
+GA-8B-11,8B,2,五.2,动词不定式的用法,动词不定式（Infinitives）,动词不定式,16,J08 非谓语动词（不定式）,8B-U1,native_text,正式本
+GA-8B-12,8B,2,五.3,动词不定式的否定式,动词不定式（Infinitives）,动词不定式,16,J08 非谓语动词（不定式）,8B-U1,native_text,正式本
+GA-8B-13,8B,2,五.4,“疑问词＋不定式”结构,动词不定式（Infinitives）,动词不定式,16,J08 非谓语动词（不定式）,8B-U1,native_text,正式本
+GA-8B-14,8B,2,五.5,不带to 的动词不定式,动词不定式（Infinitives）,动词不定式,16,J08 非谓语动词（不定式）,8B-U1,native_text,正式本
+GA-8B-15,8B,1,六,连词（Conjunctions）,,连词,21,,8B-U3 | 8B-U6,native_text,正式本
+GA-8B-16,8B,2,六.1,并列连词,连词（Conjunctions）,连词,21,,8B-U3 | 8B-U6,native_text,正式本
+GA-8B-17,8B,2,六.2,从属连词,连词（Conjunctions）,连词,21,,8B-U3 | 8B-U6,native_text,正式本
+GA-8B-18,8B,1,七,状语从句（Adverbial Clauses）,,状语从句,21,J09 状语从句,8B-U3 | 8B-U6,native_text,正式本
+GA-9A-01,9A,1,一,动词的语态（Voices of  Verbs）,,被动语态,,J03 被动语态,9A-U5 | 9A-U6,native_text,正式本
+GA-9A-02,9A,2,一.1,主动语态和被动语态,动词的语态（Voices of  Verbs）,被动语态,,J03 被动语态,9A-U5 | 9A-U6,native_text,正式本
+GA-9A-03,9A,2,一.2,被动语态的构成,动词的语态（Voices of  Verbs）,被动语态,,J03 被动语态,9A-U5 | 9A-U6,native_text,正式本
+GA-9A-04,9A,2,一.3,被动语态的用法,动词的语态（Voices of  Verbs）,被动语态,,J03 被动语态,9A-U5 | 9A-U6,native_text,正式本
+GA-9A-05,9A,1,二,宾语从句（Object Clauses）,,宾语从句,,J10 宾语从句,9A-U3 | 9A-U4,native_text,正式本
+GA-9A-06,9A,1,三,关系从句（Relative Clauses）,,关系从句,,J11 关系从句（定语从句）,9A-U7,native_text,正式本
+GA-9B-01,9B,1,一,动词的时态（Verb Tenses）,,时态综合,14,,9B-U5,ocr_draft,待核对(非官方扫描件)
+GA-9B-02,9B,1,二,情态动词（Modal Verbs）：表推测与可能性,,情态动词,15,,9B-U2,ocr_draft,待核对(非官方扫描件)
+GA-9B-03,9B,2,二.1,must,,情态动词,15,,9B-U2,ocr_draft,待核对(非官方扫描件)
+GA-9B-04,9B,2,二.2,can 和 can't,,情态动词,15,,9B-U2,ocr_draft,待核对(非官方扫描件)
+GA-9B-05,9B,2,二.3,may、might、could,,情态动词,15,,9B-U2,ocr_draft,待核对(非官方扫描件)
+GA-9B-06,9B,1,三,冠词（Articles）,,冠词,3,,,ocr_draft,待核对(非官方扫描件)
+GA-9B-07,9B,2,三.1,定冠词,,冠词,3,,,ocr_draft,待核对(非官方扫描件)
+GA-9B-08,9B,2,三.2,不定冠词,,冠词,3,,,ocr_draft,待核对(非官方扫描件)
+GA-9B-09,9B,2,三.3,零冠词,,冠词,3,,,ocr_draft,待核对(非官方扫描件)
+GA-9B-10,9B,1,四,句子类型（Types of Sentences）,,句子种类,18,J06 简单句、并列句与复合句,9B-U1,ocr_draft,待核对(非官方扫描件)
+GA-9B-11,9B,1,五,构词法（Word Formation）,,构词法,,J12 构词法,,ocr_draft,待核对(非官方扫描件)
+GA-9B-12,9B,2,五.1,合成法,,构词法,,J12 构词法,,ocr_draft,待核对(非官方扫描件)
+GA-9B-13,9B,2,五.2,派生法,,构词法,,J12 构词法,,ocr_draft,待核对(非官方扫描件)
+GA-9B-14,9B,2,五.3,转化法,,构词法,,J12 构词法,,ocr_draft,待核对(非官方扫描件)
+GA-9B-15,9B,2,五.4,缩写和简写,,构词法,,J12 构词法,,ocr_draft,待核对(非官方扫描件)

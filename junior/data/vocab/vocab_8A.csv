@@ -1,0 +1,556 @@
+﻿id,book,unit_id,unit,unit_title,word,entry_type,pos,meaning_zh,forms_note,is_bold_core,bold_inferred,curriculum_2022,curriculum_entry,primary_3A_6B_learned,primary_first,primary_status,junior_first,is_junior_recurrence,listed_in,exam_status,exam_status_cn,status,edition_status
+8A-U1-001,8A,8A-U1,Unit 1,Happy Holiday,ancient,word,adj.,古代的；古老的,,Y,,初中新增1095,ancient,Y,5B Unit 4,seen_not_spelling,8A-U1,N,8A-U1,can_spell,已学可拼写,ok,正式本
+8A-U1-002,8A,8A-U1,Unit 1,Happy Holiday,camp,word,n. / v.,n. 度假营；营地 v. 露营；宿营,,Y,,初中新增1095,camp,Y,5B Unit 1,seen_not_spelling,8A-U1,N,8A-U1,can_spell,已学可拼写,ok,正式本
+8A-U1-003,8A,8A-U1,Unit 1,Happy Holiday,landscape,word,n.,风景；景色,,Y,,初中新增1095,landscape,N,,,8A-U1,N,8A-U1,can_spell,已学可拼写,ok,正式本
+8A-U1-004,8A,8A-U1,Unit 1,Happy Holiday,strange,word,adj.,奇怪的；陌生的,,Y,,初中新增1095,strange,Y,5B Unit 5,seen_not_spelling,8A-U1,N,8A-U1,can_spell,已学可拼写,ok,正式本
+8A-U1-005,8A,8A-U1,Unit 1,Happy Holiday,vacation,word,n.,假期；度假,,Y,,初中新增1095,vacation,N,,,8A-U1,N,8A-U1,can_spell,已学可拼写,ok,正式本
+8A-U1-006,8A,8A-U1,Unit 1,Happy Holiday,fantastic,word,adj.,极好的；吸引人的,,Y,,初中新增1095,fantastic,N,,,8A-U1,N,8A-U1,can_spell,已学可拼写,ok,正式本
+8A-U1-007,8A,8A-U1,Unit 1,Happy Holiday,town,word,n.,镇；商业区,,Y,,初中新增1095,town,Y,4A Unit 5,seen_not_spelling,8A-U1,N,8A-U1,can_spell,已学可拼写,ok,正式本
+8A-U1-008,8A,8A-U1,Unit 1,Happy Holiday,breath,word,n.,呼吸的空气；一口气,,Y,,初中新增1095,breath,N,,,8A-U1,N,8A-U1,can_spell,已学可拼写,ok,正式本
+8A-U1-009,8A,8A-U1,Unit 1,Happy Holiday,take sb's breath away,phrase,,令人惊叹；让人叹绝,,N,,短语(不适用),,N,,,8A-U1,N,8A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U1-010,8A,8A-U1,Unit 1,Happy Holiday,especially,word,adv.,尤其；特别,,Y,,初中新增1095,especially,N,,,8A-U1,N,8A-U1,can_spell,已学可拼写,ok,正式本
+8A-U1-011,8A,8A-U1,Unit 1,Happy Holiday,steamed chicken soup,phrase,,汽锅鸡,,N,,短语(不适用),,N,,,8A-U1,N,8A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U1-012,8A,8A-U1,Unit 1,Happy Holiday,anywhere,word,adv. & pron.,在任何地方；随便哪个地方,,Y,,初中新增1095,anywhere,N,,,8A-U1,N,8A-U1,can_spell,已学可拼写,ok,正式本
+8A-U1-013,8A,8A-U1,Unit 1,Happy Holiday,nothing,word,pron.,没有事；没有任何东西,,Y,,初中新增1095,nothing,Y,6B Unit 2,seen_not_spelling,8A-U1,N,8A-U1,can_spell,已学可拼写,ok,正式本
+8A-U1-014,8A,8A-U1,Unit 1,Happy Holiday,relaxing,word,adj.,轻松的；令人放松的,,Y,,课标派生词,relax,N,,,8A-U1,N,8A-U1,can_spell,已学可拼写,ok,正式本
+8A-U1-015,8A,8A-U1,Unit 1,Happy Holiday,guide,word,n. / v.,n. 导游；指南；手册 v. 给某人领路；指导,,Y,,初中新增1095,guide,N,,,8A-U1,N,8A-U1,can_spell,已学可拼写,ok,正式本
+8A-U1-016,8A,8A-U1,Unit 1,Happy Holiday,scenery,word,n.,风景；景色,,N,,课标外,,N,,,8A-U1,N,8A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U1-017,8A,8A-U1,Unit 1,Happy Holiday,silk,word,n.,丝绸；（蚕）丝,,Y,,初中新增1095,silk,Y,5B Unit 4,seen_not_spelling,8A-U1,N,8A-U1,can_spell,已学可拼写,ok,正式本
+8A-U1-018,8A,8A-U1,Unit 1,Happy Holiday,scarf,word,n.,围巾；披巾,,Y,,初中新增1095,scarf,Y,4B Unit 6,seen_not_spelling,8A-U1,N,8A-U1,can_spell,已学可拼写,ok,正式本
+8A-U1-019,8A,8A-U1,Unit 1,Happy Holiday,ready,word,adj. / adv.,adj. 准备好的；现成的 adv. 已做完；已完成,,Y,,初中新增1095,ready,Y,3B Unit 3,seen_not_spelling,8A-U1,N,8A-U1,can_spell,已学可拼写,ok,正式本
+8A-U1-020,8A,8A-U1,Unit 1,Happy Holiday,ready to do sth,phrase,,马上要（做某事）；愿意做（某事）,,N,,短语(不适用),,N,,,8A-U1,N,8A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U1-021,8A,8A-U1,Unit 1,Happy Holiday,somewhere,word,adv. / pron.,adv. 在某处；到某处 pron. 某处；某个地方,,Y,,初中新增1095,somewhere,N,,,8A-U1,N,8A-U1,can_spell,已学可拼写,ok,正式本
+8A-U1-022,8A,8A-U1,Unit 1,Happy Holiday,myself,word,pron.,我自己,,Y,,初中新增1095,myself,N,,,8A-U1,N,8A-U1,can_spell,已学可拼写,ok,正式本
+8A-U1-023,8A,8A-U1,Unit 1,Happy Holiday,nothing but,phrase,,只有；只是,,N,,短语(不适用),,N,,,8A-U1,N,8A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U1-024,8A,8A-U1,Unit 1,Happy Holiday,hotel,word,n.,旅馆；旅社,,Y,,初中新增1095,hotel,N,,,8A-U1,N,8A-U1,can_spell,已学可拼写,ok,正式本
+8A-U1-025,8A,8A-U1,Unit 1,Happy Holiday,comfortable,word,adj.,使人舒服的；舒适的,,Y,,初中新增1095,comfortable,N,,,8A-U1,N,8A-U1,can_spell,已学可拼写,ok,正式本
+8A-U1-026,8A,8A-U1,Unit 1,Happy Holiday,bored,word,adj.,厌倦的；烦闷的,,Y,,课标外,,N,,,8A-U1,N,8A-U1,can_spell,已学可拼写,ok,正式本
+8A-U1-027,8A,8A-U1,Unit 1,Happy Holiday,sky,word,n.,天；天空,,Y,,初中新增1095,sky,Y,4A Unit 5,seen_not_spelling,8A-U1,N,8A-U1,can_spell,已学可拼写,ok,正式本
+8A-U1-028,8A,8A-U1,Unit 1,Happy Holiday,towards,word,prep.,向；朝,(= toward),Y,,初中新增1095,towards (AmE toward),N,,,8A-U1,N,8A-U1,can_spell,已学可拼写,ok,正式本
+8A-U1-029,8A,8A-U1,Unit 1,Happy Holiday,rainbow,word,n.,虹；彩虹,,Y,,初中新增1095,rainbow,Y,3A Unit 3,seen_not_spelling,8A-U1,N,8A-U1,can_spell,已学可拼写,ok,正式本
+8A-U1-030,8A,8A-U1,Unit 1,Happy Holiday,square,word,n. / adj.,n. 广场；正方形 adj. 正方形的；平方的,,Y,,初中新增1095,square,N,,,8A-U1,N,8A-U1,can_spell,已学可拼写,ok,正式本
+8A-U1-031,8A,8A-U1,Unit 1,Happy Holiday,during,word,prep.,在......期间,,Y,,初中新增1095,during,N,,,8A-U1,N,8A-U1,can_spell,已学可拼写,ok,正式本
+8A-U1-032,8A,8A-U1,Unit 1,Happy Holiday,victory,word,n.,胜利；成功,,Y,,初中新增1095,victory,N,,,8A-U1,N,8A-U1,can_spell,已学可拼写,ok,正式本
+8A-U1-033,8A,8A-U1,Unit 1,Happy Holiday,Russian,word,adj. / n.,adj. 俄罗斯的；俄罗斯人的 n. 俄罗斯人；俄语,,N,,课标外,,N,,,8A-U1,N,8A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U1-034,8A,8A-U1,Unit 1,Happy Holiday,fight,word,n. / v.,n. 战斗；搏斗；斗争 v. 打仗；打架,,Y,,初中新增1095,fight,N,,,8A-U1,N,8A-U1,can_spell,已学可拼写,ok,正式本
+8A-U1-035,8A,8A-U1,Unit 1,Happy Holiday,against,word,prep.,反对；与......相反；紧靠,,Y,,初中新增1095,against,N,,,8A-U1,N,8A-U1,can_spell,已学可拼写,ok,正式本
+8A-U1-036,8A,8A-U1,Unit 1,Happy Holiday,fight against sb / sth,phrase,,与......作战；与......作斗争,,N,,短语(不适用),,N,,,8A-U1,N,8A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U1-037,8A,8A-U1,Unit 1,Happy Holiday,artwork,word,n.,艺术作品；插图,,N,,课标外,,Y,6B Unit 4,seen_not_spelling,8A-U1,N,8A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U1-038,8A,8A-U1,Unit 1,Happy Holiday,thousands of,phrase,,数以千计的；成千上万的,,N,,短语(不适用),,N,,,8A-U1,N,8A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U1-039,8A,8A-U1,Unit 1,Happy Holiday,tear,word,n.,眼泪；泪水,,N,,课标外,,N,,,8A-U1,N,8A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U1-040,8A,8A-U1,Unit 1,Happy Holiday,remind,word,v.,提醒；使想起,,Y,,初中新增1095,remind,N,,,8A-U1,N,8A-U1,can_spell,已学可拼写,ok,正式本
+8A-U1-041,8A,8A-U1,Unit 1,Happy Holiday,peace,word,n.,和平；太平,,Y,,初中新增1095,peace,N,,,8A-U1,N,8A-U1,can_spell,已学可拼写,ok,正式本
+8A-U1-042,8A,8A-U1,Unit 1,Happy Holiday,easily,word,adv.,容易地；轻易地,,Y,,课标外,,Y,6A Unit 4,seen_not_spelling,8A-U1,N,8A-U1,can_spell,已学可拼写,ok,正式本
+8A-U1-043,8A,8A-U1,Unit 1,Happy Holiday,forget,word,v.,忘记；遗忘,,Y,,初中新增1095,forget,N,,,8A-U1,N,8A-U1,can_spell,已学可拼写,ok,正式本
+8A-U1-044,8A,8A-U1,Unit 1,Happy Holiday,noon,word,n.,正午；中午,,Y,,初中新增1095,noon,N,,,8A-U1,N,8A-U1,can_spell,已学可拼写,ok,正式本
+8A-U1-045,8A,8A-U1,Unit 1,Happy Holiday,sick,word,adj.,恶心的；生病的,,Y,,初中新增1095,sick,N,,,8A-U1,N,8A-U1,can_spell,已学可拼写,ok,正式本
+8A-U1-046,8A,8A-U1,Unit 1,Happy Holiday,metro,word,n.,地下铁道系统,,N,,课标外,,N,,,8A-U1,N,8A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U1-047,8A,8A-U1,Unit 1,Happy Holiday,station,word,n.,车站；所；局,,Y,,初中新增1095,station,Y,4B Unit 1,seen_not_spelling,8A-U1,N,8A-U1,can_spell,已学可拼写,ok,正式本
+8A-U1-048,8A,8A-U1,Unit 1,Happy Holiday,palace,word,n.,王宫；宫殿,,Y,,初中新增1095,palace,N,,,8A-U1,N,8A-U1,can_spell,已学可拼写,ok,正式本
+8A-U1-049,8A,8A-U1,Unit 1,Happy Holiday,accordion,word,n.,手风琴,,N,,课标外,,N,,,8A-U1,N,8A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U1-050,8A,8A-U1,Unit 1,Happy Holiday,get together,phrase,,聚会；相聚,,N,,短语(不适用),,N,,,8A-U1,N,8A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U1-051,8A,8A-U1,Unit 1,Happy Holiday,in the sun,phrase,,在阳光下,,N,,短语(不适用),,N,,,8A-U1,N,8A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U1-052,8A,8A-U1,Unit 1,Happy Holiday,tower,word,n.,塔；塔楼,,Y,,初中新增1095,tower,N,,,8A-U1,N,8A-U1,can_spell,已学可拼写,ok,正式本
+8A-U1-053,8A,8A-U1,Unit 1,Happy Holiday,might,word,modal v.,可能；可以,,Y,,初中新增1095,might,Y,5B Plays,seen_not_spelling,8A-U1,N,8A-U1,can_spell,已学可拼写,ok,正式本
+8A-U1-054,8A,8A-U1,Unit 1,Happy Holiday,budget,word,n. / v.,n. 预算 v. 把......编入预算；精打细算,,Y,,初中新增1095,budget,N,,,8A-U1,N,8A-U1,can_spell,已学可拼写,ok,正式本
+8A-U1-055,8A,8A-U1,Unit 1,Happy Holiday,passport,word,n.,护照,,Y,,初中新增1095,passport,N,,,8A-U1,N,8A-U1,can_spell,已学可拼写,ok,正式本
+8A-U1-056,8A,8A-U1,Unit 1,Happy Holiday,forgetful,word,adj.,健忘的；好忘事的,,Y,,课标派生词,forget,N,,,8A-U1,N,8A-U1,can_spell,已学可拼写,ok,正式本
+8A-U1-057,8A,8A-U1,Unit 1,Happy Holiday,faraway,word,adj.,远方的；遥远的,,N,,课标外,,N,,,8A-U1,N,8A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U1-058,8A,8A-U1,Unit 1,Happy Holiday,regular,word,adj.,平常的；有规律的,,N,,课标外,,N,,,8A-U1,N,8A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U1-059,8A,8A-U1,Unit 1,Happy Holiday,countryside,word,n.,乡村；农村,,Y,,初中新增1095,countryside,N,,,8A-U1,N,8A-U1,can_spell,已学可拼写,ok,正式本
+8A-U1-060,8A,8A-U1,Unit 1,Happy Holiday,turn around,phrase,,转身；翻转,,N,,短语(不适用),,N,,,8A-U1,N,8A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U1-061,8A,8A-U1,Unit 1,Happy Holiday,surprised,word,adj.,惊奇的；惊讶的,,Y,,课标派生词,surprise,Y,6A Unit 1,seen_not_spelling,8A-U1,N,8A-U1,can_spell,已学可拼写,ok,正式本
+8A-U1-062,8A,8A-U1,Unit 1,Happy Holiday,deer,word,n.,鹿,(pl. deer),N,,课标外,,Y,3A Plays,seen_not_spelling,8A-U1,N,8A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U1-063,8A,8A-U1,Unit 1,Happy Holiday,probably,word,adv.,很可能；大概,,Y,,初中新增1095,probably,N,,,8A-U1,N,8A-U1,can_spell,已学可拼写,ok,正式本
+8A-U1-064,8A,8A-U1,Unit 1,Happy Holiday,look for,phrase,,寻找,,N,,短语(不适用),,N,,,8A-U1,N,8A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U1-065,8A,8A-U1,Unit 1,Happy Holiday,Guest-Greeting Pine,proper_noun,,迎客松,,N,,专名(不适用),,N,,,8A-U1,N,8A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U1-066,8A,8A-U1,Unit 1,Happy Holiday,Sea of Clouds,proper_noun,,云海,,N,,专名(不适用),,N,,,8A-U1,N,8A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U1-067,8A,8A-U1,Unit 1,Happy Holiday,Seattle,proper_noun,,西雅图（美国城市）,,N,,专名(不适用),,N,,,8A-U1,N,8A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U1-068,8A,8A-U1,Unit 1,Happy Holiday,Red Square,proper_noun,,红场,,N,,专名(不适用),,N,,,8A-U1,N,8A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U1-069,8A,8A-U1,Unit 1,Happy Holiday,Alexander Garden,proper_noun,,亚历山大花园,,N,,专名(不适用),,N,,,8A-U1,N,8A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U1-070,8A,8A-U1,Unit 1,Happy Holiday,Vincent,proper_noun,,文森特,,N,,专名(不适用),,N,,,8A-U1,N,8A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U1-071,8A,8A-U1,Unit 1,Happy Holiday,Moscow,proper_noun,,莫斯科（俄罗斯首都）,,N,,专名(不适用),,N,,,8A-U1,N,8A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U1-072,8A,8A-U1,Unit 1,Happy Holiday,Russia,proper_noun,,俄罗斯,,N,,专名(不适用),,N,,,8A-U1,N,8A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U1-073,8A,8A-U1,Unit 1,Happy Holiday,the Victory Museum,proper_noun,,胜利博物馆,,N,,专名(不适用),,N,,,8A-U1,N,8A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U1-074,8A,8A-U1,Unit 1,Happy Holiday,Nazi,word,n.,纳粹党人；纳粹分子,,N,,课标外,,N,,,8A-U1,N,8A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U1-075,8A,8A-U1,Unit 1,Happy Holiday,World War II,proper_noun,,第二次世界大战,,N,,专名(不适用),,N,,,8A-U1,N,8A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U1-076,8A,8A-U1,Unit 1,Happy Holiday,Moscow Metro,proper_noun,,莫斯科地铁,,N,,专名(不适用),,N,,,8A-U1,N,8A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U1-077,8A,8A-U1,Unit 1,Happy Holiday,Scotland,proper_noun,,苏格兰,,N,,专名(不适用),,N,,,8A-U1,N,8A-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U2-001,8A,8A-U2,Unit 2,Home Sweet Home,pack,word,v.,打包；收拾,,Y,,初中新增1095,pack,Y,3A Unit 2,seen_not_spelling,8A-U2,N,8A-U2,can_spell,已学可拼写,ok,正式本
+8A-U2-002,8A,8A-U2,Unit 2,Home Sweet Home,pack up,phrase,,打包,,N,,短语(不适用),,N,,,8A-U2,N,8A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U2-003,8A,8A-U2,Unit 2,Home Sweet Home,bathroom,word,n.,浴室；洗手间,,Y,,初中新增1095,bathroom,Y,3A Unit 6,seen_not_spelling,8A-U2,N,8A-U2,can_spell,已学可拼写,ok,正式本
+8A-U2-004,8A,8A-U2,Unit 2,Home Sweet Home,sort,word,v. / n.,v. 把......分类；整理 n. 种类,,N,,课标外,,N,,,8A-U2,N,8A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U2-005,8A,8A-U2,Unit 2,Home Sweet Home,bedroom,word,n.,卧室,,Y,,初中新增1095,bedroom,Y,3A Unit 6,seen_not_spelling,8A-U2,N,8A-U2,can_spell,已学可拼写,ok,正式本
+8A-U2-006,8A,8A-U2,Unit 2,Home Sweet Home,balcony,word,n.,阳台,,N,,课标外,,N,,,8A-U2,N,8A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U2-007,8A,8A-U2,Unit 2,Home Sweet Home,hang up,phrase,,挂起；挂断电话,,N,,短语(不适用),,N,,,8A-U2,N,8A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U2-008,8A,8A-U2,Unit 2,Home Sweet Home,invite,word,v.,邀请,,Y,,初中新增1095,invite,N,,,8A-U2,N,8A-U2,can_spell,已学可拼写,ok,正式本
+8A-U2-009,8A,8A-U2,Unit 2,Home Sweet Home,living room,phrase,,客厅,,N,,短语(不适用),,Y,3A Unit 6,seen_not_spelling,8A-U2,N,8A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U2-010,8A,8A-U2,Unit 2,Home Sweet Home,arrival,word,n.,到达,,Y,,课标派生词,arrive,N,,,8A-U2,N,8A-U2,can_spell,已学可拼写,ok,正式本
+8A-U2-011,8A,8A-U2,Unit 2,Home Sweet Home,yet,word,adv. / conj.,adv. （用于否定句和疑问句）还 conj. 但是,,Y,,初中新增1095,yet,N,,,8A-U2,N,8A-U2,can_spell,已学可拼写,ok,正式本
+8A-U2-012,8A,8A-U2,Unit 2,Home Sweet Home,add,word,v.,添加；加,,Y,,初中新增1095,add,N,,,8A-U2,N,8A-U2,can_spell,已学可拼写,ok,正式本
+8A-U2-013,8A,8A-U2,Unit 2,Home Sweet Home,add sth to sth,phrase,,把......加入......,,N,,短语(不适用),,N,,,8A-U2,N,8A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U2-014,8A,8A-U2,Unit 2,Home Sweet Home,go shopping,phrase,,去购物,,N,,短语(不适用),,N,,,8A-U2,N,8A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U2-015,8A,8A-U2,Unit 2,Home Sweet Home,biscuit,word,n.,饼干,,Y,,初中新增1095,biscuit,Y,5A Unit 1,seen_not_spelling,8A-U2,N,8A-U2,can_spell,已学可拼写,ok,正式本
+8A-U2-016,8A,8A-U2,Unit 2,Home Sweet Home,borrow,word,v.,借,,Y,,初中新增1095,borrow,N,,,8A-U2,N,8A-U2,can_spell,已学可拼写,ok,正式本
+8A-U2-017,8A,8A-U2,Unit 2,Home Sweet Home,plan,word,v. / n.,v. 策划；打算 n. 计划；方案,,Y,,初中新增1095,plan,Y,5A Unit 3,seen_not_spelling,8A-U2,N,8A-U2,can_spell,已学可拼写,ok,正式本
+8A-U2-018,8A,8A-U2,Unit 2,Home Sweet Home,treasure,word,n. / v.,n. 宝物；财富 v. 珍视,,Y,,初中新增1095,treasure,N,,,8A-U2,N,8A-U2,can_spell,已学可拼写,ok,正式本
+8A-U2-019,8A,8A-U2,Unit 2,Home Sweet Home,hunt,word,n. / v.,n. 搜寻；狩猎 v. 搜寻；打猎,,Y,,初中新增1095,hunt,N,,,8A-U2,N,8A-U2,can_spell,已学可拼写,ok,正式本
+8A-U2-020,8A,8A-U2,Unit 2,Home Sweet Home,treasure hunt,phrase,,寻宝游戏,,N,,短语(不适用),,N,,,8A-U2,N,8A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U2-021,8A,8A-U2,Unit 2,Home Sweet Home,lift,word,n. / v.,n. 搭便车；电梯 v. 举起；抬起,,Y,,初中新增1095,lift,N,,,8A-U2,N,8A-U2,can_spell,已学可拼写,ok,正式本
+8A-U2-022,8A,8A-U2,Unit 2,Home Sweet Home,give sb a lift,phrase,,开车顺便送某人,,N,,短语(不适用),,N,,,8A-U2,N,8A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U2-023,8A,8A-U2,Unit 2,Home Sweet Home,until,word,prep.,到......时；直到......为止,,Y,,初中新增1095,until (till),N,,,8A-U2,N,8A-U2,can_spell,已学可拼写,ok,正式本
+8A-U2-024,8A,8A-U2,Unit 2,Home Sweet Home,be careful with,phrase,,注意；当心,,N,,短语(不适用),,N,,,8A-U2,N,8A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U2-025,8A,8A-U2,Unit 2,Home Sweet Home,movie,word,n.,电影,,Y,,初中新增1095,movie,N,,,8A-U2,N,8A-U2,can_spell,已学可拼写,ok,正式本
+8A-U2-026,8A,8A-U2,Unit 2,Home Sweet Home,the movies,phrase,,电影院；电影产业,,N,,短语(不适用),,N,,,8A-U2,N,8A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U2-027,8A,8A-U2,Unit 2,Home Sweet Home,dead,word,adj.,不运行的；死的,,Y,,初中新增1095,dead,N,,,8A-U2,N,8A-U2,can_spell,已学可拼写,ok,正式本
+8A-U2-028,8A,8A-U2,Unit 2,Home Sweet Home,note,word,n. / v.,n. 笔记；记录；便条 v. 注意；指出,,Y,,初中新增1095,note,Y,4B Unit 5,seen_not_spelling,8A-U2,N,8A-U2,can_spell,已学可拼写,ok,正式本
+8A-U2-029,8A,8A-U2,Unit 2,Home Sweet Home,take notes,phrase,,做笔记,,N,,短语(不适用),,N,,,8A-U2,N,8A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U2-030,8A,8A-U2,Unit 2,Home Sweet Home,clean up,phrase,,清扫,,N,,短语(不适用),,N,,,8A-U2,N,8A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U2-031,8A,8A-U2,Unit 2,Home Sweet Home,community,word,n.,社区；社团,,Y,,初中新增1095,community,N,,,8A-U2,N,8A-U2,can_spell,已学可拼写,ok,正式本
+8A-U2-032,8A,8A-U2,Unit 2,Home Sweet Home,rubbish,word,n.,垃圾,,Y,,初中新增1095,rubbish,Y,4A Unit 2,seen_not_spelling,8A-U2,N,8A-U2,can_spell,已学可拼写,ok,正式本
+8A-U2-033,8A,8A-U2,Unit 2,Home Sweet Home,almost,word,adv.,差不多；几乎,,Y,,初中新增1095,almost,N,,,8A-U2,N,8A-U2,can_spell,已学可拼写,ok,正式本
+8A-U2-034,8A,8A-U2,Unit 2,Home Sweet Home,journey,word,n. / v.,n. 旅行；历程 v. 旅行,,Y,,初中新增1095,journey,Y,5B Unit 3,seen_not_spelling,8A-U2,N,8A-U2,can_spell,已学可拼写,ok,正式本
+8A-U2-035,8A,8A-U2,Unit 2,Home Sweet Home,pull,word,v. & n.,拉；拖；拽,,Y,,初中新增1095,pull,Y,5B Unit 4,seen_not_spelling,8A-U2,N,8A-U2,can_spell,已学可拼写,ok,正式本
+8A-U2-036,8A,8A-U2,Unit 2,Home Sweet Home,luggage,word,n.,行李,,N,,课标外,,N,,,8A-U2,N,8A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U2-037,8A,8A-U2,Unit 2,Home Sweet Home,ah,word,interj.,啊（表示高兴、惊奇等）,,N,,课标外,,N,,,8A-U2,N,8A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U2-038,8A,8A-U2,Unit 2,Home Sweet Home,share sth with sb,phrase,,把......与......分享,,N,,短语(不适用),,N,,,8A-U2,N,8A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U2-039,8A,8A-U2,Unit 2,Home Sweet Home,mm,word,interj.,嗯（表示喜欢、同意等）,(= mmm),N,,课标外,,N,,,8A-U2,N,8A-U2 | 8A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U2-040,8A,8A-U2,Unit 2,Home Sweet Home,familiar,word,adj.,熟悉的,,Y,,初中新增1095,familiar,N,,,8A-U2,N,8A-U2,can_spell,已学可拼写,ok,正式本
+8A-U2-041,8A,8A-U2,Unit 2,Home Sweet Home,joke,word,n. / v.,n. 笑话 v. 开玩笑,,Y,,初中新增1095,joke,N,,,8A-U2,N,8A-U2,can_spell,已学可拼写,ok,正式本
+8A-U2-042,8A,8A-U2,Unit 2,Home Sweet Home,several,word,pron.,几个；一些,,Y,,初中新增1095,several,N,,,8A-U2,N,8A-U2,can_spell,已学可拼写,ok,正式本
+8A-U2-043,8A,8A-U2,Unit 2,Home Sweet Home,nod,word,v. & n.,点头,,Y,,初中新增1095,nod,N,,,8A-U2,N,8A-U2,can_spell,已学可拼写,ok,正式本
+8A-U2-044,8A,8A-U2,Unit 2,Home Sweet Home,writer,word,n.,作者,,Y,,课标派生词,write,Y,4B Unit 1,seen_not_spelling,8A-U2,N,8A-U2,can_spell,已学可拼写,ok,正式本
+8A-U2-045,8A,8A-U2,Unit 2,Home Sweet Home,text,word,n. / v.,n. 正文；文本 v. （用手机给某人）发短信,,Y,,初中新增1095,text,N,,,8A-U2,N,8A-U2,can_spell,已学可拼写,ok,正式本
+8A-U2-046,8A,8A-U2,Unit 2,Home Sweet Home,describe,word,v.,描述；形容,,Y,,初中新增1095,describe,Y,6B Unit 6,seen_not_spelling,8A-U2,N,8A-U2,can_spell,已学可拼写,ok,正式本
+8A-U2-047,8A,8A-U2,Unit 2,Home Sweet Home,wherever,word,adv. & conj.,无论去哪里；在任何地方,,Y,,课标外,,N,,,8A-U2,N,8A-U2,can_spell,已学可拼写,ok,正式本
+8A-U2-048,8A,8A-U2,Unit 2,Home Sweet Home,matter,word,v. / n.,v. 要紧 n. 问题,,Y,,初中新增1095,matter,Y,6A Unit 5,seen_not_spelling,8A-U2,N,8A-U2,can_spell,已学可拼写,ok,正式本
+8A-U2-049,8A,8A-U2,Unit 2,Home Sweet Home,no matter,phrase,,不论；不要紧,,N,,短语(不适用),,N,,,8A-U2,N,8A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U2-050,8A,8A-U2,Unit 2,Home Sweet Home,perhaps,word,adv.,也许；可能,,Y,,初中新增1095,perhaps,N,,,8A-U2,N,8A-U2,can_spell,已学可拼写,ok,正式本
+8A-U2-051,8A,8A-U2,Unit 2,Home Sweet Home,plate,word,n.,盘子；碟子,,Y,,初中新增1095,plate,Y,5A Unit 1,seen_not_spelling,8A-U2,N,8A-U2,can_spell,已学可拼写,ok,正式本
+8A-U2-052,8A,8A-U2,Unit 2,Home Sweet Home,freshly,word,adv.,刚刚,,Y,,课标派生词,fresh,N,,,8A-U2,N,8A-U2,can_spell,已学可拼写,ok,正式本
+8A-U2-053,8A,8A-U2,Unit 2,Home Sweet Home,smell,word,v. / n.,v. 发臭；闻到 n. 气味；臭味,,Y,,初中新增1095,smell,Y,3B Unit 2,seen_not_spelling,8A-U2,N,8A-U2,can_spell,已学可拼写,ok,正式本
+8A-U2-054,8A,8A-U2,Unit 2,Home Sweet Home,joy,word,n.,喜悦；乐趣,,Y,,初中新增1095,joy,N,,,8A-U2,N,8A-U2,can_spell,已学可拼写,ok,正式本
+8A-U2-055,8A,8A-U2,Unit 2,Home Sweet Home,apartment,word,n.,房间；公寓套房,,Y,,初中新增1095,apartment,N,,,8A-U2,N,8A-U2,can_spell,已学可拼写,ok,正式本
+8A-U2-056,8A,8A-U2,Unit 2,Home Sweet Home,block,word,n. / v.,n. 大楼；街区；大块 v. 阻挡；堵塞,,Y,,初中新增1095,block,N,,,8A-U2,N,8A-U2,can_spell,已学可拼写,ok,正式本
+8A-U2-057,8A,8A-U2,Unit 2,Home Sweet Home,decorate,word,v.,装饰；装潢,,N,,课标外,,N,,,8A-U2,N,8A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U2-058,8A,8A-U2,Unit 2,Home Sweet Home,cover,word,v. / n.,v. 遮盖；包括 n. 遮盖物；封皮,,Y,,初中新增1095,cover,N,,,8A-U2,N,8A-U2,can_spell,已学可拼写,ok,正式本
+8A-U2-059,8A,8A-U2,Unit 2,Home Sweet Home,poster,word,n.,海报,,N,,课标派生词,post,Y,3B Unit 1,seen_not_spelling,8A-U2,N,8A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U2-060,8A,8A-U2,Unit 2,Home Sweet Home,scissors,word,n.,剪刀,(pl. ),Y,,初中新增1095,scissors,N,,,8A-U2,N,8A-U2,can_spell,已学可拼写,ok,正式本
+8A-U2-061,8A,8A-U2,Unit 2,Home Sweet Home,glue,word,n. / v.,n. 胶水 v. 粘贴,,Y,,初中新增1095,glue,Y,6A Unit 4,seen_not_spelling,8A-U2,N,8A-U2,can_spell,已学可拼写,ok,正式本
+8A-U2-062,8A,8A-U2,Unit 2,Home Sweet Home,paper-cut,word,n.,剪纸,,N,,课标派生词,paper+cut,N,,,8A-U2,N,8A-U2,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U3-001,8A,8A-U3,Unit 3,Same or Different?,compare,word,v.,比较；对比,,Y,,初中新增1095,compare,N,,,8A-U3,N,8A-U3,can_spell,已学可拼写,ok,正式本
+8A-U3-002,8A,8A-U3,Unit 3,Same or Different?,shy,word,adj.,害羞的,,Y,,初中新增1095,shy,N,,,8A-U3,N,8A-U3,can_spell,已学可拼写,ok,正式本
+8A-U3-003,8A,8A-U3,Unit 3,Same or Different?,lazy,word,adj.,懒惰的；懒洋洋的,,Y,,初中新增1095,lazy,N,,,8A-U3,N,8A-U3,can_spell,已学可拼写,ok,正式本
+8A-U3-004,8A,8A-U3,Unit 3,Same or Different?,loud,word,adv. / adj.,adv. 响亮地 adj. 大声的,,Y,,初中新增1095,loud,N,,,8A-U3,N,8A-U3,can_spell,已学可拼写,ok,正式本
+8A-U3-005,8A,8A-U3,Unit 3,Same or Different?,outgoing,word,adj.,外向的,,Y,,课标外,,N,,,8A-U3,N,8A-U3,can_spell,已学可拼写,ok,正式本
+8A-U3-006,8A,8A-U3,Unit 3,Same or Different?,hard-working,word,adj.,勤奋的,,Y,,课标外,,N,,,8A-U3,N,8A-U3,can_spell,已学可拼写,ok,正式本
+8A-U3-007,8A,8A-U3,Unit 3,Same or Different?,perform,word,v.,表演；执行,,Y,,初中新增1095,perform,N,,,8A-U3,N,8A-U3,can_spell,已学可拼写,ok,正式本
+8A-U3-008,8A,8A-U3,Unit 3,Same or Different?,alone,word,adv. & adj.,独自；单独,,Y,,初中新增1095,alone,N,,,8A-U3,N,8A-U3,can_spell,已学可拼写,ok,正式本
+8A-U3-009,8A,8A-U3,Unit 3,Same or Different?,solve,word,v.,解决；解答,,Y,,初中新增1095,solve,Y,5B Unit 4,seen_not_spelling,8A-U3,N,8A-U3,can_spell,已学可拼写,ok,正式本
+8A-U3-010,8A,8A-U3,Unit 3,Same or Different?,flute,word,n.,长笛,,N,,课标外,,N,,,8A-U3,N,8A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U3-011,8A,8A-U3,Unit 3,Same or Different?,congratulation,word,n.,祝贺；恭喜,,Y,,初中新增1095,congratulation,N,,,8A-U3,N,8A-U3,can_spell,已学可拼写,ok,正式本
+8A-U3-012,8A,8A-U3,Unit 3,Same or Different?,Congratulations (on ...) !,phrase,,（对......表示）祝贺！,,N,,短语(不适用),,N,,,8A-U3,N,8A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U3-013,8A,8A-U3,Unit 3,Same or Different?,prize,word,n.,奖；奖励,,Y,,初中新增1095,prize,N,,,8A-U3,N,8A-U3,can_spell,已学可拼写,ok,正式本
+8A-U3-014,8A,8A-U3,Unit 3,Same or Different?,attend,word,v.,参加；出席,,Y,,初中新增1095,attend,N,,,8A-U3,N,8A-U3,can_spell,已学可拼写,ok,正式本
+8A-U3-015,8A,8A-U3,Unit 3,Same or Different?,as ... as ...,phrase,,像......一样......,,N,,短语(不适用),,N,,,8A-U3,N,8A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U3-016,8A,8A-U3,Unit 3,Same or Different?,besides,word,prep. / adv.,prep. 除......之外（还） adv. 而且,,N,,课标外,,N,,,8A-U3,N,8A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U3-017,8A,8A-U3,Unit 3,Same or Different?,spare,word,adj. / v.,adj. 空闲的；备用的 v. 抽出；拨出,,Y,,初中新增1095,spare,N,,,8A-U3,N,8A-U3,can_spell,已学可拼写,ok,正式本
+8A-U3-018,8A,8A-U3,Unit 3,Same or Different?,spare time,phrase,,空闲时间,,N,,短语(不适用),,N,,,8A-U3,N,8A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U3-019,8A,8A-U3,Unit 3,Same or Different?,pleasure,word,n.,乐事；愉快；荣幸,,Y,,初中新增1095,pleasure,N,,,8A-U3,N,8A-U3,can_spell,已学可拼写,ok,正式本
+8A-U3-020,8A,8A-U3,Unit 3,Same or Different?,have sth in common,phrase,,有共同之处,,N,,短语(不适用),,N,,,8A-U3,N,8A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U3-021,8A,8A-U3,Unit 3,Same or Different?,appearance,word,n.,外表；露面,,Y,,课标派生词,appear,N,,,8A-U3,N,8A-U3,can_spell,已学可拼写,ok,正式本
+8A-U3-022,8A,8A-U3,Unit 3,Same or Different?,personality,word,n.,性格；品质,,Y,,课标外,,N,,,8A-U3,N,8A-U3,can_spell,已学可拼写,ok,正式本
+8A-U3-023,8A,8A-U3,Unit 3,Same or Different?,serious,word,adj.,严肃的；严重的,,Y,,初中新增1095,serious,N,,,8A-U3,N,8A-U3,can_spell,已学可拼写,ok,正式本
+8A-U3-024,8A,8A-U3,Unit 3,Same or Different?,strength,word,n.,优势；力量,,N,,课标外,,N,,,8A-U3,N,8A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U3-025,8A,8A-U3,Unit 3,Same or Different?,slim,word,adj.,苗条的；薄的,,Y,,初中新增1095,slim,N,,,8A-U3,N,8A-U3,can_spell,已学可拼写,ok,正式本
+8A-U3-026,8A,8A-U3,Unit 3,Same or Different?,fact,word,n.,事实；现实,,Y,,初中新增1095,fact,Y,6A Unit 2,seen_not_spelling,8A-U3,N,8A-U3,can_spell,已学可拼写,ok,正式本
+8A-U3-027,8A,8A-U3,Unit 3,Same or Different?,population,word,n.,人口,,Y,,初中新增1095,population,N,,,8A-U3,N,8A-U3,can_spell,已学可拼写,ok,正式本
+8A-U3-028,8A,8A-U3,Unit 3,Same or Different?,km,abbr,,千米；公里,(= kilometre /ˈkɪləmiːtə(r);kɪˈlɒmɪtə(r)/; kilometer),Y,,课标外,,N,,,8A-U3,N,8A-U3,can_spell,已学可拼写,ok,正式本
+8A-U3-029,8A,8A-U3,Unit 3,Same or Different?,average,word,adj. / n.,adj. 平均的；平常的 n. 平均数；平均水准,,Y,,初中新增1095,average,N,,,8A-U3,N,8A-U3,can_spell,已学可拼写,ok,正式本
+8A-U3-030,8A,8A-U3,Unit 3,Same or Different?,rainfall,word,n.,降雨量,,N,,课标外,,N,,,8A-U3,N,8A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U3-031,8A,8A-U3,Unit 3,Same or Different?,per,word,prep.,每,,N,,课标外,,N,,,8A-U3,N,8A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U3-032,8A,8A-U3,Unit 3,Same or Different?,mm,abbr,,毫米,(= millimetre /ˈmɪlimiːtə(r)/;millimeter),N,,课标外,,N,,,8A-U2,Y,8A-U2 | 8A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U3-033,8A,8A-U3,Unit 3,Same or Different?,pleasant,word,adj.,宜人的；友好的,,Y,,课标外,,N,,,8A-U3,N,8A-U3,can_spell,已学可拼写,ok,正式本
+8A-U3-034,8A,8A-U3,Unit 3,Same or Different?,forum,word,n.,论坛；讨论会,,N,,课标外,,N,,,8A-U3,N,8A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U3-035,8A,8A-U3,Unit 3,Same or Different?,difference,word,n.,差异,,Y,,初中新增1095,difference,Y,5A Unit 3,seen_not_spelling,8A-U3,N,8A-U3,can_spell,已学可拼写,ok,正式本
+8A-U3-036,8A,8A-U3,Unit 3,Same or Different?,alike,word,adj. / adv.,adj. 相像的 adv. 相似地,,N,,课标外,,N,,,8A-U3,N,8A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U3-037,8A,8A-U3,Unit 3,Same or Different?,mirror,word,n.,镜子,,Y,,初中新增1095,mirror,Y,5B Unit 4,seen_not_spelling,8A-U3,N,8A-U3,can_spell,已学可拼写,ok,正式本
+8A-U3-038,8A,8A-U3,Unit 3,Same or Different?,interest,word,n. / v.,; n. 业余爱好；兴趣 v. 使感兴趣,,Y,,初中新增1095,interest,N,,,8A-U3,N,8A-U3,can_spell,已学可拼写,ok,正式本
+8A-U3-039,8A,8A-U3,Unit 3,Same or Different?,novel,word,n.,小说,,Y,,初中新增1095,novel,N,,,8A-U3,N,8A-U3,can_spell,已学可拼写,ok,正式本
+8A-U3-040,8A,8A-U3,Unit 3,Same or Different?,sense,word,n. / v.,n. 理解力；感觉 v. 意识到；感觉到,,Y,,初中新增1095,sense,N,,,8A-U3,N,8A-U3,can_spell,已学可拼写,ok,正式本
+8A-U3-041,8A,8A-U3,Unit 3,Same or Different?,humour,word,n.,幽默；幽默感,(= humor),Y,,初中新增1095,humour (AmE humor),N,,,8A-U3,N,8A-U3,can_spell,已学可拼写,ok,正式本
+8A-U3-042,8A,8A-U3,Unit 3,Same or Different?,thanks to,phrase,,归功于；由于；因为,,N,,短语(不适用),,N,,,8A-U3,N,8A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U3-043,8A,8A-U3,Unit 3,Same or Different?,opinion,word,n.,看法；意见,,Y,,初中新增1095,opinion,Y,6A Unit 2,seen_not_spelling,8A-U3,N,8A-U3,can_spell,已学可拼写,ok,正式本
+8A-U3-044,8A,8A-U3,Unit 3,Same or Different?,make a mistake,phrase,,犯错误,,N,,短语(不适用),,N,,,8A-U3,N,8A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U3-045,8A,8A-U3,Unit 3,Same or Different?,less,word,adj. / adv. / pron.,adj. 较少的；更少的 adv. 较少地；更少地 pron. 较少；更少,,Y,,初中新增1095,less,N,,,8A-U3,N,8A-U3,can_spell,已学可拼写,ok,正式本
+8A-U3-046,8A,8A-U3,Unit 3,Same or Different?,straightforward,word,adj.,坦率的；简单的,,N,,课标外,,N,,,8A-U3,N,8A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U3-047,8A,8A-U3,Unit 3,Same or Different?,honest,word,adj.,坦诚的；诚实的,,Y,,初中新增1095,honest,N,,,8A-U3,N,8A-U3,can_spell,已学可拼写,ok,正式本
+8A-U3-048,8A,8A-U3,Unit 3,Same or Different?,direct,word,adj.,率直的；直接的,,Y,,初中新增1095,direct,N,,,8A-U3,N,8A-U3,can_spell,已学可拼写,ok,正式本
+8A-U3-049,8A,8A-U3,Unit 3,Same or Different?,similarity,word,n.,相似之处,,Y,,课标外,,N,,,8A-U3,N,8A-U3,can_spell,已学可拼写,ok,正式本
+8A-U3-050,8A,8A-U3,Unit 3,Same or Different?,friendship,word,n.,友谊；友情,,Y,,初中新增1095,friendship,Y,5A Unit 3,seen_not_spelling,8A-U3,N,8A-U3,can_spell,已学可拼写,ok,正式本
+8A-U3-051,8A,8A-U3,Unit 3,Same or Different?,metre,word,n.,米,(= meter),Y,,初中新增1095,metre (AmE meter),Y,5A Unit 4,seen_not_spelling,8A-U3,N,8A-U3,can_spell,已学可拼写,ok,正式本
+8A-U3-052,8A,8A-U3,Unit 3,Same or Different?,prince,word,n.,王子,,Y,,初中新增1095,prince / princess,N,,,8A-U3,N,8A-U3,can_spell,已学可拼写,ok,正式本
+8A-U3-053,8A,8A-U3,Unit 3,Same or Different?,character,word,n.,人物；个性,,Y,,初中新增1095,character,Y,6B Unit 4,seen_not_spelling,8A-U3,N,8A-U3,can_spell,已学可拼写,ok,正式本
+8A-U3-054,8A,8A-U3,Unit 3,Same or Different?,pauper,word,n.,贫民；乞丐,,N,,课标外,,N,,,8A-U3,N,8A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U3-055,8A,8A-U3,Unit 3,Same or Different?,exchange,word,v. & n.,交换,,N,,课标外,,N,,,8A-U3,N,8A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U3-056,8A,8A-U3,Unit 3,Same or Different?,accident,word,n.,意外；（交通）事故,,Y,,初中新增1095,accident,N,,,8A-U3,N,8A-U3,can_spell,已学可拼写,ok,正式本
+8A-U3-057,8A,8A-U3,Unit 3,Same or Different?,by accident,phrase,,偶然；意外地,,N,,短语(不适用),,N,,,8A-U3,N,8A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U3-058,8A,8A-U3,Unit 3,Same or Different?,expect,word,v.,预料；期待,,Y,,初中新增1095,expect,N,,,8A-U3,N,8A-U3,can_spell,已学可拼写,ok,正式本
+8A-U3-059,8A,8A-U3,Unit 3,Same or Different?,silver,word,adj. / n.,adj. 银色的 n. 银,,Y,,初中新增1095,silver,N,,,8A-U3,N,8A-U3,can_spell,已学可拼写,ok,正式本
+8A-U3-060,8A,8A-U3,Unit 3,Same or Different?,lining,word,n.,内衬,,N,,课标外,,N,,,8A-U3,N,8A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U3-061,8A,8A-U3,Unit 3,Same or Different?,silver lining,phrase,,一线光明,,N,,短语(不适用),,N,,,8A-U3,N,8A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U3-062,8A,8A-U3,Unit 3,Same or Different?,situation,word,n.,情况；状况,,Y,,初中新增1095,situation,N,,,8A-U3,N,8A-U3,can_spell,已学可拼写,ok,正式本
+8A-U3-063,8A,8A-U3,Unit 3,Same or Different?,care about,phrase,,关心；担心,,N,,短语(不适用),,N,,,8A-U3,N,8A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U3-064,8A,8A-U3,Unit 3,Same or Different?,reach,word,v.,伸手；到达,,Y,,初中新增1095,reach,Y,6B Unit 5,seen_not_spelling,8A-U3,N,8A-U3,can_spell,已学可拼写,ok,正式本
+8A-U3-065,8A,8A-U3,Unit 3,Same or Different?,reach for,phrase,,伸手触碰,,N,,短语(不适用),,N,,,8A-U3,N,8A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U3-066,8A,8A-U3,Unit 3,Same or Different?,touch,word,v.,触动；触碰,,Y,,初中新增1095,touch,Y,3B Unit 2,seen_not_spelling,8A-U3,N,8A-U3,can_spell,已学可拼写,ok,正式本
+8A-U3-067,8A,8A-U3,Unit 3,Same or Different?,lend (sb) a hand,phrase,,帮助（某人）,,N,,短语(不适用),,N,,,8A-U3,N,8A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U3-068,8A,8A-U3,Unit 3,Same or Different?,Julie,proper_noun,,朱莉,,N,,专名(不适用),,N,,,8A-U3,N,8A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U3-069,8A,8A-U3,Unit 3,Same or Different?,Vancouver,proper_noun,,温哥华（加拿大城市）,,N,,专名(不适用),,N,,,8A-U3,N,8A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U3-070,8A,8A-U3,Unit 3,Same or Different?,Matt,proper_noun,,马特,,N,,专名(不适用),,N,,,8A-U3,N,8A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U3-071,8A,8A-U3,Unit 3,Same or Different?,Stephen,proper_noun,,斯蒂芬,,N,,专名(不适用),,N,,,8A-U3,N,8A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U3-072,8A,8A-U3,Unit 3,Same or Different?,Diana,proper_noun,,戴安娜,,N,,专名(不适用),,N,,,8A-U3,N,8A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U3-073,8A,8A-U3,Unit 3,Same or Different?,Edward,proper_noun,,爱德华,,N,,专名(不适用),,N,,,8A-U3,N,8A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U3-074,8A,8A-U3,Unit 3,Same or Different?,Mark Twain,proper_noun,,马克 · 吐温,,N,,专名(不适用),,N,,,8A-U3,N,8A-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U3-075,8A,8A-U3,Unit 3,Same or Different?,Rose,proper_noun,,罗丝,,N,,专名(不适用),,N,,,8A-U3,N,8A-U3 | 8A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U4-001,8A,8A-U4,Unit 4,Amazing Plants and Animals,moss,word,n.,苔藓,,N,,课标外,,N,,,8A-U4,N,8A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U4-002,8A,8A-U4,Unit 4,Amazing Plants and Animals,redwood,word,n.,红杉；红木,,N,,课标外,,N,,,8A-U4,N,8A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U4-003,8A,8A-U4,Unit 4,Amazing Plants and Animals,cheetah,word,n.,猎豹,,N,,课标外,,N,,,8A-U4,N,8A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U4-004,8A,8A-U4,Unit 4,Amazing Plants and Animals,folding,word,adj.,折叠式的；可折叠的,,N,,课标外,,N,,,8A-U4,N,8A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U4-005,8A,8A-U4,Unit 4,Amazing Plants and Animals,folding fan,phrase,,折扇,,N,,短语(不适用),,N,,,8A-U4,N,8A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U4-006,8A,8A-U4,Unit 4,Amazing Plants and Animals,bamboo,word,n.,竹；竹子,,Y,,初中新增1095,bamboo,Y,4A Unit 5,seen_not_spelling,8A-U4,N,8A-U4,can_spell,已学可拼写,ok,正式本
+8A-U4-007,8A,8A-U4,Unit 4,Amazing Plants and Animals,yeah,word,interj.,是的；对,,N,,课标外,,N,,,8A-U4,N,8A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U4-008,8A,8A-U4,Unit 4,Amazing Plants and Animals,popular,word,adj.,广受欢迎的；流行的,,Y,,初中新增1095,popular,N,,,8A-U4,N,8A-U4,can_spell,已学可拼写,ok,正式本
+8A-U4-009,8A,8A-U4,Unit 4,Amazing Plants and Animals,goodness,word,n.,美德；营养,,Y,,课标派生词,good,N,,,8A-U4,N,8A-U4,can_spell,已学可拼写,ok,正式本
+8A-U4-010,8A,8A-U4,Unit 4,Amazing Plants and Animals,tool,word,n.,工具；手段,,Y,,初中新增1095,tool,Y,6B Unit 1,seen_not_spelling,8A-U4,N,8A-U4,can_spell,已学可拼写,ok,正式本
+8A-U4-011,8A,8A-U4,Unit 4,Amazing Plants and Animals,actually,word,adv.,实际上；居然,,Y,,初中新增1095,actually,N,,,8A-U4,N,8A-U4,can_spell,已学可拼写,ok,正式本
+8A-U4-012,8A,8A-U4,Unit 4,Amazing Plants and Animals,shoot,word,n. / v.,n. 幼苗；嫩芽 v. 开（枪）；射击,,Y,,初中新增1095,shoot,N,,,8A-U4,N,8A-U4,can_spell,已学可拼写,ok,正式本
+8A-U4-013,8A,8A-U4,Unit 4,Amazing Plants and Animals,appear,word,v.,出现；看来好像,,Y,,初中新增1095,appear,N,,,8A-U4,N,8A-U4,can_spell,已学可拼写,ok,正式本
+8A-U4-014,8A,8A-U4,Unit 4,Amazing Plants and Animals,feel free (to do sth),phrase,,可以随便做某事,,N,,短语(不适用),,N,,,8A-U4,N,8A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U4-015,8A,8A-U4,Unit 4,Amazing Plants and Animals,land,word,n. / v.,n. 陆地；土地 v. 降落；着陆,,Y,,初中新增1095,land,Y,5A Unit 2,seen_not_spelling,8A-U4,N,8A-U4,can_spell,已学可拼写,ok,正式本
+8A-U4-016,8A,8A-U4,Unit 4,Amazing Plants and Animals,African,word,adj. / n.,adj. 非洲的；非洲人的 n. 非洲人,,N,,课标外,,N,,,8A-U4,N,8A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U4-017,8A,8A-U4,Unit 4,Amazing Plants and Animals,rose,word,n.,玫瑰；蔷薇,,Y,,初中新增1095,rose,N,,,8A-U3,Y,8A-U3 | 8A-U4,can_spell,已学可拼写,ok,正式本
+8A-U4-018,8A,8A-U4,Unit 4,Amazing Plants and Animals,peony,word,n.,牡丹；芍药,,N,,课标外,,N,,,8A-U4,N,8A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U4-019,8A,8A-U4,Unit 4,Amazing Plants and Animals,lotus,word,n.,莲花,,N,,课标外,,N,,,8A-U4,N,8A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U4-020,8A,8A-U4,Unit 4,Amazing Plants and Animals,butterfly,word,n.,蝴蝶,,Y,,初中新增1095,butterfly,N,,,8A-U4,N,8A-U4,can_spell,已学可拼写,ok,正式本
+8A-U4-021,8A,8A-U4,Unit 4,Amazing Plants and Animals,wing,word,n.,翅膀；翼,,Y,,初中新增1095,wing,N,,,8A-U4,N,8A-U4,can_spell,已学可拼写,ok,正式本
+8A-U4-022,8A,8A-U4,Unit 4,Amazing Plants and Animals,frog,word,n.,蛙；青蛙,,N,,课标外,,Y,6B Unit 3,seen_not_spelling,8A-U4,N,8A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U4-023,8A,8A-U4,Unit 4,Amazing Plants and Animals,up to,phrase,,接近；直到,,N,,短语(不适用),,N,,,8A-U4,N,8A-U4 | 8B-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U4-024,8A,8A-U4,Unit 4,Amazing Plants and Animals,weigh,word,v.,有......重；称重量,,Y,,初中新增1095,weigh,N,,,8A-U4,N,8A-U4,can_spell,已学可拼写,ok,正式本
+8A-U4-025,8A,8A-U4,Unit 4,Amazing Plants and Animals,kg,abbr,,千克；公斤,(= kilogram; kilogramme),Y,,初中新增1095,kilo (=kilogram),N,,,8A-U4,N,8A-U4,can_spell,已学可拼写,ok,正式本
+8A-U4-026,8A,8A-U4,Unit 4,Amazing Plants and Animals,ginkgo,word,n.,银杏,,N,,课标外,,N,,,8A-U4,N,8A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U4-027,8A,8A-U4,Unit 4,Amazing Plants and Animals,believe,word,v.,相信；认为有可能,,Y,,初中新增1095,believe,Y,6B Unit 4,seen_not_spelling,8A-U4,N,8A-U4,can_spell,已学可拼写,ok,正式本
+8A-U4-028,8A,8A-U4,Unit 4,Amazing Plants and Animals,province,word,n.,省份,,N,,课标外,,N,,,8A-U4,N,8A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U4-029,8A,8A-U4,Unit 4,Amazing Plants and Animals,take a walk,phrase,,散步,,N,,短语(不适用),,N,,,8A-U4,N,8A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U4-030,8A,8A-U4,Unit 4,Amazing Plants and Animals,connect,word,v.,关联；连接,,Y,,初中新增1095,connect,N,,,8A-U4,N,8A-U4,can_spell,已学可拼写,ok,正式本
+8A-U4-031,8A,8A-U4,Unit 4,Amazing Plants and Animals,connected,word,adj.,连接的；相关的,,Y,,课标派生词,connect,N,,,8A-U4,N,8A-U4,can_spell,已学可拼写,ok,正式本
+8A-U4-032,8A,8A-U4,Unit 4,Amazing Plants and Animals,be connected with / to,phrase,,与......相连；与......有关联,,N,,短语(不适用),,N,,,8A-U4,N,8A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U4-033,8A,8A-U4,Unit 4,Amazing Plants and Animals,without,word,prep.,没有；缺乏,,Y,,初中新增1095,without,N,,,8A-U4,N,8A-U4,can_spell,已学可拼写,ok,正式本
+8A-U4-034,8A,8A-U4,Unit 4,Amazing Plants and Animals,imagine,word,v.,想象；猜想,,Y,,初中新增1095,imagine,N,,,8A-U4,N,8A-U4,can_spell,已学可拼写,ok,正式本
+8A-U4-035,8A,8A-U4,Unit 4,Amazing Plants and Animals,honey,word,n.,蜂蜜；（爱称）亲爱的,,Y,,初中新增1095,honey,N,,,8A-U4,N,8A-U4,can_spell,已学可拼写,ok,正式本
+8A-U4-036,8A,8A-U4,Unit 4,Amazing Plants and Animals,disappointed,word,adj.,失望的；沮丧的,,Y,,课标派生词,disappoint,N,,,8A-U4,N,8A-U4,can_spell,已学可拼写,ok,正式本
+8A-U4-037,8A,8A-U4,Unit 4,Amazing Plants and Animals,connection,word,n.,联系；连接,,Y,,课标派生词,connect,N,,,8A-U4,N,8A-U4,can_spell,已学可拼写,ok,正式本
+8A-U4-038,8A,8A-U4,Unit 4,Amazing Plants and Animals,pollination,word,n.,授粉,,N,,课标外,,N,,,8A-U4,N,8A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U4-039,8A,8A-U4,Unit 4,Amazing Plants and Animals,pollen,word,n.,花粉,,N,,课标外,,N,,,8A-U4,N,8A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U4-040,8A,8A-U4,Unit 4,Amazing Plants and Animals,action,word,n.,行动；行为,,Y,,初中新增1095,action,N,,,8A-U4,N,8A-U4,can_spell,已学可拼写,ok,正式本
+8A-U4-041,8A,8A-U4,Unit 4,Amazing Plants and Animals,in fact,phrase,,确切地说；实际上,,N,,短语(不适用),,N,,,8A-U4,N,8A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U4-042,8A,8A-U4,Unit 4,Amazing Plants and Animals,per cent,phrase,n. / adj. & adv.,n. 百分之...... adj. & adv. 每一百中,(= percent),Y,,初中新增1095,per cent (AmE percent),N,,,8A-U4,N,8A-U4,can_spell,已学可拼写,ok,正式本
+8A-U4-043,8A,8A-U4,Unit 4,Amazing Plants and Animals,for this reason,phrase,,出于这个原因,,N,,短语(不适用),,N,,,8A-U4,N,8A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U4-044,8A,8A-U4,Unit 4,Amazing Plants and Animals,planet,word,n.,行星,,Y,,初中新增1095,planet,Y,6B Unit 5,seen_not_spelling,8A-U4,N,8A-U4,can_spell,已学可拼写,ok,正式本
+8A-U4-045,8A,8A-U4,Unit 4,Amazing Plants and Animals,in order to,phrase,,为了；以便,,N,,短语(不适用),,N,,,8A-U4,N,8A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U4-046,8A,8A-U4,Unit 4,Amazing Plants and Animals,store,word,v. / n.,v. 贮存；存储 n. 百货商店；商店,,Y,,初中新增1095,store,N,,,8A-U4,N,8A-U4,can_spell,已学可拼写,ok,正式本
+8A-U4-047,8A,8A-U4,Unit 4,Amazing Plants and Animals,honeycomb,word,n.,蜂巢,,N,,课标外,,N,,,8A-U4,N,8A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U4-048,8A,8A-U4,Unit 4,Amazing Plants and Animals,communicate,word,v.,交流；沟通,,Y,,初中新增1095,communicate,N,,,8A-U4,N,8A-U4,can_spell,已学可拼写,ok,正式本
+8A-U4-049,8A,8A-U4,Unit 4,Amazing Plants and Animals,play a part (in sth),phrase,,（在......中）起作用；参与某事,,N,,短语(不适用),,N,,,8A-U4,N,8A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U4-050,8A,8A-U4,Unit 4,Amazing Plants and Animals,ecosystem,word,n.,生态系统,,N,,课标外,,N,,,8A-U4,N,8A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U4-051,8A,8A-U4,Unit 4,Amazing Plants and Animals,protect,word,v.,保护；防护,,Y,,初中新增1095,protect,Y,5B Unit 4,seen_not_spelling,8A-U4,N,8A-U4,can_spell,已学可拼写,ok,正式本
+8A-U4-052,8A,8A-U4,Unit 4,Amazing Plants and Animals,importance,word,n.,重要性,,Y,,课标外,,N,,,8A-U4,N,8A-U4,can_spell,已学可拼写,ok,正式本
+8A-U4-053,8A,8A-U4,Unit 4,Amazing Plants and Animals,title,word,n.,标题；题目；名称,,N,,课标外,,Y,5B Unit 3,seen_not_spelling,8A-U4,N,8A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U4-054,8A,8A-U4,Unit 4,Amazing Plants and Animals,human,word,n. / adj.,n. 人 adj. 人的；人类的,,Y,,初中新增1095,human,Y,6B Unit 5,seen_not_spelling,8A-U4,N,8A-U4,can_spell,已学可拼写,ok,正式本
+8A-U4-055,8A,8A-U4,Unit 4,Amazing Plants and Animals,ant,word,n.,蚂蚁,,Y,,初中新增1095,ant,N,,,8A-U4,N,8A-U4,can_spell,已学可拼写,ok,正式本
+8A-U4-056,8A,8A-U4,Unit 4,Amazing Plants and Animals,be home to sb / sth,phrase,,有......栖息；是......的家乡,,N,,短语(不适用),,N,,,8A-U4,N,8A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U4-057,8A,8A-U4,Unit 4,Amazing Plants and Animals,happiness,word,n.,幸福；快乐,,Y,,课标外,,N,,,8A-U4,N,8A-U4,can_spell,已学可拼写,ok,正式本
+8A-U4-058,8A,8A-U4,Unit 4,Amazing Plants and Animals,disappoint,word,v.,使失望；使破灭,,Y,,初中新增1095,disappoint,N,,,8A-U4,N,8A-U4,can_spell,已学可拼写,ok,正式本
+8A-U4-059,8A,8A-U4,Unit 4,Amazing Plants and Animals,mushroom,word,n.,蘑菇；伞菌,,N,,课标外,,N,,,8A-U4,N,8A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U4-060,8A,8A-U4,Unit 4,Amazing Plants and Animals,ton,word,n.,吨,,Y,,初中新增1095,ton,N,,,8A-U4,N,8A-U4,can_spell,已学可拼写,ok,正式本
+8A-U4-061,8A,8A-U4,Unit 4,Amazing Plants and Animals,role,word,n.,作用；职能；角色,,Y,,初中新增1095,role,N,,,8A-U4,N,8A-U4,can_spell,已学可拼写,ok,正式本
+8A-U4-062,8A,8A-U4,Unit 4,Amazing Plants and Animals,play a role (in),phrase,,在......中发挥作用；扮演角色,,N,,短语(不适用),,N,,,8A-U4,N,8A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U4-063,8A,8A-U4,Unit 4,Amazing Plants and Animals,pea,word,n.,豌豆,,N,,课标外,,N,,,8A-U4,N,8A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U4-064,8A,8A-U4,Unit 4,Amazing Plants and Animals,climate,word,n.,气候,,Y,,初中新增1095,climate,N,,,8A-U4,N,8A-U4,can_spell,已学可拼写,ok,正式本
+8A-U4-065,8A,8A-U4,Unit 4,Amazing Plants and Animals,ocean,word,n.,大海；海洋,,Y,,初中新增1095,ocean,Y,6B Unit 5,seen_not_spelling,8A-U4,N,8A-U4,can_spell,已学可拼写,ok,正式本
+8A-U4-066,8A,8A-U4,Unit 4,Amazing Plants and Animals,except,word,prep.,除......之外；除了,,Y,,初中新增1095,except,N,,,8A-U4,N,8A-U4,can_spell,已学可拼写,ok,正式本
+8A-U4-067,8A,8A-U4,Unit 4,Amazing Plants and Animals,tiny,word,adj.,极小的；微小的,,Y,,初中新增1095,tiny,N,,,8A-U4,N,8A-U4,can_spell,已学可拼写,ok,正式本
+8A-U4-068,8A,8A-U4,Unit 4,Amazing Plants and Animals,lively,word,adj.,精力充沛的；生机勃勃的,,Y,,初中新增1095,lively,N,,,8A-U4,N,8A-U4,can_spell,已学可拼写,ok,正式本
+8A-U4-069,8A,8A-U4,Unit 4,Amazing Plants and Animals,the Arctic Ocean,proper_noun,,北冰洋,,N,,专名(不适用),,N,,,8A-U4,N,8A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U4-070,8A,8A-U4,Unit 4,Amazing Plants and Animals,Billy,proper_noun,,比利,,N,,专名(不适用),,Y,5A Unit 4,seen_not_spelling,8A-U4,N,8A-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U5-001,8A,8A-U5,Unit 5,What a Delicious Meal!,pepper,word,n.,胡椒粉；菜椒,,Y,,初中新增1095,pepper,N,,,8A-U5,N,8A-U5,can_spell,已学可拼写,ok,正式本
+8A-U5-002,8A,8A-U5,Unit 5,What a Delicious Meal!,cut up,phrase,,切碎；剁碎,,N,,短语(不适用),,N,,,8A-U5,N,8A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U5-003,8A,8A-U5,Unit 5,What a Delicious Meal!,mix,word,v. / n.,v. （使）混合；融合；调配 n. 混合；混杂；混合料,,Y,,初中新增1095,mix,N,,,8A-U5,N,8A-U5,can_spell,已学可拼写,ok,正式本
+8A-U5-004,8A,8A-U5,Unit 5,What a Delicious Meal!,bake,word,v.,烘焙,,N,,课标外,,Y,4B Unit 1,seen_not_spelling,8A-U5,N,8A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U5-005,8A,8A-U5,Unit 5,What a Delicious Meal!,oven,word,n.,烤箱；烤炉,,Y,,初中新增1095,oven,N,,,8A-U5,N,8A-U5,can_spell,已学可拼写,ok,正式本
+8A-U5-006,8A,8A-U5,Unit 5,What a Delicious Meal!,pour sth into sth,phrase,,将......倒入......,,N,,短语(不适用),,N,,,8A-U5,N,8A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U5-007,8A,8A-U5,Unit 5,What a Delicious Meal!,flour,word,n.,面粉,,N,,课标外,,N,,,8A-U5,N,8A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U5-008,8A,8A-U5,Unit 5,What a Delicious Meal!,boil,word,v. / n.,v. 煮沸；烧开 n. 沸腾；沸点,,Y,,初中新增1095,boil,N,,,8A-U5,N,8A-U5,can_spell,已学可拼写,ok,正式本
+8A-U5-009,8A,8A-U5,Unit 5,What a Delicious Meal!,butter,word,n.,黄油,,Y,,初中新增1095,butter,N,,,8A-U5,N,8A-U5,can_spell,已学可拼写,ok,正式本
+8A-U5-010,8A,8A-U5,Unit 5,What a Delicious Meal!,cheese,word,n.,奶酪；干酪,,Y,,初中新增1095,cheese,Y,5B Unit 4,seen_not_spelling,8A-U5,N,8A-U5,can_spell,已学可拼写,ok,正式本
+8A-U5-011,8A,8A-U5,Unit 5,What a Delicious Meal!,cut sth in / into sth,phrase,,将......切成......,,N,,短语(不适用),,N,,,8A-U5,N,8A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U5-012,8A,8A-U5,Unit 5,What a Delicious Meal!,tablespoon,word,n.,一汤匙（的量）；餐匙；汤匙,,N,,课标外,,N,,,8A-U5,N,8A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U5-013,8A,8A-U5,Unit 5,What a Delicious Meal!,mash,word,v.,捣烂；捣碎,,N,,课标外,,N,,,8A-U5,N,8A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U5-014,8A,8A-U5,Unit 5,What a Delicious Meal!,mashed potatoes,phrase,,土豆泥,,N,,短语(不适用),,N,,,8A-U5,N,8A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U5-015,8A,8A-U5,Unit 5,What a Delicious Meal!,stir-fry,word,v.,翻炒；炒；煸,,N,,课标外,,N,,,8A-U5,N,8A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U5-016,8A,8A-U5,Unit 5,What a Delicious Meal!,do with,phrase,,处理,,N,,短语(不适用),,N,,,8A-U5,N,8A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U5-017,8A,8A-U5,Unit 5,What a Delicious Meal!,bowl,word,n.,碗；钵；盆,,Y,,初中新增1095,bowl,Y,3A Plays,seen_not_spelling,8A-U5,N,8A-U5,can_spell,已学可拼写,ok,正式本
+8A-U5-018,8A,8A-U5,Unit 5,What a Delicious Meal!,heat,word,v. / n.,v. 加热；变热 n. 热；温度；炎热天气,,Y,,初中新增1095,heat,N,,,8A-U5,N,8A-U5,can_spell,已学可拼写,ok,正式本
+8A-U5-019,8A,8A-U5,Unit 5,What a Delicious Meal!,oil,word,n.,食用油；石油；燃油,,Y,,初中新增1095,oil,Y,5A Unit 1,seen_not_spelling,8A-U5,N,8A-U5,can_spell,已学可拼写,ok,正式本
+8A-U5-020,8A,8A-U5,Unit 5,What a Delicious Meal!,pan,word,n.,平底锅；烤盘,,N,,课标外,,N,,,8A-U5,N,8A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U5-021,8A,8A-U5,Unit 5,What a Delicious Meal!,put sth back,phrase,,将......放回,,N,,短语(不适用),,N,,,8A-U5,N,8A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U5-022,8A,8A-U5,Unit 5,What a Delicious Meal!,mix ... with ...,phrase,,（使）......和......混合,,N,,短语(不适用),,N,,,8A-U5,N,8A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U5-023,8A,8A-U5,Unit 5,What a Delicious Meal!,simple,word,adj.,简单的；朴素的,,Y,,初中新增1095,simple,N,,,8A-U5,N,8A-U5,can_spell,已学可拼写,ok,正式本
+8A-U5-024,8A,8A-U5,Unit 5,What a Delicious Meal!,ingredient,word,n.,食材；成分,,N,,课标外,,N,,,8A-U5,N,8A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U5-025,8A,8A-U5,Unit 5,What a Delicious Meal!,instruction,word,n.,用法说明；操作指南,(pl.),Y,,初中新增1095,instruction,N,,,8A-U5,N,8A-U5,can_spell,已学可拼写,ok,正式本
+8A-U5-026,8A,8A-U5,Unit 5,What a Delicious Meal!,steamed fish,phrase,,清蒸鱼,,N,,短语(不适用),,N,,,8A-U5,N,8A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U5-027,8A,8A-U5,Unit 5,What a Delicious Meal!,sour,word,adj.,酸的；有酸味的,,N,,课标外,,N,,,8A-U5,N,8A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U5-028,8A,8A-U5,Unit 5,What a Delicious Meal!,hot and sour soup,phrase,,酸辣汤,,N,,短语(不适用),,N,,,8A-U5,N,8A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U5-029,8A,8A-U5,Unit 5,What a Delicious Meal!,mess,word,n.,脏乱；凌乱,,Y,,初中新增1095,mess,N,,,8A-U5,N,8A-U5,can_spell,已学可拼写,ok,正式本
+8A-U5-030,8A,8A-U5,Unit 5,What a Delicious Meal!,pretty,word,adj. / adv.,adj. 漂亮的；美丽的 adv. 相当；十分；非常,,Y,,初中新增1095,pretty,Y,6A Unit 6,seen_not_spelling,8A-U5,N,8A-U5,can_spell,已学可拼写,ok,正式本
+8A-U5-031,8A,8A-U5,Unit 5,What a Delicious Meal!,Christmas,word,n.,圣诞节,,Y,,初中新增1095,Christmas,Y,5A Unit 6,seen_not_spelling,8A-U5,N,8A-U5,can_spell,已学可拼写,ok,正式本
+8A-U5-032,8A,8A-U5,Unit 5,What a Delicious Meal!,pancake,word,n.,烙饼；薄饼,,Y,,初中新增1095,pancake,N,,,8A-U5,N,8A-U5,can_spell,已学可拼写,ok,正式本
+8A-U5-033,8A,8A-U5,Unit 5,What a Delicious Meal!,dream,word,n. / v.,n. 梦想；梦 v. 做梦；梦见；梦想,,Y,,初中新增1095,dream,Y,3B Unit 2,seen_not_spelling,8A-U5,N,8A-U5,can_spell,已学可拼写,ok,正式本
+8A-U5-034,8A,8A-U5,Unit 5,What a Delicious Meal!,university,word,n.,（综合性）大学；高等学府,,Y,,初中新增1095,university,N,,,8A-U5,N,8A-U5,can_spell,已学可拼写,ok,正式本
+8A-U5-035,8A,8A-U5,Unit 5,What a Delicious Meal!,go boating,phrase,,去划船,,N,,短语(不适用),,N,,,8A-U5,N,8A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U5-036,8A,8A-U5,Unit 5,What a Delicious Meal!,memory,word,n.,回忆；记忆,,N,,课标外,,Y,6B Unit 6,seen_not_spelling,8A-U5,N,8A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U5-037,8A,8A-U5,Unit 5,What a Delicious Meal!,visible,word,adj.,看得见的；可见的,,N,,课标外,,N,,,8A-U5,N,8A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U5-038,8A,8A-U5,Unit 5,What a Delicious Meal!,along with sb / sth,phrase,,除......以外（还）；与......同样地,,N,,短语(不适用),,N,,,8A-U5,N,8A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U5-039,8A,8A-U5,Unit 5,What a Delicious Meal!,pumpkin,word,n.,南瓜,,N,,课标外,,N,,,8A-U5,N,8A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U5-040,8A,8A-U5,Unit 5,What a Delicious Meal!,pie,word,n.,果馅饼；肉馅饼,,Y,,初中新增1095,pie,Y,5A Unit 5,seen_not_spelling,8A-U5,N,8A-U5,can_spell,已学可拼写,ok,正式本
+8A-U5-041,8A,8A-U5,Unit 5,What a Delicious Meal!,warm up,phrase,,变暖和；（使）活跃起来；热身,,N,,短语(不适用),,Y,4A Unit 2,seen_not_spelling,8A-U5,N,8A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U5-042,8A,8A-U5,Unit 5,What a Delicious Meal!,cinnamon,word,n.,肉桂皮；桂皮香料,,N,,课标外,,N,,,8A-U5,N,8A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U5-043,8A,8A-U5,Unit 5,What a Delicious Meal!,fill ... with ...,phrase,,（使）充满；（使）填满,,N,,短语(不适用),,N,,,8A-U5,N,8A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U5-044,8A,8A-U5,Unit 5,What a Delicious Meal!,sweetness,word,n.,甜；芬芳；愉悦,,Y,,课标派生词,sweet,N,,,8A-U5,N,8A-U5,can_spell,已学可拼写,ok,正式本
+8A-U5-045,8A,8A-U5,Unit 5,What a Delicious Meal!,college,word,n.,学院；大学,,Y,,初中新增1095,college,N,,,8A-U5,N,8A-U5,can_spell,已学可拼写,ok,正式本
+8A-U5-046,8A,8A-U5,Unit 5,What a Delicious Meal!,host,word,n. / v.,n. 主人；东道主 v. 主办；主持（活动）,,Y,,初中新增1095,host /hostess,N,,,8A-U5,N,8A-U5,can_spell,已学可拼写,ok,正式本
+8A-U5-047,8A,8A-U5,Unit 5,What a Delicious Meal!,hostess,word,n.,女主人；女房东,,Y,,初中新增1095,host /hostess,N,,,8A-U5,N,8A-U5,can_spell,已学可拼写,ok,正式本
+8A-U5-048,8A,8A-U5,Unit 5,What a Delicious Meal!,recipe,word,n.,食谱；烹饪法,,N,,课标外,,N,,,8A-U5,N,8A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U5-049,8A,8A-U5,Unit 5,What a Delicious Meal!,cream,word,n.,奶油；护肤霜,,N,,课标外,,N,,,8A-U5,N,8A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U5-050,8A,8A-U5,Unit 5,What a Delicious Meal!,crust,word,n.,糕饼酥皮；面包皮,,N,,课标外,,N,,,8A-U5,N,8A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U5-051,8A,8A-U5,Unit 5,What a Delicious Meal!,mixture,word,n.,混合物；结合体,,Y,,课标外,,N,,,8A-U5,N,8A-U5,can_spell,已学可拼写,ok,正式本
+8A-U5-052,8A,8A-U5,Unit 5,What a Delicious Meal!,least,word,adv. & pron.,最小；最少,,Y,,初中新增1095,least,N,,,8A-U5,N,8A-U5,can_spell,已学可拼写,ok,正式本
+8A-U5-053,8A,8A-U5,Unit 5,What a Delicious Meal!,at least,phrase,,至少,,N,,短语(不适用),,N,,,8A-U5,N,8A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U5-054,8A,8A-U5,Unit 5,What a Delicious Meal!,secret,word,n. / adj.,n. 诀窍；秘密 adj. 秘密的；隐秘的,,Y,,初中新增1095,secret,Y,5B Unit 3,seen_not_spelling,8A-U5,N,8A-U5,can_spell,已学可拼写,ok,正式本
+8A-U5-055,8A,8A-U5,Unit 5,What a Delicious Meal!,according to,phrase,,根据；依照,,Y,,短语(不适用),,N,,,8A-U5,N,8A-U5,can_spell,已学可拼写,ok,正式本
+8A-U5-056,8A,8A-U5,Unit 5,What a Delicious Meal!,whenever,word,adv. & conj.,每当；在任何......的时候,,Y,,初中新增1095,whenever,N,,,8A-U5,N,8A-U5,can_spell,已学可拼写,ok,正式本
+8A-U5-057,8A,8A-U5,Unit 5,What a Delicious Meal!,item,word,n.,项目；条,,N,,课标外,,N,,,8A-U5,N,8A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U5-058,8A,8A-U5,Unit 5,What a Delicious Meal!,spaghetti,word,n.,意大利细面条,,N,,课标外,,N,,,8A-U5,N,8A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U5-059,8A,8A-U5,Unit 5,What a Delicious Meal!,spoon,word,n.,一勺的量；勺,(= spoonful),Y,,初中新增1095,spoon,N,,,8A-U5,N,8A-U5,can_spell,已学可拼写,ok,正式本
+8A-U5-060,8A,8A-U5,Unit 5,What a Delicious Meal!,slice,word,n. / v.,n. 薄片；片 v. 把......切成薄片；切；割,,N,,课标外,,N,,,8A-U5,N,8A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U5-061,8A,8A-U5,Unit 5,What a Delicious Meal!,couple,word,n.,夫妻；情侣；两人,,Y,,初中新增1095,couple,N,,,8A-U5,N,8A-U5,can_spell,已学可拼写,ok,正式本
+8A-U5-062,8A,8A-U5,Unit 5,What a Delicious Meal!,island,word,n.,岛,,Y,,初中新增1095,island,N,,,8A-U5,N,8A-U5,can_spell,已学可拼写,ok,正式本
+8A-U5-063,8A,8A-U5,Unit 5,What a Delicious Meal!,wife,word,n.,妻子,(pl. wives /waɪvz/),Y,,初中新增1095,wife (pl. wives),Y,4B Plays,seen_not_spelling,8A-U5,N,8A-U5,can_spell,已学可拼写,ok,正式本
+8A-U5-064,8A,8A-U5,Unit 5,What a Delicious Meal!,separate,word,adj. / v.,adj. 单独的；分开的 v. （使）分开；（使）分离,,Y,,初中新增1095,separate,N,,,8A-U5,N,8A-U5,can_spell,已学可拼写,ok,正式本
+8A-U5-065,8A,8A-U5,Unit 5,What a Delicious Meal!,born,word,v. / adj.,v. 出生；出世 adj. 天生（有某方面才能）的,,Y,,初中新增1095,born,N,,,8A-U5,N,8A-U5,can_spell,已学可拼写,ok,正式本
+8A-U5-066,8A,8A-U5,Unit 5,What a Delicious Meal!,one by one,phrase,,逐个地；逐一地,,N,,短语(不适用),,N,,,8A-U5,N,8A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U5-067,8A,8A-U5,Unit 5,What a Delicious Meal!,Thanksgiving,proper_noun,,感恩节,,N,,专名(不适用),,N,,,8A-U5,N,8A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U5-068,8A,8A-U5,Unit 5,What a Delicious Meal!,Guoqiao Rice Noodles,proper_noun,,过桥米线,,N,,专名(不适用),,N,,,8A-U5,N,8A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U6-001,8A,8A-U6,Unit 6,Plan for Yourself,yourself,word,pron,你自己；您自己,(pl. yourselves /jɔːˈselvz/),Y,,初中新增1095,yourself (pl. yourselves),N,,,8A-U6,N,8A-U6,can_spell,已学可拼写,ok,正式本
+8A-U6-002,8A,8A-U6,Unit 6,Plan for Yourself,engineer,word,n.,工程师；技师,,Y,,初中新增1095,engineer,Y,6B Unit 5,seen_not_spelling,8A-U6,N,8A-U6,can_spell,已学可拼写,ok,正式本
+8A-U6-003,8A,8A-U6,Unit 6,Plan for Yourself,fashion,word,n.,时装业；时尚,,Y,,初中新增1095,fashion,N,,,8A-U6,N,8A-U6,can_spell,已学可拼写,ok,正式本
+8A-U6-004,8A,8A-U6,Unit 6,Plan for Yourself,designer,word,n.,设计师,,Y,,课标派生词,design,N,,,8A-U6,N,8A-U6,can_spell,已学可拼写,ok,正式本
+8A-U6-005,8A,8A-U6,Unit 6,Plan for Yourself,director,word,n.,导演；主任；董事,,Y,,初中新增1095,director,N,,,8A-U6,N,8A-U6,can_spell,已学可拼写,ok,正式本
+8A-U6-006,8A,8A-U6,Unit 6,Plan for Yourself,musician,word,n.,音乐家；乐师,,Y,,课标派生词,music,Y,4B Plays,seen_not_spelling,8A-U6,N,8A-U6,can_spell,已学可拼写,ok,正式本
+8A-U6-007,8A,8A-U6,Unit 6,Plan for Yourself,fireman,word,n.,消防队员,(pl. firemen /ˈfaɪəmən/),Y,,初中新增1095,fireman (pl. firemen),Y,4B Unit 1,seen_not_spelling,8A-U6,N,8A-U6,can_spell,已学可拼写,ok,正式本
+8A-U6-008,8A,8A-U6,Unit 6,Plan for Yourself,AI,abbr,,人工智能,(= artificial/ˌɑːtɪˈfɪʃəl/intelligence /ɪnˈtelɪdʒəns/),Y,,初中新增1095,AI (= artificial intelligence),N,,,8A-U6,N,8A-U6,can_spell,已学可拼写,ok,正式本
+8A-U6-009,8A,8A-U6,Unit 6,Plan for Yourself,essay,word,n.,小品文；文章,,N,,课标外,,N,,,8A-U6,N,8A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U6-010,8A,8A-U6,Unit 6,Plan for Yourself,classic,word,n. / adj.,n. 经典作品；名著 adj. 最优秀的；古典的,,Y,,初中新增1095,classic,N,,,8A-U6,N,8A-U6,can_spell,已学可拼写,ok,正式本
+8A-U6-011,8A,8A-U6,Unit 6,Plan for Yourself,keep on doing sth,phrase,,继续做；反复做,,N,,短语(不适用),,N,,,8A-U6,N,8A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U6-012,8A,8A-U6,Unit 6,Plan for Yourself,make sure,phrase,,确保；保证,,N,,短语(不适用),,N,,,8A-U6,N,8A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U6-013,8A,8A-U6,Unit 6,Plan for Yourself,try one's best,phrase,,尽最大努力,,N,,短语(不适用),,N,,,8A-U6,N,8A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U6-014,8A,8A-U6,Unit 6,Plan for Yourself,literature,word,n.,文学；文献,,Y,,初中新增1095,literature,N,,,8A-U6,N,8A-U6,can_spell,已学可拼写,ok,正式本
+8A-U6-015,8A,8A-U6,Unit 6,Plan for Yourself,athlete,word,n.,运动员,,Y,,初中新增1095,athlete,N,,,8A-U6,N,8A-U6,can_spell,已学可拼写,ok,正式本
+8A-U6-016,8A,8A-U6,Unit 6,Plan for Yourself,photographer,word,n.,摄影师；拍照者,,Y,,课标派生词,photograph,N,,,8A-U6,N,8A-U6,can_spell,已学可拼写,ok,正式本
+8A-U6-017,8A,8A-U6,Unit 6,Plan for Yourself,painter,word,n.,画家；油漆匠,,Y,,课标派生词,paint,Y,4B Unit 1,seen_not_spelling,8A-U6,N,8A-U6,can_spell,已学可拼写,ok,正式本
+8A-U6-018,8A,8A-U6,Unit 6,Plan for Yourself,businessman,word,n.,商界人士；企业家,,Y,,课标外,,N,,,8A-U6,N,8A-U6,can_spell,已学可拼写,ok,正式本
+8A-U6-019,8A,8A-U6,Unit 6,Plan for Yourself,actress,word,n.,女演员,,Y,,初中新增1095,actor / actress,N,,,8A-U6,N,8A-U6,can_spell,已学可拼写,ok,正式本
+8A-U6-020,8A,8A-U6,Unit 6,Plan for Yourself,lawyer,word,n.,律师,,Y,,初中新增1095,lawyer,N,,,8A-U6,N,8A-U6,can_spell,已学可拼写,ok,正式本
+8A-U6-021,8A,8A-U6,Unit 6,Plan for Yourself,law,word,n.,法律；法规,,Y,,初中新增1095,law,N,,,8A-U6,N,8A-U6,can_spell,已学可拼写,ok,正式本
+8A-U6-022,8A,8A-U6,Unit 6,Plan for Yourself,bath,word,n.,洗澡；浴缸,,Y,,初中新增1095,bath,N,,,8A-U6,N,8A-U6,can_spell,已学可拼写,ok,正式本
+8A-U6-023,8A,8A-U6,Unit 6,Plan for Yourself,miss,word,v.,想念；错过,,Y,,二级505,miss,Y,3A Unit 2,seen_not_spelling,8A-U6,N,8A-U6,can_spell,已学可拼写,ok,正式本
+8A-U6-024,8A,8A-U6,Unit 6,Plan for Yourself,be tired of,phrase,,对......感到厌倦,,N,,短语(不适用),,N,,,8A-U6,N,8A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U6-025,8A,8A-U6,Unit 6,Plan for Yourself,able,word,adj.,能够；有才能的,,Y,,初中新增1095,able,N,,,8A-U6,N,8A-U6,can_spell,已学可拼写,ok,正式本
+8A-U6-026,8A,8A-U6,Unit 6,Plan for Yourself,stick,word,v / n.,v 粘贴；将......刺入 n. 枝条；棍,,Y,,初中新增1095,stick,Y,3B Unit 6,seen_not_spelling,8A-U6,N,8A-U6,can_spell,已学可拼写,ok,正式本
+8A-U6-027,8A,8A-U6,Unit 6,Plan for Yourself,stick to sth,phrase,,坚持；维持,,N,,短语(不适用),,N,,,8A-U6,N,8A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U6-028,8A,8A-U6,Unit 6,Plan for Yourself,resolution,word,n.,决定；决议,,N,,课标外,,N,,,8A-U6,N,8A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U6-029,8A,8A-U6,Unit 6,Plan for Yourself,have (...) to do with sb / sth,phrase,,与......有关系,,N,,短语(不适用),,N,,,8A-U6,N,8A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U6-030,8A,8A-U6,Unit 6,Plan for Yourself,mini-goal,word,n.,小目标,,N,,课标外,,N,,,8A-U6,N,8A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U6-031,8A,8A-U6,Unit 6,Plan for Yourself,achieve,word,v.,（经过努力）达到；完成,,Y,,初中新增1095,achieve,N,,,8A-U6,N,8A-U6,can_spell,已学可拼写,ok,正式本
+8A-U6-032,8A,8A-U6,Unit 6,Plan for Yourself,physical,word,adj.,身体的；物质的,,Y,,课标外,,N,,,8A-U6,N,8A-U6,can_spell,已学可拼写,ok,正式本
+8A-U6-033,8A,8A-U6,Unit 6,Plan for Yourself,health,word,n.,健康,,Y,,初中新增1095,health,Y,6A Unit 2,seen_not_spelling,8A-U6,N,8A-U6,can_spell,已学可拼写,ok,正式本
+8A-U6-034,8A,8A-U6,Unit 6,Plan for Yourself,healthily,word,adv.,健康地,,Y,,课标派生词,healthy,Y,5A Unit 4,seen_not_spelling,8A-U6,N,8A-U6,can_spell,已学可拼写,ok,正式本
+8A-U6-035,8A,8A-U6,Unit 6,Plan for Yourself,take up,phrase,,开始学；开始从事,,N,,短语(不适用),,N,,,8A-U6,N,8A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U6-036,8A,8A-U6,Unit 6,Plan for Yourself,photography,word,n.,照相术；摄影,,Y,,课标外,,N,,,8A-U6,N,8A-U6,can_spell,已学可拼写,ok,正式本
+8A-U6-037,8A,8A-U6,Unit 6,Plan for Yourself,self-improvement,word,n.,自我改进；自我提高,,N,,课标外,,N,,,8A-U6,N,8A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U6-038,8A,8A-U6,Unit 6,Plan for Yourself,confident,word,adj.,自信的；肯定的,,Y,,课标外,,N,,,8A-U6,N,8A-U6,can_spell,已学可拼写,ok,正式本
+8A-U6-039,8A,8A-U6,Unit 6,Plan for Yourself,organized,word,adj.,有条理的；有组织的,(= organised),Y,,课标派生词,organize,N,,,8A-U6,N,8A-U6,can_spell,已学可拼写,ok,正式本
+8A-U6-040,8A,8A-U6,Unit 6,Plan for Yourself,wisely,word,adv.,聪明地；明智地,,Y,,课标派生词,wise,N,,,8A-U6,N,8A-U6,can_spell,已学可拼写,ok,正式本
+8A-U6-041,8A,8A-U6,Unit 6,Plan for Yourself,possible,word,adj.,可能的；合理的,,Y,,初中新增1095,possible,Y,6B Unit 5,seen_not_spelling,8A-U6,N,8A-U6,can_spell,已学可拼写,ok,正式本
+8A-U6-042,8A,8A-U6,Unit 6,Plan for Yourself,paragraph,word,n.,段；段落,,Y,,初中新增1095,paragraph,N,,,8A-U6,N,8A-U6,can_spell,已学可拼写,ok,正式本
+8A-U6-043,8A,8A-U6,Unit 6,Plan for Yourself,introduce,word,v.,介绍；引见；引进,,Y,,初中新增1095,introduce,Y,6B Unit 2,seen_not_spelling,8A-U6,N,8A-U6,can_spell,已学可拼写,ok,正式本
+8A-U6-044,8A,8A-U6,Unit 6,Plan for Yourself,meaning,word,n.,意义；含义,,Y,,初中新增1095,meaning,N,,,8A-U6,N,8A-U6,can_spell,已学可拼写,ok,正式本
+8A-U6-045,8A,8A-U6,Unit 6,Plan for Yourself,fail,word,v.,未能（做到）；失败,,Y,,初中新增1095,fail,Y,4A Unit 1,seen_not_spelling,8A-U6,N,8A-U6,can_spell,已学可拼写,ok,正式本
+8A-U6-046,8A,8A-U6,Unit 6,Plan for Yourself,ahead,word,adv.,提前；在前面,,Y,,初中新增1095,ahead,N,,,8A-U6,N,8A-U6,can_spell,已学可拼写,ok,正式本
+8A-U6-047,8A,8A-U6,Unit 6,Plan for Yourself,put out,phrase,,扑灭；把......摆好,,N,,短语(不适用),,N,,,8A-U6,N,8A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U6-048,8A,8A-U6,Unit 6,Plan for Yourself,design,word,v. / n.,v. 设计；计划 n. 设计；花纹,,Y,,初中新增1095,design,Y,4B Unit 5,seen_not_spelling,8A-U6,N,8A-U6,can_spell,已学可拼写,ok,正式本
+8A-U6-049,8A,8A-U6,Unit 6,Plan for Yourself,bridge,word,n.,桥,,Y,,初中新增1095,bridge,Y,6A Unit 6,seen_not_spelling,8A-U6,N,8A-U6,can_spell,已学可拼写,ok,正式本
+8A-U6-050,8A,8A-U6,Unit 6,Plan for Yourself,final,word,adj. / n.,adj. 最后的；最终的 n. 决赛,,Y,,初中新增1095,final,N,,,8A-U6,N,8A-U6,can_spell,已学可拼写,ok,正式本
+8A-U6-051,8A,8A-U6,Unit 6,Plan for Yourself,confidence,word,n.,信心；信任,,Y,,初中新增1095,confidence,N,,,8A-U6,N,8A-U6,can_spell,已学可拼写,ok,正式本
+8A-U6-052,8A,8A-U6,Unit 6,Plan for Yourself,find out,phrase,,查明；弄清（情况）,,N,,短语(不适用),,N,,,8A-U6,N,8A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U6-053,8A,8A-U6,Unit 6,Plan for Yourself,draw to a close,phrase,,即将结束；即将完成,,N,,短语(不适用),,N,,,8A-U6,N,8A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U6-054,8A,8A-U6,Unit 6,Plan for Yourself,form,word,v. / n.,v. （使）形成；组成 n. 类型；形式；表格,,Y,,初中新增1095,form,Y,6B Unit 4,seen_not_spelling,8A-U6,N,8A-U6,can_spell,已学可拼写,ok,正式本
+8A-U6-055,8A,8A-U6,Unit 6,Plan for Yourself,relationship,word,n.,关系；联系,,Y,,初中新增1095,relationship,N,,,8A-U6,N,8A-U6,can_spell,已学可拼写,ok,正式本
+8A-U6-056,8A,8A-U6,Unit 6,Plan for Yourself,push-up,word,n.,俯卧撑,,N,,课标派生词,push+up,N,,,8A-U6,N,8A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U6-057,8A,8A-U6,Unit 6,Plan for Yourself,energetic,word,adj.,精力充沛的；充满活力的,,Y,,初中新增1095,energetic,N,,,8A-U6,N,8A-U6,can_spell,已学可拼写,ok,正式本
+8A-U6-058,8A,8A-U6,Unit 6,Plan for Yourself,last but not least,phrase,,最后但同等重要的,,N,,短语(不适用),,N,,,8A-U6,N,8A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U6-059,8A,8A-U6,Unit 6,Plan for Yourself,Jason,proper_noun,,贾森,,N,,专名(不适用),,N,,,8A-U6,N,8A-U6 | 9B-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U6-060,8A,8A-U6,Unit 6,Plan for Yourself,Tina,proper_noun,,蒂娜,,N,,专名(不适用),,N,,,8A-U6,N,8A-U6,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U7-001,8A,8A-U7,Unit 7,When Tomorrow Comes,prediction,word,n.,预测；预言,,N,,课标外,,N,,,8A-U7,N,8A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U7-002,8A,8A-U7,Unit 7,When Tomorrow Comes,outer,word,adj.,外围的；外表的,,N,,课标外,,N,,,8A-U7,N,8A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U7-003,8A,8A-U7,Unit 7,When Tomorrow Comes,outer space,phrase,,太空；外层空间,(= space),N,,二级505,space,Y,5A Unit 5,can_spell,8A-U7,N,8A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U7-004,8A,8A-U7,Unit 7,When Tomorrow Comes,worse,word,adj. / adv.,adj. （ bad 的比较级）更差的；更糟的；更坏的 adv. （ badly 的比较级）更差；更糟；更坏,,Y,,初中新增1095,worse,N,,,8A-U7,N,8A-U7,can_spell,已学可拼写,ok,正式本
+8A-U7-005,8A,8A-U7,Unit 7,When Tomorrow Comes,take over,phrase,,接替；接管；接收,,N,,短语(不适用),,N,,,8A-U7,N,8A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U7-006,8A,8A-U7,Unit 7,When Tomorrow Comes,sci-fi,word,n.,科幻小说（或影片等）,(= science fiction),N,,课标外,,Y,5B Unit 3,seen_not_spelling,8A-U7,N,8A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U7-007,8A,8A-U7,Unit 7,When Tomorrow Comes,ticket,word,n.,票；券,,Y,,初中新增1095,ticket,N,,,8A-U7,N,8A-U7,can_spell,已学可拼写,ok,正式本
+8A-U7-008,8A,8A-U7,Unit 7,When Tomorrow Comes,positive,word,adj.,乐观的；积极的；良好的,,Y,,初中新增1095,positive,N,,,8A-U7,N,8A-U7,can_spell,已学可拼写,ok,正式本
+8A-U7-009,8A,8A-U7,Unit 7,When Tomorrow Comes,traffic,word,n. / v.,n. 交通；运输 v. （非法）进行交易；做......买卖,,Y,,初中新增1095,traffic,N,,,8A-U7,N,8A-U7,can_spell,已学可拼写,ok,正式本
+8A-U7-010,8A,8A-U7,Unit 7,When Tomorrow Comes,technology,word,n.,科技；工艺,,Y,,初中新增1095,technology,N,,,8A-U7,N,8A-U7,can_spell,已学可拼写,ok,正式本
+8A-U7-011,8A,8A-U7,Unit 7,When Tomorrow Comes,video,word,n. / v.,n. 视频；录像系统 v. 录视频；给......录像,,Y,,初中新增1095,video,N,,,8A-U7,N,8A-U7,can_spell,已学可拼写,ok,正式本
+8A-U7-012,8A,8A-U7,Unit 7,When Tomorrow Comes,transport,word,n. / v.,n. 交通运输系统；旅行方式 v. 运输；运送,,N,,课标外,,N,,,8A-U7,N,8A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U7-013,8A,8A-U7,Unit 7,When Tomorrow Comes,system,word,n.,系统,,N,,课标外,,N,,,8A-U7,N,8A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U7-014,8A,8A-U7,Unit 7,When Tomorrow Comes,efficient,word,adj.,效率高的；有功效的,,N,,课标外,,N,,,8A-U7,N,8A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U7-015,8A,8A-U7,Unit 7,When Tomorrow Comes,education,word,n.,教育,,Y,,初中新增1095,education,N,,,8A-U7,N,8A-U7,can_spell,已学可拼写,ok,正式本
+8A-U7-016,8A,8A-U7,Unit 7,When Tomorrow Comes,length,word,n.,时长；长度,,N,,课标外,,N,,,8A-U7,N,8A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U7-017,8A,8A-U7,Unit 7,When Tomorrow Comes,topic,word,n.,话题；题目；标题,,N,,课标外,,N,,,8A-U7,N,8A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U7-018,8A,8A-U7,Unit 7,When Tomorrow Comes,partner,word,n.,搭档；同伴,,Y,,初中新增1095,partner,N,,,8A-U7,N,8A-U7,can_spell,已学可拼写,ok,正式本
+8A-U7-019,8A,8A-U7,Unit 7,When Tomorrow Comes,shall,word,modal v.,将要；将会,,Y,,初中新增1095,shall,N,,,8A-U7,N,8A-U7,can_spell,已学可拼写,ok,正式本
+8A-U7-020,8A,8A-U7,Unit 7,When Tomorrow Comes,Shall I / we ...?,phrase,,......好吗？要不要......？（用于提出或征求意见）,,N,,短语(不适用),,N,,,8A-U7,N,8A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U7-021,8A,8A-U7,Unit 7,When Tomorrow Comes,pass,word,v. / n.,v. 及格；通过 n. 及格；通行证,,Y,,初中新增1095,pass,N,,,8A-U7,N,8A-U7,can_spell,已学可拼写,ok,正式本
+8A-U7-022,8A,8A-U7,Unit 7,When Tomorrow Comes,winner,word,n.,优胜者；成功者,,Y,,初中新增1095,winner,Y,5B Unit 2,seen_not_spelling,8A-U7,N,8A-U7,can_spell,已学可拼写,ok,正式本
+8A-U7-023,8A,8A-U7,Unit 7,When Tomorrow Comes,cure,word,n. / v.,n. 药物；疗法 v. 治愈；治好,,N,,课标外,,N,,,8A-U7,N,8A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U7-024,8A,8A-U7,Unit 7,When Tomorrow Comes,cancer,word,n.,癌症,,Y,,初中新增1095,cancer,Y,4A Unit 1,seen_not_spelling,8A-U7,N,8A-U7,can_spell,已学可拼写,ok,正式本
+8A-U7-025,8A,8A-U7,Unit 7,When Tomorrow Comes,concert,word,n.,音乐会；演奏会,,Y,,初中新增1095,concert,N,,,8A-U7,N,8A-U7,can_spell,已学可拼写,ok,正式本
+8A-U7-026,8A,8A-U7,Unit 7,When Tomorrow Comes,cash,word,n. / v.,n. 现金；金钱 v. 兑现,,Y,,初中新增1095,cash,N,,,8A-U7,N,8A-U7,can_spell,已学可拼写,ok,正式本
+8A-U7-027,8A,8A-U7,Unit 7,When Tomorrow Comes,wallet,word,n.,钱包；皮夹,,Y,,初中新增1095,wallet,N,,,8A-U7,N,8A-U7,can_spell,已学可拼写,ok,正式本
+8A-U7-028,8A,8A-U7,Unit 7,When Tomorrow Comes,guest,word,n.,客人；宾客,,Y,,初中新增1095,guest,N,,,8A-U7,N,8A-U7,can_spell,已学可拼写,ok,正式本
+8A-U7-029,8A,8A-U7,Unit 7,When Tomorrow Comes,chief,word,adj. / n.,adj. 首席的；最重要的 n. 首领；酋长,,N,,课标外,,N,,,8A-U7,N,8A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U7-030,8A,8A-U7,Unit 7,When Tomorrow Comes,researcher,word,n.,研究者；探索者,,Y,,课标派生词,research,N,,,8A-U7,N,8A-U7,can_spell,已学可拼写,ok,正式本
+8A-U7-031,8A,8A-U7,Unit 7,When Tomorrow Comes,research,word,n. & v.,研究；调查,,Y,,初中新增1095,research,N,,,8A-U7,N,8A-U7,can_spell,已学可拼写,ok,正式本
+8A-U7-032,8A,8A-U7,Unit 7,When Tomorrow Comes,futurist,word,n.,未来学家,,Y,,课标外,,N,,,8A-U7,N,8A-U7,can_spell,已学可拼写,ok,正式本
+8A-U7-033,8A,8A-U7,Unit 7,When Tomorrow Comes,everywhere,word,"adv., pron. & conj.",到处；所有地方,,Y,,初中新增1095,everywhere,Y,3A Unit 4,seen_not_spelling,8A-U7,N,8A-U7,can_spell,已学可拼写,ok,正式本
+8A-U7-034,8A,8A-U7,Unit 7,When Tomorrow Comes,robotics,word,n.,机器人学,,Y,,课标外,,N,,,8A-U7,N,8A-U7,can_spell,已学可拼写,ok,正式本
+8A-U7-035,8A,8A-U7,Unit 7,When Tomorrow Comes,industry,word,n.,行业；工业,,Y,,初中新增1095,industry,N,,,8A-U7,N,8A-U7,can_spell,已学可拼写,ok,正式本
+8A-U7-036,8A,8A-U7,Unit 7,When Tomorrow Comes,service,word,n.,服务；公共服务,,Y,,初中新增1095,service,N,,,8A-U7,N,8A-U7,can_spell,已学可拼写,ok,正式本
+8A-U7-037,8A,8A-U7,Unit 7,When Tomorrow Comes,disaster,word,n.,灾难；不幸,,Y,,初中新增1095,disaster,N,,,8A-U7,N,8A-U7,can_spell,已学可拼写,ok,正式本
+8A-U7-038,8A,8A-U7,Unit 7,When Tomorrow Comes,emergency,word,n.,突发事件；紧急情况,,Y,,初中新增1095,emergency,N,,,8A-U7,N,8A-U7,can_spell,已学可拼写,ok,正式本
+8A-U7-039,8A,8A-U7,Unit 7,When Tomorrow Comes,disappear,word,v.,消失；不见,,Y,,课标派生词,appear,N,,,8A-U7,N,8A-U7,can_spell,已学可拼写,ok,正式本
+8A-U7-040,8A,8A-U7,Unit 7,When Tomorrow Comes,challenging,word,adj.,挑战性的,,Y,,课标派生词,challenge,N,,,8A-U7,N,8A-U7,can_spell,已学可拼写,ok,正式本
+8A-U7-041,8A,8A-U7,Unit 7,When Tomorrow Comes,pilot,word,n.,飞行员；领航员,,Y,,初中新增1095,pilot,N,,,8A-U7,N,8A-U7,can_spell,已学可拼写,ok,正式本
+8A-U7-042,8A,8A-U7,Unit 7,When Tomorrow Comes,expert,word,n. / adj.,n. 专家；行家 adj. 熟练的；内行的,,Y,,初中新增1095,expert,N,,,8A-U7,N,8A-U7,can_spell,已学可拼写,ok,正式本
+8A-U7-043,8A,8A-U7,Unit 7,When Tomorrow Comes,replace,word,v.,代替；取代,,N,,课标外,,N,,,8A-U7,N,8A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U7-044,8A,8A-U7,Unit 7,When Tomorrow Comes,creativity,word,n.,创造力,,Y,,课标派生词,creative,N,,,8A-U7,N,8A-U7,can_spell,已学可拼写,ok,正式本
+8A-U7-045,8A,8A-U7,Unit 7,When Tomorrow Comes,emotional,word,adj.,情感的；情绪的,,N,,课标外,,N,,,8A-U7,N,8A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U7-046,8A,8A-U7,Unit 7,When Tomorrow Comes,intelligence,word,n.,智力；智慧,,N,,课标外,,N,,,8A-U7,N,8A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U7-047,8A,8A-U7,Unit 7,When Tomorrow Comes,emotional intelligence,phrase,,情绪智力,,N,,短语(不适用),,N,,,8A-U7,N,8A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U7-048,8A,8A-U7,Unit 7,When Tomorrow Comes,mention,word,v.,提到；写到,,Y,,初中新增1095,mention,N,,,8A-U7,N,8A-U7,can_spell,已学可拼写,ok,正式本
+8A-U7-049,8A,8A-U7,Unit 7,When Tomorrow Comes,refrigerator,word,n.,冰箱,(= fridge /frɪdʒ/),Y,,初中新增1095,fridge (=refrigerator),Y,6B Unit 2,seen_not_spelling,8A-U7,N,8A-U7,can_spell,已学可拼写,ok,正式本
+8A-U7-050,8A,8A-U7,Unit 7,When Tomorrow Comes,low,word,adv. / adj. / n.,adv. 向......底部；低 adj. 低的；矮的 n. 低水平；低谷,,Y,,初中新增1095,low,N,,,8A-U7,N,8A-U7,can_spell,已学可拼写,ok,正式本
+8A-U7-051,8A,8A-U7,Unit 7,When Tomorrow Comes,run low (on sth),phrase,,即将用尽；快用完,,N,,短语(不适用),,N,,,8A-U7,N,8A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U7-052,8A,8A-U7,Unit 7,When Tomorrow Comes,accept,word,v.,接受；相信,,Y,,初中新增1095,accept,N,,,8A-U7,N,8A-U7,can_spell,已学可拼写,ok,正式本
+8A-U7-053,8A,8A-U7,Unit 7,When Tomorrow Comes,influence,word,v. / n.,v. 影响；对......起作用 n. 影响；作用,,Y,,初中新增1095,influence,N,,,8A-U7,N,8A-U7,can_spell,已学可拼写,ok,正式本
+8A-U7-054,8A,8A-U7,Unit 7,When Tomorrow Comes,creative,word,adj.,创造性的；创作的,,Y,,初中新增1095,creative,N,,,8A-U7,N,8A-U7,can_spell,已学可拼写,ok,正式本
+8A-U7-055,8A,8A-U7,Unit 7,When Tomorrow Comes,impossible,word,adj.,不可能的,,Y,,初中新增1095,impossible,N,,,8A-U7,N,8A-U7,can_spell,已学可拼写,ok,正式本
+8A-U7-056,8A,8A-U7,Unit 7,When Tomorrow Comes,quality,word,n. / adj.,n. 素质；质量；品质 adj. 优质的；高质量的,,Y,,初中新增1095,quality,N,,,8A-U7,N,8A-U7,can_spell,已学可拼写,ok,正式本
+8A-U7-057,8A,8A-U7,Unit 7,When Tomorrow Comes,develop,word,v.,增强；发展；开发,,Y,,初中新增1095,develop,N,,,8A-U7,N,8A-U7,can_spell,已学可拼写,ok,正式本
+8A-U7-058,8A,8A-U7,Unit 7,When Tomorrow Comes,German,word,n. / adj.,n. 德语；德国人 adj. 德国的,,N,,课标外,,N,,,8A-U7,N,8A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U7-059,8A,8A-U7,Unit 7,When Tomorrow Comes,valuable,word,adj.,很有用的；宝贵的,,Y,,课标派生词,value,N,,,8A-U7,N,8A-U7,can_spell,已学可拼写,ok,正式本
+8A-U7-060,8A,8A-U7,Unit 7,When Tomorrow Comes,public,word,adj.,公共的；公众的,,Y,,初中新增1095,public,N,,,8A-U7,N,8A-U7,can_spell,已学可拼写,ok,正式本
+8A-U7-061,8A,8A-U7,Unit 7,When Tomorrow Comes,medical,word,adj.,医学的；医疗的,,Y,,初中新增1095,medical,N,,,8A-U7,N,8A-U7,can_spell,已学可拼写,ok,正式本
+8A-U7-062,8A,8A-U7,Unit 7,When Tomorrow Comes,challenge,word,n. / v.,n. 挑战；质疑 v. 向（某人）挑战；对......怀疑,,Y,,初中新增1095,challenge,N,,,8A-U7,N,8A-U7,can_spell,已学可拼写,ok,正式本
+8A-U7-063,8A,8A-U7,Unit 7,When Tomorrow Comes,task,word,n.,任务；工作,,Y,,初中新增1095,task,N,,,8A-U7,N,8A-U7,can_spell,已学可拼写,ok,正式本
+8A-U7-064,8A,8A-U7,Unit 7,When Tomorrow Comes,depend,word,v.,取决于；依靠,,Y,,初中新增1095,depend,N,,,8A-U7,N,8A-U7,can_spell,已学可拼写,ok,正式本
+8A-U7-065,8A,8A-U7,Unit 7,When Tomorrow Comes,depend on / upon,phrase,,取决于；依靠,,N,,短语(不适用),,N,,,8A-U7,N,8A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U7-066,8A,8A-U7,Unit 7,When Tomorrow Comes,come over,phrase,,来访；拜访,,N,,短语(不适用),,N,,,8A-U7,N,8A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U7-067,8A,8A-U7,Unit 7,When Tomorrow Comes,come true,phrase,,实现,,N,,短语(不适用),,Y,4B Unit 4,seen_not_spelling,8A-U7,N,8A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U7-068,8A,8A-U7,Unit 7,When Tomorrow Comes,as long as,phrase,,只要,,N,,短语(不适用),,N,,,8A-U7,N,8A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U7-069,8A,8A-U7,Unit 7,When Tomorrow Comes,Jennifer,proper_noun,,珍妮弗,,N,,专名(不适用),,N,,,8A-U7,N,8A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U7-070,8A,8A-U7,Unit 7,When Tomorrow Comes,Harry,proper_noun,,哈里；哈丽,,N,,专名(不适用),,N,,,8A-U7,N,8A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U7-071,8A,8A-U7,Unit 7,When Tomorrow Comes,Asimov,proper_noun,,阿西莫夫,,N,,专名(不适用),,N,,,8A-U7,N,8A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U7-072,8A,8A-U7,Unit 7,When Tomorrow Comes,France,proper_noun,,法国,,N,,专名(不适用),,Y,6A Unit 6,seen_not_spelling,8A-U7,N,8A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U7-073,8A,8A-U7,Unit 7,When Tomorrow Comes,Mandy,proper_noun,,曼迪,,N,,专名(不适用),,N,,,8A-U7,N,8A-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U8-001,8A,8A-U8,Unit 8,Let’s Communicate!,communication,word,n.,表达；交流,,Y,,课标派生词,communicate,N,,,8A-U8,N,8A-U8,can_spell,已学可拼写,ok,正式本
+8A-U8-002,8A,8A-U8,Unit 8,Let’s Communicate!,face to face,phrase,,面对面,,N,,短语(不适用),,N,,,8A-U8,N,8A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U8-003,8A,8A-U8,Unit 8,Let’s Communicate!,text message,phrase,,（手机）短信息；短信,,N,,短语(不适用),,N,,,8A-U8,N,8A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U8-004,8A,8A-U8,Unit 8,Let’s Communicate!,sign,word,n. / v.,n. 手势；迹象；标志 v. 签（名）；签字,,Y,,初中新增1095,sign,Y,6B Unit 1,seen_not_spelling,8A-U8,N,8A-U8,can_spell,已学可拼写,ok,正式本
+8A-U8-005,8A,8A-U8,Unit 8,Let’s Communicate!,speaker,word,n.,说话者；发言者,,Y,,课标派生词,speak,N,,,8A-U8,N,8A-U8,can_spell,已学可拼写,ok,正式本
+8A-U8-006,8A,8A-U8,Unit 8,Let’s Communicate!,rehearsal,word,n.,排演；排练,,N,,课标外,,N,,,8A-U8,N,8A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U8-007,8A,8A-U8,Unit 8,Let’s Communicate!,show sb around,phrase,,领某人参观,,N,,短语(不适用),,N,,,8A-U8,N,8A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U8-008,8A,8A-U8,Unit 8,Let’s Communicate!,local,word,adj. / n.,adj. 当地的；地方的 n. 当地人；本地人,,Y,,初中新增1095,local,N,,,8A-U8,N,8A-U8,can_spell,已学可拼写,ok,正式本
+8A-U8-009,8A,8A-U8,Unit 8,Let’s Communicate!,face-to-face,word,adj.,面对面的,,N,,课标派生词,face+to+face,N,,,8A-U8,N,8A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U8-010,8A,8A-U8,Unit 8,Let’s Communicate!,professor,word,n.,教授,,N,,课标外,,N,,,8A-U8,N,8A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U8-011,8A,8A-U8,Unit 8,Let’s Communicate!,speech,word,n.,演说；发言,,Y,,初中新增1095,speech,N,,,8A-U8,N,8A-U8,can_spell,已学可拼写,ok,正式本
+8A-U8-012,8A,8A-U8,Unit 8,Let’s Communicate!,argue,word,v.,争论；争吵,,Y,,初中新增1095,argue,N,,,8A-U8,N,8A-U8,can_spell,已学可拼写,ok,正式本
+8A-U8-013,8A,8A-U8,Unit 8,Let’s Communicate!,make up (with sb),phrase,,与......言归于好,,N,,短语(不适用),,N,,,8A-U8,N,8A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U8-014,8A,8A-U8,Unit 8,Let’s Communicate!,in person,phrase,,亲自；亲身,,N,,短语(不适用),,N,,,8A-U8,N,8A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U8-015,8A,8A-U8,Unit 8,Let’s Communicate!,prefer,word,v.,较喜欢,,Y,,初中新增1095,prefer,N,,,8A-U8,N,8A-U8,can_spell,已学可拼写,ok,正式本
+8A-U8-016,8A,8A-U8,Unit 8,Let’s Communicate!,calm,word,adj. / v.,adj. 镇静的；沉着的 v. 使平静；使镇静,,Y,,初中新增1095,calm,N,,,8A-U8,N,8A-U8,can_spell,已学可拼写,ok,正式本
+8A-U8-017,8A,8A-U8,Unit 8,Let’s Communicate!,worry about,phrase,,为......担心,,N,,短语(不适用),,N,,,8A-U8,N,8A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U8-018,8A,8A-U8,Unit 8,Let’s Communicate!,expression,word,n.,表达方式；表达,,Y,,课标派生词,express,N,,,8A-U8,N,8A-U8,can_spell,已学可拼写,ok,正式本
+8A-U8-019,8A,8A-U8,Unit 8,Let’s Communicate!,chance,word,n. / adj.,n. 机会；可能性 adj. 意外的；偶然的,,Y,,初中新增1095,chance,N,,,8A-U8,N,8A-U8,can_spell,已学可拼写,ok,正式本
+8A-U8-020,8A,8A-U8,Unit 8,Let’s Communicate!,meeting,word,n.,会面；会议,,Y,,初中新增1095,meeting,N,,,8A-U8,N,8A-U8,can_spell,已学可拼写,ok,正式本
+8A-U8-021,8A,8A-U8,Unit 8,Let’s Communicate!,difficulty,word,n.,困难；难题,,Y,,课标外,,Y,5B Unit 1,seen_not_spelling,8A-U8,N,8A-U8,can_spell,已学可拼写,ok,正式本
+8A-U8-022,8A,8A-U8,Unit 8,Let’s Communicate!,right away,phrase,,立即；马上,,N,,短语(不适用),,N,,,8A-U8,N,8A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U8-023,8A,8A-U8,Unit 8,Let’s Communicate!,line,word,n.,字行；便条；线,,Y,,初中新增1095,line,Y,6A Unit 2,seen_not_spelling,8A-U8,N,8A-U8,can_spell,已学可拼写,ok,正式本
+8A-U8-024,8A,8A-U8,Unit 8,Let’s Communicate!,drop sb a line,phrase,,给......写信,,N,,短语(不适用),,N,,,8A-U8,N,8A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U8-025,8A,8A-U8,Unit 8,Let’s Communicate!,detail,word,n.,细节；详情,,N,,课标外,,Y,6B Unit 5,seen_not_spelling,8A-U8,N,8A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U8-026,8A,8A-U8,Unit 8,Let’s Communicate!,reunion,word,n.,团聚；重逢；聚会,,N,,课标外,,N,,,8A-U8,N,8A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U8-027,8A,8A-U8,Unit 8,Let’s Communicate!,seriously,word,adv.,严肃地；认真地,,Y,,课标派生词,serious,N,,,8A-U8,N,8A-U8,can_spell,已学可拼写,ok,正式本
+8A-U8-028,8A,8A-U8,Unit 8,Let’s Communicate!,training,word,n.,训练；培训,,Y,,初中新增1095,training,Y,5B Unit 1,seen_not_spelling,8A-U8,N,8A-U8,can_spell,已学可拼写,ok,正式本
+8A-U8-029,8A,8A-U8,Unit 8,Let’s Communicate!,nervous,word,adj.,担忧的；焦虑的；胆怯的,,Y,,初中新增1095,nervous,N,,,8A-U8,N,8A-U8,can_spell,已学可拼写,ok,正式本
+8A-U8-030,8A,8A-U8,Unit 8,Let’s Communicate!,stranger,word,n.,陌生人,,Y,,课标派生词,strange,Y,6B Unit 1,seen_not_spelling,8A-U8,N,8A-U8,can_spell,已学可拼写,ok,正式本
+8A-U8-031,8A,8A-U8,Unit 8,Let’s Communicate!,tip,word,n. / v.,n. 指点；实用的提示；尖端 v. （使）倾斜；倒出；给小费,,N,,课标外,,Y,5A Unit 3,seen_not_spelling,8A-U8,N,8A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U8-032,8A,8A-U8,Unit 8,Let’s Communicate!,carefully,word,adv.,认真地；仔细地；小心地,,Y,,课标派生词,careful,Y,5B Unit 5,seen_not_spelling,8A-U8,N,8A-U8,can_spell,已学可拼写,ok,正式本
+8A-U8-033,8A,8A-U8,Unit 8,Let’s Communicate!,show interest in sth,phrase,,对......表现出兴趣,,N,,短语(不适用),,N,,,8A-U8,N,8A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U8-034,8A,8A-U8,Unit 8,Let’s Communicate!,listener,word,n.,听者,,Y,,课标派生词,listen,N,,,8A-U8,N,8A-U8,can_spell,已学可拼写,ok,正式本
+8A-U8-035,8A,8A-U8,Unit 8,Let’s Communicate!,point,word,n. / v.,n. 观点；重点 v. 指向；瞄准,,Y,,初中新增1095,point,Y,3A Welcome,seen_not_spelling,8A-U8,N,8A-U8,can_spell,已学可拼写,ok,正式本
+8A-U8-036,8A,8A-U8,Unit 8,Let’s Communicate!,surely,word,adv.,想必；必定,,Y,,课标派生词,sure,N,,,8A-U8,N,8A-U8,can_spell,已学可拼写,ok,正式本
+8A-U8-037,8A,8A-U8,Unit 8,Let’s Communicate!,continue,word,v.,持续；继续做,,Y,,初中新增1095,continue,N,,,8A-U8,N,8A-U8,can_spell,已学可拼写,ok,正式本
+8A-U8-038,8A,8A-U8,Unit 8,Let’s Communicate!,impolite,word,adj.,不礼貌的；粗鲁的,,Y,,课标外,,N,,,8A-U8,N,8A-U8,can_spell,已学可拼写,ok,正式本
+8A-U8-039,8A,8A-U8,Unit 8,Let’s Communicate!,personal,word,adj.,个人的；私人的,,Y,,初中新增1095,personal,N,,,8A-U8,N,8A-U8,can_spell,已学可拼写,ok,正式本
+8A-U8-040,8A,8A-U8,Unit 8,Let’s Communicate!,argue with sb,phrase,,与某人争论,,N,,短语(不适用),,N,,,8A-U8,N,8A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U8-041,8A,8A-U8,Unit 8,Let’s Communicate!,move on (to sth),phrase,,换话题；开始做（别的事）,,N,,短语(不适用),,N,,,8A-U8,N,8A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U8-042,8A,8A-U8,Unit 8,Let’s Communicate!,sincere,word,adj.,真诚的；诚实的,,N,,课标外,,N,,,8A-U8,N,8A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U8-043,8A,8A-U8,Unit 8,Let’s Communicate!,pay,word,v. / n.,v. 付费；交纳；偿还 n. 工资；薪水,,Y,,初中新增1095,pay,Y,5B Unit 1,seen_not_spelling,8A-U8,N,8A-U8,can_spell,已学可拼写,ok,正式本
+8A-U8-044,8A,8A-U8,Unit 8,Let’s Communicate!,attention,word,n.,注意；专心；关注,,Y,,初中新增1095,attention,N,,,8A-U8,N,8A-U8,can_spell,已学可拼写,ok,正式本
+8A-U8-045,8A,8A-U8,Unit 8,Let’s Communicate!,pay attention (to ...),phrase,,注意；关注,,N,,短语(不适用),,N,,,8A-U8,N,8A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U8-046,8A,8A-U8,Unit 8,Let’s Communicate!,be yourself,phrase,,行为自然；不做作,,N,,短语(不适用),,N,,,8A-U8,N,8A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U8-047,8A,8A-U8,Unit 8,Let’s Communicate!,offer,word,v. / n.,v. 提供；主动提出 n. 主动提议；出价,,Y,,初中新增1095,offer,N,,,8A-U8,N,8A-U8,can_spell,已学可拼写,ok,正式本
+8A-U8-048,8A,8A-U8,Unit 8,Let’s Communicate!,reasonable,word,adj.,公平的；合理的,,Y,,课标派生词,reason,N,,,8A-U8,N,8A-U8,can_spell,已学可拼写,ok,正式本
+8A-U8-049,8A,8A-U8,Unit 8,Let’s Communicate!,social,word,adj. / n.,adj. 社会的；社交的 n. 联谊会；联欢会,,Y,,初中新增1095,social,N,,,8A-U8,N,8A-U8,can_spell,已学可拼写,ok,正式本
+8A-U8-050,8A,8A-U8,Unit 8,Let’s Communicate!,medium,word,n. / adj.,n. 媒介；手段 adj. 中等的；适中的,(pl. media /ˈmiːdiə/),Y,,初中新增1095,medium (pl. media),N,,,8A-U8,N,8A-U8,can_spell,已学可拼写,ok,正式本
+8A-U8-051,8A,8A-U8,Unit 8,Let’s Communicate!,social media,phrase,,社交媒体,,N,,短语(不适用),,N,,,8A-U8,N,8A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U8-052,8A,8A-U8,Unit 8,Let’s Communicate!,trust,word,n. & v.,信任；相信,,Y,,初中新增1095,trust,N,,,8A-U8,N,8A-U8,can_spell,已学可拼写,ok,正式本
+8A-U8-053,8A,8A-U8,Unit 8,Let’s Communicate!,keep (...) away from ...,phrase,,（使）远离；避免......靠近,,N,,短语(不适用),,N,,,8A-U8,N,8A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U8-054,8A,8A-U8,Unit 8,Let’s Communicate!,misunderstanding,word,n.,误解；误会,,N,,课标外,,N,,,8A-U8,N,8A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U8-055,8A,8A-U8,Unit 8,Let’s Communicate!,event,word,n.,公开活动；重要事情,,Y,,初中新增1095,event,Y,5B Unit 4,seen_not_spelling,8A-U8,N,8A-U8,can_spell,已学可拼写,ok,正式本
+8A-U8-056,8A,8A-U8,Unit 8,Let’s Communicate!,take place,phrase,,发生；进行,,N,,短语(不适用),,N,,,8A-U8,N,8A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U8-057,8A,8A-U8,Unit 8,Let’s Communicate!,cost,word,n. / v.,n. 费用；价钱；代价 v. 价格为；使损失；使付出努力,,Y,,初中新增1095,cost,N,,,8A-U8,N,8A-U8,can_spell,已学可拼写,ok,正式本
+8A-U8-058,8A,8A-U8,Unit 8,Let’s Communicate!,opportunity,word,n.,机会；时机,,N,,课标外,,N,,,8A-U8,N,8A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U8-059,8A,8A-U8,Unit 8,Let’s Communicate!,benefit,word,v. / n.,v. 对......有用；使受益 n. 益处；成效,,Y,,初中新增1095,benefit,N,,,8A-U8,N,8A-U8,can_spell,已学可拼写,ok,正式本
+8A-U8-060,8A,8A-U8,Unit 8,Let’s Communicate!,benefit from ...,phrase,,从......获益,,N,,短语(不适用),,N,,,8A-U8,N,8A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U8-061,8A,8A-U8,Unit 8,Let’s Communicate!,reply,word,n. & v.,回答；回复,,Y,,初中新增1095,reply,N,,,8A-U8,N,8A-U8,can_spell,已学可拼写,ok,正式本
+8A-U8-062,8A,8A-U8,Unit 8,Let’s Communicate!,honour,word,n. / v.,n. 荣幸；尊敬 v. 给......荣誉；表彰,(= honor),Y,,初中新增1095,honour (AmE honor),N,,,8A-U8,N,8A-U8,can_spell,已学可拼写,ok,正式本
+8A-U8-063,8A,8A-U8,Unit 8,Let’s Communicate!,sincerely,word,adv.,真诚地；诚实地,,N,,课标外,,N,,,8A-U8,N,8A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U8-064,8A,8A-U8,Unit 8,Let’s Communicate!,opening,word,adj. / n.,adj. 开篇的；开始的 n. 开始；孔；洞,,N,,课标派生词,open,N,,,8A-U8,N,8A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U8-065,8A,8A-U8,Unit 8,Let’s Communicate!,closing,word,adj. / n.,adj. 结尾的；结束的 n. 停业；关闭,,N,,课标派生词,close,N,,,8A-U8,N,8A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U8-066,8A,8A-U8,Unit 8,Let’s Communicate!,sentence,word,n. / v.,n. 句子；判决 v. 判决；宣判,,Y,,初中新增1095,sentence,Y,5A Unit 4,seen_not_spelling,8A-U8,N,8A-U8,can_spell,已学可拼写,ok,正式本
+8A-U8-067,8A,8A-U8,Unit 8,Let’s Communicate!,date,word,n. / v.,n. 日期；日子；约会 v. 确定年代；注明日期,,Y,,初中新增1095,date,N,,,8A-U8,N,8A-U8,can_spell,已学可拼写,ok,正式本
+8A-U8-068,8A,8A-U8,Unit 8,Let’s Communicate!,clause,word,n.,从句；分句,,N,,课标外,,N,,,8A-U8,N,8A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U8-069,8A,8A-U8,Unit 8,Let’s Communicate!,Susan,proper_noun,,苏珊,,N,,专名(不适用),,Y,5B Unit 5,seen_not_spelling,8A-U8,N,8A-U8,seen_not_spelling,见过不考拼写,ok,正式本
+8A-U8-070,8A,8A-U8,Unit 8,Let’s Communicate!,Jones,proper_noun,,琼斯,,N,,专名(不适用),,N,,,8A-U8,N,8A-U8,seen_not_spelling,见过不考拼写,ok,正式本

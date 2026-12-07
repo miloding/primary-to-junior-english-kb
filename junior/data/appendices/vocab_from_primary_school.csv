@@ -1,0 +1,507 @@
+﻿id,book,unit_id,word,pos,meaning_zh,forms_note,in_primary_3A_6B,primary_first,primary_status,curriculum_2022,edition_status
+VFPS-7A-S1-001,7A,7A-S1,hello,interj.,你好；喂,,Y,3A Welcome,can_spell,二级505,正式本
+VFPS-7A-S1-002,7A,7A-S1,how,adv.,怎样；如何,,Y,3A Unit 4,can_spell,二级505,正式本
+VFPS-7A-S1-003,7A,7A-S1,do,aux v. & v.,（第三人称单数形式 does ）用于构成否定句和疑问句；做；干,/dʌz/,Y,3A Unit 1,can_spell,二级505,正式本
+VFPS-7A-S1-004,7A,7A-S1,you,pron.,你；您；你们,,Y,3A Unit 1,can_spell,二级505,正式本
+VFPS-7A-S1-005,7A,7A-S1,people,n.,人；人们,,Y,3A Unit 5,can_spell,二级505,正式本
+VFPS-7A-S1-006,7A,7A-S1,hi,interj.,嗨；喂,,Y,3A Welcome,can_spell,二级505,正式本
+VFPS-7A-S1-007,7A,7A-S1,good,adj.,好的,,Y,3A Welcome,can_spell,二级505,正式本
+VFPS-7A-S1-008,7A,7A-S1,morning,n.,早晨；上午,,Y,3A Welcome,can_spell,二级505,正式本
+VFPS-7A-S1-009,7A,7A-S1,and,conj.,和；又,,Y,3A Unit 1,can_spell,二级505,正式本
+VFPS-7A-S1-010,7A,7A-S1,Ms,,（用于女子的姓氏或姓名前，不指明婚否）女士,,Y,3A Welcome,can_spell,二级505,正式本
+VFPS-7A-S1-011,7A,7A-S1,class,n.,班级；课,,Y,3B Unit 5,can_spell,二级505,正式本
+VFPS-7A-S1-012,7A,7A-S1,sit,v.,坐,,Y,3A Welcome,can_spell,二级505,正式本
+VFPS-7A-S1-013,7A,7A-S1,down,adv.,下；向下,,N,,,二级505,正式本
+VFPS-7A-S1-014,7A,7A-S1,please,interj.,（用于客气地请求或吩咐）请,,Y,3A Unit 2,can_spell,二级505,正式本
+VFPS-7A-S1-015,7A,7A-S1,can,modal v.,能；会,,Y,3A Unit 3,can_spell,二级505,正式本
+VFPS-7A-S1-016,7A,7A-S1,say,v.,说,,Y,3A Welcome,can_spell,二级505,正式本
+VFPS-7A-S1-017,7A,7A-S1,to,prep.,常用于原形动词之前，表示该动词为不定式 朝；至,,Y,3A Welcome,can_spell,二级505,正式本
+VFPS-7A-S1-018,7A,7A-S1,the,art.,指已提到或易领会到的人或事物,,Y,3A Unit 1,can_spell,二级505,正式本
+VFPS-7A-S1-019,7A,7A-S1,I,pron.,我,,Y,3A Welcome,can_spell,二级505,正式本
+VFPS-7A-S1-020,7A,7A-S1,am,v.,是,,Y,3A Welcome,can_spell,二级505,正式本
+VFPS-7A-S1-021,7A,7A-S1,thank,v.,感谢；谢谢,,Y,3A Unit 1,can_spell,二级505,正式本
+VFPS-7A-S1-022,7A,7A-S1,my,pron.,我的,,Y,3A Welcome,can_spell,二级505,正式本
+VFPS-7A-S1-023,7A,7A-S1,name,n.,名字；名称,,Y,3A Welcome,can_spell,二级505,正式本
+VFPS-7A-S1-024,7A,7A-S1,is,v.,是,,Y,3A Welcome,can_spell,二级505,正式本
+VFPS-7A-S1-025,7A,7A-S1,nice,adj.,令人愉快的；宜人的,,Y,3A Welcome,can_spell,二级505,正式本
+VFPS-7A-S1-026,7A,7A-S1,meet,v.,遇见；相逢,,Y,3A Unit 1,can_spell,二级505,正式本
+VFPS-7A-S1-027,7A,7A-S1,so,conj. / adv.,conj. 用来引出评论或问题；所以 adv. 这么；那么,,Y,3A Unit 3,can_spell,二级505,正式本
+VFPS-7A-S1-028,7A,7A-S1,what,pron. & adj.,什么,,Y,3A Welcome,can_spell,二级505,正式本
+VFPS-7A-S1-029,7A,7A-S1,your,pron.,你的；您的；你们的,,Y,3A Welcome,can_spell,二级505,正式本
+VFPS-7A-S1-030,7A,7A-S1,too,adv.,也；又；太,,Y,3A Unit 1,can_spell,二级505,正式本
+VFPS-7A-S1-031,7A,7A-S1,a,art.,（用于单数可数名词前，表示未曾提到的）一（人、事、物）,(an /æn; ən/),Y,3A Welcome,can_spell,二级505,正式本
+VFPS-7A-S1-032,7A,7A-S1,are,v.,是,,Y,3A Welcome,can_spell,二级505,正式本
+VFPS-7A-S1-033,7A,7A-S1,goodbye,interj. & n.,再见；再会,,Y,3A Welcome,can_spell,二级505,正式本
+VFPS-7A-S1-034,7A,7A-S1,call,v. / n.,v. 把......叫作；（给......）打电话；呼唤 n. 打电话；大声呼叫,,Y,3B Unit 5,can_spell,二级505,正式本
+VFPS-7A-S1-035,7A,7A-S1,me,pron.,（ I 的宾格）我,,Y,3A Unit 1,can_spell,二级505,正式本
+VFPS-7A-S1-036,7A,7A-S1,fine,adj.,健康的；美好的,,Y,6A Unit 4,can_spell,二级505,正式本
+VFPS-7A-S1-037,7A,7A-S1,great,adj.,美妙的；伟大的,,Y,3A Unit 1,can_spell,二级505,正式本
+VFPS-7A-S1-038,7A,7A-S1,that,pron.,那；那个,,Y,3A Unit 2,can_spell,二级505,正式本
+VFPS-7A-S1-039,7A,7A-S1,let,v.,允许；让,,N,,,二级505,正式本
+VFPS-7A-S1-040,7A,7A-S1,us,pron.,（ we 的宾格）我们,,N,,,二级505,正式本
+VFPS-7A-S1-041,7A,7A-S1,go,v.,去；走,,Y,3B Unit 1,can_spell,二级505,正式本
+VFPS-7A-S1-042,7A,7A-S1,bye,interj.,再见,(= goodbye),Y,3A Unit 2,can_spell,二级505,正式本
+VFPS-7A-S1-043,7A,7A-S1,it,pron.,它,,Y,3A Unit 2,can_spell,二级505,正式本
+VFPS-7A-S1-044,7A,7A-S1,time,n.,时间；次,,Y,3B Unit 3,can_spell,二级505,正式本
+VFPS-7A-S1-045,7A,7A-S1,for,prep.,为了；给；对,,Y,3A Unit 2,can_spell,二级505,正式本
+VFPS-7A-S2-001,7A,7A-S2,keep,v.,（使）保持；保留,,Y,4A Unit 1,can_spell,二级505,正式本
+VFPS-7A-S2-002,7A,7A-S2,tidy,adj.,整洁的；井井有条的,,Y,4A Unit 2,can_spell,二级505,正式本
+VFPS-7A-S2-003,7A,7A-S2,have,v.,（第三人称单数形式 has ）有,/hæz; həz/,Y,3A Welcome,can_spell,二级505,正式本
+VFPS-7A-S2-004,7A,7A-S2,in,prep.,在......里；表示某事完成或发生的方式,,Y,3A Unit 2,can_spell,二级505,正式本
+VFPS-7A-S2-005,7A,7A-S2,schoolbag,n.,书包,,Y,3A Unit 2,can_spell,二级505,正式本
+VFPS-7A-S2-006,7A,7A-S2,cap,n.,（无帽边或有帽舌的）帽子；棒球帽,,Y,3A Unit 5,can_spell,二级505,正式本
+VFPS-7A-S2-007,7A,7A-S2,ruler,n.,尺；直尺,,Y,3A Unit 2,can_spell,二级505,正式本
+VFPS-7A-S2-008,7A,7A-S2,pencil,n.,铅笔,,Y,3A Unit 2,can_spell,二级505,正式本
+VFPS-7A-S2-009,7A,7A-S2,brown,adj. & n.,棕色（的）；褐色（的）,,Y,3B Unit 1,can_spell,二级505,正式本
+VFPS-7A-S2-010,7A,7A-S2,black,adj. & n.,黑色（的）,,Y,3A Unit 3,can_spell,二级505,正式本
+VFPS-7A-S2-011,7A,7A-S2,yellow,adj. & n.,黄色（的）,,Y,3A Unit 3,can_spell,二级505,正式本
+VFPS-7A-S2-012,7A,7A-S2,orange,adj. & n. / n.,adj. & n. 橙红色（的）；橘黄色（的） n. 橙子；柑橘,,Y,3A Unit 3,can_spell,二级505,正式本
+VFPS-7A-S2-013,7A,7A-S2,green,adj. & n.,绿色（的）,,Y,3A Unit 3,can_spell,二级505,正式本
+VFPS-7A-S2-014,7A,7A-S2,blue,adj. & n.,蓝色（的）,,Y,3A Unit 3,can_spell,二级505,正式本
+VFPS-7A-S2-015,7A,7A-S2,white,adj. & n.,白色（的）,,Y,3B Unit 1,can_spell,二级505,正式本
+VFPS-7A-S2-016,7A,7A-S2,red,adj. & n.,红色（的）,,Y,3A Unit 3,can_spell,二级505,正式本
+VFPS-7A-S2-017,7A,7A-S2,colour,n.,颜色,(= color),Y,3A Unit 3,can_spell,二级505,正式本
+VFPS-7A-S2-018,7A,7A-S2,trousers,n.,裤子,(pl.),Y,4B Unit 6,can_spell,二级505,正式本
+VFPS-7A-S2-019,7A,7A-S2,they,pron.,他（她、它）们,,Y,3A Unit 1,can_spell,二级505,正式本
+VFPS-7A-S2-020,7A,7A-S2,bicycle,n.,自行车；脚踏车,(= bike /baɪk/),Y,4A Unit 5,can_spell,二级505,正式本
+VFPS-7A-S2-021,7A,7A-S2,shoe,n.,鞋,,Y,3B Unit 1,can_spell,二级505,正式本
+VFPS-7A-S2-022,7A,7A-S2,where,adv.,在哪里；到哪里,,Y,3A Unit 5,can_spell,二级505,正式本
+VFPS-7A-S2-023,7A,7A-S2,put,v.,放,,Y,3A Unit 6,can_spell,二级505,正式本
+VFPS-7A-S2-024,7A,7A-S2,bed,n.,床,,Y,3A Unit 6,can_spell,二级505,正式本
+VFPS-7A-S2-025,7A,7A-S2,desk,n.,书桌,,Y,4A Unit 2,can_spell,二级505,正式本
+VFPS-7A-S2-026,7A,7A-S2,chair,n.,椅子,,Y,3A Unit 6,can_spell,二级505,正式本
+VFPS-7A-S2-027,7A,7A-S2,book,n.,书,,Y,3A Welcome,can_spell,二级505,正式本
+VFPS-7A-S2-028,7A,7A-S2,box,n.,箱；盒；方框,,Y,3A Unit 5,can_spell,二级505,正式本
+VFPS-7A-S2-029,7A,7A-S2,sock,n.,短袜,,Y,4B Unit 6,seen_not_spelling,二级505,正式本
+VFPS-7A-S2-030,7A,7A-S2,some,adj. / pron.,adj. 一些；某些 pron. 有些；有的,,Y,3B Unit 6,can_spell,二级505,正式本
+VFPS-7A-S2-031,7A,7A-S2,pair,n.,一双；一对,,Y,5B Unit 3,can_spell,二级505,正式本
+VFPS-7A-S2-032,7A,7A-S2,of,prep.,属于（某人）；关于（某人）,,N,,,二级505,正式本
+VFPS-7A-S2-033,7A,7A-S2,on,prep.,在......上,,Y,3A Unit 5,can_spell,二级505,正式本
+VFPS-7A-S2-034,7A,7A-S2,under,prep.,在......下,,Y,3A Unit 6,can_spell,二级505,正式本
+VFPS-7A-S2-035,7A,7A-S2,mum,n.,妈妈,(= mom /mɒm/),Y,3A Unit 5,can_spell,二级505,正式本
+VFPS-7A-S2-036,7A,7A-S2,not,adv.,不；没有,,Y,3A Unit 2,can_spell,二级505,正式本
+VFPS-7A-S2-037,7A,7A-S2,find,v.,找到；发现,,Y,3A Unit 2,can_spell,二级505,正式本
+VFPS-7A-S2-038,7A,7A-S2,new,adj.,新的；刚出现的,,Y,3A Unit 1,can_spell,二级505,正式本
+VFPS-7A-S2-039,7A,7A-S2,no,interj. / adj.,interj. 不；不要 adj. 没有；不是,,Y,3A Unit 1,can_spell,二级505,正式本
+VFPS-7A-S2-040,7A,7A-S2,room,n.,房间,,Y,3A Unit 6,can_spell,二级505,正式本
+VFPS-7A-S2-041,7A,7A-S2,OK,interj. / adj. & adv.,interj. 好；行 adj. & adv. 可以（的）,,Y,3A Unit 1,can_spell,二级505,正式本
+VFPS-7A-S2-042,7A,7A-S2,sorry,adj.,抱歉的；惋惜的,,Y,3A Plays,seen_not_spelling,二级505,正式本
+VFPS-7A-S2-043,7A,7A-S2,dad,n.,爸爸,,Y,3A Unit 5,can_spell,二级505,正式本
+VFPS-7A-S2-044,7A,7A-S2,glasses,n.,眼镜,(pl.),N,,,课标外,正式本
+VFPS-7A-S2-045,7A,7A-S2,see,v.,看见,,Y,3A Unit 3,can_spell,二级505,正式本
+VFPS-7A-S2-046,7A,7A-S2,them,pron.,（ they 的宾格）他（她、它）们,,Y,3B Unit 1,can_spell,二级505,正式本
+VFPS-7A-S2-047,7A,7A-S2,head,n.,头,,Y,3B Unit 2,can_spell,二级505,正式本
+VFPS-7A-S2-048,7A,7A-S2,welcome,adj. / interj. / v. & n.,"adj. 受欢迎的 interj. , v. & n. 欢迎",,Y,3A Welcome,can_spell,二级505,正式本
+VFPS-7A-S2-049,7A,7A-S2,her,pron.,她的,,Y,3B Unit 5,can_spell,二级505,正式本
+VFPS-7A-S2-050,7A,7A-S2,nose,n.,鼻子,,Y,3B Unit 2,can_spell,二级505,正式本
+VFPS-7A-S3-001,7A,7A-S3,cat,n.,猫,,Y,3A Unit 6,can_spell,二级505,正式本
+VFPS-7A-S3-002,7A,7A-S3,these,pron.,这些,,Y,3B Unit 4,can_spell,二级505,正式本
+VFPS-7A-S3-003,7A,7A-S3,plant,n. / v.,n. 植物 v. 种植,,Y,3B Unit 4,can_spell,二级505,正式本
+VFPS-7A-S3-004,7A,7A-S3,baby,n.,动物幼崽；婴儿,,Y,3A Unit 4,can_spell,二级505,正式本
+VFPS-7A-S3-005,7A,7A-S3,chicken,n.,鸡；鸡肉,,Y,3B Unit 3,can_spell,二级505,正式本
+VFPS-7A-S3-006,7A,7A-S3,dog,n.,狗,,Y,3A Unit 5,can_spell,二级505,正式本
+VFPS-7A-S3-007,7A,7A-S3,rabbit,n.,兔子,,Y,5A Unit 3,can_spell,二级505,正式本
+VFPS-7A-S3-008,7A,7A-S3,tomato,n.,西红柿,(pl. tomatoes),Y,3B Unit 3,can_spell,二级505,正式本
+VFPS-7A-S3-009,7A,7A-S3,flower,n.,花,,Y,3B Unit 6,can_spell,二级505,正式本
+VFPS-7A-S3-010,7A,7A-S3,apple,n.,苹果,,Y,3A Unit 6,can_spell,二级505,正式本
+VFPS-7A-S3-011,7A,7A-S3,tree,n.,树,,Y,3B Unit 3,can_spell,二级505,正式本
+VFPS-7A-S3-012,7A,7A-S3,this,pron.,这；这个,,Y,3A Unit 2,can_spell,二级505,正式本
+VFPS-7A-S3-013,7A,7A-S3,those,pron.,那些,,Y,3B Plays,seen_not_spelling,二级505,正式本
+VFPS-7A-S3-014,7A,7A-S3,animal,n.,动物,,Y,3B Unit 1,can_spell,二级505,正式本
+VFPS-7A-S3-015,7A,7A-S3,duck,n.,鸭子,,Y,4A Plays,seen_not_spelling,二级505,正式本
+VFPS-7A-S3-016,7A,7A-S3,potato,n.,土豆,(pl. potatoes),Y,5A Unit 1,can_spell,二级505,正式本
+VFPS-7A-S3-017,7A,7A-S3,many,adj. & pron.,许多,,Y,3A Unit 3,can_spell,初中新增1095,正式本
+VFPS-7A-S3-018,7A,7A-S3,grandpa,n.,爷爷；外公,(= grandfather/ˈɡrænfɑːðə(r)/ ),Y,3A Unit 5,can_spell,二级505,正式本
+VFPS-7A-S3-019,7A,7A-S3,farm,n.,农场,,Y,4A Unit 2,seen_not_spelling,二级505,正式本
+VFPS-7A-S3-020,7A,7A-S3,cow,n.,奶牛,,Y,4A Unit 2,can_spell,二级505,正式本
+VFPS-7A-S3-021,7A,7A-S3,small,adj.,小的,,Y,3B Unit 1,can_spell,二级505,正式本
+VFPS-7A-S3-022,7A,7A-S3,lake,n.,湖,,Y,6A Unit 3,can_spell,二级505,正式本
+VFPS-7A-S3-023,7A,7A-S3,house,n.,房子,,Y,3A Plays,seen_not_spelling,二级505,正式本
+VFPS-7A-S3-024,7A,7A-S3,horse,n.,马,,Y,5B Unit 3,can_spell,二级505,正式本
+VFPS-7A-S3-025,7A,7A-S3,sheep,n.,羊；绵羊,(pl. sheep),Y,5B Plays,seen_not_spelling,二级505,正式本
+VFPS-7A-S3-026,7A,7A-S3,big,adj.,大的,,Y,3A Unit 4,can_spell,二级505,正式本
+VFPS-7A-S3-027,7A,7A-S3,look,v.,看；看起来,,Y,3A Unit 2,can_spell,二级505,正式本
+VFPS-7A-S3-028,7A,7A-S3,uncle,n.,舅父；叔父；伯父；姑父；姨父,,Y,4B Unit 1,can_spell,二级505,正式本
+VFPS-7A-S3-029,7A,7A-S3,grass,n.,草,,Y,4A Unit 2,can_spell,二级505,正式本
+VFPS-7A-S3-030,7A,7A-S3,kind,n. / adj.,n. 种类 adj. 体贴的；亲切的,,Y,4A Unit 1,can_spell,二级505,正式本
+VFPS-7A-S3-031,7A,7A-S3,he,pron.,他,,Y,3A Unit 1,can_spell,二级505,正式本
+VFPS-7A-S3-032,7A,7A-S3,pig,n.,猪,,Y,4A Unit 2,can_spell,二级505,正式本
+VFPS-7A-S3-033,7A,7A-S3,there,adv.,在那里,,Y,3A Unit 2,can_spell,二级505,正式本
+VFPS-7A-S3-034,7A,7A-S3,behind,prep.,在......的后面,,Y,6B Unit 1,can_spell,二级505,正式本
+VFPS-7A-S3-035,7A,7A-S3,home,n.,家,,Y,3A Unit 6,can_spell,二级505,正式本
+VFPS-7A-S3-036,7A,7A-S3,beautiful,adj.,美丽的,,Y,3A Unit 4,can_spell,二级505,正式本
+VFPS-7A-S3-037,7A,7A-S3,like,v. / prep.,v. 喜欢 prep. 例如；像......一样,,Y,3A Unit 6,can_spell,二级505,正式本
+VFPS-7A-S3-038,7A,7A-S3,his,pron.,他的,,Y,3B Unit 4,can_spell,二级505,正式本
+VFPS-7A-S3-039,7A,7A-S3,at,prep.,向；朝；在（某处、某时间或时刻）,,N,,,二级505,正式本
+VFPS-7A-U1-001,7A,7A-U1,we,pron.,我们,,Y,3A Unit 1,can_spell,二级505,正式本
+VFPS-7A-U1-002,7A,7A-U1,make,v.,使成为；制造,,Y,3A Unit 4,can_spell,二级505,正式本
+VFPS-7A-U1-003,7A,7A-U1,friend,n.,朋友,,Y,3A Unit 1,can_spell,二级505,正式本
+VFPS-7A-U1-004,7A,7A-U1,get,v.,去取（或带来）；得到,,Y,3B Unit 2,can_spell,二级505,正式本
+VFPS-7A-U1-005,7A,7A-U1,know,v.,知道,,Y,3A Unit 1,can_spell,二级505,正式本
+VFPS-7A-U1-006,7A,7A-U1,from,prep.,从......来；从......开始,,Y,3A Unit 1,can_spell,二级505,正式本
+VFPS-7A-U1-007,7A,7A-U1,may,modal v.,可以；可能,,Y,3B Unit 5,seen_not_spelling,二级505,正式本
+VFPS-7A-U1-008,7A,7A-U1,old,adj.,老的；旧的,,Y,3B Unit 6,can_spell,二级505,正式本
+VFPS-7A-U1-009,7A,7A-U1,last,adj.,最后的；末尾的,,Y,4A Plays,seen_not_spelling,二级505,正式本
+VFPS-7A-U1-010,7A,7A-U1,year,n.,年,,Y,4A Unit 1,can_spell,二级505,正式本
+VFPS-7A-U1-011,7A,7A-U1,yes,interj.,是的；可以,,Y,3A Unit 2,can_spell,二级505,正式本
+VFPS-7A-U1-012,7A,7A-U1,Mr,,（用于男子的姓氏或姓名前）先生,,Y,4B Unit 6,can_spell,二级505,正式本
+VFPS-7A-U1-013,7A,7A-U1,our,pron.,我们的,,Y,3A Unit 1,can_spell,二级505,正式本
+VFPS-7A-U1-014,7A,7A-U1,English,n. / adj.,n. 英语；英格兰人 adj. 英语的；英格兰的,,Y,3B Unit 6,can_spell,二级505,正式本
+VFPS-7A-U1-015,7A,7A-U1,teacher,n.,教师,,Y,4A Unit 3,can_spell,二级505,正式本
+VFPS-7A-U1-016,7A,7A-U1,which,pron.,哪一个；哪一些,,Y,3B Unit 1,can_spell,二级505,正式本
+VFPS-7A-U1-017,7A,7A-U1,who,pron.,谁；什么人,,Y,3A Unit 4,can_spell,二级505,正式本
+VFPS-7A-U1-018,7A,7A-U1,job,n.,工作,,Y,4A Unit 2,can_spell,二级505,正式本
+VFPS-7A-U1-019,7A,7A-U1,student,n.,学生,,Y,4B Unit 5,can_spell,二级505,正式本
+VFPS-7A-U1-020,7A,7A-U1,age,n.,年龄,,Y,3A Unit 1,seen_not_spelling,二级505,正式本
+VFPS-7A-U1-021,7A,7A-U1,she,pron.,她,,Y,3A Unit 1,can_spell,二级505,正式本
+VFPS-7A-U1-022,7A,7A-U1,favourite,adj.,最喜欢的；最爱的,(= favorite),Y,4A Unit 4,can_spell,二级505,正式本
+VFPS-7A-U1-023,7A,7A-U1,pet,n.,宠物,,Y,5A Unit 5,can_spell,二级505,正式本
+VFPS-7A-U1-024,7A,7A-U1,very,adv.,很；非常,,Y,3B Unit 3,can_spell,二级505,正式本
+VFPS-7A-U1-025,7A,7A-U1,cute,adj.,可爱的,,Y,3B Unit 1,can_spell,二级505,正式本
+VFPS-7A-U1-026,7A,7A-U1,much,adv. / pron. & adj.,adv. 非常；十分 pron. & adj. 许多；大量,,Y,3B Unit 3,can_spell,二级505,正式本
+VFPS-7A-U1-027,7A,7A-U1,China,,中国,,Y,3A Unit 3,seen_not_spelling,二级505,正式本
+VFPS-7A-U1-028,7A,7A-U1,panda,n.,熊猫,,Y,3B Unit 1,can_spell,二级505,正式本
+VFPS-7A-U1-029,7A,7A-U1,hot,adj.,热的；炎热的,,Y,3B Unit 3,can_spell,二级505,正式本
+VFPS-7A-U1-030,7A,7A-U1,also,adv.,也；而且,,Y,4A Unit 2,can_spell,二级505,正式本
+VFPS-7A-U1-031,7A,7A-U1,now,adv.,现在；目前,,Y,3A Unit 1,can_spell,二级505,正式本
+VFPS-7A-U1-032,7A,7A-U1,live,v.,居住；生活,,Y,4A Unit 5,can_spell,二级505,正式本
+VFPS-7A-U1-033,7A,7A-U1,with,prep.,和......在一起；带有；使用,,Y,3A Unit 1,can_spell,二级505,正式本
+VFPS-7A-U1-034,7A,7A-U1,parent,n.,父（母）亲,,Y,5A Unit 3,can_spell,二级505,正式本
+VFPS-7A-U1-035,7A,7A-U1,Chinese,adj. / n.,adj. 中国的 n. 中国人；汉语,,N,,,二级505,正式本
+VFPS-7A-U1-036,7A,7A-U1,food,n.,食物,,Y,3B Unit 3,can_spell,二级505,正式本
+VFPS-7A-U1-037,7A,7A-U1,about,prep. / adv.,prep. 关于 adv. 大约,,Y,3B Unit 3,can_spell,二级505,正式本
+VFPS-7A-U1-038,7A,7A-U1,wall,n.,墙,,Y,4A Unit 2,can_spell,二级505,正式本
+VFPS-7A-U1-039,7A,7A-U1,family,n.,家庭,,Y,3A Unit 5,can_spell,二级505,正式本
+VFPS-7A-U1-040,7A,7A-U1,speak,v.,说（某种语言）；说话,,Y,6A Unit 6,can_spell,二级505,正式本
+VFPS-7A-U1-041,7A,7A-U1,sport,n.,运动,,Y,4A Unit 1,can_spell,二级505,正式本
+VFPS-7A-U1-042,7A,7A-U1,often,adv.,时常；常常,,Y,4B Unit 1,can_spell,二级505,正式本
+VFPS-7A-U1-043,7A,7A-U1,play,v.,玩,,Y,3A Unit 1,can_spell,二级505,正式本
+VFPS-7A-U1-044,7A,7A-U1,after,prep. & conj.,在......以后,,Y,3B Unit 4,can_spell,二级505,正式本
+VFPS-7A-U1-045,7A,7A-U1,school,n.,学校,,Y,3A Welcome,can_spell,二级505,正式本
+VFPS-7A-U1-046,7A,7A-U1,want,v.,想要,,Y,3A Unit 3,can_spell,二级505,正式本
+VFPS-7A-U1-047,7A,7A-U1,be,v.,是,,Y,3A Welcome,can_spell,二级505,正式本
+VFPS-7A-U1-048,7A,7A-U1,place,n.,地方；地点,,Y,4A Unit 5,can_spell,二级505,正式本
+VFPS-7A-U1-049,7A,7A-U1,music,n.,音乐,,Y,3B Unit 6,can_spell,二级505,正式本
+VFPS-7A-U1-050,7A,7A-U1,love,v. & n.,喜爱；爱,,Y,3A Unit 5,can_spell,二级505,正式本
+VFPS-7A-U2-001,7A,7A-U2,or,conj.,或者；也不（用于否定句）,,Y,4A Unit 3,can_spell,二级505,正式本
+VFPS-7A-U2-002,7A,7A-U2,mother,n.,母亲,,Y,3A Unit 5,can_spell,二级505,正式本
+VFPS-7A-U2-003,7A,7A-U2,child,n.,儿童；小孩,(pl. children/ˈtʃɪldrən/),Y,3B Unit 2,can_spell,二级505,正式本
+VFPS-7A-U2-004,7A,7A-U2,sister,n.,姐；妹,,Y,3A Unit 5,can_spell,二级505,正式本
+VFPS-7A-U2-005,7A,7A-U2,brother,n.,兄；弟,,Y,3A Unit 5,can_spell,二级505,正式本
+VFPS-7A-U2-006,7A,7A-U2,cousin,n.,堂兄（弟、姊、妹）；表兄（弟、姊、妹）,,Y,5B Unit 3,can_spell,二级505,正式本
+VFPS-7A-U2-007,7A,7A-U2,aunt,n.,姑（姨、伯、婶、舅）母,,Y,4B Unit 1,can_spell,二级505,正式本
+VFPS-7A-U2-008,7A,7A-U2,grandmother,n.,奶奶；外婆,(= grandma /ˈɡrænmɑː/ ),Y,3A Unit 5,can_spell,二级505,正式本
+VFPS-7A-U2-009,7A,7A-U2,come,v.,来；来到,,Y,3A Unit 1,can_spell,二级505,正式本
+VFPS-7A-U2-010,7A,7A-U2,ping-pong,n.,乒乓球运动,,Y,4A Unit 1,can_spell,二级505,正式本
+VFPS-7A-U2-011,7A,7A-U2,every,adj.,每一；每个,,Y,3B Unit 3,can_spell,二级505,正式本
+VFPS-7A-U2-012,7A,7A-U2,day,n.,一天；白天,,Y,3A Welcome,can_spell,二级505,正式本
+VFPS-7A-U2-013,7A,7A-U2,week,n.,周,,Y,3B Unit 3,can_spell,二级505,正式本
+VFPS-7A-U2-014,7A,7A-U2,father,n.,父亲；爸爸,,Y,3A Unit 5,can_spell,二级505,正式本
+VFPS-7A-U2-015,7A,7A-U2,lot,pron.,大量；许多,,Y,3B Unit 4,can_spell,二级505,正式本
+VFPS-7A-U2-016,7A,7A-U2,read,v.,读；阅读,,Y,3A Welcome,can_spell,二级505,正式本
+VFPS-7A-U2-017,7A,7A-U2,piano,n.,钢琴,(pl. pianos),Y,3B Unit 6,can_spell,二级505,正式本
+VFPS-7A-U2-018,7A,7A-U2,well,adv. / interj. / adj.,adv. 好；令人满意地 interj. 嗯；好吧 adj. 健康的,,Y,3B Unit 2,can_spell,二级505,正式本
+VFPS-7A-U2-019,7A,7A-U2,basketball,n.,篮球；篮球运动,,Y,3B Unit 6,can_spell,二级505,正式本
+VFPS-7A-U2-020,7A,7A-U2,classroom,n.,教室,,Y,5A Unit 4,can_spell,二级505,正式本
+VFPS-7A-U2-021,7A,7A-U2,their,pron.,他（她、它）们的,,Y,3A Unit 6,can_spell,二级505,正式本
+VFPS-7A-U2-022,7A,7A-U2,little,adj.,小的；年幼的,,Y,3A Unit 4,can_spell,二级505,正式本
+VFPS-7A-U2-023,7A,7A-U2,ball,n.,球,,Y,3A Unit 6,can_spell,二级505,正式本
+VFPS-7A-U2-024,7A,7A-U2,playground,n.,游乐场；操场,,Y,5B Unit 2,can_spell,二级505,正式本
+VFPS-7A-U2-025,7A,7A-U2,talk,v. & n.,说话；交谈,,Y,3B Unit 2,can_spell,二级505,正式本
+VFPS-7A-U2-026,7A,7A-U2,tall,adj.,高的,,Y,3B Unit 1,can_spell,二级505,正式本
+VFPS-7A-U2-027,7A,7A-U2,short,adj.,短的；矮的,,Y,3B Unit 1,can_spell,二级505,正式本
+VFPS-7A-U2-028,7A,7A-U2,hair,n.,头发,,Y,3B Unit 2,can_spell,二级505,正式本
+VFPS-7A-U2-029,7A,7A-U2,long,adj.,长的,,Y,3B Unit 2,can_spell,二级505,正式本
+VFPS-7A-U2-030,7A,7A-U2,quiet,adj.,安静的,,Y,6B Unit 1,can_spell,二级505,正式本
+VFPS-7A-U2-031,7A,7A-U2,girl,n.,女孩,,Y,3A Plays,seen_not_spelling,二级505,正式本
+VFPS-7A-U2-032,7A,7A-U2,but,conj.,但是,,Y,3A Unit 5,can_spell,二级505,正式本
+VFPS-7A-U2-033,7A,7A-U2,any,adj. & pron.,任何（的）；任一（的）,,Y,4A Unit 3,can_spell,二级505,正式本
+VFPS-7A-U2-034,7A,7A-U2,here,adv.,在这里,,Y,3A Unit 1,can_spell,二级505,正式本
+VFPS-7A-U2-035,7A,7A-U2,photo,n.,照片,(= photograph /ˈfəʊtəɡrɑːf/) (pl. photos),Y,3A Unit 5,can_spell,二级505,正式本
+VFPS-7A-U2-036,7A,7A-U2,pink,adj. & n.,粉红色（的）,,Y,3A Unit 3,can_spell,二级505,正式本
+VFPS-7A-U2-037,7A,7A-U2,always,adv.,总是,,Y,5A Unit 1,can_spell,二级505,正式本
+VFPS-7A-U2-038,7A,7A-U2,night,n.,夜晚,,Y,4B Unit 1,can_spell,二级505,正式本
+VFPS-7A-U2-039,7A,7A-U2,think,v.,思考,,Y,3A Unit 6,can_spell,二级505,正式本
+VFPS-7A-U2-040,7A,7A-U2,all,pron. & adj.,所有（的）；全部（的）,,Y,3A Unit 4,can_spell,二级505,正式本
+VFPS-7A-U2-041,7A,7A-U2,listen,v.,听,,Y,3A Welcome,can_spell,二级505,正式本
+VFPS-7A-U2-042,7A,7A-U2,football,n.,足球；足球运动,,Y,3B Unit 6,can_spell,二级505,正式本
+VFPS-7A-U2-043,7A,7A-U2,happy,adj.,快乐的,,Y,3A Unit 1,can_spell,二级505,正式本
+VFPS-7A-U2-044,7A,7A-U2,eye,n.,眼睛,,Y,3B Unit 2,can_spell,二级505,正式本
+VFPS-7A-U2-045,7A,7A-U2,clever,adj.,聪明的,,Y,4B Unit 6,can_spell,二级505,正式本
+VFPS-7A-U2-046,7A,7A-U2,next,adj. / adv. & n.,"adj. , adv. & n. 下一个（的）",,Y,4B Unit 2,can_spell,二级505,正式本
+VFPS-7A-U2-047,7A,7A-U2,him,pron.,（ he 的宾格）他,,Y,3B Unit 1,can_spell,二级505,正式本
+VFPS-7A-U2-048,7A,7A-U2,help,v. & n.,帮助,,Y,3A Unit 1,can_spell,二级505,正式本
+VFPS-7A-U3-001,7A,7A-U3,front,n.,前面,,Y,3B Plays,seen_not_spelling,二级505,正式本
+VFPS-7A-U3-002,7A,7A-U3,art,n.,艺术；美术,,Y,3B Unit 6,can_spell,二级505,正式本
+VFPS-7A-U3-003,7A,7A-U3,middle,n. / adj.,n. 中间 adj. 中间的,,Y,6A Unit 4,can_spell,二级505,正式本
+VFPS-7A-U3-004,7A,7A-U3,between,prep.,在......之间,,Y,5A Unit 3,seen_not_spelling,二级505,正式本
+VFPS-7A-U3-005,7A,7A-U3,library,n.,图书馆,,Y,4A Unit 6,can_spell,二级505,正式本
+VFPS-7A-U3-006,7A,7A-U3,blackboard,n.,黑板,,Y,6A Unit 5,can_spell,二级505,正式本
+VFPS-7A-U3-007,7A,7A-U3,up,adv.,向上,,N,,,二级505,正式本
+VFPS-7A-U3-008,7A,7A-U3,back,n. / adj. / adv.,n. 后面；背部 adj. 后面的；背后的 adv. 回来；回原处,,Y,3A Unit 2,can_spell,二级505,正式本
+VFPS-7A-U3-009,7A,7A-U3,clock,n.,时钟；钟,,Y,3B Unit 5,can_spell,二级505,正式本
+VFPS-7A-U3-010,7A,7A-U3,map,n.,地图,,Y,4A Unit 6,seen_not_spelling,二级505,正式本
+VFPS-7A-U3-011,7A,7A-U3,computer,n.,电脑,,Y,3B Unit 6,can_spell,二级505,正式本
+VFPS-7A-U3-012,7A,7A-U3,window,n.,窗户,,Y,6A Unit 4,can_spell,二级505,正式本
+VFPS-7A-U3-013,7A,7A-U3,science,n.,科学,,Y,3B Unit 6,can_spell,二级505,正式本
+VFPS-7A-U3-014,7A,7A-U3,picture,n.,照片；图画,,Y,3A Unit 3,can_spell,二级505,正式本
+VFPS-7A-U3-015,7A,7A-U3,famous,adj.,著名的,,Y,6A Unit 3,can_spell,二级505,正式本
+VFPS-7A-U3-016,7A,7A-U3,table,n.,桌子,,Y,3A Unit 6,can_spell,二级505,正式本
+VFPS-7A-U3-017,7A,7A-U3,today,adv. / n.,adv. 在今天 n. 今天,,Y,3A Unit 3,can_spell,二级505,正式本
+VFPS-7A-U3-018,7A,7A-U3,email,n. / v.,n. 电子邮件 v. （给某人）发电子邮件,,Y,6B Unit 6,can_spell,二级505,正式本
+VFPS-7A-U3-019,7A,7A-U3,answer,v. / n.,v. 回答；答复 n. 答案,,Y,3B Unit 2,can_spell,二级505,正式本
+VFPS-7A-U3-020,7A,7A-U3,question,n.,问题,,Y,3B Unit 4,can_spell,二级505,正式本
+VFPS-7A-U3-021,7A,7A-U3,exercise,n. & v.,运动；锻炼；练习,,Y,5A Unit 4,can_spell,二级505,正式本
+VFPS-7A-U3-022,7A,7A-U3,way,n.,方式；道路,,Y,4A Unit 5,can_spell,二级505,正式本
+VFPS-7A-U3-023,7A,7A-U3,clean,adj. / v.,adj. 干净的 v. 使......干净；打扫,,Y,4A Unit 2,can_spell,二级505,正式本
+VFPS-7A-U3-024,7A,7A-U3,best,adj. / adv.,adj. 最好的 adv. 最,,Y,3B Unit 2,can_spell,二级505,正式本
+VFPS-7A-U3-025,7A,7A-U3,because,conj.,因为,,Y,4A Unit 1,can_spell,二级505,正式本
+VFPS-7A-U3-026,7A,7A-U3,why,adv.,为什么,,Y,3B Unit 3,can_spell,二级505,正式本
+VFPS-7A-U3-027,7A,7A-U3,dear,adj.,亲爱的,,Y,3A Unit 1,can_spell,二级505,正式本
+VFPS-7A-U3-028,7A,7A-U3,tell,v.,告诉,,Y,3B Unit 5,can_spell,二级505,正式本
+VFPS-7A-U3-029,7A,7A-U3,interesting,adj.,有趣的,,Y,3B Unit 4,can_spell,二级505,正式本
+VFPS-7A-U4-001,7A,7A-U4,subject,n.,学科；科目,,Y,3B Unit 6,can_spell,二级505,正式本
+VFPS-7A-U4-002,7A,7A-U4,learn,v.,学习；得知,,Y,3B Unit 4,can_spell,二级505,正式本
+VFPS-7A-U4-003,7A,7A-U4,maths,n.,数学,"(= mathematics /ˌmæθəˈmætɪks/,math /mæθ/)",Y,3B Unit 6,can_spell,二级505,正式本
+VFPS-7A-U4-004,7A,7A-U4,PE,n.,体育,(= physical /ˈfɪzɪkl/ education /ˌedʒuˈkeɪʃn/),Y,5A Plays,seen_not_spelling,二级505,正式本
+VFPS-7A-U4-005,7A,7A-U4,hard,adj. / adv.,adj. 困难的 adv. 努力地,,Y,4A Unit 1,can_spell,二级505,正式本
+VFPS-7A-U4-006,7A,7A-U4,difficult,adj.,困难的,,N,,,二级505,正式本
+VFPS-7A-U4-007,7A,7A-U4,sure,adv.,当然；一定,,Y,3B Unit 6,can_spell,二级505,正式本
+VFPS-7A-U4-008,7A,7A-U4,easy,adj.,容易的,,Y,4A Unit 2,can_spell,二级505,正式本
+VFPS-7A-U4-009,7A,7A-U4,use,v. / n.,v. 使用；利用 n. 使用；用途,/juːs/,Y,4B Unit 1,can_spell,二级505,正式本
+VFPS-7A-U4-010,7A,7A-U4,give,v.,给；送给；供给,,Y,4A Unit 1,can_spell,二级505,正式本
+VFPS-7A-U4-011,7A,7A-U4,idea,n.,想法；主意,,Y,3B Unit 6,can_spell,二级505,正式本
+VFPS-7A-U4-012,7A,7A-U4,draw,v.,画画,,Y,3B Unit 1,can_spell,二级505,正式本
+VFPS-7A-U4-013,7A,7A-U4,travel,v. & n.,旅行；游历,,Y,4A Unit 5,can_spell,二级505,正式本
+VFPS-7A-U4-014,7A,7A-U4,walk,v. & n.,行走；步行,,Y,3B Unit 5,seen_not_spelling,二级505,正式本
+VFPS-7A-U4-015,7A,7A-U4,afternoon,n.,下午,,Y,3B Unit 3,can_spell,二级505,正式本
+VFPS-7A-U4-016,7A,7A-U4,then,adv.,那时；然后；那么,,Y,3B Unit 3,can_spell,二级505,正式本
+VFPS-7A-U4-017,7A,7A-U4,Miss,,（对未婚女子的礼貌称呼）小姐；女士,,Y,3A Unit 2,seen_not_spelling,二级505,正式本
+VFPS-7A-U4-018,7A,7A-U4,work,v. & n.,工作,,Y,3B Unit 2,can_spell,二级505,正式本
+VFPS-7A-U4-019,7A,7A-U4,sometimes,adv.,有时,,Y,4A Unit 2,can_spell,二级505,正式本
+VFPS-7A-U4-020,7A,7A-U4,feel,v.,感觉；觉得,,Y,4A Unit 2,can_spell,二级505,正式本
+VFPS-7A-U4-021,7A,7A-U4,busy,adj.,忙碌的；无暇的,,Y,3B Unit 6,can_spell,二级505,正式本
+VFPS-7A-U4-022,7A,7A-U4,study,v. & n.,学习；研究,,Y,3B Unit 4,can_spell,二级505,正式本
+VFPS-7A-U4-023,7A,7A-U4,song,n.,歌曲,,Y,3A Unit 1,can_spell,二级505,正式本
+VFPS-7A-U4-024,7A,7A-U4,out,adv. & prep.,（从......里）出来；出去,,Y,3B Unit 1,can_spell,二级505,正式本
+VFPS-7A-U5-001,7A,7A-U5,sing,v.,唱歌,,Y,3A Unit 1,can_spell,二级505,正式本
+VFPS-7A-U5-002,7A,7A-U5,right,interj. / adj. / n. / adv.,interj. 对吗 adj. 正确的；适当的 n. 右边 adv. 向右边,,Y,3A Unit 3,can_spell,二级505,正式本
+VFPS-7A-U5-003,7A,7A-U5,swim,v. & n.,游泳,,Y,3B Unit 4,can_spell,二级505,正式本
+VFPS-7A-U5-004,7A,7A-U5,run,v. & n.,跑；跑步,,Y,3A Unit 6,can_spell,二级505,正式本
+VFPS-7A-U5-005,7A,7A-U5,fast,adv. / adj.,adv. 快地 adj. 快的,,Y,3B Unit 1,can_spell,二级505,正式本
+VFPS-7A-U5-006,7A,7A-U5,dance,v. & n.,跳舞,,Y,3B Unit 1,can_spell,二级505,正式本
+VFPS-7A-U5-007,7A,7A-U5,fish,n. / v.,n. 鱼；鱼肉 v. 钓鱼,,Y,3B Unit 3,can_spell,二级505,正式本
+VFPS-7A-U5-008,7A,7A-U5,fly,v.,飞,,Y,4A Unit 4,can_spell,二级505,正式本
+VFPS-7A-U5-009,7A,7A-U5,watch,v. / n.,v. 注视；观看 n. 表；手表,,Y,3B Unit 4,can_spell,二级505,正式本
+VFPS-7A-U5-010,7A,7A-U5,cake,n.,蛋糕,,Y,3B Unit 3,can_spell,二级505,正式本
+VFPS-7A-U5-011,7A,7A-U5,cook,v. / n.,v. 做饭 n. 厨师,,Y,4B Unit 1,can_spell,二级505,正式本
+VFPS-7A-U5-012,7A,7A-U5,story,n.,故事,,Y,3A Unit 5,can_spell,二级505,正式本
+VFPS-7A-U5-013,7A,7A-U5,noodle,n.,面条,(usually pl.),N,,,二级505,正式本
+VFPS-7A-U5-014,7A,7A-U5,open,v. / adj.,v. 打开 adj. 开放的；敞开的,,Y,3A Welcome,can_spell,二级505,正式本
+VFPS-7A-U5-015,7A,7A-U5,bird,n.,鸟,,Y,3A Unit 4,can_spell,二级505,正式本
+VFPS-7A-U5-016,7A,7A-U5,take,v.,拍照；拿；取；买下,,N,,,二级505,正式本
+VFPS-7A-U5-017,7A,7A-U5,visit,v. & n.,参观；拜访,,Y,3B Unit 6,can_spell,二级505,正式本
+VFPS-7A-U5-018,7A,7A-U5,park,n.,公园,,Y,3B Unit 6,can_spell,二级505,正式本
+VFPS-7A-U5-019,7A,7A-U5,when,adv.,什么时候,,Y,3B Unit 4,can_spell,二级505,正式本
+VFPS-7A-U5-020,7A,7A-U5,write,v.,写,,Y,3A Welcome,can_spell,二级505,正式本
+VFPS-7A-U5-021,7A,7A-U5,share,v.,分享；合用；分担,,Y,3A Unit 6,can_spell,二级505,正式本
+VFPS-7A-U6-001,7A,7A-U6,o'clock,adv.,（表示整点）......点钟,,Y,3B Unit 5,can_spell,二级505,正式本
+VFPS-7A-U6-002,7A,7A-U6,half,n. / pron.,n. 一半；半 pron. 半数,,Y,3B Unit 5,can_spell,二级505,正式本
+VFPS-7A-U6-003,7A,7A-U6,dress,v. / n.,v. 穿衣服 n. 连衣裙,,Y,4B Unit 6,can_spell,二级505,正式本
+VFPS-7A-U6-004,7A,7A-U6,breakfast,n.,早餐,,Y,3B Unit 3,can_spell,二级505,正式本
+VFPS-7A-U6-005,7A,7A-U6,before,prep. & conj. / adv.,prep. & conj. 在......以前 adv. 以前,,Y,5A Unit 4,can_spell,二级505,正式本
+VFPS-7A-U6-006,7A,7A-U6,begin,v.,开始,,N,,,二级505,正式本
+VFPS-7A-U6-007,7A,7A-U6,dinner,n.,正餐；主餐,,Y,3B Unit 5,can_spell,二级505,正式本
+VFPS-7A-U6-008,7A,7A-U6,early,adj. / adv.,adj. 早的；早期的 adv. 提前；在早期,,Y,3B Unit 3,can_spell,二级505,正式本
+VFPS-7A-U6-009,7A,7A-U6,ask,v.,询问；请求,,Y,3B Unit 2,can_spell,二级505,正式本
+VFPS-7A-U6-010,7A,7A-U6,lunch,n.,午餐,,Y,3B Unit 3,can_spell,二级505,正式本
+VFPS-7A-U6-011,7A,7A-U6,film,n.,电影,,Y,5B Unit 1,can_spell,二级505,正式本
+VFPS-7A-U6-012,7A,7A-U6,minute,n.,分；分钟,,Y,4A Unit 5,can_spell,二级505,正式本
+VFPS-7A-U6-013,7A,7A-U6,lesson,n.,课；一节课,,Y,3B Unit 6,can_spell,二级505,正式本
+VFPS-7A-U6-014,7A,7A-U6,ice,n.,冰；冰块,,Y,3B Unit 4,can_spell,二级505,正式本
+VFPS-7A-U6-015,7A,7A-U6,hour,n.,小时,,Y,4B Unit 5,can_spell,二级505,正式本
+VFPS-7A-U7-001,7A,7A-U7,birthday,n.,生日,,Y,4A Unit 4,can_spell,二级505,正式本
+VFPS-7A-U7-002,7A,7A-U7,month,n.,月份,,Y,4A Unit 1,can_spell,二级505,正式本
+VFPS-7A-U7-003,7A,7A-U7,gift,n.,礼物,,Y,4B Unit 2,can_spell,二级505,正式本
+VFPS-7A-U7-004,7A,7A-U7,party,n.,聚会,,Y,4B Unit 6,can_spell,二级505,正式本
+VFPS-7A-U7-005,7A,7A-U7,buy,v.,买,,Y,5A Unit 4,can_spell,二级505,正式本
+VFPS-7A-U7-006,7A,7A-U7,shop,n. / v.,n. 商店 v. 逛商店；在商店购物,,Y,5A Unit 2,can_spell,二级505,正式本
+VFPS-7A-U7-007,7A,7A-U7,woman,n.,女人,(pl. women /ˈwɪmɪn/),Y,4A Unit 6,can_spell,二级505,正式本
+VFPS-7A-U7-008,7A,7A-U7,candle,n.,蜡烛,,Y,5A Unit 6,can_spell,二级505,正式本
+VFPS-7A-U7-009,7A,7A-U7,will,modal v.,将要；会,,Y,4B Unit 4,can_spell,二级505,正式本
+VFPS-7A-U7-010,7A,7A-U7,egg,n.,蛋,,Y,3A Unit 4,can_spell,二级505,正式本
+VFPS-7A-U7-011,7A,7A-U7,juice,n.,果汁,,Y,3B Unit 3,can_spell,二级505,正式本
+VFPS-7A-U7-012,7A,7A-U7,milk,n.,牛奶,,Y,3B Unit 3,can_spell,二级505,正式本
+VFPS-7A-U7-013,7A,7A-U7,candy,n.,糖果,,Y,5A Unit 1,can_spell,二级505,正式本
+VFPS-7A-U7-014,7A,7A-U7,drink,n. / v.,n. 饮品 v. 喝,,Y,5A Unit 4,can_spell,二级505,正式本
+VFPS-7A-U7-015,7A,7A-U7,card,n.,厚纸片；卡片,,Y,3B Unit 6,can_spell,二级505,正式本
+VFPS-7A-U7-016,7A,7A-U7,doll,n.,玩偶；玩具娃娃,,Y, ,unseen,二级505,正式本
+VFPS-7A-U7-017,7A,7A-U7,Mrs,,（对已婚妇女的礼貌称呼）夫人；太太,,Y,5B Plays,seen_not_spelling,二级505,正式本
+VFPS-7A-U7-018,7A,7A-U7,eat,v.,吃,,Y,3B Unit 2,can_spell,二级505,正式本
+VFPS-7A-U7-019,7A,7A-U7,wish,v. / n.,v. 希望；祝愿 n. 愿望,,Y,4A Unit 6,can_spell,二级505,正式本
+VFPS-7A-U7-020,7A,7A-U7,nurse,n.,护士,,Y,4B Unit 1,can_spell,二级505,正式本
+VFPS-7A-U7-021,7A,7A-U7,hear,v.,听到,,Y,3B Unit 2,can_spell,二级505,正式本
+VFPS-7A-U7-022,7A,7A-U7,door,n.,门,,Y,3A Unit 6,can_spell,二级505,正式本
+VFPS-7B-U1-001,7B,7B-U1,lion,n.,狮子,,Y,3B Unit 1,can_spell,二级505,正式本
+VFPS-7B-U1-002,7B,7B-U1,tiger,n.,老虎,,Y,3B Unit 1,can_spell,二级505,正式本
+VFPS-7B-U1-003,7B,7B-U1,monkey,n.,猴子,,Y,3B Unit 1,can_spell,二级505,正式本
+VFPS-7B-U1-004,7B,7B-U1,should,modal v.,应该；应当,,Y,4B Unit 2,can_spell,二级505,正式本
+VFPS-7B-U1-005,7B,7B-U1,cool,adj.,妙极的；酷的,,Y,3B Unit 2,can_spell,二级505,正式本
+VFPS-7B-U1-006,7B,7B-U1,lovely,adj.,优美的；迷人的,,Y,4B Unit 5,can_spell,二级505,正式本
+VFPS-7B-U1-007,7B,7B-U1,cold,adj.,寒冷的,,Y,4A Unit 3,can_spell,二级505,正式本
+VFPS-7B-U1-008,7B,7B-U1,stand,v.,站立,,Y,3A Welcome,can_spell,二级505,正式本
+VFPS-7B-U1-009,7B,7B-U1,close,adv. / adj.,adv. 紧挨着；靠近 adj. 亲密的；接近的,,Y,3A Welcome,can_spell,二级505,正式本
+VFPS-7B-U1-010,7B,7B-U1,warm,adj.,温暖的；暖和的,,Y,4A Unit 2,can_spell,二级505,正式本
+VFPS-7B-U1-011,7B,7B-U1,sea,n.,海；海洋,,Y,4A Unit 4,can_spell,二级505,正式本
+VFPS-7B-U1-012,7B,7B-U1,look,n.,看；瞧；相貌；容貌,(pl. looks/lʊks/),Y,3A Unit 2,can_spell,二级505,正式本
+VFPS-7B-U1-013,7B,7B-U1,mouse,n.,老鼠,(pl. mice/maɪs/),Y,3A Plays,seen_not_spelling,二级505,正式本
+VFPS-7B-U1-014,7B,7B-U1,bear,n. / v.,n. 熊 v. 承受；容忍,,Y,3B Unit 1,can_spell,二级505,正式本
+VFPS-7B-U1-015,7B,7B-U1,tail,n.,尾巴,,Y,6B Unit 3,can_spell,二级505,正式本
+VFPS-7B-U1-016,7B,7B-U1,elephant,n.,象,,Y,3B Unit 1,can_spell,二级505,正式本
+VFPS-7B-U1-017,7B,7B-U1,strong,adj.,强壮的；强健的,,Y,3B Unit 1,can_spell,二级505,正式本
+VFPS-7B-U1-018,7B,7B-U1,ear,n.,耳朵,,Y,3B Unit 2,can_spell,二级505,正式本
+VFPS-7B-U1-019,7B,7B-U1,heavy,adj.,重的；沉的,,Y,5A Unit 1,can_spell,二级505,正式本
+VFPS-7B-U1-020,7B,7B-U1,water,n.,水,,Y,4A Unit 2,can_spell,二级505,正式本
+VFPS-7B-U1-021,7B,7B-U1,cut,v.,砍；切,,Y,4A Unit 2,can_spell,二级505,正式本
+VFPS-7B-U1-022,7B,7B-U1,safe,adj.,安全的,,Y,4B Unit 1,can_spell,二级505,正式本
+VFPS-7B-U2-001,7B,7B-U2,late,adj.,迟到的；晚的,,Y,5A Unit 4,can_spell,二级505,正式本
+VFPS-7B-U2-002,7B,7B-U2,phone,n.,电话,,Y,6A Unit 4,can_spell,二级505,正式本
+VFPS-7B-U2-003,7B,7B-U2,hand,n.,手,,Y,3B Unit 2,can_spell,二级505,正式本
+VFPS-7B-U2-004,7B,7B-U2,must,modal v.,必须,,Y,3A Plays,seen_not_spelling,二级505,正式本
+VFPS-7B-U2-005,7B,7B-U2,pen,n.,钢笔,,Y,3A Unit 2,can_spell,二级505,正式本
+VFPS-7B-U2-006,7B,7B-U2,fruit,n.,水果,,Y,3B Unit 3,can_spell,二级505,正式本
+VFPS-7B-U2-007,7B,7B-U2,bring,v.,带来,,Y,3B Plays,seen_not_spelling,二级505,正式本
+VFPS-7B-U2-008,7B,7B-U2,turn,v. / n.,v. 转动；变为 n. 轮到的机会,,Y,4A Unit 3,can_spell,二级505,正式本
+VFPS-7B-U2-009,7B,7B-U2,off,adv.,离开；（切）断；（停）止,,Y,5A Unit 2,can_spell,二级505,正式本
+VFPS-7B-U2-010,7B,7B-U2,jump,v.,跳,,Y,4A Unit 1,can_spell,二级505,正式本
+VFPS-7B-U2-011,7B,7B-U2,bad,adj.,不好的；坏的,,Y,5A Unit 1,can_spell,二级505,正式本
+VFPS-7B-U2-012,7B,7B-U2,car,n.,小汽车,,Y,4A Unit 5,can_spell,二级505,正式本
+VFPS-7B-U2-013,7B,7B-U2,cinema,n.,电影院,,Y,4A Unit 6,can_spell,二级505,正式本
+VFPS-7B-U2-014,7B,7B-U2,hospital,n.,医院,,Y,4A Unit 6,can_spell,二级505,正式本
+VFPS-7B-U2-015,7B,7B-U2,hurry,v. & n.,匆忙,,Y,5A Unit 4,can_spell,二级505,正式本
+VFPS-7B-U2-016,7B,7B-U2,show,v. / n.,v. 表明；展示 n. 演出,,Y,3A Unit 4,can_spell,二级505,正式本
+VFPS-7B-U2-017,7B,7B-U2,world,n.,世界,,Y,3A Unit 3,can_spell,二级505,正式本
+VFPS-7B-U2-018,7B,7B-U2,clothes,n.,衣服,,Y,3A Unit 3,can_spell,二级505,正式本
+VFPS-7B-U2-019,7B,7B-U2,TV,n.,电视,(= television/ˈtelɪvɪʒn/),Y,4A Unit 3,seen_not_spelling,二级505,正式本
+VFPS-7B-U2-020,7B,7B-U2,never,adv.,从不,,Y,4A Unit 1,can_spell,二级505,正式本
+VFPS-7B-U3-001,7B,7B-U3,over,adv. / prep.,adv. 在另一边 prep. 在......上方；超过,,Y,5A Unit 2,can_spell,二级505,正式本
+VFPS-7B-U3-002,7B,7B-U3,near,prep. / adv. / adj.,prep. 接近；在......附近 adv. 在近处 adj. 近的,,Y,4A Unit 5,can_spell,二级505,正式本
+VFPS-7B-U3-003,7B,7B-U3,air,n.,空气,,Y,5B Unit 3,can_spell,二级505,正式本
+VFPS-7B-U3-004,7B,7B-U3,evening,n.,晚上,,Y,3B Unit 5,can_spell,二级505,正式本
+VFPS-7B-U3-005,7B,7B-U3,tired,adj.,累的；疲倦的,,Y,4A Unit 2,can_spell,二级505,正式本
+VFPS-7B-U3-006,7B,7B-U3,win,v.,获胜；赢,,Y,4B Unit 3,can_spell,二级505,正式本
+VFPS-7B-U3-007,7B,7B-U3,healthy,adj.,健康的,,Y,5A Unit 1,can_spell,二级505,正式本
+VFPS-7B-U3-008,7B,7B-U3,body,n.,身体,,Y,3B Unit 2,can_spell,二级505,正式本
+VFPS-7B-U3-009,7B,7B-U3,try,v. & n.,尝试；努力,,Y,4A Unit 1,can_spell,二级505,正式本
+VFPS-7B-U4-001,7B,7B-U4,tea,n.,茶；茶叶,,Y,3B Unit 3,can_spell,二级505,正式本
+VFPS-7B-U4-002,7B,7B-U4,bread,n.,面包,,Y,5A Unit 1,can_spell,二级505,正式本
+VFPS-7B-U4-003,7B,7B-U4,ice cream,n.,冰激凌,,Y,4A Unit 3,can_spell,二级505,正式本
+VFPS-7B-U4-004,7B,7B-U4,vegetable,n.,蔬菜,,Y,3B Unit 3,can_spell,二级505,正式本
+VFPS-7B-U4-005,7B,7B-U4,soup,n.,汤,,Y,5A Unit 1,can_spell,二级505,正式本
+VFPS-7B-U4-006,7B,7B-U4,rice,n.,米饭；大米,,Y,3B Unit 3,can_spell,二级505,正式本
+VFPS-7B-U4-007,7B,7B-U4,cup,n.,杯,,Y,5B Plays,seen_not_spelling,二级505,正式本
+VFPS-7B-U4-008,7B,7B-U4,banana,n.,香蕉,,Y,3B Unit 3,can_spell,二级505,正式本
+VFPS-7B-U4-009,7B,7B-U4,hungry,adj.,饥饿的,,Y,3A Unit 4,can_spell,二级505,正式本
+VFPS-7B-U4-010,7B,7B-U4,doctor,n.,医生,,Y,4B Unit 1,can_spell,二级505,正式本
+VFPS-7B-U4-011,7B,7B-U4,young,adj.,年轻的,,Y,6A Unit 3,can_spell,二级505,正式本
+VFPS-7B-U5-001,7B,7B-U5,wash,v.,洗；洗澡,,Y,4A Unit 2,can_spell,二级505,正式本
+VFPS-7B-U5-002,7B,7B-U5,free,adj.,空闲的；免费的,,Y,3B Unit 4,can_spell,二级505,正式本
+VFPS-7B-U5-003,7B,7B-U5,holiday,n.,假期,,Y,5B Unit 1,can_spell,二级505,正式本
+VFPS-7B-U5-004,7B,7B-U5,boat,n.,小船；小艇,,Y,5A Unit 6,seen_not_spelling,二级505,正式本
+VFPS-7B-U5-005,7B,7B-U5,supermarket,n.,超市,,Y,4A Unit 6,can_spell,二级505,正式本
+VFPS-7B-U5-006,7B,7B-U5,boy,n.,男孩,,Y,4B Unit 3,can_spell,二级505,正式本
+VFPS-7B-U5-007,7B,7B-U5,city,n.,城市,,Y,4A Unit 5,can_spell,二级505,正式本
+VFPS-7B-U5-008,7B,7B-U5,street,n.,街道,,Y,4B Unit 2,can_spell,二级505,正式本
+VFPS-7B-U5-009,7B,7B-U5,light,n. / adj.,n. 灯；光 adj. 轻的,,Y,4B Unit 1,can_spell,二级505,正式本
+VFPS-7B-U5-010,7B,7B-U5,move,v.,移动；搬动,,Y,3B Unit 1,can_spell,二级505,正式本
+VFPS-7B-U5-011,7B,7B-U5,river,n.,河,,Y,5B Unit 4,can_spell,二级505,正式本
+VFPS-7B-U5-012,7B,7B-U5,bag,n.,袋子,,Y,3A Unit 2,can_spell,二级505,正式本
+VFPS-7B-U5-013,7B,7B-U5,by,prep.,靠近；在......旁边,,Y,4A Unit 3,can_spell,二级505,正式本
+VFPS-7B-U5-014,7B,7B-U5,wonderful,adj.,精彩的；绝妙的,,Y,4A Unit 2,seen_not_spelling,二级505,正式本
+VFPS-7B-U5-015,7B,7B-U5,taxi,n.,出租车,,Y,4B Unit 1,can_spell,二级505,正式本
+VFPS-7B-U5-016,7B,7B-U5,sun,n.,太阳,,Y,3A Unit 6,can_spell,二级505,正式本
+VFPS-7B-U6-001,7B,7B-U6,rain,n. / v.,n. 雨 v. 下雨,,Y,4A Unit 3,can_spell,二级505,正式本
+VFPS-7B-U6-002,7B,7B-U6,weather,n.,天气；气象,,Y,4A Unit 3,can_spell,二级505,正式本
+VFPS-7B-U6-003,7B,7B-U6,cloudy,adj.,多云的；阴天的,,Y,4A Unit 3,can_spell,二级505,正式本
+VFPS-7B-U6-004,7B,7B-U6,windy,adj.,多风的；风大的,,Y,4A Unit 3,can_spell,二级505,正式本
+VFPS-7B-U6-005,7B,7B-U6,sunny,adj.,阳光充足的；开朗的,,Y,4A Unit 3,can_spell,二级505,正式本
+VFPS-7B-U6-006,7B,7B-U6,hometown,n.,家乡；故乡,,Y,4B Unit 5,can_spell,二级505,正式本
+VFPS-7B-U6-007,7B,7B-U6,sad,adj.,伤心的；难过的,,Y,4B Unit 2,can_spell,二级505,正式本
+VFPS-7B-U6-008,7B,7B-U6,beach,n.,海滩；海滨,,Y,4A Unit 4,can_spell,二级505,正式本
+VFPS-7B-U6-009,7B,7B-U6,snow,v. / n.,v. 下雪 n. 雪,,Y,4A Unit 3,can_spell,二级505,正式本
+VFPS-7B-U6-010,7B,7B-U6,winter,n.,冬季；冬天,,Y,4A Unit 4,can_spell,二级505,正式本
+VFPS-7B-U6-011,7B,7B-U6,summer,n.,夏季；夏天,,Y,4A Unit 4,can_spell,二级505,正式本
+VFPS-7B-U6-012,7B,7B-U6,sweater,n.,毛衣,,Y,4B Unit 6,can_spell,二级505,正式本
+VFPS-7B-U6-013,7B,7B-U6,kite,n.,风筝,,Y,3B Unit 4,can_spell,二级505,正式本
+VFPS-7B-U6-014,7B,7B-U6,spring,n.,春季；春天,,Y,4A Unit 4,can_spell,二级505,正式本
+VFPS-7B-U6-015,7B,7B-U6,season,n.,季节,,Y,4A Unit 4,can_spell,二级505,正式本
+VFPS-7B-U6-016,7B,7B-U6,umbrella,n.,伞,,Y,3A Unit 3,can_spell,二级505,正式本
+VFPS-7B-U6-017,7B,7B-U6,dirty,adj.,肮脏的,,Y,4A Unit 2,can_spell,二级505,正式本
+VFPS-7B-U6-018,7B,7B-U6,top,n. / adj.,n. 顶部；顶端 adj. 顶部的；顶端的,,Y,5A Unit 4,can_spell,二级505,正式本
+VFPS-7B-U6-019,7B,7B-U6,man,n.,男人,(pl. men/men/),Y,3B Unit 4,can_spell,二级505,正式本
+VFPS-7B-U6-020,7B,7B-U6,angry,adj.,愤怒的；生气的,,Y,4B Unit 2,can_spell,二级505,正式本
+VFPS-7B-U7-001,7B,7B-U7,wrong,adj.,错误的,,Y,4B Unit 6,can_spell,二级505,正式本
+VFPS-7B-U7-002,7B,7B-U7,bus,n.,公交车,,Y,4A Unit 5,can_spell,二级505,正式本
+VFPS-7B-U7-003,7B,7B-U7,astronaut,n.,宇航员,,Y,6B Unit 5,can_spell,二级505,正式本
+VFPS-7B-U7-004,7B,7B-U7,robot,n.,机器人,,Y,3B Unit 4,can_spell,二级505,正式本
+VFPS-7B-U7-005,7B,7B-U7,again,adv.,再一次；又一次,,Y,4A Unit 2,can_spell,二级505,正式本
+VFPS-7B-U7-006,7B,7B-U7,zoo,n.,动物园,,Y,3B Unit 1,can_spell,二级505,正式本
+VFPS-7B-U7-007,7B,7B-U7,yesterday,n.,昨天,,Y,5B Unit 2,can_spell,二级505,正式本
+VFPS-7B-U7-008,7B,7B-U7,space,n.,太空；空间,,Y,5A Unit 5,can_spell,二级505,正式本
+VFPS-7B-U7-009,7B,7B-U7,stop,v.,停下,,Y,3B Unit 2,can_spell,二级505,正式本
+VFPS-7B-U7-010,7B,7B-U7,farmer,n.,农场主；农民,,Y,4B Unit 1,can_spell,二级505,正式本
+VFPS-7B-U8-001,7B,7B-U8,catch,v.,捕捉；接住,(caught/kɔːt/),Y, ,unseen,二级505,正式本
+VFPS-7B-U8-002,7B,7B-U8,sell,v.,出售,(sold/səʊld/),Y,5A Unit 4,can_spell,二级505,正式本
+VFPS-7B-U8-003,7B,7B-U8,arm,n.,手臂；上肢,,Y,3B Unit 2,can_spell,二级505,正式本
+VFPS-7B-U8-004,7B,7B-U8,leg,n.,腿,,Y,3B Unit 2,can_spell,二级505,正式本
+VFPS-7B-U8-005,7B,7B-U8,cry,v.,大叫；哭,,Y,4A Plays,seen_not_spelling,二级505,正式本
+VFPS-7B-U8-006,7B,7B-U8,money,n.,钱；财富,,Y,4A Unit 1,can_spell,二级505,正式本
+VFPS-8A-U1-001,8A,8A-U1,game,n.,游戏；运动,,Y,3A Unit 6,can_spell,二级505,正式本
+VFPS-8A-U1-002,8A,8A-U1,excited,adj.,兴奋的；激动的,,Y,4B Unit 2,can_spell,二级505,正式本
+VFPS-8A-U1-003,8A,8A-U1,sleep,n. / v.,n. 睡觉；睡眠 v. 睡觉；入睡,(slept /slept/),Y,4B Unit 4,can_spell,二级505,正式本
+VFPS-8A-U1-004,8A,8A-U1,worry,n. & v.,担心；发愁,,Y,3A Unit 5,can_spell,二级505,正式本
+VFPS-8A-U1-005,8A,8A-U1,autumn,n.,秋天；秋季,,Y,4A Unit 4,can_spell,二级505,正式本
+VFPS-8A-U1-006,8A,8A-U1,train,n. / v.,n. 火车；列车 v. 训练；培训,,Y,4A Unit 5,can_spell,二级505,正式本
+VFPS-8A-U1-007,8A,8A-U1,beside,prep.,在......旁边；在......附近,,Y, ,unseen,二级505,正式本
+VFPS-8A-U2-001,8A,8A-U2,sweep,v.,扫；清扫,(swept /swept/),Y,4A Unit 2,can_spell,二级505,正式本
+VFPS-8A-U2-002,8A,8A-U2,floor,n.,地板,,Y,4A Unit 2,can_spell,二级505,正式本
+VFPS-8A-U2-003,8A,8A-U2,toilet,n.,厕所；抽水马桶,,Y,6B Unit 1,can_spell,二级505,正式本
+VFPS-8A-U2-004,8A,8A-U2,careful,adj.,小心；注意；细致的,,Y,4A Unit 6,can_spell,二级505,正式本
+VFPS-8A-U2-005,8A,8A-U2,tomorrow,n.,明天,,Y,4A Unit 6,can_spell,二级505,正式本
+VFPS-8A-U2-006,8A,8A-U2,face,n.,脸,,Y,3B Unit 2,can_spell,二级505,正式本
+VFPS-8A-U2-007,8A,8A-U2,kitchen,n.,厨房,,Y,3A Unit 6,can_spell,二级505,正式本
+VFPS-8A-U2-008,8A,8A-U2,word,n.,词；字,,Y,3B Unit 1,can_spell,二级505,正式本
+VFPS-8A-U3-001,8A,8A-U3,slow,adj.,慢的；迟钝的,,Y,5A Unit 1,can_spell,二级505,正式本
+VFPS-8A-U4-001,8A,8A-U4,fan,n.,扇子；电风扇,,Y,6A Unit 4,can_spell,二级505,正式本
+VFPS-8A-U4-002,8A,8A-U4,earth,n.,地球；世界,,Y,4B Unit 4,can_spell,二级505,正式本
+VFPS-8A-U4-003,8A,8A-U4,bee,n.,蜜蜂,,Y,4B Unit 1,can_spell,二级505,正式本
+VFPS-8A-U4-004,8A,8A-U4,far,adv. / adj.,adv. 远；（离......）有多远 adj. 较远的；远端的,,Y,4A Unit 1,can_spell,二级505,正式本
+VFPS-8A-U5-001,8A,8A-U5,meat,n.,肉,,Y,3B Unit 3,can_spell,二级505,正式本
+VFPS-8A-U5-002,8A,8A-U5,grape,n.,葡萄,,Y,3B Unit 3,can_spell,二级505,正式本
+VFPS-8A-U5-003,8A,8A-U5,thin,adj.,薄的；细的；瘦的,,Y,4B Unit 4,can_spell,二级505,正式本
+VFPS-8A-U6-001,8A,8A-U6,worker,n.,工人；工作者,,Y,4B Unit 1,can_spell,二级505,正式本
+VFPS-8A-U6-002,8A,8A-U6,fire,n. / v.,n. 火；火灾 v. 射击；开火,,Y,3B Plays,seen_not_spelling,二级505,正式本
+VFPS-8A-U8-001,8A,8A-U8,helpful,adj.,有用的；有益的,,Y,4A Unit 2,can_spell,二级505,正式本
+VFPS-8B-U1-001,8B,8B-U1,moon,n.,月亮,,Y,5A Unit 5,seen_not_spelling,二级505,正式本
+VFPS-8B-U2-001,8B,8B-U2,hurt,v. / adj.,"v. （ hurt, hurt ）（使）疼痛 adj. 受伤的",,Y,5A Plays,seen_not_spelling,二级505,正式本
+VFPS-8B-U2-002,8B,8B-U2,shirt,n.,衬衫,,Y,4B Unit 6,can_spell,二级505,正式本
+VFPS-8B-U2-003,8B,8B-U2,driver,n.,司机,,Y,4B Unit 1,can_spell,二级505,正式本
+VFPS-8B-U3-001,8B,8B-U3,letter,n.,信；字母,,Y,5A Unit 1,can_spell,二级505,正式本
+VFPS-8B-U3-002,8B,8B-U3,wake,v.,睡醒,"(woke /wəʊk/, woken/ˈwəʊkən/)",Y,6B Unit 1,can_spell,二级505,正式本
+VFPS-8B-U4-001,8B,8B-U4,its,pron.,它的；他的；她的,,Y,5B Unit 5,can_spell,二级505,正式本
+VFPS-8B-U4-002,8B,8B-U4,photograph,v. / n.,v. 拍照；照相 n. 照片；相片,,N,,,二级505,正式本
+VFPS-8B-U5-001,8B,8B-U5,chore,n.,日常事务；琐事,,Y,4A Unit 2,can_spell,二级505,正式本
+VFPS-8B-U5-002,8B,8B-U5,police,n.,警察部门；警方,,Y,4B Unit 1,can_spell,二级505,正式本
+VFPS-8B-U6-001,8B,8B-U6,plane,n.,飞机,,Y,4A Unit 5,can_spell,二级505,正式本
+VFPS-8B-U6-002,8B,8B-U6,shorts,n.,短裤,(pl.),Y,4B Unit 6,can_spell,二级505,正式本
+VFPS-8B-U6-003,8B,8B-U6,skirt,n.,短裙,,Y,4B Unit 6,can_spell,二级505,正式本
+VFPS-8B-U7-001,8B,8B-U7,ill,adj.,生病的,,Y,4A Unit 1,can_spell,二级505,正式本
+VFPS-8B-U7-002,8B,8B-U7,foot,n.,脚,(pl. feet /fiːt/),Y,3B Unit 2,can_spell,二级505,正式本
+VFPS-8B-U8-001,8B,8B-U8,toy,n.,玩具,,Y,3A Unit 6,can_spell,二级505,正式本
+VFPS-8B-U8-002,8B,8B-U8,kid,n. / v.,n. 小孩；儿童 v. 开玩笑；戏弄,,Y,3A Unit 2,can_spell,二级505,正式本
+VFPS-9A-U1-001,9A,9A-U1,hill,n.,山丘,,Y,5B Unit 2,can_spell,二级505,正式本
+VFPS-9A-U3-001,9A,9A-U3,internet,n.,互联网,,Y,6A Unit 4,seen_not_spelling,二级505,正式本
+VFPS-9A-U4-001,9A,9A-U4,mouth,n.,嘴,,Y,3B Unit 2,can_spell,二级505,正式本
+VFPS-9A-U4-002,9A,9A-U4,paper,n.,纸,,Y,4B Unit 4,can_spell,二级505,正式本
+VFPS-9A-U6-001,9A,9A-U6,star,n.,星；恒星,,Y,4A Unit 1,can_spell,二级505,正式本
+VFPS-9A-U6-002,9A,9A-U6,ship,n.,（大）船；舰,,Y,4A Unit 5,can_spell,二级505,正式本

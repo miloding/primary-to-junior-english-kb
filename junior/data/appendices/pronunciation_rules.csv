@@ -1,0 +1,203 @@
+﻿rule_id,book,appendix_part,category,grapheme,phoneme_ipa,condition,rule_zh,linked_units(目录语音板块),edition_status
+PR-7A-001,7A,一、26个字母的发音,letter_name,Aa,/eɪ/,,字母名称读音,7A-S1,正式本
+PR-7A-002,7A,一、26个字母的发音,letter_name,Bb,/biː/,,字母名称读音,7A-S1,正式本
+PR-7A-003,7A,一、26个字母的发音,letter_name,Cc,/siː/,,字母名称读音,7A-S1,正式本
+PR-7A-004,7A,一、26个字母的发音,letter_name,Dd,/diː/,,字母名称读音,7A-S1,正式本
+PR-7A-005,7A,一、26个字母的发音,letter_name,Ee,/iː/,,字母名称读音,7A-S1,正式本
+PR-7A-006,7A,一、26个字母的发音,letter_name,Ff,/ef/,,字母名称读音,7A-S1,正式本
+PR-7A-007,7A,一、26个字母的发音,letter_name,Gg,/dʒiː/,,字母名称读音,7A-S1,正式本
+PR-7A-008,7A,一、26个字母的发音,letter_name,Hh,/eɪtʃ/,,字母名称读音,7A-S1,正式本
+PR-7A-009,7A,一、26个字母的发音,letter_name,Ii,/aɪ/,,字母名称读音,7A-S1,正式本
+PR-7A-010,7A,一、26个字母的发音,letter_name,Jj,/dʒeɪ/,,字母名称读音,7A-S1,正式本
+PR-7A-011,7A,一、26个字母的发音,letter_name,Kk,/keɪ/,,字母名称读音,7A-S1,正式本
+PR-7A-012,7A,一、26个字母的发音,letter_name,Ll,/el/,,字母名称读音,7A-S1,正式本
+PR-7A-013,7A,一、26个字母的发音,letter_name,Mm,/em/,,字母名称读音,7A-S1,正式本
+PR-7A-014,7A,一、26个字母的发音,letter_name,Nn,/en/,,字母名称读音,7A-S1,正式本
+PR-7A-015,7A,一、26个字母的发音,letter_name,Oo,/əʊ/,,字母名称读音,7A-S1,正式本
+PR-7A-016,7A,一、26个字母的发音,letter_name,Pp,/piː/,,字母名称读音,7A-S1,正式本
+PR-7A-017,7A,一、26个字母的发音,letter_name,Qq,/kjuː/,,字母名称读音,7A-S1,正式本
+PR-7A-018,7A,一、26个字母的发音,letter_name,Rr,/ɑː(r)/,,字母名称读音,7A-S1,正式本
+PR-7A-019,7A,一、26个字母的发音,letter_name,Ss,/es/,,字母名称读音,7A-S1,正式本
+PR-7A-020,7A,一、26个字母的发音,letter_name,Tt,/tiː/,,字母名称读音,7A-S1,正式本
+PR-7A-021,7A,一、26个字母的发音,letter_name,Uu,/juː/,,字母名称读音,7A-S1,正式本
+PR-7A-022,7A,一、26个字母的发音,letter_name,Vv,/viː/,,字母名称读音,7A-S1,正式本
+PR-7A-023,7A,一、26个字母的发音,letter_name,Ww,/ˈdʌbljuː/,,字母名称读音,7A-S1,正式本
+PR-7A-024,7A,一、26个字母的发音,letter_name,Xx,/eks/,,字母名称读音,7A-S1,正式本
+PR-7A-025,7A,一、26个字母的发音,letter_name,Yy,/waɪ/,,字母名称读音,7A-S1,正式本
+PR-7A-026,7A,一、26个字母的发音,letter_name,Zz,/zed/ (/ziː/),,字母名称读音,7A-S1,正式本
+PR-7A-027,7A,二、音素 1.元音,phoneme_vowel_monophthong,,/iː/,单元音,英语 44 个音素：元音 20 个（单元音 12）,7A-U1,正式本
+PR-7A-028,7A,二、音素 1.元音,phoneme_vowel_monophthong,,/ɪ/,单元音,英语 44 个音素：元音 20 个（单元音 12）,7A-U1,正式本
+PR-7A-029,7A,二、音素 1.元音,phoneme_vowel_monophthong,,/e/,单元音,英语 44 个音素：元音 20 个（单元音 12）,7A-U1,正式本
+PR-7A-030,7A,二、音素 1.元音,phoneme_vowel_monophthong,,/æ/,单元音,英语 44 个音素：元音 20 个（单元音 12）,7A-U1,正式本
+PR-7A-031,7A,二、音素 1.元音,phoneme_vowel_monophthong,,/ɜː/,单元音,英语 44 个音素：元音 20 个（单元音 12）,7A-U2,正式本
+PR-7A-032,7A,二、音素 1.元音,phoneme_vowel_monophthong,,/ə/,单元音,英语 44 个音素：元音 20 个（单元音 12）,7A-U2,正式本
+PR-7A-033,7A,二、音素 1.元音,phoneme_vowel_monophthong,,/ɑː/,单元音,英语 44 个音素：元音 20 个（单元音 12）,7A-U2,正式本
+PR-7A-034,7A,二、音素 1.元音,phoneme_vowel_monophthong,,/ʌ/,单元音,英语 44 个音素：元音 20 个（单元音 12）,7A-U2,正式本
+PR-7A-035,7A,二、音素 1.元音,phoneme_vowel_monophthong,,/ɔː/,单元音,英语 44 个音素：元音 20 个（单元音 12）,7A-U3,正式本
+PR-7A-036,7A,二、音素 1.元音,phoneme_vowel_monophthong,,/ɒ/,单元音,英语 44 个音素：元音 20 个（单元音 12）,7A-U3,正式本
+PR-7A-037,7A,二、音素 1.元音,phoneme_vowel_monophthong,,/uː/,单元音,英语 44 个音素：元音 20 个（单元音 12）,7A-U3,正式本
+PR-7A-038,7A,二、音素 1.元音,phoneme_vowel_monophthong,,/ʊ/,单元音,英语 44 个音素：元音 20 个（单元音 12）,7A-U3,正式本
+PR-7A-039,7A,二、音素 1.元音,phoneme_vowel_diphthong,,/eɪ/,双元音,英语 44 个音素：元音 20 个（双元音 8）,7A-U4,正式本
+PR-7A-040,7A,二、音素 1.元音,phoneme_vowel_diphthong,,/aɪ/,双元音,英语 44 个音素：元音 20 个（双元音 8）,7A-U4,正式本
+PR-7A-041,7A,二、音素 1.元音,phoneme_vowel_diphthong,,/ɔɪ/,双元音,英语 44 个音素：元音 20 个（双元音 8）,7A-U4,正式本
+PR-7A-042,7A,二、音素 1.元音,phoneme_vowel_diphthong,,/əʊ/,双元音,英语 44 个音素：元音 20 个（双元音 8）,7A-U4,正式本
+PR-7A-043,7A,二、音素 1.元音,phoneme_vowel_diphthong,,/aʊ/,双元音,英语 44 个音素：元音 20 个（双元音 8）,7A-U4,正式本
+PR-7A-044,7A,二、音素 1.元音,phoneme_vowel_diphthong,,/ɪə/,双元音,英语 44 个音素：元音 20 个（双元音 8）,7A-U4,正式本
+PR-7A-045,7A,二、音素 1.元音,phoneme_vowel_diphthong,,/eə/,双元音,英语 44 个音素：元音 20 个（双元音 8）,7A-U4,正式本
+PR-7A-046,7A,二、音素 1.元音,phoneme_vowel_diphthong,,/ʊə/,双元音,英语 44 个音素：元音 20 个（双元音 8）,7A-U4,正式本
+PR-7A-047,7A,二、音素 1.元音,phoneme_note,,/i/ /u/,非重读音节,/i/ 是 /ɪ/ 的音位变体，/u/ 是 /ʊ/ 的音位变体，二者为弱读音，出现在非重读音节中,,正式本
+PR-7A-048,7A,二、音素 2.辅音,phoneme_consonant_voiceless,,/p/,清音,辅音 24 个：清音 9,7A-U5,正式本
+PR-7A-049,7A,二、音素 2.辅音,phoneme_consonant_voiceless,,/t/,清音,辅音 24 个：清音 9,7A-U5,正式本
+PR-7A-050,7A,二、音素 2.辅音,phoneme_consonant_voiceless,,/k/,清音,辅音 24 个：清音 9,7A-U5,正式本
+PR-7A-051,7A,二、音素 2.辅音,phoneme_consonant_voiceless,,/f/,清音,辅音 24 个：清音 9,7A-U5,正式本
+PR-7A-052,7A,二、音素 2.辅音,phoneme_consonant_voiceless,,/θ/,清音,辅音 24 个：清音 9,7A-U6,正式本
+PR-7A-053,7A,二、音素 2.辅音,phoneme_consonant_voiceless,,/s/,清音,辅音 24 个：清音 9,7A-U6,正式本
+PR-7A-054,7A,二、音素 2.辅音,phoneme_consonant_voiceless,,/ʃ/,清音,辅音 24 个：清音 9,7A-U6,正式本
+PR-7A-055,7A,二、音素 2.辅音,phoneme_consonant_voiceless,,/tʃ/,清音,辅音 24 个：清音 9,7A-U6,正式本
+PR-7A-056,7A,二、音素 2.辅音,phoneme_consonant_voiceless,,/h/,清音,辅音 24 个：清音 9,7A-U7,正式本
+PR-7A-057,7A,二、音素 2.辅音,phoneme_consonant_voiced,,/b/,浊音,辅音 24 个：浊音 15,7A-U5,正式本
+PR-7A-058,7A,二、音素 2.辅音,phoneme_consonant_voiced,,/d/,浊音,辅音 24 个：浊音 15,7A-U5,正式本
+PR-7A-059,7A,二、音素 2.辅音,phoneme_consonant_voiced,,/ɡ/,浊音,辅音 24 个：浊音 15,7A-U5,正式本
+PR-7A-060,7A,二、音素 2.辅音,phoneme_consonant_voiced,,/v/,浊音,辅音 24 个：浊音 15,7A-U5,正式本
+PR-7A-061,7A,二、音素 2.辅音,phoneme_consonant_voiced,,/ð/,浊音,辅音 24 个：浊音 15,7A-U6,正式本
+PR-7A-062,7A,二、音素 2.辅音,phoneme_consonant_voiced,,/z/,浊音,辅音 24 个：浊音 15,7A-U6,正式本
+PR-7A-063,7A,二、音素 2.辅音,phoneme_consonant_voiced,,/ʒ/,浊音,辅音 24 个：浊音 15,7A-U6,正式本
+PR-7A-064,7A,二、音素 2.辅音,phoneme_consonant_voiced,,/dʒ/,浊音,辅音 24 个：浊音 15,7A-U6,正式本
+PR-7A-065,7A,二、音素 2.辅音,phoneme_consonant_voiced,,/m/,浊音,辅音 24 个：浊音 15,7A-U7,正式本
+PR-7A-066,7A,二、音素 2.辅音,phoneme_consonant_voiced,,/n/,浊音,辅音 24 个：浊音 15,7A-U7,正式本
+PR-7A-067,7A,二、音素 2.辅音,phoneme_consonant_voiced,,/ŋ/,浊音,辅音 24 个：浊音 15,7A-U7,正式本
+PR-7A-068,7A,二、音素 2.辅音,phoneme_consonant_voiced,,/l/,浊音,辅音 24 个：浊音 15,7A-U7,正式本
+PR-7A-069,7A,二、音素 2.辅音,phoneme_consonant_voiced,,/r/,浊音,辅音 24 个：浊音 15,7A-U7,正式本
+PR-7A-070,7A,二、音素 2.辅音,phoneme_consonant_voiced,,/w/,浊音,辅音 24 个：浊音 15,7A-U7,正式本
+PR-7A-071,7A,二、音素 2.辅音,phoneme_consonant_voiced,,/j/,浊音,辅音 24 个：浊音 15,7A-U7,正式本
+PR-7A-072,7A,三、朗读基本知识 1.单词重音 Word Stress,word_stress,,ˈ / ˌ,(1),双音节词重音一般在第一个音节,7A-U2 | 7A-U3,正式本
+PR-7A-073,7A,三、朗读基本知识 1.单词重音 Word Stress,word_stress,,ˈ / ˌ,(2),少数双音节词重音在第二个音节,7A-U2 | 7A-U3,正式本
+PR-7A-074,7A,三、朗读基本知识 1.单词重音 Word Stress,word_stress,,ˈ / ˌ,(3),三音节词重音一般在第一个音节,7A-U2 | 7A-U3,正式本
+PR-7A-075,7A,三、朗读基本知识 1.单词重音 Word Stress,word_stress,,ˈ / ˌ,(4),少数三音节词重音在第二个音节,7A-U2 | 7A-U3,正式本
+PR-7A-076,7A,三、朗读基本知识 1.单词重音 Word Stress,word_stress,,ˈ / ˌ,(5),有的词有主重音 ˈ 和次重音 ˌ（标在左下方）,7A-U2 | 7A-U3,正式本
+PR-7A-077,7A,三、朗读基本知识 2.连读 Linking,linking,,,(1) 辅音+元音,同一意群中，前词末尾辅音与后词词首元音连读,7A-U4,正式本
+PR-7A-078,7A,三、朗读基本知识 2.连读 Linking,linking,r / re,/r/,(2) r / re + 元音,前词词尾 r 或 re，后词词首元音，连读并加 /r/ 音,7A-U4,正式本
+PR-7A-079,7A,三、朗读基本知识 3.不完全爆破 Incomplete Plosion,incomplete_plosion,,/p/ /b/ /t/ /d/ /k/ /ɡ/,两个爆破音相邻或爆破音+其他辅音,第一个爆破音只成阻不爆破，稍停即发后一个辅音,7A-U5,正式本
+PR-7A-080,7A,三、朗读基本知识 4.句子重音 Sentence Stress,sentence_stress,,,实词重读、虚词不重读,名词、动词、形容词、副词等重读；冠词、连词、介词、人称代词、助动词、情态动词肯定式等不重读,7A-U6,正式本
+PR-7A-081,7A,三、朗读基本知识 5.语调 Intonation,intonation,,↘ / ↗,降调：陈述句,基本语调分降调和升调（初学者先掌握两种基本用法）,7A-U7,正式本
+PR-7A-082,7A,三、朗读基本知识 5.语调 Intonation,intonation,,↘ / ↗,降调：特殊疑问句,基本语调分降调和升调（初学者先掌握两种基本用法）,7A-U7,正式本
+PR-7A-083,7A,三、朗读基本知识 5.语调 Intonation,intonation,,↘ / ↗,降调：祈使句,基本语调分降调和升调（初学者先掌握两种基本用法）,7A-U7,正式本
+PR-7A-084,7A,三、朗读基本知识 5.语调 Intonation,intonation,,↘ / ↗,降调：感叹句,基本语调分降调和升调（初学者先掌握两种基本用法）,7A-U7,正式本
+PR-7A-085,7A,三、朗读基本知识 5.语调 Intonation,intonation,,↘ / ↗,升调：一般疑问句,基本语调分降调和升调（初学者先掌握两种基本用法）,7A-U7,正式本
+PR-7A-086,7A,三、朗读基本知识 5.语调 Intonation,intonation,,↘ / ↗,升调：选择疑问句 or 前的部分,基本语调分降调和升调（初学者先掌握两种基本用法）,7A-U7,正式本
+PR-7B-087,7B,一、表1 元音字母及组合在重读音节中的读音,grapheme_vowel_stressed,a,/eɪ/,重读音节,,7B-U1,正式本
+PR-7B-088,7B,一、表1 元音字母及组合在重读音节中的读音,grapheme_vowel_stressed,a,/æ/,重读音节,,7B-U1,正式本
+PR-7B-089,7B,一、表1 元音字母及组合在重读音节中的读音,grapheme_vowel_stressed,a,/ɒ/,重读音节,,7B-U1,正式本
+PR-7B-090,7B,一、表1 元音字母及组合在重读音节中的读音,grapheme_vowel_stressed,a,/ɑː/,重读音节；在 f、s、th 等前,,7B-U1,正式本
+PR-7B-091,7B,一、表1 元音字母及组合在重读音节中的读音,grapheme_vowel_stressed,al,/ɔː/,重读音节,,7B-U1,正式本
+PR-7B-092,7B,一、表1 元音字母及组合在重读音节中的读音,grapheme_vowel_stressed,ar,/ɑː/,重读音节,,7B-U6,正式本
+PR-7B-093,7B,一、表1 元音字母及组合在重读音节中的读音,grapheme_vowel_stressed,aw,/ɔː/,重读音节,,7B-U1,正式本
+PR-7B-094,7B,一、表1 元音字母及组合在重读音节中的读音,grapheme_vowel_stressed,ay,/eɪ/,重读音节,,7B-U1,正式本
+PR-7B-095,7B,一、表1 元音字母及组合在重读音节中的读音,grapheme_vowel_stressed,e,/iː/,重读音节,,7B-U2,正式本
+PR-7B-096,7B,一、表1 元音字母及组合在重读音节中的读音,grapheme_vowel_stressed,e,/e/,重读音节,,7B-U2,正式本
+PR-7B-097,7B,一、表1 元音字母及组合在重读音节中的读音,grapheme_vowel_stressed,ea,/iː/,重读音节,,7B-U2,正式本
+PR-7B-098,7B,一、表1 元音字母及组合在重读音节中的读音,grapheme_vowel_stressed,ea,/e/,重读音节,,7B-U2,正式本
+PR-7B-099,7B,一、表1 元音字母及组合在重读音节中的读音,grapheme_vowel_stressed,ee,/iː/,重读音节,,7B-U2,正式本
+PR-7B-100,7B,一、表1 元音字母及组合在重读音节中的读音,grapheme_vowel_stressed,er,/ɜː/,重读音节,,7B-U6,正式本
+PR-7B-101,7B,一、表1 元音字母及组合在重读音节中的读音,grapheme_vowel_stressed,ear,/ɪə/,重读音节,,7B-U2,正式本
+PR-7B-102,7B,一、表1 元音字母及组合在重读音节中的读音,grapheme_vowel_stressed,ear,/eə/,重读音节,,7B-U2,正式本
+PR-7B-103,7B,一、表1 元音字母及组合在重读音节中的读音,grapheme_vowel_stressed,i,/aɪ/,重读音节,,7B-U3,正式本
+PR-7B-104,7B,一、表1 元音字母及组合在重读音节中的读音,grapheme_vowel_stressed,i,/ɪ/,重读音节,,7B-U3,正式本
+PR-7B-105,7B,一、表1 元音字母及组合在重读音节中的读音,grapheme_vowel_stressed,ie,/aɪ/,重读音节,,7B-U3,正式本
+PR-7B-106,7B,一、表1 元音字母及组合在重读音节中的读音,grapheme_vowel_stressed,ie,/iː/,重读音节,,7B-U3,正式本
+PR-7B-107,7B,一、表1 元音字母及组合在重读音节中的读音,grapheme_vowel_stressed,ir,/ɜː/,重读音节,,7B-U6,正式本
+PR-7B-108,7B,一、表1 元音字母及组合在重读音节中的读音,grapheme_vowel_stressed,y,/aɪ/,重读音节,,7B-U3,正式本
+PR-7B-109,7B,一、表1 元音字母及组合在重读音节中的读音,grapheme_vowel_stressed,o,/əʊ/,重读音节,,7B-U4,正式本
+PR-7B-110,7B,一、表1 元音字母及组合在重读音节中的读音,grapheme_vowel_stressed,o,/ɒ/,重读音节,,7B-U4,正式本
+PR-7B-111,7B,一、表1 元音字母及组合在重读音节中的读音,grapheme_vowel_stressed,o,/ʌ/,重读音节；在 m、n、th、v 前,,7B-U4,正式本
+PR-7B-112,7B,一、表1 元音字母及组合在重读音节中的读音,grapheme_vowel_stressed,oa,/əʊ/,重读音节,,7B-U4,正式本
+PR-7B-113,7B,一、表1 元音字母及组合在重读音节中的读音,grapheme_vowel_stressed,oo,/ʊ/,重读音节,,7B-U4,正式本
+PR-7B-114,7B,一、表1 元音字母及组合在重读音节中的读音,grapheme_vowel_stressed,oo,/uː/,重读音节,,7B-U4,正式本
+PR-7B-115,7B,一、表1 元音字母及组合在重读音节中的读音,grapheme_vowel_stressed,or,/ɔː/,重读音节,,7B-U6,正式本
+PR-7B-116,7B,一、表1 元音字母及组合在重读音节中的读音,grapheme_vowel_stressed,ou,/aʊ/,重读音节,,7B-U4,正式本
+PR-7B-117,7B,一、表1 元音字母及组合在重读音节中的读音,grapheme_vowel_stressed,ow,/əʊ/,重读音节,,7B-U4,正式本
+PR-7B-118,7B,一、表1 元音字母及组合在重读音节中的读音,grapheme_vowel_stressed,ow,/aʊ/,重读音节,,7B-U4,正式本
+PR-7B-119,7B,一、表1 元音字母及组合在重读音节中的读音,grapheme_vowel_stressed,oy,/ɔɪ/,重读音节,,,正式本
+PR-7B-120,7B,一、表1 元音字母及组合在重读音节中的读音,grapheme_vowel_stressed,u,/juː/,重读音节,,7B-U5,正式本
+PR-7B-121,7B,一、表1 元音字母及组合在重读音节中的读音,grapheme_vowel_stressed,u,/ʌ/,重读音节,,7B-U5,正式本
+PR-7B-122,7B,一、表1 元音字母及组合在重读音节中的读音,grapheme_vowel_stressed,u,/uː/,重读音节,,7B-U5,正式本
+PR-7B-123,7B,一、表1 元音字母及组合在重读音节中的读音,grapheme_vowel_stressed,ur,/ɜː/,重读音节,,7B-U6,正式本
+PR-7B-124,7B,一、表2 元音字母及组合在非重读音节中的读音,grapheme_vowel_unstressed,a,/ə/,非重读音节,,7B-U1,正式本
+PR-7B-125,7B,一、表2 元音字母及组合在非重读音节中的读音,grapheme_vowel_unstressed,e / i,/ə/,非重读音节,,7B-U2,正式本
+PR-7B-126,7B,一、表2 元音字母及组合在非重读音节中的读音,grapheme_vowel_unstressed,o / or / our,/ə/,非重读音节,,7B-U4,正式本
+PR-7B-127,7B,一、表2 元音字母及组合在非重读音节中的读音,grapheme_vowel_unstressed,ar / er,/ə/,非重读音节,,7B-U6,正式本
+PR-7B-128,7B,一、表2 元音字母及组合在非重读音节中的读音,grapheme_vowel_unstressed,u / ur,/ə/,非重读音节,,7B-U5,正式本
+PR-7B-129,7B,一、表2 元音字母及组合在非重读音节中的读音,grapheme_vowel_unstressed,e,/ɪ/,非重读音节,,7B-U2,正式本
+PR-7B-130,7B,一、表2 元音字母及组合在非重读音节中的读音,grapheme_vowel_unstressed,i,/ɪ/,非重读音节,,7B-U3,正式本
+PR-7B-131,7B,一、表3 辅音字母的读音,grapheme_consonant,b,/b/,,,,正式本
+PR-7B-132,7B,一、表3 辅音字母的读音,grapheme_consonant,c,/k/,,,7B-U7,正式本
+PR-7B-133,7B,一、表3 辅音字母的读音,grapheme_consonant,c,/s/,,,7B-U7,正式本
+PR-7B-134,7B,一、表3 辅音字母的读音,grapheme_consonant,d,/d/,,,,正式本
+PR-7B-135,7B,一、表3 辅音字母的读音,grapheme_consonant,f,/f/,,,,正式本
+PR-7B-136,7B,一、表3 辅音字母的读音,grapheme_consonant,g,/ɡ/,,,7B-U7,正式本
+PR-7B-137,7B,一、表3 辅音字母的读音,grapheme_consonant,g,/dʒ/,,,7B-U7,正式本
+PR-7B-138,7B,一、表3 辅音字母的读音,grapheme_consonant,h,/h/,,,,正式本
+PR-7B-139,7B,一、表3 辅音字母的读音,grapheme_consonant,j,/dʒ/,,,,正式本
+PR-7B-140,7B,一、表3 辅音字母的读音,grapheme_consonant,k,/k/,,,,正式本
+PR-7B-141,7B,一、表3 辅音字母的读音,grapheme_consonant,l,/l/,,,,正式本
+PR-7B-142,7B,一、表3 辅音字母的读音,grapheme_consonant,m,/m/,,,,正式本
+PR-7B-143,7B,一、表3 辅音字母的读音,grapheme_consonant,n,/n/,,,,正式本
+PR-7B-144,7B,一、表3 辅音字母的读音,grapheme_consonant,p,/p/,,,,正式本
+PR-7B-145,7B,一、表3 辅音字母的读音,grapheme_consonant,r,/r/,,,,正式本
+PR-7B-146,7B,一、表3 辅音字母的读音,grapheme_consonant,s,/s/,,,,正式本
+PR-7B-147,7B,一、表3 辅音字母的读音,grapheme_consonant,s,/z/,,,,正式本
+PR-7B-148,7B,一、表3 辅音字母的读音,grapheme_consonant,t,/t/,,,,正式本
+PR-7B-149,7B,一、表3 辅音字母的读音,grapheme_consonant,v,/v/,,,,正式本
+PR-7B-150,7B,一、表3 辅音字母的读音,grapheme_consonant,w,/w/,,,,正式本
+PR-7B-151,7B,一、表3 辅音字母的读音,grapheme_consonant,x,/ks/,,,7B-U7,正式本
+PR-7B-152,7B,一、表3 辅音字母的读音,grapheme_consonant,x,/ɡz/,,,7B-U7,正式本
+PR-7B-153,7B,一、表3 辅音字母的读音,grapheme_consonant,y,/j/,,,7B-U3,正式本
+PR-7B-154,7B,一、表3 辅音字母的读音,grapheme_consonant,z,/z/,,,,正式本
+PR-7B-155,7B,一、表4 辅音字母组合的读音,grapheme_consonant_cluster,ch,/tʃ/,,,7B-U8,正式本
+PR-7B-156,7B,一、表4 辅音字母组合的读音,grapheme_consonant_cluster,ck,/k/,,,7B-U7,正式本
+PR-7B-157,7B,一、表4 辅音字母组合的读音,grapheme_consonant_cluster,dr,/dr/,,,,正式本
+PR-7B-158,7B,一、表4 辅音字母组合的读音,grapheme_consonant_cluster,ds,/dz/,,,,正式本
+PR-7B-159,7B,一、表4 辅音字母组合的读音,grapheme_consonant_cluster,kn,/n/,,,,正式本
+PR-7B-160,7B,一、表4 辅音字母组合的读音,grapheme_consonant_cluster,ng,/ŋ/,,,,正式本
+PR-7B-161,7B,一、表4 辅音字母组合的读音,grapheme_consonant_cluster,nk,/ŋk/,,,,正式本
+PR-7B-162,7B,一、表4 辅音字母组合的读音,grapheme_consonant_cluster,ph,/f/,,,7B-U8,正式本
+PR-7B-163,7B,一、表4 辅音字母组合的读音,grapheme_consonant_cluster,qu,/kw/,,,,正式本
+PR-7B-164,7B,一、表4 辅音字母组合的读音,grapheme_consonant_cluster,sh,/ʃ/,,,7B-U8,正式本
+PR-7B-165,7B,一、表4 辅音字母组合的读音,grapheme_consonant_cluster,tch,/tʃ/,,,,正式本
+PR-7B-166,7B,一、表4 辅音字母组合的读音,grapheme_consonant_cluster,th,/θ/,,,7B-U8,正式本
+PR-7B-167,7B,一、表4 辅音字母组合的读音,grapheme_consonant_cluster,th,/ð/,,,7B-U8,正式本
+PR-7B-168,7B,一、表4 辅音字母组合的读音,grapheme_consonant_cluster,tr,/tr/,,,,正式本
+PR-7B-169,7B,一、表4 辅音字母组合的读音,grapheme_consonant_cluster,ts,/ts/,,,,正式本
+PR-7B-170,7B,一、表4 辅音字母组合的读音,grapheme_consonant_cluster,wh,/w/,,,7B-U8,正式本
+PR-7B-171,7B,一、表4 辅音字母组合的读音,grapheme_consonant_cluster,wh,/h/,,,7B-U8,正式本
+PR-7B-172,7B,一、表4 辅音字母组合的读音,grapheme_consonant_cluster,wr,/r/,,,,正式本
+PR-7B-173,7B,二、朗读基本知识 1.弱读 Unstressed Words,weak_form,,/ə/ 等弱读式,助动词、代词、连词、冠词、情态动词常弱读,"句中起粘合作用的功能词弱读：音短而快；助动词、情态动词在句首往往弱读，在句末一般重读（Yes, I did. / Yes, I am.）",7B-U1,正式本
+PR-7B-174,7B,二、朗读基本知识 2.音的同化 Assimilation,assimilation,,/t/+/j/→/tʃ/; /d/+/j/→/dʒ/,相邻两音互相影响,一个音受邻音影响变得与其相同、相似或变成第三个音,7B-U8,正式本
+PR-7B-175,7B,二、朗读基本知识 3.节奏 Rhythm,rhythm,,● 重读音节,重弱交替,重读与非重读音节一强一弱交替，构成英语节奏；重读音节清楚响亮，非重读又轻又快,7B-U6,正式本
+PR-8A-176,8A,一、句子重音 Sentence Stress,sentence_stress,,,重音随表达意图变化,实词一般重读、虚词一般弱读；但重音可随说话者想强调的意思变化（me、will 等功能词在强调时重读）,8A-U4,正式本
+PR-8A-177,8A,二、弱读 Weak Form（表1 常见功能词的弱读形式）,weak_form,a,/ə/,功能词弱读,这些功能词的元音一般弱化为 /ə/（省力原则）,8A-U6,正式本
+PR-8A-178,8A,二、弱读 Weak Form（表1 常见功能词的弱读形式）,weak_form,an,/ən/,功能词弱读,这些功能词的元音一般弱化为 /ə/（省力原则）,8A-U6,正式本
+PR-8A-179,8A,二、弱读 Weak Form（表1 常见功能词的弱读形式）,weak_form,and,/ənd; ən/,功能词弱读,这些功能词的元音一般弱化为 /ə/（省力原则）,8A-U6,正式本
+PR-8A-180,8A,二、弱读 Weak Form（表1 常见功能词的弱读形式）,weak_form,am,/əm/,功能词弱读,这些功能词的元音一般弱化为 /ə/（省力原则）,8A-U6,正式本
+PR-8A-181,8A,二、弱读 Weak Form（表1 常见功能词的弱读形式）,weak_form,are,/ə/,功能词弱读,这些功能词的元音一般弱化为 /ə/（省力原则）,8A-U6,正式本
+PR-8A-182,8A,二、弱读 Weak Form（表1 常见功能词的弱读形式）,weak_form,can,/kən/,功能词弱读,这些功能词的元音一般弱化为 /ə/（省力原则）,8A-U6,正式本
+PR-8A-183,8A,二、弱读 Weak Form（表1 常见功能词的弱读形式）,weak_form,could,/kəd/,功能词弱读,这些功能词的元音一般弱化为 /ə/（省力原则）,8A-U6,正式本
+PR-8A-184,8A,二、弱读 Weak Form（表1 常见功能词的弱读形式）,weak_form,do,/də/,功能词弱读,这些功能词的元音一般弱化为 /ə/（省力原则）,8A-U6,正式本
+PR-8A-185,8A,二、弱读 Weak Form（表1 常见功能词的弱读形式）,weak_form,does,/dəz/,功能词弱读,这些功能词的元音一般弱化为 /ə/（省力原则）,8A-U6,正式本
+PR-8A-186,8A,二、弱读 Weak Form（表1 常见功能词的弱读形式）,weak_form,for,/fə/,功能词弱读,这些功能词的元音一般弱化为 /ə/（省力原则）,8A-U6,正式本
+PR-8A-187,8A,二、弱读 Weak Form（表1 常见功能词的弱读形式）,weak_form,from,/frəm/,功能词弱读,这些功能词的元音一般弱化为 /ə/（省力原则）,8A-U6,正式本
+PR-8A-188,8A,二、弱读 Weak Form（表1 常见功能词的弱读形式）,weak_form,had,/həd; əd/,功能词弱读,这些功能词的元音一般弱化为 /ə/（省力原则）,8A-U6,正式本
+PR-8A-189,8A,二、弱读 Weak Form（表1 常见功能词的弱读形式）,weak_form,has,/həz; əz/,功能词弱读,这些功能词的元音一般弱化为 /ə/（省力原则）,8A-U6,正式本
+PR-8A-190,8A,二、弱读 Weak Form（表1 常见功能词的弱读形式）,weak_form,have,/həv; əv/,功能词弱读,这些功能词的元音一般弱化为 /ə/（省力原则）,8A-U6,正式本
+PR-8A-191,8A,二、弱读 Weak Form（表1 常见功能词的弱读形式）,weak_form,her,/hə; ə/,功能词弱读,这些功能词的元音一般弱化为 /ə/（省力原则）,8A-U6,正式本
+PR-8A-192,8A,二、弱读 Weak Form（表1 常见功能词的弱读形式）,weak_form,must,/məst; məs/,功能词弱读,这些功能词的元音一般弱化为 /ə/（省力原则）,8A-U6,正式本
+PR-8A-193,8A,二、弱读 Weak Form（表1 常见功能词的弱读形式）,weak_form,them,/ðəm/,功能词弱读,这些功能词的元音一般弱化为 /ə/（省力原则）,8A-U6,正式本
+PR-8A-194,8A,二、弱读 Weak Form（表1 常见功能词的弱读形式）,weak_form,there,/ðə/,功能词弱读,这些功能词的元音一般弱化为 /ə/（省力原则）,8A-U6,正式本
+PR-8A-195,8A,二、弱读 Weak Form（表1 常见功能词的弱读形式）,weak_form,us,/əs/,功能词弱读,这些功能词的元音一般弱化为 /ə/（省力原则）,8A-U6,正式本
+PR-8A-196,8A,二、弱读 Weak Form（表1 常见功能词的弱读形式）,weak_form,you,/jə; jʊ/,功能词弱读,这些功能词的元音一般弱化为 /ə/（省力原则）,8A-U6,正式本
+PR-8A-197,8A,二、弱读 Weak Form（表1 常见功能词的弱读形式）,weak_form,but,/bət/,功能词弱读,这些功能词的元音一般弱化为 /ə/（省力原则）,8A-U6,正式本
+PR-8A-198,8A,三、意群 Sense Group,sense_group,,| 短停顿；|| 长停顿,句内意群之间短停顿，句间长停顿,每个意群一口气说完，注意连读、不完全爆破与弱读,8A-U2,正式本
+PR-8A-199,8A,四、语调 Intonation,intonation,,↘ / ↗,降调：陈述句、特殊疑问句、选择疑问句后半部分、祈使句、感叹句,降调基本意义“肯定”“完结”,8A-U3 | 8A-U5 | 8A-U7,正式本
+PR-8A-200,8A,四、语调 Intonation,intonation,,↘ / ↗,升调：一般疑问句、陈述句表疑问、意思未完；需对方核实,升调基本意义“不确定”“未完结”，可表犹豫、怀疑、婉转、含蓄、试探,8A-U3 | 8A-U5 | 8A-U7,正式本
+PR-8A-201,8A,四、语调 Intonation,intonation,,↘ / ↗,列举：前面各项升调，最后一项降调,,8A-U3 | 8A-U5 | 8A-U7,正式本
+PR-8A-202,8A,四、语调 Intonation,intonation,,↘ / ↗,同句异调表义不同,,8A-U3 | 8A-U5 | 8A-U7,正式本

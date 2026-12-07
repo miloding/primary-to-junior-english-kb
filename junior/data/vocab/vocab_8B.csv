@@ -1,0 +1,604 @@
+﻿id,book,unit_id,unit,unit_title,word,entry_type,pos,meaning_zh,forms_note,is_bold_core,bold_inferred,curriculum_2022,curriculum_entry,primary_3A_6B_learned,primary_first,primary_status,junior_first,is_junior_recurrence,listed_in,exam_status,exam_status_cn,status,edition_status
+8B-U1-001,8B,8B-U1,Unit 1,Time to Relax,calligraphy,word,n.,书法,,N,,课标外,,N,,,8B-U1,N,8B-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U1-002,8B,8B-U1,Unit 1,Time to Relax,ski,word,v.,滑雪,,Y,,初中新增1095,ski,Y,3B Unit 4,seen_not_spelling,8B-U1,N,8B-U1,can_spell,已学可拼写,ok,正式本
+8B-U1-003,8B,8B-U1,Unit 1,Time to Relax,program,word,v. / n.,v. 编写程序 n. 程序；节目；项目,(= programme),Y,,初中新增1095,programme (AmE program),N,,,8B-U1,N,8B-U1,can_spell,已学可拼写,ok,正式本
+8B-U1-004,8B,8B-U1,Unit 1,Time to Relax,express,word,v.,表达；表示,,Y,,初中新增1095,express,N,,,8B-U1,N,8B-U1,can_spell,已学可拼写,ok,正式本
+8B-U1-005,8B,8B-U1,Unit 1,Time to Relax,ice skating,phrase,,滑冰；溜冰,,N,,短语(不适用),,N,,,8B-U1,N,8B-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U1-006,8B,8B-U1,Unit 1,Time to Relax,instructor,word,n.,教练；指导者,,Y,,课标外,,N,,,8B-U1,N,8B-U1,can_spell,已学可拼写,ok,正式本
+8B-U1-007,8B,8B-U1,Unit 1,Time to Relax,give up,phrase,,放弃,,N,,短语(不适用),,Y,4A Unit 1,seen_not_spelling,8B-U1,N,8B-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U1-008,8B,8B-U1,Unit 1,Time to Relax,scared,word,adj.,害怕的；对......感到惊慌的,,Y,,课标派生词,scare,Y,4B Unit 2,seen_not_spelling,8B-U1,N,8B-U1,can_spell,已学可拼写,ok,正式本
+8B-U1-009,8B,8B-U1,Unit 1,Time to Relax,scared of,phrase,,害怕；恐惧,,N,,短语(不适用),,N,,,8B-U1,N,8B-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U1-010,8B,8B-U1,Unit 1,Time to Relax,fear,word,n. & v.,害怕；担忧,,Y,,初中新增1095,fear,N,,,8B-U1,N,8B-U1,can_spell,已学可拼写,ok,正式本
+8B-U1-011,8B,8B-U1,Unit 1,Time to Relax,get over,phrase,,克服（困难）；解决（问题）,,N,,短语(不适用),,N,,,8B-U1,N,8B-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U1-012,8B,8B-U1,Unit 1,Time to Relax,up to,phrase,,正在做；由某人决定,,N,,短语(不适用),,N,,,8A-U4,Y,8A-U4 | 8B-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U1-013,8B,8B-U1,Unit 1,Time to Relax,poem,word,n.,诗,,Y,,初中新增1095,poem,Y,5B Unit 2,seen_not_spelling,8B-U1,N,8B-U1,can_spell,已学可拼写,ok,正式本
+8B-U1-014,8B,8B-U1,Unit 1,Time to Relax,single,word,adj.,单个的；单身的,,Y,,初中新增1095,single,N,,,8B-U1,N,8B-U1,can_spell,已学可拼写,ok,正式本
+8B-U1-015,8B,8B-U1,Unit 1,Time to Relax,stroke,word,n.,笔画；击球,,N,,课标外,,N,,,8B-U1,N,8B-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U1-016,8B,8B-U1,Unit 1,Time to Relax,ink,word,n.,墨水,,N,,课标外,,N,,,8B-U1,N,8B-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U1-017,8B,8B-U1,Unit 1,Time to Relax,return,word,n. & v.,回来；归还,,Y,,初中新增1095,return,N,,,8B-U1,N,8B-U1,can_spell,已学可拼写,ok,正式本
+8B-U1-018,8B,8B-U1,Unit 1,Time to Relax,in return,phrase,,作为回报,,N,,短语(不适用),,N,,,8B-U1,N,8B-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U1-019,8B,8B-U1,Unit 1,Time to Relax,deal,word,n. / v.,n. 交易；协议 v. 对付,,Y,,初中新增1095,deal,N,,,8B-U1,N,8B-U1,can_spell,已学可拼写,ok,正式本
+8B-U1-020,8B,8B-U1,Unit 1,Time to Relax,manage,word,v.,完成（困难的事）；管理,,Y,,二级505,manage,N,,,8B-U1,N,8B-U1,can_spell,已学可拼写,ok,正式本
+8B-U1-021,8B,8B-U1,Unit 1,Time to Relax,ice-skate,word,v.,滑冰；溜冰,,N,,课标派生词,ice+skate,N,,,8B-U1,N,8B-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U1-022,8B,8B-U1,Unit 1,Time to Relax,get into,phrase,,开始做某事；进入,,N,,短语(不适用),,N,,,8B-U1,N,8B-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U1-023,8B,8B-U1,Unit 1,Time to Relax,give it a go,phrase,,试一试某事,,N,,短语(不适用),,N,,,8B-U1,N,8B-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U1-024,8B,8B-U1,Unit 1,Time to Relax,kung fu,phrase,n.,功夫,,Y,,初中新增1095,kung fu,N,,,8B-U1,N,8B-U1,can_spell,已学可拼写,ok,正式本
+8B-U1-025,8B,8B-U1,Unit 1,Time to Relax,push,word,v. / n.,v. 鞭策；推 n. 推,,Y,,初中新增1095,push,N,,,8B-U1,N,8B-U1,can_spell,已学可拼写,ok,正式本
+8B-U1-026,8B,8B-U1,Unit 1,Time to Relax,once in a while,phrase,,偶尔；间或,,N,,短语(不适用),,N,,,8B-U1,N,8B-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U1-027,8B,8B-U1,Unit 1,Time to Relax,chat,word,v. & n.,闲聊,,Y,,初中新增1095,chat,N,,,8B-U1,N,8B-U1,can_spell,已学可拼写,ok,正式本
+8B-U1-028,8B,8B-U1,Unit 1,Time to Relax,outing,word,n.,出外游玩；远足,,Y,,课标外,,N,,,8B-U1,N,8B-U1,can_spell,已学可拼写,ok,正式本
+8B-U1-029,8B,8B-U1,Unit 1,Time to Relax,go on an outing,phrase,,出外游玩,,N,,短语(不适用),,N,,,8B-U1,N,8B-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U1-030,8B,8B-U1,Unit 1,Time to Relax,reduce,word,v.,减少,,Y,,初中新增1095,reduce,N,,,8B-U1,N,8B-U1,can_spell,已学可拼写,ok,正式本
+8B-U1-031,8B,8B-U1,Unit 1,Time to Relax,stress,word,n.,精神压力；紧张,,Y,,初中新增1095,stress,N,,,8B-U1,N,8B-U1,can_spell,已学可拼写,ok,正式本
+8B-U1-032,8B,8B-U1,Unit 1,Time to Relax,yoga,word,n.,瑜伽,,N,,课标外,,N,,,8B-U1,N,8B-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U1-033,8B,8B-U1,Unit 1,Time to Relax,object,word,n.,物品；宾语,,Y,,初中新增1095,object,N,,,8B-U1,N,8B-U1,can_spell,已学可拼写,ok,正式本
+8B-U1-034,8B,8B-U1,Unit 1,Time to Relax,Italian,word,adj. / n.,adj. 意大利的；意大利人的；意大利语的 n. 意大利人；意大利语,,N,,课标外,,N,,,8B-U1,N,8B-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U1-035,8B,8B-U1,Unit 1,Time to Relax,programmer,word,n.,程序设计员,,Y,,课标派生词,program,N,,,8B-U1,N,8B-U1,can_spell,已学可拼写,ok,正式本
+8B-U1-036,8B,8B-U1,Unit 1,Time to Relax,allow,word,v.,使......成为可能；允许,,Y,,初中新增1095,allow,N,,,8B-U1,N,8B-U1,can_spell,已学可拼写,ok,正式本
+8B-U1-037,8B,8B-U1,Unit 1,Time to Relax,achievement,word,n.,成就,,Y,,课标派生词,achieve,N,,,8B-U1,N,8B-U1,can_spell,已学可拼写,ok,正式本
+8B-U1-038,8B,8B-U1,Unit 1,Time to Relax,coin,word,n.,硬币,,Y,,初中新增1095,coin,Y,5B Unit 5,seen_not_spelling,8B-U1,N,8B-U1,can_spell,已学可拼写,ok,正式本
+8B-U1-039,8B,8B-U1,Unit 1,Time to Relax,stamp,word,n.,邮票,,Y,,初中新增1095,stamp,N,,,8B-U1,N,8B-U1,can_spell,已学可拼写,ok,正式本
+8B-U1-040,8B,8B-U1,Unit 1,Time to Relax,teenage,word,adj.,青少年的,,Y,,初中新增1095,teenage,N,,,8B-U1,N,8B-U1,can_spell,已学可拼写,ok,正式本
+8B-U1-041,8B,8B-U1,Unit 1,Time to Relax,postcard,word,n.,明信片,,Y,,初中新增1095,postcard,N,,,8B-U1,N,8B-U1,can_spell,已学可拼写,ok,正式本
+8B-U1-042,8B,8B-U1,Unit 1,Time to Relax,rather,word,adv.,相当；更准确地说,,Y,,初中新增1095,rather,N,,,8B-U1,N,8B-U1,can_spell,已学可拼写,ok,正式本
+8B-U1-043,8B,8B-U1,Unit 1,Time to Relax,old-fashioned,word,adj.,过时的；守旧的,,N,,课标外,,N,,,8B-U1,N,8B-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U1-044,8B,8B-U1,Unit 1,Time to Relax,foreign,word,adj.,外国的；国外的,,Y,,初中新增1095,foreign,N,,,8B-U1,N,8B-U1,can_spell,已学可拼写,ok,正式本
+8B-U1-045,8B,8B-U1,Unit 1,Time to Relax,dream of,phrase,,梦想；希望,,N,,短语(不适用),,N,,,8B-U1,N,8B-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U1-046,8B,8B-U1,Unit 1,Time to Relax,suggestion,word,n.,建议；提议,,Y,,课标派生词,suggest,N,,,8B-U1,N,8B-U1,can_spell,已学可拼写,ok,正式本
+8B-U1-047,8B,8B-U1,Unit 1,Time to Relax,failure,word,n.,失败,,Y,,课标外,,N,,,8B-U1,N,8B-U1,can_spell,已学可拼写,ok,正式本
+8B-U1-048,8B,8B-U1,Unit 1,Time to Relax,inspiration,word,n.,鼓舞人心或启发灵感的人（或事物）；灵感,,N,,课标外,,N,,,8B-U1,N,8B-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U1-049,8B,8B-U1,Unit 1,Time to Relax,strict,word,adj.,严厉的；严格的,,Y,,初中新增1095,strict,N,,,8B-U1,N,8B-U1,can_spell,已学可拼写,ok,正式本
+8B-U1-050,8B,8B-U1,Unit 1,Time to Relax,surprisingly,word,adv.,出人意料地；惊人地,,Y,,课标外,,N,,,8B-U1,N,8B-U1,can_spell,已学可拼写,ok,正式本
+8B-U1-051,8B,8B-U1,Unit 1,Time to Relax,so far,phrase,,到目前为止,,N,,短语(不适用),,N,,,8B-U1,N,8B-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U1-052,8B,8B-U1,Unit 1,Time to Relax,stage,word,n.,舞台；阶段,,Y,,初中新增1095,stage,N,,,8B-U1,N,8B-U1,can_spell,已学可拼写,ok,正式本
+8B-U1-053,8B,8B-U1,Unit 1,Time to Relax,importantly,word,adv.,重要地,,Y,,课标派生词,important,N,,,8B-U1,N,8B-U1,can_spell,已学可拼写,ok,正式本
+8B-U1-054,8B,8B-U1,Unit 1,Time to Relax,Luca,proper_noun,,卢卡,,N,,专名(不适用),,Y,4A Unit 5,seen_not_spelling,8B-U1,N,8B-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U1-055,8B,8B-U1,Unit 1,Time to Relax,Bruno,proper_noun,,布鲁诺,,N,,专名(不适用),,N,,,8B-U1,N,8B-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U1-056,8B,8B-U1,Unit 1,Time to Relax,India,proper_noun,,印度,,N,,专名(不适用),,N,,,8B-U1,N,8B-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U1-057,8B,8B-U1,Unit 1,Time to Relax,Maya,proper_noun,,马娅,,N,,专名(不适用),,N,,,8B-U1,N,8B-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U1-058,8B,8B-U1,Unit 1,Time to Relax,Badal,proper_noun,,巴达尔,,N,,专名(不适用),,N,,,8B-U1,N,8B-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U1-059,8B,8B-U1,Unit 1,Time to Relax,Mogao Caves,proper_noun,,莫高窟,,N,,专名(不适用),,Y,5B Unit 4,seen_not_spelling,8B-U1,N,8B-U1,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U2-001,8B,8B-U2,Unit 2,Stay Healthy,ourselves,word,pron.,我们自己,,Y,,初中新增1095,ourselves,N,,,8B-U2,N,8B-U2,can_spell,已学可拼写,ok,正式本
+8B-U2-002,8B,8B-U2,Unit 2,Stay Healthy,sore,word,adj.,疼痛的；酸痛的,,Y,,初中新增1095,sore,Y,6A Unit 5,seen_not_spelling,8B-U2,N,8B-U2,can_spell,已学可拼写,ok,正式本
+8B-U2-003,8B,8B-U2,Unit 2,Stay Healthy,throat,word,n.,喉咙,,Y,,初中新增1095,throat,Y,6A Unit 5,seen_not_spelling,8B-U2,N,8B-U2,can_spell,已学可拼写,ok,正式本
+8B-U2-004,8B,8B-U2,Unit 2,Stay Healthy,stomachache,word,n.,胃痛；肚子疼,(= stomach ache),Y,,课标外,,N,,,8B-U2,N,8B-U2,can_spell,已学可拼写,ok,正式本
+8B-U2-005,8B,8B-U2,Unit 2,Stay Healthy,headache,word,n.,头痛,,Y,,课标外,,Y,6A Unit 5,seen_not_spelling,8B-U2,N,8B-U2,can_spell,已学可拼写,ok,正式本
+8B-U2-006,8B,8B-U2,Unit 2,Stay Healthy,toothache,word,n.,牙痛,,Y,,课标外,,Y,6A Unit 5,seen_not_spelling,8B-U2,N,8B-U2,can_spell,已学可拼写,ok,正式本
+8B-U2-007,8B,8B-U2,Unit 2,Stay Healthy,backache,word,n.,背痛；腰痛,,Y,,课标外,,N,,,8B-U2,N,8B-U2,can_spell,已学可拼写,ok,正式本
+8B-U2-008,8B,8B-U2,Unit 2,Stay Healthy,suffer,word,v.,受苦；遭受,,Y,,初中新增1095,suffer,N,,,8B-U2,N,8B-U2,can_spell,已学可拼写,ok,正式本
+8B-U2-009,8B,8B-U2,Unit 2,Stay Healthy,suffer from,phrase,,受苦；受折磨,,N,,短语(不适用),,N,,,8B-U2,N,8B-U2,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U2-010,8B,8B-U2,Unit 2,Stay Healthy,press,word,v.,压；按,,Y,,初中新增1095,press,N,,,8B-U2,N,8B-U2,can_spell,已学可拼写,ok,正式本
+8B-U2-011,8B,8B-U2,Unit 2,Stay Healthy,nosebleed,word,n.,鼻出血,,N,,课标外,,N,,,8B-U2,N,8B-U2,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U2-012,8B,8B-U2,Unit 2,Stay Healthy,dentist,word,n.,牙科医生,,Y,,初中新增1095,dentist,N,,,8B-U2,N,8B-U2,can_spell,已学可拼写,ok,正式本
+8B-U2-013,8B,8B-U2,Unit 2,Stay Healthy,fever,word,n.,发烧,,Y,,初中新增1095,fever,Y,6A Unit 5,seen_not_spelling,8B-U2,N,8B-U2,can_spell,已学可拼写,ok,正式本
+8B-U2-014,8B,8B-U2,Unit 2,Stay Healthy,stomach,word,n.,胃；腹部,,Y,,初中新增1095,stomach,Y,5A Unit 1,seen_not_spelling,8B-U2,N,8B-U2,can_spell,已学可拼写,ok,正式本
+8B-U2-015,8B,8B-U2,Unit 2,Stay Healthy,avoid,word,v.,避免；防止,,Y,,初中新增1095,avoid,N,,,8B-U2,N,8B-U2,can_spell,已学可拼写,ok,正式本
+8B-U2-016,8B,8B-U2,Unit 2,Stay Healthy,gas,word,n.,气体；燃气,,Y,,初中新增1095,gas,Y,6B Unit 5,seen_not_spelling,8B-U2,N,8B-U2,can_spell,已学可拼写,ok,正式本
+8B-U2-017,8B,8B-U2,Unit 2,Stay Healthy,ache,word,n. & v.,疼痛,,Y,,初中新增1095,ache,N,,,8B-U2,N,8B-U2,can_spell,已学可拼写,ok,正式本
+8B-U2-018,8B,8B-U2,Unit 2,Stay Healthy,X-ray,word,n.,X 射线检查； X 射线,,Y,,初中新增1095,X-ray,N,,,8B-U2,N,8B-U2,can_spell,已学可拼写,ok,正式本
+8B-U2-019,8B,8B-U2,Unit 2,Stay Healthy,careless,word,adj.,不小心的；粗心的,,Y,,初中新增1095,careless,N,,,8B-U2,N,8B-U2,can_spell,已学可拼写,ok,正式本
+8B-U2-020,8B,8B-U2,Unit 2,Stay Healthy,runny,word,adj.,流鼻涕的；流眼泪的,,Y,,课标外,,Y,6A Unit 5,seen_not_spelling,8B-U2,N,8B-U2,can_spell,已学可拼写,ok,正式本
+8B-U2-021,8B,8B-U2,Unit 2,Stay Healthy,cough,word,n. & v.,咳嗽,,Y,,初中新增1095,cough,Y,4B Unit 2,seen_not_spelling,8B-U2,N,8B-U2,can_spell,已学可拼写,ok,正式本
+8B-U2-022,8B,8B-U2,Unit 2,Stay Healthy,bruised,word,adj.,受了瘀伤的,,N,,课标外,,N,,,8B-U2,N,8B-U2,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U2-023,8B,8B-U2,Unit 2,Stay Healthy,take a seat,phrase,,坐下,,N,,短语(不适用),,N,,,8B-U2,N,8B-U2,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U2-024,8B,8B-U2,Unit 2,Stay Healthy,take sb's temperature,phrase,,给某人量体温,,N,,短语(不适用),,N,,,8B-U2,N,8B-U2,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U2-025,8B,8B-U2,Unit 2,Stay Healthy,test,word,n. & v.,检查；测验,,Y,,初中新增1095,test,Y,5A Unit 4,seen_not_spelling,8B-U2,N,8B-U2,can_spell,已学可拼写,ok,正式本
+8B-U2-026,8B,8B-U2,Unit 2,Stay Healthy,flu,word,n.,流行性感冒,,Y,,初中新增1095,flu,Y,6A Unit 5,seen_not_spelling,8B-U2,N,8B-U2,can_spell,已学可拼写,ok,正式本
+8B-U2-027,8B,8B-U2,Unit 2,Stay Healthy,medicine,word,n.,药；医学,,Y,,初中新增1095,medicine,Y,5A Unit 4,seen_not_spelling,8B-U2,N,8B-U2,can_spell,已学可拼写,ok,正式本
+8B-U2-028,8B,8B-U2,Unit 2,Stay Healthy,mask,word,n.,口罩,,N,,课标外,,Y,6B Unit 4,seen_not_spelling,8B-U2,N,8B-U2,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U2-029,8B,8B-U2,Unit 2,Stay Healthy,stop ... from doing,phrase,,防止......；阻止......,,N,,短语(不适用),,N,,,8B-U2,N,8B-U2,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U2-030,8B,8B-U2,Unit 2,Stay Healthy,virus,word,n.,病毒,,Y,,初中新增1095,virus,Y,6A Unit 5,seen_not_spelling,8B-U2,N,8B-U2,can_spell,已学可拼写,ok,正式本
+8B-U2-031,8B,8B-U2,Unit 2,Stay Healthy,description,word,n.,描写；形容,,Y,,课标外,,N,,,7B-U6,Y,7B-U6 | 8B-U2,can_spell,已学可拼写,ok,正式本
+8B-U2-032,8B,8B-U2,Unit 2,Stay Healthy,patient,word,n. / adj.,n. 病人 adj. 有耐心的,,Y,,初中新增1095,patient,N,,,8B-U2,N,8B-U2,can_spell,已学可拼写,ok,正式本
+8B-U2-033,8B,8B-U2,Unit 2,Stay Healthy,injury,word,n.,伤害；损伤,,N,,课标外,,N,,,8B-U2,N,8B-U2,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U2-034,8B,8B-U2,Unit 2,Stay Healthy,illness,word,n.,疾病,,Y,,初中新增1095,illness,N,,,8B-U2,N,8B-U2,can_spell,已学可拼写,ok,正式本
+8B-U2-035,8B,8B-U2,Unit 2,Stay Healthy,knife,word,n.,刀,(pl. knives /naɪvz/),Y,,初中新增1095,knife (pl. knives),N,,,8B-U2,N,8B-U2,can_spell,已学可拼写,ok,正式本
+8B-U2-036,8B,8B-U2,Unit 2,Stay Healthy,safety,word,n.,安全；安全处所,,Y,,初中新增1095,safety,Y,6B Unit 2,seen_not_spelling,8B-U2,N,8B-U2,can_spell,已学可拼写,ok,正式本
+8B-U2-037,8B,8B-U2,Unit 2,Stay Healthy,clear,word,adj. / v.,adj. 清晰的；清楚的 v. 清理,,Y,,初中新增1095,clear,N,,,8B-U2,N,8B-U2,can_spell,已学可拼写,ok,正式本
+8B-U2-038,8B,8B-U2,Unit 2,Stay Healthy,pain,word,n.,疼痛；痛苦,,Y,,初中新增1095,pain,N,,,8B-U2,N,8B-U2,can_spell,已学可拼写,ok,正式本
+8B-U2-039,8B,8B-U2,Unit 2,Stay Healthy,what's more,phrase,,更为重要的是,,N,,短语(不适用),,N,,,8B-U2,N,8B-U2,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U2-040,8B,8B-U2,Unit 2,Stay Healthy,brightness,word,n.,亮度,,Y,,课标派生词,bright,N,,,8B-U2,N,8B-U2,can_spell,已学可拼写,ok,正式本
+8B-U2-041,8B,8B-U2,Unit 2,Stay Healthy,environment,word,n.,环境,,Y,,初中新增1095,environment,N,,,8B-U2,N,8B-U2,can_spell,已学可拼写,ok,正式本
+8B-U2-042,8B,8B-U2,Unit 2,Stay Healthy,cross,word,v.,穿越；横过；交叉,,Y,,初中新增1095,cross,Y,4A Unit 6,seen_not_spelling,8B-U2,N,8B-U2,can_spell,已学可拼写,ok,正式本
+8B-U2-043,8B,8B-U2,Unit 2,Stay Healthy,catch fire,phrase,,着火,,N,,短语(不适用),,N,,,8B-U2,N,8B-U2,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U2-044,8B,8B-U2,Unit 2,Stay Healthy,themselves,word,pron.,他（或她、它）们自己,,Y,,初中新增1095,themselves,N,,,8B-U2,N,8B-U2,can_spell,已学可拼写,ok,正式本
+8B-U2-045,8B,8B-U2,Unit 2,Stay Healthy,fry,word,v.,油炸；油煎；油炒,,N,,课标外,,N,,,8B-U2,N,8B-U2,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U2-046,8B,8B-U2,Unit 2,Stay Healthy,turn on,phrase,,接通（电流、煤气、水等）；打开,,N,,短语(不适用),,Y,4A Unit 3,seen_not_spelling,8B-U2,N,8B-U2,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U2-047,8B,8B-U2,Unit 2,Stay Healthy,stove,word,n.,厨房灶具；炉子,,N,,课标外,,N,,,8B-U2,N,8B-U2,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U2-048,8B,8B-U2,Unit 2,Stay Healthy,happily,word,adv.,快乐地；高兴地,,Y,,课标派生词,happy,Y,5A Plays,seen_not_spelling,8B-U2,N,8B-U2,can_spell,已学可拼写,ok,正式本
+8B-U2-049,8B,8B-U2,Unit 2,Stay Healthy,no way,phrase,,不可能；没门,,N,,短语(不适用),,Y,3B Plays,seen_not_spelling,8B-U2,N,8B-U2,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U2-050,8B,8B-U2,Unit 2,Stay Healthy,burn,word,v. / n.,v. 燃烧；着火 n. 烧伤,,Y,,初中新增1095,burn,N,,,8B-U2,N,8B-U2,can_spell,已学可拼写,ok,正式本
+8B-U2-051,8B,8B-U2,Unit 2,Stay Healthy,on fire,phrase,,着火；起火,,N,,短语(不适用),,N,,,8B-U2,N,8B-U2,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U2-052,8B,8B-U2,Unit 2,Stay Healthy,flame,word,n.,火焰,,N,,课标外,,N,,,8B-U2,N,8B-U2,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U2-053,8B,8B-U2,Unit 2,Stay Healthy,panic,word,n.,惊恐；恐慌,,N,,课标外,,N,,,8B-U2,N,8B-U2,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U2-054,8B,8B-U2,Unit 2,Stay Healthy,onto,word,prep.,向；朝,,N,,课标外,,Y,6B Unit 2,seen_not_spelling,8B-U2,N,8B-U2,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U2-055,8B,8B-U2,Unit 2,Stay Healthy,throw,word,v. / n.,v. 猛动（身体部位）；扔；抛 n. 扔；投（球）,,Y,,初中新增1095,throw,Y,5A Unit 2,seen_not_spelling,8B-U2,N,8B-U2,can_spell,已学可拼写,ok,正式本
+8B-U2-056,8B,8B-U2,Unit 2,Stay Healthy,roll,word,v.,（使）翻滚；滚动,,N,,课标外,,N,,,8B-U2,N,8B-U2,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U2-057,8B,8B-U2,Unit 2,Stay Healthy,quick,word,adj. / adv.,adj. 快的；迅速的 adv. 迅速地；快速地,,Y,,初中新增1095,quick,N,,,8B-U2,N,8B-U2,can_spell,已学可拼写,ok,正式本
+8B-U2-058,8B,8B-U2,Unit 2,Stay Healthy,be about to,phrase,,即将；正要（做某事）,,N,,短语(不适用),,N,,,8B-U2,N,8B-U2,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U2-059,8B,8B-U2,Unit 2,Stay Healthy,stop short,phrase,,突然停住,,N,,短语(不适用),,N,,,8B-U2,N,8B-U2,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U2-060,8B,8B-U2,Unit 2,Stay Healthy,aid,word,n. & v.,帮助；援助,,Y,,初中新增1095,aid,N,,,8B-U2,N,8B-U2,can_spell,已学可拼写,ok,正式本
+8B-U2-061,8B,8B-U2,Unit 2,Stay Healthy,first aid,phrase,,急救,,N,,短语(不适用),,N,,,8B-U2,N,8B-U2,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U2-062,8B,8B-U2,Unit 2,Stay Healthy,extinguisher,word,n.,灭火器,,N,,课标外,,N,,,8B-U2,N,8B-U2,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U2-063,8B,8B-U2,Unit 2,Stay Healthy,eat out,phrase,,上馆子吃饭；在外用餐,,N,,短语(不适用),,N,,,8B-U2,N,8B-U2,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U2-064,8B,8B-U2,Unit 2,Stay Healthy,tonight,word,adv. / n.,adv. 在今晚 n. 今夜；今晚,,Y,,初中新增1095,tonight,N,,,8B-U2,N,8B-U2,can_spell,已学可拼写,ok,正式本
+8B-U2-065,8B,8B-U2,Unit 2,Stay Healthy,sadly,word,adv.,伤心地；令人遗憾,,Y,,课标外,,N,,,8B-U2,N,8B-U2,can_spell,已学可拼写,ok,正式本
+8B-U2-066,8B,8B-U2,Unit 2,Stay Healthy,smoke,word,n. / v.,n. 烟 v. 吸烟；冒烟,,Y,,初中新增1095,smoke,N,,,8B-U2,N,8B-U2,can_spell,已学可拼写,ok,正式本
+8B-U2-067,8B,8B-U2,Unit 2,Stay Healthy,luckily,word,adv.,幸运地,,Y,,课标外,,N,,,8B-U2,N,8B-U2,can_spell,已学可拼写,ok,正式本
+8B-U2-068,8B,8B-U2,Unit 2,Stay Healthy,badly,word,adv.,严重地,,Y,,课标外,,N,,,8B-U2,N,8B-U2,can_spell,已学可拼写,ok,正式本
+8B-U2-069,8B,8B-U2,Unit 2,Stay Healthy,harm,word,n. & v.,伤害；损害,,Y,,初中新增1095,harm,N,,,8B-U2,N,8B-U2,can_spell,已学可拼写,ok,正式本
+8B-U2-070,8B,8B-U2,Unit 2,Stay Healthy,pill,word,n.,药丸；药片,,Y,,初中新增1095,pill,Y,5A Unit 5,seen_not_spelling,8B-U2,N,8B-U2,can_spell,已学可拼写,ok,正式本
+8B-U2-071,8B,8B-U2,Unit 2,Stay Healthy,harmful,word,adj.,有害的,,Y,,课标派生词,harm,N,,,8B-U2,N,8B-U2,can_spell,已学可拼写,ok,正式本
+8B-U2-072,8B,8B-U2,Unit 2,Stay Healthy,hit,word,v. / n.,v. 碰撞；击；打 n. 打；击；击中,,Y,,初中新增1095,hit,Y,4B Unit 2,seen_not_spelling,8B-U2,N,8B-U2,can_spell,已学可拼写,ok,正式本
+8B-U2-073,8B,8B-U2,Unit 2,Stay Healthy,shock,word,n. / v.,n. 震惊；令人震惊的事 v. 使震惊；使惊愕,,Y,,初中新增1095,shock,N,,,8B-U2,N,8B-U2,can_spell,已学可拼写,ok,正式本
+8B-U2-074,8B,8B-U2,Unit 2,Stay Healthy,bleed,word,v.,流血；出血,,Y,,初中新增1095,bleed,N,,,8B-U2,N,8B-U2,can_spell,已学可拼写,ok,正式本
+8B-U2-075,8B,8B-U2,Unit 2,Stay Healthy,check,word,v. / n.,v. 检查；查明 n. 检查；调查,,Y,,初中新增1095,check,Y,5B Unit 1,seen_not_spelling,8B-U2,N,8B-U2,can_spell,已学可拼写,ok,正式本
+8B-U2-076,8B,8B-U2,Unit 2,Stay Healthy,tight,word,adj.,憋气的；紧的；牢固的,,N,,课标外,,N,,,8B-U2,N,8B-U2,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U2-077,8B,8B-U2,Unit 2,Stay Healthy,peanut,word,n.,花生,,N,,课标外,,N,,,8B-U2,N,8B-U2,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U2-078,8B,8B-U2,Unit 2,Stay Healthy,nervously,word,adv.,紧张不安地,,Y,,课标派生词,nervous,N,,,8B-U2,N,8B-U2,can_spell,已学可拼写,ok,正式本
+8B-U2-079,8B,8B-U2,Unit 2,Stay Healthy,allergic,word,adj.,过敏的,,N,,课标外,,N,,,8B-U2,N,8B-U2,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U2-080,8B,8B-U2,Unit 2,Stay Healthy,from now on,phrase,,从现在起,,N,,短语(不适用),,N,,,8B-U2,N,8B-U2,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U2-081,8B,8B-U2,Unit 2,Stay Healthy,Ben,proper_noun,,本,,N,,专名(不适用),,Y,3A Unit 1,seen_not_spelling,8B-U2,N,8B-U2,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U2-082,8B,8B-U2,Unit 2,Stay Healthy,Nancy,proper_noun,,南希,,N,,专名(不适用),,N,,,8B-U2,N,8B-U2,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U2-083,8B,8B-U2,Unit 2,Stay Healthy,Jeff,proper_noun,,杰夫,,N,,专名(不适用),,N,,,8B-U2,N,8B-U2,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U2-084,8B,8B-U2,Unit 2,Stay Healthy,James,proper_noun,,詹姆斯,,N,,专名(不适用),,N,,,8B-U2,N,8B-U2,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U2-085,8B,8B-U2,Unit 2,Stay Healthy,Allen,proper_noun,,艾伦,,N,,专名(不适用),,N,,,8B-U2,N,8B-U2,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U2-086,8B,8B-U2,Unit 2,Stay Healthy,Kelly,proper_noun,,凯莉,,N,,专名(不适用),,Y,6B Unit 3,seen_not_spelling,8B-U2,N,8B-U2,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U2-087,8B,8B-U2,Unit 2,Stay Healthy,Cooper,proper_noun,,库珀,,N,,专名(不适用),,N,,,8B-U2,N,8B-U2,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U3-001,8B,8B-U3,Unit 3,Growing Up,deal with,phrase,,处理；对付,,N,,短语(不适用),,N,,,8B-U3,N,8B-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U3-002,8B,8B-U3,Unit 3,Growing Up,emotion,word,n.,情绪；情感,,N,,课标外,,N,,,8B-U3,N,8B-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U3-003,8B,8B-U3,Unit 3,Growing Up,upset,word,adj.,难过的；沮丧的,,N,,课标外,,N,,,8B-U3,N,8B-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U3-004,8B,8B-U3,Unit 3,Growing Up,lonely,word,adj.,孤独的；寂寞的,,Y,,初中新增1095,lonely,N,,,8B-U3,N,8B-U3,can_spell,已学可拼写,ok,正式本
+8B-U3-005,8B,8B-U3,Unit 3,Growing Up,shocked,word,adj.,震惊的,,Y,,课标派生词,shock,N,,,8B-U3,N,8B-U3,can_spell,已学可拼写,ok,正式本
+8B-U3-006,8B,8B-U3,Unit 3,Growing Up,advise,word,v.,建议；劝告,,Y,,初中新增1095,advise,N,,,8B-U3,N,8B-U3,can_spell,已学可拼写,ok,正式本
+8B-U3-007,8B,8B-U3,Unit 3,Growing Up,hurtful,word,adj.,伤感情的,,Y,,课标派生词,hurt,N,,,8B-U3,N,8B-U3,can_spell,已学可拼写,ok,正式本
+8B-U3-008,8B,8B-U3,Unit 3,Growing Up,control,word,v. & n.,控制,,Y,,初中新增1095,control,Y,6B Plays,seen_not_spelling,8B-U3,N,8B-U3,can_spell,已学可拼写,ok,正式本
+8B-U3-009,8B,8B-U3,Unit 3,Growing Up,anger,word,n.,怒火,,Y,,课标外,,N,,,8B-U3,N,8B-U3,can_spell,已学可拼写,ok,正式本
+8B-U3-010,8B,8B-U3,Unit 3,Growing Up,in future,phrase,,今后；从今以后,,N,,短语(不适用),,N,,,8B-U3,N,8B-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U3-011,8B,8B-U3,Unit 3,Growing Up,forgive,word,v.,原谅；宽恕,,N,,课标外,,N,,,8B-U3,N,8B-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U3-012,8B,8B-U3,Unit 3,Growing Up,fault,word,n.,过错；责任,,N,,课标外,,N,,,8B-U3,N,8B-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U3-013,8B,8B-U3,Unit 3,Growing Up,so that,phrase,,为了；因此,,N,,短语(不适用),,N,,,8B-U3,N,8B-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U3-014,8B,8B-U3,Unit 3,Growing Up,clear the air,phrase,,尽释前嫌,,N,,短语(不适用),,N,,,8B-U3,N,8B-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U3-015,8B,8B-U3,Unit 3,Growing Up,present,word,n. / v.,n. 礼物 v. 展现；陈述,,Y,,初中新增1095,present,N,,,8B-U3,N,8B-U3,can_spell,已学可拼写,ok,正式本
+8B-U3-016,8B,8B-U3,Unit 3,Growing Up,standard,word,n. / adj.,n. 标准；水平 adj. 标准的,,Y,,初中新增1095,standard,N,,,8B-U3,N,8B-U3,can_spell,已学可拼写,ok,正式本
+8B-U3-017,8B,8B-U3,Unit 3,Growing Up,award,word,n.,奖；奖品,,Y,,初中新增1095,award,N,,,8B-U3,N,8B-U3,can_spell,已学可拼写,ok,正式本
+8B-U3-018,8B,8B-U3,Unit 3,Growing Up,look on the bright side,phrase,,从好的方面想；抱乐观态度,,N,,短语(不适用),,N,,,8B-U3,N,8B-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U3-019,8B,8B-U3,Unit 3,Growing Up,get across,phrase,,解释清楚；传达,,N,,短语(不适用),,N,,,8B-U3,N,8B-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U3-020,8B,8B-U3,Unit 3,Growing Up,clearly,word,adv.,清楚地,,Y,,课标派生词,clear,N,,,8B-U3,N,8B-U3,can_spell,已学可拼写,ok,正式本
+8B-U3-021,8B,8B-U3,Unit 3,Growing Up,pressure,word,n.,压力,,Y,,初中新增1095,pressure,N,,,8B-U3,N,8B-U3,can_spell,已学可拼写,ok,正式本
+8B-U3-022,8B,8B-U3,Unit 3,Growing Up,purpose,word,n.,目的；意图,,Y,,初中新增1095,purpose,N,,,8B-U3,N,8B-U3,can_spell,已学可拼写,ok,正式本
+8B-U3-023,8B,8B-U3,Unit 3,Growing Up,on purpose,phrase,,故意；有意地,,N,,短语(不适用),,N,,,8B-U3,N,8B-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U3-024,8B,8B-U3,Unit 3,Growing Up,cut ... in half,phrase,,切成两半,,N,,短语(不适用),,N,,,8B-U3,N,8B-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U3-025,8B,8B-U3,Unit 3,Growing Up,put oneself in sb's shoes,phrase,,设身处地；处于某人的境地,,N,,短语(不适用),,N,,,8B-U3,N,8B-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U3-026,8B,8B-U3,Unit 3,Growing Up,shut,word,v.,关闭；合上,,Y,,初中新增1095,shut,N,,,8B-U3,N,8B-U3,can_spell,已学可拼写,ok,正式本
+8B-U3-027,8B,8B-U3,Unit 3,Growing Up,shut ... away,phrase,,把......关（藏）起来；隔离,,N,,短语(不适用),,N,,,8B-U3,N,8B-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U3-028,8B,8B-U3,Unit 3,Growing Up,lastly,word,adv.,最后,,Y,,课标派生词,last,N,,,8B-U3,N,8B-U3,can_spell,已学可拼写,ok,正式本
+8B-U3-029,8B,8B-U3,Unit 3,Growing Up,plenty,word,pron.,充足；丰富；大量,,Y,,初中新增1095,plenty,N,,,8B-U3,N,8B-U3,can_spell,已学可拼写,ok,正式本
+8B-U3-030,8B,8B-U3,Unit 3,Growing Up,plenty of,phrase,,充足；大量,,N,,短语(不适用),,N,,,8B-U3,N,8B-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U3-031,8B,8B-U3,Unit 3,Growing Up,feel blue,phrase,,感到忧郁,,N,,短语(不适用),,N,,,8B-U3,N,8B-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U3-032,8B,8B-U3,Unit 3,Growing Up,on top of the world,phrase,,欢天喜地,,N,,短语(不适用),,N,,,8B-U3,N,8B-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U3-033,8B,8B-U3,Unit 3,Growing Up,all smiles,phrase,,笑容满面,,N,,短语(不适用),,N,,,8B-U3,N,8B-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U3-034,8B,8B-U3,Unit 3,Growing Up,in low spirits,phrase,,情绪低落；精神不振,,N,,短语(不适用),,N,,,8B-U3,N,8B-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U3-035,8B,8B-U3,Unit 3,Growing Up,ring,word,v.,响起铃声；给......打电话,,Y,,初中新增1095,ring,Y,4A Unit 5,seen_not_spelling,8B-U3,N,8B-U3,can_spell,已学可拼写,ok,正式本
+8B-U3-036,8B,8B-U3,Unit 3,Growing Up,enter,word,v.,进入,,Y,,初中新增1095,enter,Y,3A Plays,seen_not_spelling,8B-U3,N,8B-U3,can_spell,已学可拼写,ok,正式本
+8B-U3-037,8B,8B-U3,Unit 3,Growing Up,dare,word,v. & modal v.,敢于,,N,,课标外,,N,,,8B-U3,N,8B-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U3-038,8B,8B-U3,Unit 3,Growing Up,let down,phrase,,使失望,,N,,短语(不适用),,N,,,8B-U3,N,8B-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U3-039,8B,8B-U3,Unit 3,Growing Up,everybody,word,pron.,每人；所有人,,Y,,初中新增1095,everybody / everyone,Y,3A Unit 1,seen_not_spelling,8B-U3,N,8B-U3,can_spell,已学可拼写,ok,正式本
+8B-U3-040,8B,8B-U3,Unit 3,Growing Up,be hard on,phrase,,对......苛刻或过分严厉,,N,,短语(不适用),,N,,,8B-U3,N,8B-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U3-041,8B,8B-U3,Unit 3,Growing Up,player,word,n.,运动员；选手,,Y,,课标派生词,play,Y,4A Unit 1,seen_not_spelling,8B-U3,N,8B-U3,can_spell,已学可拼写,ok,正式本
+8B-U3-042,8B,8B-U3,Unit 3,Growing Up,referee,word,n.,裁判,,N,,课标外,,N,,,8B-U3,N,8B-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U3-043,8B,8B-U3,Unit 3,Growing Up,take back,phrase,,撤回；收回,,N,,短语(不适用),,N,,,8B-U3,N,8B-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U3-044,8B,8B-U3,Unit 3,Growing Up,decision,word,n.,决定,,Y,,课标外,,Y,6B Unit 2,seen_not_spelling,8B-U3,N,8B-U3,can_spell,已学可拼写,ok,正式本
+8B-U3-045,8B,8B-U3,Unit 3,Growing Up,score,word,n. / v.,n. 得分；比分 v. 得分,,Y,,初中新增1095,score,N,,,8B-U3,N,8B-U3,can_spell,已学可拼写,ok,正式本
+8B-U3-046,8B,8B-U3,Unit 3,Growing Up,proud,word,adj.,骄傲的；自豪的,,Y,,初中新增1095,proud,N,,,8B-U3,N,8B-U3,can_spell,已学可拼写,ok,正式本
+8B-U3-047,8B,8B-U3,Unit 3,Growing Up,proud of,phrase,,为......感到骄傲,,N,,短语(不适用),,N,,,8B-U3,N,8B-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U3-048,8B,8B-U3,Unit 3,Growing Up,coach,word,n.,教练,,Y,,初中新增1095,coach,N,,,8B-U3,N,8B-U3,can_spell,已学可拼写,ok,正式本
+8B-U3-049,8B,8B-U3,Unit 3,Growing Up,as well,phrase,,也；又,,N,,短语(不适用),,N,,,8B-U3,N,8B-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U3-050,8B,8B-U3,Unit 3,Growing Up,bit,word,n.,有点儿；稍微,,Y,,初中新增1095,bit,N,,,8B-U3,N,8B-U3,can_spell,已学可拼写,ok,正式本
+8B-U3-051,8B,8B-U3,Unit 3,Growing Up,a bit,phrase,,有点儿；稍微,,N,,短语(不适用),,N,,,8B-U3,N,8B-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U3-052,8B,8B-U3,Unit 3,Growing Up,repeat,word,v.,重复,,Y,,初中新增1095,repeat,N,,,8B-U3,N,8B-U3,can_spell,已学可拼写,ok,正式本
+8B-U3-053,8B,8B-U3,Unit 3,Growing Up,pull together,phrase,,齐心协力；通力合作,,N,,短语(不适用),,N,,,8B-U3,N,8B-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U3-054,8B,8B-U3,Unit 3,Growing Up,solution,word,n.,解决办法；解决,,Y,,课标外,,N,,,8B-U3,N,8B-U3,can_spell,已学可拼写,ok,正式本
+8B-U3-055,8B,8B-U3,Unit 3,Growing Up,though,word,conj.,虽然；尽管,,Y,,初中新增1095,though,N,,,8B-U3,N,8B-U3,can_spell,已学可拼写,ok,正式本
+8B-U3-056,8B,8B-U3,Unit 3,Growing Up,even though,phrase,,即使；虽然,,N,,短语(不适用),,N,,,8B-U3,N,8B-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U3-057,8B,8B-U3,Unit 3,Growing Up,apologize,word,v.,道歉,(= apologise),N,,课标外,,N,,,8B-U3,N,8B-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U3-058,8B,8B-U3,Unit 3,Growing Up,go wrong,phrase,,出现问题；发生故障；搞错,,N,,短语(不适用),,N,,,8B-U3,N,8B-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U3-059,8B,8B-U3,Unit 3,Growing Up,joyful,word,adj.,高兴的；令人愉快的,,Y,,课标外,,N,,,8B-U3,N,8B-U3,can_spell,已学可拼写,ok,正式本
+8B-U3-060,8B,8B-U3,Unit 3,Growing Up,thankful,word,adj.,感谢的；感激的,,Y,,课标派生词,thank,N,,,8B-U3,N,8B-U3,can_spell,已学可拼写,ok,正式本
+8B-U3-061,8B,8B-U3,Unit 3,Growing Up,negative,word,adj.,否定的；消极的,,Y,,初中新增1095,negative,N,,,8B-U3,N,8B-U3,can_spell,已学可拼写,ok,正式本
+8B-U3-062,8B,8B-U3,Unit 3,Growing Up,bully,word,v. / n.,v. 霸凌；恐吓 n. 恶霸,,Y,,初中新增1095,bully,N,,,8B-U3,N,8B-U3,can_spell,已学可拼写,ok,正式本
+8B-U3-063,8B,8B-U3,Unit 3,Growing Up,shout at,phrase,,冲......喊叫,,N,,短语(不适用),,N,,,8B-U3,N,8B-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U3-064,8B,8B-U3,Unit 3,Growing Up,behave,word,v.,表现；举止得体,,Y,,初中新增1095,behave,N,,,8B-U3,N,8B-U3,can_spell,已学可拼写,ok,正式本
+8B-U3-065,8B,8B-U3,Unit 3,Growing Up,differently,word,adv.,不同地,,Y,,课标派生词,different,Y,6B Plays,seen_not_spelling,8B-U3,N,8B-U3,can_spell,已学可拼写,ok,正式本
+8B-U3-066,8B,8B-U3,Unit 3,Growing Up,physics,word,n.,物理；物理学,,Y,,初中新增1095,physics,N,,,8B-U3,N,8B-U3,can_spell,已学可拼写,ok,正式本
+8B-U3-067,8B,8B-U3,Unit 3,Growing Up,lie,word,v.,平躺；平放,,Y,,初中新增1095,lie,Y,5A Plays,seen_not_spelling,7B-U8,Y,7B-U8 | 8B-U3,can_spell,已学可拼写,ok,正式本
+8B-U3-068,8B,8B-U3,Unit 3,Growing Up,awake,word,adj.,醒着的,,Y,,初中新增1095,awake,N,,,8B-U3,N,8B-U3,can_spell,已学可拼写,ok,正式本
+8B-U3-069,8B,8B-U3,Unit 3,Growing Up,wake up,phrase,,醒来,,N,,短语(不适用),,Y,3A Plays,seen_not_spelling,8B-U3,N,8B-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U3-070,8B,8B-U3,Unit 3,Growing Up,relaxed,word,adj.,放松的；镇定的,,Y,,课标派生词,relax,N,,,8B-U3,N,8B-U3,can_spell,已学可拼写,ok,正式本
+8B-U3-071,8B,8B-U3,Unit 3,Growing Up,normal,word,adj.,正常的；普通的,,Y,,初中新增1095,normal,N,,,8B-U3,N,8B-U3,can_spell,已学可拼写,ok,正式本
+8B-U3-072,8B,8B-U3,Unit 3,Growing Up,from time to time,phrase,,不时；偶尔,,N,,短语(不适用),,N,,,8B-U3,N,8B-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U3-073,8B,8B-U3,Unit 3,Growing Up,mad,word,adj.,很生气；疯狂的,,Y,,初中新增1095,mad,N,,,8B-U3,N,8B-U3,can_spell,已学可拼写,ok,正式本
+8B-U3-074,8B,8B-U3,Unit 3,Growing Up,mean,word,adj.,刻薄的；吝啬的,,N,,初中新增1095,mean,Y,5B Unit 1,seen_not_spelling,7A-U2,Y,7A-U2 | 8B-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U3-075,8B,8B-U3,Unit 3,Growing Up,deep,word,adj.,深的；有......深的,,Y,,初中新增1095,deep,Y,6A Unit 3,seen_not_spelling,8B-U3,N,8B-U3,can_spell,已学可拼写,ok,正式本
+8B-U3-076,8B,8B-U3,Unit 3,Growing Up,take a deep breath,phrase,,深呼吸,,N,,短语(不适用),,N,,,8B-U3,N,8B-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U3-077,8B,8B-U3,Unit 3,Growing Up,pass away,phrase,,去世（委婉说法）,,N,,短语(不适用),,Y,4B Plays,seen_not_spelling,8B-U3,N,8B-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U3-078,8B,8B-U3,Unit 3,Growing Up,anybody,word,pron.,任何人,,Y,,初中新增1095,anybody / anyone,N,,,8B-U3,N,8B-U3,can_spell,已学可拼写,ok,正式本
+8B-U3-079,8B,8B-U3,Unit 3,Growing Up,remain,word,v.,继续存在；保持不变,,Y,,初中新增1095,remain,N,,,8B-U3,N,8B-U3,can_spell,已学可拼写,ok,正式本
+8B-U3-080,8B,8B-U3,Unit 3,Growing Up,not only ... but also ...,phrase,,不但 ...... 而且......,,N,,短语(不适用),,N,,,8B-U3,N,8B-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U3-081,8B,8B-U3,Unit 3,Growing Up,Thompson,proper_noun,,汤普森,,N,,专名(不适用),,N,,,8B-U3,N,8B-U3,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U4-001,8B,8B-U4,Unit 4,The Wonders of Nature,wonder,word,n. / v.,n. 奇观；惊叹 v. 琢磨；想知道；感到诧异,,Y,,初中新增1095,wonder,Y,6A Unit 3,seen_not_spelling,8B-U4,N,8B-U4,can_spell,已学可拼写,ok,正式本
+8B-U4-002,8B,8B-U4,Unit 4,The Wonders of Nature,desert,word,n.,沙漠；荒原,,Y,,初中新增1095,desert,Y,6A Unit 3,seen_not_spelling,8B-U4,N,8B-U4,can_spell,已学可拼写,ok,正式本
+8B-U4-003,8B,8B-U4,Unit 4,The Wonders of Nature,measurement,word,n.,数量；测量,,N,,课标外,,N,,,8B-U4,N,8B-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U4-004,8B,8B-U4,Unit 4,The Wonders of Nature,square kilometre,phrase,,平方千米,,N,,短语(不适用),,Y,6A Unit 3,seen_not_spelling,8B-U4,N,8B-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U4-005,8B,8B-U4,Unit 4,The Wonders of Nature,below,word,prep. & adv.,在（......）下面；低于,,Y,,初中新增1095,below,N,,,8B-U4,N,8B-U4,can_spell,已学可拼写,ok,正式本
+8B-U4-006,8B,8B-U4,Unit 4,The Wonders of Nature,level,word,n.,高度；水平；程度,,Y,,初中新增1095,level,N,,,8B-U4,N,8B-U4,can_spell,已学可拼写,ok,正式本
+8B-U4-007,8B,8B-U4,Unit 4,The Wonders of Nature,sea level,phrase,,海平面,,N,,短语(不适用),,N,,,8B-U4,N,8B-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U4-008,8B,8B-U4,Unit 4,The Wonders of Nature,surface,word,n.,表面；表层,,Y,,初中新增1095,surface,Y,6B Unit 5,seen_not_spelling,8B-U4,N,8B-U4,can_spell,已学可拼写,ok,正式本
+8B-U4-009,8B,8B-U4,Unit 4,The Wonders of Nature,depth,word,n.,深（度）；纵深,,Y,,课标外,,N,,,8B-U4,N,8B-U4,can_spell,已学可拼写,ok,正式本
+8B-U4-010,8B,8B-U4,Unit 4,The Wonders of Nature,dive,word,v. & n.,潜水；跳水；俯冲,,N,,课标外,,N,,,8B-U4,N,8B-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U4-011,8B,8B-U4,Unit 4,The Wonders of Nature,submersible,word,n.,潜水艇,,N,,课标外,,N,,,8B-U4,N,8B-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U4-012,8B,8B-U4,Unit 4,The Wonders of Nature,unusual,word,adj.,特别的；不寻常的,,Y,,课标派生词,usual,N,,,8B-U4,N,8B-U4,can_spell,已学可拼写,ok,正式本
+8B-U4-013,8B,8B-U4,Unit 4,The Wonders of Nature,bottom,word,n.,底部；最下部,,Y,,初中新增1095,bottom,Y,6A Unit 4,seen_not_spelling,8B-U4,N,8B-U4,can_spell,已学可拼写,ok,正式本
+8B-U4-014,8B,8B-U4,Unit 4,The Wonders of Nature,waterfall,word,n.,瀑布,,N,,课标外,,Y,6A Unit 3,seen_not_spelling,8B-U4,N,8B-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U4-015,8B,8B-U4,Unit 4,The Wonders of Nature,civilization,word,n.,文明,(= civilisation),N,,课标外,,N,,,8B-U4,N,8B-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U4-016,8B,8B-U4,Unit 4,The Wonders of Nature,at all costs,phrase,,不惜任何代价,,N,,短语(不适用),,N,,,8B-U4,N,8B-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U4-017,8B,8B-U4,Unit 4,The Wonders of Nature,development,word,n.,发展；壮大,,Y,,课标派生词,develop,N,,,8B-U4,N,8B-U4,can_spell,已学可拼写,ok,正式本
+8B-U4-018,8B,8B-U4,Unit 4,The Wonders of Nature,cubic,word,adj.,立方的,,N,,课标外,,N,,,8B-U4,N,8B-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U4-019,8B,8B-U4,Unit 4,The Wonders of Nature,cubic metre,phrase,,立方米,,N,,短语(不适用),,N,,,8B-U4,N,8B-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U4-020,8B,8B-U4,Unit 4,The Wonders of Nature,mile,word,n.,英里,,Y,,初中新增1095,mile,N,,,8B-U4,N,8B-U4,can_spell,已学可拼写,ok,正式本
+8B-U4-021,8B,8B-U4,Unit 4,The Wonders of Nature,pool,word,n.,池塘；水坑,,Y,,初中新增1095,pool,N,,,8B-U4,N,8B-U4,can_spell,已学可拼写,ok,正式本
+8B-U4-022,8B,8B-U4,Unit 4,The Wonders of Nature,climber,word,n.,攀登者；登山者,,Y,,课标派生词,climb,N,,,8B-U4,N,8B-U4,can_spell,已学可拼写,ok,正式本
+8B-U4-023,8B,8B-U4,Unit 4,The Wonders of Nature,northern,word,adj.,北部的；向北的,,Y,,课标外,,N,,,8B-U4,N,8B-U4,can_spell,已学可拼写,ok,正式本
+8B-U4-024,8B,8B-U4,Unit 4,The Wonders of Nature,distance,word,n.,距离；遥远,,N,,课标外,,N,,,8B-U4,N,8B-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U4-025,8B,8B-U4,Unit 4,The Wonders of Nature,survive,word,v.,生存；存活；艰难度过,,Y,,初中新增1095,survive,N,,,8B-U4,N,8B-U4,can_spell,已学可拼写,ok,正式本
+8B-U4-026,8B,8B-U4,Unit 4,The Wonders of Nature,condition,word,n.,环境；条件；状态,,Y,,初中新增1095,condition,N,,,8B-U4,N,8B-U4,can_spell,已学可拼写,ok,正式本
+8B-U4-027,8B,8B-U4,Unit 4,The Wonders of Nature,degree,word,n.,度；度数；程度,,Y,,初中新增1095,degree,N,,,8B-U4,N,8B-U4,can_spell,已学可拼写,ok,正式本
+8B-U4-028,8B,8B-U4,Unit 4,The Wonders of Nature,cliff,word,n.,悬崖；峭壁,,N,,课标外,,N,,,8B-U4,N,8B-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U4-029,8B,8B-U4,Unit 4,The Wonders of Nature,changeable,word,adj.,可能变化的；易变的；常变的,,Y,,课标派生词,change,N,,,8B-U4,N,8B-U4,can_spell,已学可拼写,ok,正式本
+8B-U4-030,8B,8B-U4,Unit 4,The Wonders of Nature,death,word,n.,死亡；毁灭；破灭,,Y,,初中新增1095,death,N,,,8B-U4,N,8B-U4,can_spell,已学可拼写,ok,正式本
+8B-U4-031,8B,8B-U4,Unit 4,The Wonders of Nature,determined,word,adj.,有决心的；坚决的,,N,,课标外,,N,,,8B-U4,N,8B-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U4-032,8B,8B-U4,Unit 4,The Wonders of Nature,above,word,prep. & adv.,在（......）上方；高于,,Y,,初中新增1095,above,N,,,8B-U4,N,8B-U4,can_spell,已学可拼写,ok,正式本
+8B-U4-033,8B,8B-U4,Unit 4,The Wonders of Nature,teammate,word,n.,同队队员；队友,,N,,课标外,,N,,,8B-U4,N,8B-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U4-034,8B,8B-U4,Unit 4,The Wonders of Nature,shoulder,word,n.,肩膀；肩部,,Y,,初中新增1095,shoulder,N,,,8B-U4,N,8B-U4,can_spell,已学可拼写,ok,正式本
+8B-U4-035,8B,8B-U4,Unit 4,The Wonders of Nature,bit by bit,phrase,,一点一点地；逐渐地,,N,,短语(不适用),,N,,,8B-U4,N,8B-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U4-036,8B,8B-U4,Unit 4,The Wonders of Nature,ladder,word,n.,梯子；阶梯；途径,,N,,课标外,,Y,5B Unit 6,seen_not_spelling,8B-U4,N,8B-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U4-037,8B,8B-U4,Unit 4,The Wonders of Nature,measure,word,v. / n.,v. 测量；量度为 n. 措施；度量单位,,N,,课标外,,N,,,8B-U4,N,8B-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U4-038,8B,8B-U4,Unit 4,The Wonders of Nature,successfully,word,adv.,成功地；顺利地,,Y,,课标外,,N,,,8B-U4,N,8B-U4,can_spell,已学可拼写,ok,正式本
+8B-U4-039,8B,8B-U4,Unit 4,The Wonders of Nature,risk,word,v. / n.,v. 使......冒风险（或面临危险） n. 危险；风险,,Y,,初中新增1095,risk,N,,,8B-U4,N,8B-U4,can_spell,已学可拼写,ok,正式本
+8B-U4-040,8B,8B-U4,Unit 4,The Wonders of Nature,curiosity,word,n.,好奇心；求知欲,,Y,,课标外,,N,,,8B-U4,N,8B-U4,can_spell,已学可拼写,ok,正式本
+8B-U4-041,8B,8B-U4,Unit 4,The Wonders of Nature,ambition,word,n.,追求的目标；野心；雄心,,N,,课标外,,N,,,8B-U4,N,8B-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U4-042,8B,8B-U4,Unit 4,The Wonders of Nature,explorer,word,n.,探险者；勘探者,,Y,,课标派生词,explore,N,,,8B-U4,N,8B-U4,can_spell,已学可拼写,ok,正式本
+8B-U4-043,8B,8B-U4,Unit 4,The Wonders of Nature,simply,word,adv.,仅仅；只；简单地,,Y,,课标派生词,simple,N,,,8B-U4,N,8B-U4,can_spell,已学可拼写,ok,正式本
+8B-U4-044,8B,8B-U4,Unit 4,The Wonders of Nature,risky,word,adj.,有危险（或风险）的,,Y,,课标外,,N,,,8B-U4,N,8B-U4,can_spell,已学可拼写,ok,正式本
+8B-U4-045,8B,8B-U4,Unit 4,The Wonders of Nature,southern,word,adj.,南部的；向南的,,Y,,课标外,,N,,,8B-U4,N,8B-U4,can_spell,已学可拼写,ok,正式本
+8B-U4-046,8B,8B-U4,Unit 4,The Wonders of Nature,located,word,adj.,位于；坐落在,,N,,课标外,,N,,,8B-U4,N,8B-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U4-047,8B,8B-U4,Unit 4,The Wonders of Nature,freshwater,word,adj.,淡水的；淡水中生长的,,N,,课标外,,N,,,8B-U4,N,8B-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U4-048,8B,8B-U4,Unit 4,The Wonders of Nature,type,word,n.,类型；种类,,N,,课标外,,N,,,8B-U4,N,8B-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U4-049,8B,8B-U4,Unit 4,The Wonders of Nature,attract,word,v.,吸引；招引,,N,,课标外,,N,,,8B-U4,N,8B-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U4-050,8B,8B-U4,Unit 4,The Wonders of Nature,curious,word,adj.,好奇的；求知欲强的,,Y,,初中新增1095,curious,N,,,8B-U4,N,8B-U4,can_spell,已学可拼写,ok,正式本
+8B-U4-051,8B,8B-U4,Unit 4,The Wonders of Nature,traveller,word,n.,旅行者；游客,(= traveler),Y,,课标派生词,travel,Y,6A Unit 3,seen_not_spelling,8B-U4,N,8B-U4,can_spell,已学可拼写,ok,正式本
+8B-U4-052,8B,8B-U4,Unit 4,The Wonders of Nature,natural,word,adj.,自然的；天然的；天生的,,Y,,课标派生词,nature,Y,6A Unit 3,seen_not_spelling,8B-U4,N,8B-U4,can_spell,已学可拼写,ok,正式本
+8B-U4-053,8B,8B-U4,Unit 4,The Wonders of Nature,reef,word,n.,礁；礁脉,,N,,课标外,,N,,,8B-U4,N,8B-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U4-054,8B,8B-U4,Unit 4,The Wonders of Nature,underwater,word,adj. / adv.,adj. 水下的；用于水下的 adv. 在水下,,N,,课标派生词,water,N,,,8B-U4,N,8B-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U4-055,8B,8B-U4,Unit 4,The Wonders of Nature,northeastern,word,adj.,东北的；东北方向的,,N,,课标外,,N,,,8B-U4,N,8B-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U4-056,8B,8B-U4,Unit 4,The Wonders of Nature,coast,word,n.,海岸；海滨,,Y,,初中新增1095,coast,N,,,8B-U4,N,8B-U4,can_spell,已学可拼写,ok,正式本
+8B-U4-057,8B,8B-U4,Unit 4,The Wonders of Nature,coral,word,n.,珊瑚；珊瑚虫,,N,,课标外,,N,,,8B-U4,N,8B-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U4-058,8B,8B-U4,Unit 4,The Wonders of Nature,include,word,v.,包含；包括,,Y,,初中新增1095,include,N,,,8B-U4,N,8B-U4,can_spell,已学可拼写,ok,正式本
+8B-U4-059,8B,8B-U4,Unit 4,The Wonders of Nature,sand,word,n.,沙子,,Y,,初中新增1095,sand,N,,,8B-U4,N,8B-U4,can_spell,已学可拼写,ok,正式本
+8B-U4-060,8B,8B-U4,Unit 4,The Wonders of Nature,alive,word,adj.,活着；在世；有活力,,Y,,初中新增1095,alive,N,,,8B-U4,N,8B-U4,can_spell,已学可拼写,ok,正式本
+8B-U4-061,8B,8B-U4,Unit 4,The Wonders of Nature,structure,word,n.,结构（体）；构造；体系,,N,,课标外,,N,,,8B-U4,N,8B-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U4-062,8B,8B-U4,Unit 4,The Wonders of Nature,turtle,word,n.,海龟；龟,,N,,课标外,,N,,,8B-U4,N,8B-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U4-063,8B,8B-U4,Unit 4,The Wonders of Nature,lifetime,word,n.,一生；终身,,N,,课标外,,N,,,8B-U4,N,8B-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U4-064,8B,8B-U4,Unit 4,The Wonders of Nature,Nile River,proper_noun,,尼罗河,,N,,专名(不适用),,N,,,8B-U4,N,8B-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U4-065,8B,8B-U4,Unit 4,The Wonders of Nature,Angel Falls,proper_noun,,安赫尔瀑布,,N,,专名(不适用),,N,,,8B-U4,N,8B-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U4-066,8B,8B-U4,Unit 4,The Wonders of Nature,Mount Qomolangma,proper_noun,,珠穆朗玛峰,,N,,专名(不适用),,Y,6A Unit 3,seen_not_spelling,8B-U4,N,8B-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U4-067,8B,8B-U4,Unit 4,The Wonders of Nature,Dead Sea,proper_noun,,死海,,N,,专名(不适用),,N,,,8B-U4,N,8B-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U4-068,8B,8B-U4,Unit 4,The Wonders of Nature,Sahara Desert,proper_noun,,撒哈拉沙漠,,N,,专名(不适用),,N,,,8B-U4,N,8B-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U4-069,8B,8B-U4,Unit 4,The Wonders of Nature,Mariana Trench,proper_noun,,马里亚纳海沟,,N,,专名(不适用),,N,,,8B-U4,N,8B-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U4-070,8B,8B-U4,Unit 4,The Wonders of Nature,Titanic,proper_noun,,泰坦尼克号,,N,,专名(不适用),,N,,,8B-U4,N,8B-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U4-071,8B,8B-U4,Unit 4,The Wonders of Nature,Yangtze River,proper_noun,,长江,,N,,专名(不适用),,N,,,8B-U4,N,8B-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U4-072,8B,8B-U4,Unit 4,The Wonders of Nature,Egypt,proper_noun,,埃及,,N,,专名(不适用),,N,,,8B-U4,N,8B-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U4-073,8B,8B-U4,Unit 4,The Wonders of Nature,Taklimakan Desert,proper_noun,,塔克拉玛干沙漠,,N,,专名(不适用),,N,,,8B-U4,N,8B-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U4-074,8B,8B-U4,Unit 4,The Wonders of Nature,Mount Kilimanjaro,proper_noun,,乞力马扎罗山,,N,,专名(不适用),,N,,,8B-U4,N,8B-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U4-075,8B,8B-U4,Unit 4,The Wonders of Nature,Inga Falls,proper_noun,,英加瀑布,,N,,专名(不适用),,N,,,8B-U4,N,8B-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U4-076,8B,8B-U4,Unit 4,The Wonders of Nature,East African Rift Valley,proper_noun,,东非大裂谷,,N,,专名(不适用),,N,,,8B-U4,N,8B-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U4-077,8B,8B-U4,Unit 4,The Wonders of Nature,Victoria Falls,proper_noun,,维多利亚瀑布,,N,,专名(不适用),,N,,,8B-U4,N,8B-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U4-078,8B,8B-U4,Unit 4,The Wonders of Nature,George Mallory,proper_noun,,乔治·马洛里,,N,,专名(不适用),,N,,,8B-U4,N,8B-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U4-079,8B,8B-U4,Unit 4,The Wonders of Nature,Siberia,proper_noun,,西伯利亚,,N,,专名(不适用),,N,,,8B-U4,N,8B-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U4-080,8B,8B-U4,Unit 4,The Wonders of Nature,Lake Baikal,proper_noun,,贝加尔湖,,N,,专名(不适用),,N,,,8B-U4,N,8B-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U4-081,8B,8B-U4,Unit 4,The Wonders of Nature,Belgium,proper_noun,,比利时,,N,,专名(不适用),,N,,,8B-U4,N,8B-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U4-082,8B,8B-U4,Unit 4,The Wonders of Nature,Great Barrier Reef,proper_noun,,大堡礁,,N,,专名(不适用),,N,,,8B-U4,N,8B-U4,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U5-001,8B,8B-U5,Unit 5,Nature’s Temper,temper,word,n.,脾气；怒气,,N,,课标外,,N,,,8B-U5,N,8B-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U5-002,8B,8B-U5,Unit 5,Nature’s Temper,earthquake,word,n.,地震,,Y,,初中新增1095,earthquake,N,,,8B-U5,N,8B-U5,can_spell,已学可拼写,ok,正式本
+8B-U5-003,8B,8B-U5,Unit 5,Nature’s Temper,typhoon,word,n.,台风,,N,,课标外,,N,,,8B-U5,N,8B-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U5-004,8B,8B-U5,Unit 5,Nature’s Temper,wildfire,word,n.,野火,,N,,课标外,,N,,,8B-U5,N,8B-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U5-005,8B,8B-U5,Unit 5,Nature’s Temper,snowstorm,word,n.,雪暴；暴风雪,,N,,课标外,,Y,4A Unit 4,seen_not_spelling,8B-U5,N,8B-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U5-006,8B,8B-U5,Unit 5,Nature’s Temper,flood,word,n. / v.,n. 水灾；洪水 v. 泛滥；淹没,,Y,,初中新增1095,flood,Y,6B Unit 2,seen_not_spelling,8B-U5,N,8B-U5,can_spell,已学可拼写,ok,正式本
+8B-U5-007,8B,8B-U5,Unit 5,Nature’s Temper,drought,word,n.,旱灾；干旱,,N,,课标外,,N,,,8B-U5,N,8B-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U5-008,8B,8B-U5,Unit 5,Nature’s Temper,warn,word,v.,警告；提醒注意,,Y,,初中新增1095,warn,N,,,8B-U5,N,8B-U5,can_spell,已学可拼写,ok,正式本
+8B-U5-009,8B,8B-U5,Unit 5,Nature’s Temper,do chores,phrase,,做家务,,N,,短语(不适用),,N,,,8B-U5,N,8B-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U5-010,8B,8B-U5,Unit 5,Nature’s Temper,wave,word,n. / v.,n. 波浪；波；挥手 v. 挥手；挥舞,,Y,,初中新增1095,wave,Y,6B Unit 2,seen_not_spelling,8B-U5,N,8B-U5,can_spell,已学可拼写,ok,正式本
+8B-U5-011,8B,8B-U5,Unit 5,Nature’s Temper,tsunami,word,n.,海啸,,N,,课标外,,Y,6B Unit 2,seen_not_spelling,8B-U5,N,8B-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U5-012,8B,8B-U5,Unit 5,Nature’s Temper,interview,word,n. & v.,采访；面试,,Y,,初中新增1095,interview,N,,,8B-U5,N,8B-U5,can_spell,已学可拼写,ok,正式本
+8B-U5-013,8B,8B-U5,Unit 5,Nature’s Temper,slow down,phrase,,（使）慢下来；（使）减速,,N,,短语(不适用),,N,,,8B-U5,N,8B-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U5-014,8B,8B-U5,Unit 5,Nature’s Temper,neighbourhood,word,n.,街区；临近的地方,(= neighborhood),Y,,课标外,,N,,,8B-U5,N,8B-U5,can_spell,已学可拼写,ok,正式本
+8B-U5-015,8B,8B-U5,Unit 5,Nature’s Temper,roof,word,n.,屋顶；顶部,,N,,课标外,,N,,,8B-U5,N,8B-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U5-016,8B,8B-U5,Unit 5,Nature’s Temper,nearly,word,adv.,几乎；差不多；将近,,Y,,初中新增1095,nearly,N,,,8B-U5,N,8B-U5,can_spell,已学可拼写,ok,正式本
+8B-U5-017,8B,8B-U5,Unit 5,Nature’s Temper,come off,phrase,,（从某物上）脱落；掉落,,N,,短语(不适用),,N,,,8B-U5,N,8B-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U5-018,8B,8B-U5,Unit 5,Nature’s Temper,report,word,n. & v.,报道；汇报,,Y,,初中新增1095,report,Y,4A Unit 3,seen_not_spelling,8B-U5,N,8B-U5,can_spell,已学可拼写,ok,正式本
+8B-U5-019,8B,8B-U5,Unit 5,Nature’s Temper,trouble,word,n. / v.,n. 苦恼；困难 v. 使忧虑、苦恼；劳驾；麻烦,,Y,,初中新增1095,trouble,N,,,8B-U5,N,8B-U5,can_spell,已学可拼写,ok,正式本
+8B-U5-020,8B,8B-U5,Unit 5,Nature’s Temper,relative,word,n.,亲戚；亲属,,Y,,初中新增1095,relative,N,,,8B-U5,N,8B-U5,can_spell,已学可拼写,ok,正式本
+8B-U5-021,8B,8B-U5,Unit 5,Nature’s Temper,truck,word,n.,卡车,,Y,,初中新增1095,truck,Y,4A Unit 5,seen_not_spelling,8B-U5,N,8B-U5,can_spell,已学可拼写,ok,正式本
+8B-U5-022,8B,8B-U5,Unit 5,Nature’s Temper,supply,word,n. / v.,n. 供应（量）；补给（品） v. 供应；供给,(pl.supplies),N,,课标外,,N,,,8B-U5,N,8B-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U5-023,8B,8B-U5,Unit 5,Nature’s Temper,preparation,word,n.,准备（工作）；预备,,Y,,课标派生词,prepare,N,,,8B-U5,N,8B-U5,can_spell,已学可拼写,ok,正式本
+8B-U5-024,8B,8B-U5,Unit 5,Nature’s Temper,make preparations,phrase,,作准备,,N,,短语(不适用),,N,,,8B-U5,N,8B-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U5-025,8B,8B-U5,Unit 5,Nature’s Temper,power,word,n.,电力供应；能量；力量,,Y,,初中新增1095,power,N,,,8B-U5,N,8B-U5,can_spell,已学可拼写,ok,正式本
+8B-U5-026,8B,8B-U5,Unit 5,Nature’s Temper,soundly,word,adv.,（睡觉）酣畅地；可靠地；完全彻底地,,Y,,课标派生词,sound,N,,,8B-U5,N,8B-U5,can_spell,已学可拼写,ok,正式本
+8B-U5-027,8B,8B-U5,Unit 5,Nature’s Temper,thick,word,adj.,厚的；浓密的,,Y,,初中新增1095,thick,N,,,8B-U5,N,8B-U5,can_spell,已学可拼写,ok,正式本
+8B-U5-028,8B,8B-U5,Unit 5,Nature’s Temper,beat,word,v. / n.,v. 敲；打 n. 敲击；跳动,,Y,,初中新增1095,beat,Y,5B Unit 1,seen_not_spelling,8B-U5,N,8B-U5,can_spell,已学可拼写,ok,正式本
+8B-U5-029,8B,8B-U5,Unit 5,Nature’s Temper,hide,word,v.,躲藏；隐蔽,,Y,,初中新增1095,hide,N,,,8B-U5,N,8B-U5,can_spell,已学可拼写,ok,正式本
+8B-U5-030,8B,8B-U5,Unit 5,Nature’s Temper,tornado,word,n.,龙卷风；旋风,,N,,课标外,,N,,,8B-U5,N,8B-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U5-031,8B,8B-U5,Unit 5,Nature’s Temper,worst,word,adj. & adv.,（ bad 和 badly 的最高级）最坏（的）；最糟（的）,,Y,,初中新增1095,worst,N,,,8B-U5,N,8B-U5,can_spell,已学可拼写,ok,正式本
+8B-U5-032,8B,8B-U5,Unit 5,Nature’s Temper,schoolgirl,word,n.,（学校的）女生,,N,,课标外,,N,,,8B-U5,N,8B-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U5-033,8B,8B-U5,Unit 5,Nature’s Temper,froth,word,n.,泡；泡沫,,N,,课标外,,N,,,8B-U5,N,8B-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U5-034,8B,8B-U5,Unit 5,Nature’s Temper,unfortunately,word,adv.,不幸地；可惜地,,N,,课标外,,N,,,8B-U5,N,8B-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U5-035,8B,8B-U5,Unit 5,Nature’s Temper,refuse,word,v.,拒绝；退却,,Y,,初中新增1095,refuse,N,,,8B-U5,N,8B-U5,can_spell,已学可拼写,ok,正式本
+8B-U5-036,8B,8B-U5,Unit 5,Nature’s Temper,security,word,n.,安全；保安；保障,,N,,课标外,,N,,,8B-U5,N,8B-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U5-037,8B,8B-U5,Unit 5,Nature’s Temper,guard,word,n. / v.,n. 卫兵；保卫 v. 保卫,,Y,,初中新增1095,guard,N,,,8B-U5,N,8B-U5,can_spell,已学可拼写,ok,正式本
+8B-U5-038,8B,8B-U5,Unit 5,Nature’s Temper,security guard,phrase,,保安人员,,N,,短语(不适用),,N,,,8B-U5,N,8B-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U5-039,8B,8B-U5,Unit 5,Nature’s Temper,nearby,word,adj. / adv.,adj. 附近的 adv. 在附近,,N,,课标外,,N,,,8B-U5,N,8B-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U5-040,8B,8B-U5,Unit 5,Nature’s Temper,scream,word,v.,尖叫,,N,,课标外,,N,,,8B-U5,N,8B-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U5-041,8B,8B-U5,Unit 5,Nature’s Temper,thankfully,word,adv.,幸亏；感激地,,Y,,课标外,,N,,,8B-U5,N,8B-U5,can_spell,已学可拼写,ok,正式本
+8B-U5-042,8B,8B-U5,Unit 5,Nature’s Temper,knowledge,word,n.,知识；学问,,Y,,初中新增1095,knowledge,N,,,8B-U5,N,8B-U5,can_spell,已学可拼写,ok,正式本
+8B-U5-043,8B,8B-U5,Unit 5,Nature’s Temper,thinking,word,n.,思考；想法,,Y,,课标派生词,think,N,,,8B-U5,N,8B-U5,can_spell,已学可拼写,ok,正式本
+8B-U5-044,8B,8B-U5,Unit 5,Nature’s Temper,as soon as,phrase,,一......就......,,N,,短语(不适用),,N,,,8B-U5,N,8B-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U5-045,8B,8B-U5,Unit 5,Nature’s Temper,hero,word,n.,英雄；男主角；偶像,(pl.heroes),Y,,初中新增1095,hero,Y,5B Unit 2,seen_not_spelling,8B-U5,N,8B-U5,can_spell,已学可拼写,ok,正式本
+8B-U5-046,8B,8B-U5,Unit 5,Nature’s Temper,landslide,word,n.,滑坡；塌方,,N,,课标外,,N,,,8B-U5,N,8B-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U5-047,8B,8B-U5,Unit 5,Nature’s Temper,safeguard,word,v.,保护；捍卫,,N,,课标外,,N,,,8B-U5,N,8B-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U5-048,8B,8B-U5,Unit 5,Nature’s Temper,floodwater,word,n.,洪水,,N,,课标外,,N,,,8B-U5,N,8B-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U5-049,8B,8B-U5,Unit 5,Nature’s Temper,manpower,word,n.,劳动力；人力,,N,,课标外,,N,,,8B-U5,N,8B-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U5-050,8B,8B-U5,Unit 5,Nature’s Temper,heartbeat,word,n.,心跳（声）,,N,,课标外,,N,,,8B-U5,N,8B-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U5-051,8B,8B-U5,Unit 5,Nature’s Temper,rescue,word,n. & v.,救援；营救,,N,,课标外,,N,,,8B-U5,N,8B-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U5-052,8B,8B-U5,Unit 5,Nature’s Temper,heatwave,word,n.,热浪,,N,,课标外,,N,,,8B-U5,N,8B-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U5-053,8B,8B-U5,Unit 5,Nature’s Temper,southwestern,word,adj.,西南的；西南方向的,,N,,课标外,,N,,,8B-U5,N,8B-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U5-054,8B,8B-U5,Unit 5,Nature’s Temper,firefighter,word,n.,消防队员,,N,,课标外,,N,,,8B-U5,N,8B-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U5-055,8B,8B-U5,Unit 5,Nature’s Temper,volunteer,word,n. / v.,n. 志愿者；自告奋勇者 v. 自愿做；义务做,,Y,,初中新增1095,volunteer,Y,5B Unit 2,seen_not_spelling,8B-U5,N,8B-U5,can_spell,已学可拼写,ok,正式本
+8B-U5-056,8B,8B-U5,Unit 5,Nature’s Temper,terribly,word,adv.,非常糟地；非常,,Y,,课标派生词,terrible,N,,,8B-U5,N,8B-U5,can_spell,已学可拼写,ok,正式本
+8B-U5-057,8B,8B-U5,Unit 5,Nature’s Temper,alarm,word,n.,警报（器）；惊恐,,Y,,初中新增1095,alarm,N,,,8B-U5,N,8B-U5,can_spell,已学可拼写,ok,正式本
+8B-U5-058,8B,8B-U5,Unit 5,Nature’s Temper,alarm clock,phrase,,闹钟,,N,,短语(不适用),,N,,,8B-U5,N,8B-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U5-059,8B,8B-U5,Unit 5,Nature’s Temper,go off,phrase,,（警报器等）发出响声,,N,,短语(不适用),,N,,,8B-U5,N,8B-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U5-060,8B,8B-U5,Unit 5,Nature’s Temper,review,word,v. / n.,v. 复习；回顾；复查 n. 回顾；审查,,Y,,初中新增1095,review,N,,,8B-U5,N,8B-U5,can_spell,已学可拼写,ok,正式本
+8B-U5-061,8B,8B-U5,Unit 5,Nature’s Temper,sudden,word,adj.,突然的；骤然的,,Y,,初中新增1095,sudden,N,,,8B-U5,N,8B-U5,can_spell,已学可拼写,ok,正式本
+8B-U5-062,8B,8B-U5,Unit 5,Nature’s Temper,all of a sudden,phrase,,突然；猛地,,N,,短语(不适用),,N,,,8B-U5,N,8B-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U5-063,8B,8B-U5,Unit 5,Nature’s Temper,thunder,word,n. / v.,n. 雷；雷声 v. 打雷；发出雷鸣般响声,,Y,,初中新增1095,thunder,Y,6B Unit 2,seen_not_spelling,8B-U5,N,8B-U5,can_spell,已学可拼写,ok,正式本
+8B-U5-064,8B,8B-U5,Unit 5,Nature’s Temper,by the time,phrase,,到......的时候,,N,,短语(不适用),,N,,,8B-U5,N,8B-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U5-065,8B,8B-U5,Unit 5,Nature’s Temper,usual,word,adj.,通常的；寻常的,,Y,,初中新增1095,usual,N,,,8B-U5,N,8B-U5,can_spell,已学可拼写,ok,正式本
+8B-U5-066,8B,8B-U5,Unit 5,Nature’s Temper,out of breath,phrase,,上气不接下气,,N,,短语(不适用),,N,,,8B-U5,N,8B-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U5-067,8B,8B-U5,Unit 5,Nature’s Temper,rainstorm,word,n.,暴风雨,,N,,课标外,,N,,,8B-U5,N,8B-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U5-068,8B,8B-U5,Unit 5,Nature’s Temper,as a result,phrase,,因此,,N,,短语(不适用),,N,,,8B-U5,N,8B-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U5-069,8B,8B-U5,Unit 5,Nature’s Temper,unlucky,word,adj.,不幸的；不顺利的；不吉利的,,Y,,课标外,,N,,,8B-U5,N,8B-U5,can_spell,已学可拼写,ok,正式本
+8B-U5-070,8B,8B-U5,Unit 5,Nature’s Temper,Tilly,proper_noun,,蒂莉,,N,,专名(不适用),,N,,,8B-U5,N,8B-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U5-071,8B,8B-U5,Unit 5,Nature’s Temper,Phuket,proper_noun,,普吉岛,,N,,专名(不适用),,N,,,8B-U5,N,8B-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U5-072,8B,8B-U5,Unit 5,Nature’s Temper,Indonesia,proper_noun,,印度尼西亚,,N,,专名(不适用),,N,,,8B-U5,N,8B-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U5-073,8B,8B-U5,Unit 5,Nature’s Temper,Japan,proper_noun,,日本,,N,,专名(不适用),,Y,4B Unit 4,seen_not_spelling,8B-U5,N,8B-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U6-001,8B,8B-U6,Unit 6,Crossing Cultures,shake,word,v. / n.,v. 与（某人）握手；摇动 n. 摇动；奶昔,,Y,,初中新增1095,shake,N,,,8B-U6,N,8B-U6,can_spell,已学可拼写,ok,正式本
+8B-U6-002,8B,8B-U6,Unit 6,Crossing Cultures,bow,word,v. & n.,鞠躬,,N,,课标外,,N,,,8B-U6,N,8B-U6,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U6-003,8B,8B-U6,Unit 6,Crossing Cultures,bump,word,v. / n.,v. 碰；撞 n. 碰撞；（撞击造成的）肿块,,N,,课标外,,N,,,8B-U6,N,8B-U6,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U6-004,8B,8B-U6,Unit 6,Crossing Cultures,fist,word,n.,拳头,,N,,课标外,,N,,,8B-U6,N,8B-U6,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U6-005,8B,8B-U6,Unit 6,Crossing Cultures,rub,word,v.,摩擦；揉,,N,,课标外,,N,,,8B-U6,N,8B-U6,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U6-006,8B,8B-U6,Unit 6,Crossing Cultures,kiss,word,v. / n.,v. 亲吻 n. 吻,,Y,,初中新增1095,kiss,N,,,8B-U6,N,8B-U6,can_spell,已学可拼写,ok,正式本
+8B-U6-007,8B,8B-U6,Unit 6,Crossing Cultures,cheek,word,n.,脸颊,,N,,课标外,,N,,,8B-U6,N,8B-U6,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U6-008,8B,8B-U6,Unit 6,Crossing Cultures,hug,word,v. & n.,拥抱,,Y,,初中新增1095,hug,N,,,8B-U6,N,8B-U6,can_spell,已学可拼写,ok,正式本
+8B-U6-009,8B,8B-U6,Unit 6,Crossing Cultures,embarrassed,word,adj.,尴尬的,,N,,课标外,,N,,,8B-U6,N,8B-U6,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U6-010,8B,8B-U6,Unit 6,Crossing Cultures,confused,word,adj.,困惑的,,N,,课标外,,N,,,8B-U6,N,8B-U6,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U6-011,8B,8B-U6,Unit 6,Crossing Cultures,formal,word,adj.,正式的,,N,,课标派生词,form,N,,,8B-U6,N,8B-U6,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U6-012,8B,8B-U6,Unit 6,Crossing Cultures,curry,word,n.,咖喱菜,,N,,课标外,,N,,,8B-U6,N,8B-U6,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U6-013,8B,8B-U6,Unit 6,Crossing Cultures,rude,word,adj.,粗鲁的,,N,,课标外,,N,,,8B-U6,N,8B-U6,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U6-014,8B,8B-U6,Unit 6,Crossing Cultures,uncommon,word,adj.,罕见的；不寻常的,,Y,,课标派生词,common,N,,,8B-U6,N,8B-U6,can_spell,已学可拼写,ok,正式本
+8B-U6-015,8B,8B-U6,Unit 6,Crossing Cultures,palm,word,n.,手掌,,N,,课标外,,N,,,8B-U6,N,8B-U6,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U6-016,8B,8B-U6,Unit 6,Crossing Cultures,namaste,word,interj.,有礼了（印度人行合十礼时口中所念之词）,,N,,课标外,,N,,,8B-U6,N,8B-U6,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U6-017,8B,8B-U6,Unit 6,Crossing Cultures,fork,word,n.,叉子,,Y,,初中新增1095,fork,N,,,8B-U6,N,8B-U6,can_spell,已学可拼写,ok,正式本
+8B-U6-018,8B,8B-U6,Unit 6,Crossing Cultures,Indian,word,adj. / n.,adj. 印度的；印度人的 n. 印度人,,N,,课标外,,N,,,8B-U6,N,8B-U6,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U6-019,8B,8B-U6,Unit 6,Crossing Cultures,manner,word,n.,方式；礼仪,(pl. manners),Y,,初中新增1095,manner,N,,,8B-U6,N,8B-U6,can_spell,已学可拼写,ok,正式本
+8B-U6-020,8B,8B-U6,Unit 6,Crossing Cultures,table manners,phrase,,餐桌礼仪,,N,,短语(不适用),,N,,,8B-U6,N,8B-U6,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U6-021,8B,8B-U6,Unit 6,Crossing Cultures,confusing,word,adj.,令人困惑的；难以理解的,,N,,课标外,,N,,,8B-U6,N,8B-U6,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U6-022,8B,8B-U6,Unit 6,Crossing Cultures,unless,word,conj.,除非；如果不,,Y,,初中新增1095,unless,N,,,8B-U6,N,8B-U6,can_spell,已学可拼写,ok,正式本
+8B-U6-023,8B,8B-U6,Unit 6,Crossing Cultures,proper,word,adj.,恰当的；正确的,,Y,,初中新增1095,proper,N,,,8B-U6,N,8B-U6,can_spell,已学可拼写,ok,正式本
+8B-U6-024,8B,8B-U6,Unit 6,Crossing Cultures,sit up,phrase,,坐直,,N,,短语(不适用),,N,,,8B-U6,N,8B-U6,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U6-025,8B,8B-U6,Unit 6,Crossing Cultures,keep ... off,phrase,,使不碰到；使避开,,N,,短语(不适用),,N,,,8B-U6,N,8B-U6,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U6-026,8B,8B-U6,Unit 6,Crossing Cultures,elbow,word,n.,肘；肘部,,N,,课标外,,N,,,8B-U6,N,8B-U6,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U6-027,8B,8B-U6,Unit 6,Crossing Cultures,serving,word,adj. / n.,adj. 分菜用的 n. 一份食物,,Y,,课标派生词,serve,N,,,8B-U6,N,8B-U6,can_spell,已学可拼写,ok,正式本
+8B-U6-028,8B,8B-U6,Unit 6,Crossing Cultures,chopstick,word,n.,筷子,,Y,,课标外,,N,,,8B-U6,N,8B-U6,can_spell,已学可拼写,ok,正式本
+8B-U6-029,8B,8B-U6,Unit 6,Crossing Cultures,serving chopsticks,phrase,,公筷,,N,,短语(不适用),,N,,,8B-U6,N,8B-U6,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U6-030,8B,8B-U6,Unit 6,Crossing Cultures,surprising,word,adj.,出人意料的；令人吃惊的,,Y,,课标派生词,surprise,N,,,8B-U6,N,8B-U6,can_spell,已学可拼写,ok,正式本
+8B-U6-031,8B,8B-U6,Unit 6,Crossing Cultures,embarrassing,word,adj.,使人难堪的,,N,,课标外,,N,,,8B-U6,N,8B-U6,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U6-032,8B,8B-U6,Unit 6,Crossing Cultures,be used to,phrase,,习惯于,,N,,短语(不适用),,N,,,8B-U6,N,8B-U6,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U6-033,8B,8B-U6,Unit 6,Crossing Cultures,cultural,word,adj.,与文化有关的；文化的,,Y,,课标派生词,culture,Y,6A Unit 6,seen_not_spelling,8B-U6,N,8B-U6,can_spell,已学可拼写,ok,正式本
+8B-U6-034,8B,8B-U6,Unit 6,Crossing Cultures,hear from,phrase,,得到......消息,,N,,短语(不适用),,N,,,8B-U6,N,8B-U6,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U6-035,8B,8B-U6,Unit 6,Crossing Cultures,custom,word,n.,习俗,,N,,课标外,,N,,,8B-U6,N,8B-U6,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U6-036,8B,8B-U6,Unit 6,Crossing Cultures,occasion,word,n.,场合；重大活动,,N,,课标外,,N,,,8B-U6,N,8B-U6,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U6-037,8B,8B-U6,Unit 6,Crossing Cultures,nicely,word,adv.,漂亮地；令人愉快地,,Y,,课标派生词,nice,Y,6B Unit 1,seen_not_spelling,8B-U6,N,8B-U6,can_spell,已学可拼写,ok,正式本
+8B-U6-038,8B,8B-U6,Unit 6,Crossing Cultures,blouse,word,n.,（女式）衬衫或短上衣,,Y,,初中新增1095,blouse,N,,,8B-U6,N,8B-U6,can_spell,已学可拼写,ok,正式本
+8B-U6-039,8B,8B-U6,Unit 6,Crossing Cultures,private,word,adj.,不喜欢谈论私事的；私人的,,Y,,初中新增1095,private,N,,,8B-U6,N,8B-U6,can_spell,已学可拼写,ok,正式本
+8B-U6-040,8B,8B-U6,Unit 6,Crossing Cultures,whether,word,conj.,是否,,Y,,初中新增1095,whether,N,,,8B-U6,N,8B-U6,can_spell,已学可拼写,ok,正式本
+8B-U6-041,8B,8B-U6,Unit 6,Crossing Cultures,married,word,adj.,已婚的；婚姻的,,Y,,课标派生词,marry,N,,,8B-U6,N,8B-U6,can_spell,已学可拼写,ok,正式本
+8B-U6-042,8B,8B-U6,Unit 6,Crossing Cultures,merci,word,,谢谢（法语）,,N,,课标外,,N,,,8B-U6,N,8B-U6,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U6-043,8B,8B-U6,Unit 6,Crossing Cultures,go a long way,phrase,,帮助很大,,N,,短语(不适用),,N,,,8B-U6,N,8B-U6,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U6-044,8B,8B-U6,Unit 6,Crossing Cultures,au revoir,phrase,,再见（法语）,,N,,短语(不适用),,N,,,8B-U6,N,8B-U6,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U6-045,8B,8B-U6,Unit 6,Crossing Cultures,get along,phrase,,相处融洽；进展,,N,,短语(不适用),,N,,,8B-U6,N,8B-U6,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U6-046,8B,8B-U6,Unit 6,Crossing Cultures,correct,word,adj.,正确的；恰当的,,Y,,初中新增1095,correct,N,,,8B-U6,N,8B-U6,can_spell,已学可拼写,ok,正式本
+8B-U6-047,8B,8B-U6,Unit 6,Crossing Cultures,unsafe,word,adj.,不安全的；危险的,,Y,,课标派生词,safe,N,,,8B-U6,N,8B-U6,can_spell,已学可拼写,ok,正式本
+8B-U6-048,8B,8B-U6,Unit 6,Crossing Cultures,informal,word,adj.,非正式的,,N,,课标外,,N,,,8B-U6,N,8B-U6,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U6-049,8B,8B-U6,Unit 6,Crossing Cultures,improper,word,adj.,不合适的,,Y,,课标外,,N,,,8B-U6,N,8B-U6,can_spell,已学可拼写,ok,正式本
+8B-U6-050,8B,8B-U6,Unit 6,Crossing Cultures,jeans,word,n.,牛仔裤,(pl.),Y,,初中新增1095,jeans,N,,,8B-U6,N,8B-U6,can_spell,已学可拼写,ok,正式本
+8B-U6-051,8B,8B-U6,Unit 6,Crossing Cultures,marry,word,v.,结婚；娶；嫁,,Y,,初中新增1095,marry,N,,,8B-U6,N,8B-U6,can_spell,已学可拼写,ok,正式本
+8B-U6-052,8B,8B-U6,Unit 6,Crossing Cultures,congratulate,word,v.,祝贺,,Y,,课标外,,N,,,8B-U6,N,8B-U6,can_spell,已学可拼写,ok,正式本
+8B-U6-053,8B,8B-U6,Unit 6,Crossing Cultures,Asian,word,adj. / n.,adj. 亚洲的 n. 亚洲人,,N,,课标外,,N,,,8B-U6,N,8B-U6,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U6-054,8B,8B-U6,Unit 6,Crossing Cultures,tradition,word,n.,传统,,Y,,初中新增1095,tradition,N,,,8B-U6,N,8B-U6,can_spell,已学可拼写,ok,正式本
+8B-U6-055,8B,8B-U6,Unit 6,Crossing Cultures,firstly,word,adv.,第一；首先,,Y,,课标外,,N,,,8B-U6,N,8B-U6,can_spell,已学可拼写,ok,正式本
+8B-U6-056,8B,8B-U6,Unit 6,Crossing Cultures,secondly,word,adv.,第二；其次,,Y,,课标外,,N,,,8B-U6,N,8B-U6,can_spell,已学可拼写,ok,正式本
+8B-U6-057,8B,8B-U6,Unit 6,Crossing Cultures,thirdly,word,adv.,第三,,Y,,课标外,,N,,,8B-U6,N,8B-U6,can_spell,已学可拼写,ok,正式本
+8B-U6-058,8B,8B-U6,Unit 6,Crossing Cultures,correctly,word,adv.,正确地；恰当地,,Y,,课标派生词,correct,N,,,8B-U6,N,8B-U6,can_spell,已学可拼写,ok,正式本
+8B-U6-059,8B,8B-U6,Unit 6,Crossing Cultures,receive,word,v.,收到,,Y,,初中新增1095,receive,Y,6B Unit 5,seen_not_spelling,8B-U6,N,8B-U6,can_spell,已学可拼写,ok,正式本
+8B-U6-060,8B,8B-U6,Unit 6,Crossing Cultures,sign-off,word,n.,（信件或广播的）结束语；收尾,,N,,课标派生词,sign+off,N,,,8B-U6,N,8B-U6,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U6-061,8B,8B-U6,Unit 6,Crossing Cultures,main,word,adj.,主要的,,Y,,初中新增1095,main,N,,,8B-U6,N,8B-U6,can_spell,已学可拼写,ok,正式本
+8B-U6-062,8B,8B-U6,Unit 6,Crossing Cultures,false,word,adj.,错误的；不真实的,,Y,,初中新增1095,false,N,,,8B-U6,N,8B-U6,can_spell,已学可拼写,ok,正式本
+8B-U6-063,8B,8B-U6,Unit 6,Crossing Cultures,impression,word,n.,印象,,N,,课标外,,N,,,8B-U6,N,8B-U6,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U6-064,8B,8B-U6,Unit 6,Crossing Cultures,cheers,word,interj.,再见；干杯,,Y,,课标外,,N,,,8B-U6,N,8B-U6,can_spell,已学可拼写,ok,正式本
+8B-U6-065,8B,8B-U6,Unit 6,Crossing Cultures,Ji-Hoon,proper_noun,,智勋（朝鲜或韩国人名）,,N,,专名(不适用),,N,,,8B-U6,N,8B-U6,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U6-066,8B,8B-U6,Unit 6,Crossing Cultures,Kaito,proper_noun,,海斗（日本人名）,,N,,专名(不适用),,N,,,8B-U6,N,8B-U6,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U6-067,8B,8B-U6,Unit 6,Crossing Cultures,Marie,proper_noun,,玛丽,,N,,专名(不适用),,N,,,8B-U6,N,8B-U6,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U6-068,8B,8B-U6,Unit 6,Crossing Cultures,Türkiye,proper_noun,,土耳其,,N,,专名(不适用),,Y,6B Appendix,seen_not_spelling,8B-U6,N,8B-U6,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U6-069,8B,8B-U6,Unit 6,Crossing Cultures,Mexico,proper_noun,,墨西哥,,N,,专名(不适用),,N,,,8B-U6,N,8B-U6,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U6-070,8B,8B-U6,Unit 6,Crossing Cultures,Peru,proper_noun,,秘鲁,,N,,专名(不适用),,N,,,8B-U6,N,8B-U6,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U6-071,8B,8B-U6,Unit 6,Crossing Cultures,Germany,proper_noun,,德国,,N,,专名(不适用),,N,,,8B-U6,N,8B-U6,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U6-072,8B,8B-U6,Unit 6,Crossing Cultures,Paris,proper_noun,,巴黎（法国首都）,,N,,专名(不适用),,N,,,8B-U6,N,8B-U6,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U7-001,8B,8B-U7,Unit 7,A Good Read,a good read,phrase,,好的读物；好书（或文章等）,,N,,短语(不适用),,N,,,8B-U7,N,8B-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U7-002,8B,8B-U7,Unit 7,A Good Read,adventure,word,n.,冒险；冒险经历,,N,,课标外,,Y,5B Unit 3,seen_not_spelling,8B-U7,N,8B-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U7-003,8B,8B-U7,Unit 7,A Good Read,fantasy,word,n.,幻想作品；幻想,,N,,课标外,,Y,5B Unit 3,seen_not_spelling,8B-U7,N,8B-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U7-004,8B,8B-U7,Unit 7,A Good Read,mystery,word,n.,悬疑小说（或电影、戏剧）；神秘的事物；奥秘,,N,,课标外,,Y,5B Unit 3,seen_not_spelling,8B-U7,N,8B-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U7-005,8B,8B-U7,Unit 7,A Good Read,fiction,word,n.,小说,,N,,课标外,,N,,,8B-U7,N,8B-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U7-006,8B,8B-U7,Unit 7,A Good Read,detective,word,n.,侦探,,N,,课标外,,Y,5B Unit 5,seen_not_spelling,8B-U7,N,8B-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U7-007,8B,8B-U7,Unit 7,A Good Read,alien,word,n.,外星人,,N,,课标外,,N,,,8B-U7,N,8B-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U7-008,8B,8B-U7,Unit 7,A Good Read,attack,word,v. & n.,攻击；进攻,,Y,,初中新增1095,attack,N,,,8B-U7,N,8B-U7,can_spell,已学可拼写,ok,正式本
+8B-U7-009,8B,8B-U7,Unit 7,A Good Read,hear of,phrase,,听说；得知,,N,,短语(不适用),,N,,,8B-U7,N,8B-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U7-010,8B,8B-U7,Unit 7,A Good Read,kingdom,word,n.,王国,,N,,课标外,,N,,,8B-U7,N,8B-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U7-011,8B,8B-U7,Unit 7,A Good Read,historical,word,adj.,历史的；有关历史的,,Y,,课标外,,N,,,8B-U7,N,8B-U7,can_spell,已学可拼写,ok,正式本
+8B-U7-012,8B,8B-U7,Unit 7,A Good Read,force,word,v. / n.,v. 强迫；迫使；用力推动 n. 力；武力,,Y,,初中新增1095,force,N,,,8B-U7,N,8B-U7,can_spell,已学可拼写,ok,正式本
+8B-U7-013,8B,8B-U7,Unit 7,A Good Read,steal,word,v.,偷；窃取,,Y,,初中新增1095,steal,Y,5B Unit 5,seen_not_spelling,8B-U7,N,8B-U7 | 9B-U1,can_spell,已学可拼写,ok,正式本
+8B-U7-014,8B,8B-U7,Unit 7,A Good Read,punish,word,v.,惩罚；处罚,,Y,,初中新增1095,punish,N,,,8B-U7,N,8B-U7,can_spell,已学可拼写,ok,正式本
+8B-U7-015,8B,8B-U7,Unit 7,A Good Read,idiom,word,n.,习语；成语,,N,,课标外,,N,,,8B-U7,N,8B-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U7-016,8B,8B-U7,Unit 7,A Good Read,recently,word,adv.,最近；不久前,,Y,,课标派生词,recent,N,,,8B-U7,N,8B-U7,can_spell,已学可拼写,ok,正式本
+8B-U7-017,8B,8B-U7,Unit 7,A Good Read,lost,word,adj.,迷路的；丢失的；失去的,,Y,,初中新增1095,lost,N,,,8B-U7,N,8B-U7,can_spell,已学可拼写,ok,正式本
+8B-U7-018,8B,8B-U7,Unit 7,A Good Read,get lost,phrase,,迷路,,N,,短语(不适用),,N,,,8B-U7,N,8B-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U7-019,8B,8B-U7,Unit 7,A Good Read,recommend,word,v.,推荐；建议,,Y,,初中新增1095,recommend,N,,,8B-U7,N,8B-U7,can_spell,已学可拼写,ok,正式本
+8B-U7-020,8B,8B-U7,Unit 7,A Good Read,society,word,n.,社会；社团,,Y,,初中新增1095,society,N,,,8B-U7,N,8B-U7,can_spell,已学可拼写,ok,正式本
+8B-U7-021,8B,8B-U7,Unit 7,A Good Read,literary,word,adj.,文学的；文学上的,,Y,,课标外,,N,,,8B-U7,N,8B-U7,can_spell,已学可拼写,ok,正式本
+8B-U7-022,8B,8B-U7,Unit 7,A Good Read,base,word,v. / n.,v. 以......为据点 n. 根基；基础；根据地,,Y,,课标外,,N,,,8B-U7,N,8B-U7,can_spell,已学可拼写,ok,正式本
+8B-U7-023,8B,8B-U7,Unit 7,A Good Read,base sth on sth,phrase,,以......为基础（或根据）,,N,,短语(不适用),,N,,,8B-U7,N,8B-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U7-024,8B,8B-U7,Unit 7,A Good Read,summary,word,n.,总结；概要,,N,,课标外,,N,,,8B-U7,N,8B-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U7-025,8B,8B-U7,Unit 7,A Good Read,spoiled,word,adj.,宠坏的；娇惯坏的,(= spoilt /spɔɪlt/),N,,课标外,,N,,,8B-U7,N,8B-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U7-026,8B,8B-U7,Unit 7,A Good Read,selfish,word,adj.,自私的,,N,,课标外,,N,,,8B-U7,N,8B-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U7-027,8B,8B-U7,Unit 7,A Good Read,painful,word,adj.,令人痛苦的；（身体部位）疼痛的,,Y,,课标派生词,pain,N,,,8B-U7,N,8B-U7,can_spell,已学可拼写,ok,正式本
+8B-U7-028,8B,8B-U7,Unit 7,A Good Read,lock,word,v. / n.,v. 用锁锁上 n. 锁,,Y,,初中新增1095,lock,N,,,8B-U7,N,8B-U7,can_spell,已学可拼写,ok,正式本
+8B-U7-029,8B,8B-U7,Unit 7,A Good Read,lock up,phrase,,锁好（建筑物的）门,,N,,短语(不适用),,N,,,8B-U7,N,8B-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U7-030,8B,8B-U7,Unit 7,A Good Read,unlock,word,v.,开......的锁；发现；揭开,,Y,,课标派生词,lock,N,,,8B-U7,N,8B-U7,can_spell,已学可拼写,ok,正式本
+8B-U7-031,8B,8B-U7,Unit 7,A Good Read,hidden,word,adj.,隐藏的；秘密的,,Y,,课标外,,N,,,8B-U7,N,8B-U7,can_spell,已学可拼写,ok,正式本
+8B-U7-032,8B,8B-U7,Unit 7,A Good Read,nobody,word,pron.,没有人；谁也不,,Y,,初中新增1095,nobody,N,,,8B-U7,N,8B-U7,can_spell,已学可拼写,ok,正式本
+8B-U7-033,8B,8B-U7,Unit 7,A Good Read,therefore,word,adv.,因此；所以,,Y,,初中新增1095,therefore,N,,,8B-U7,N,8B-U7,can_spell,已学可拼写,ok,正式本
+8B-U7-034,8B,8B-U7,Unit 7,A Good Read,state,word,n. / v.,n. 状态；国家；州 v. 陈述；说明,,Y,,初中新增1095,state,N,,,8B-U7,N,8B-U7,can_spell,已学可拼写,ok,正式本
+8B-U7-035,8B,8B-U7,Unit 7,A Good Read,weak,word,adj.,虚弱的；（能力）弱的,,Y,,初中新增1095,weak,N,,,8B-U7,N,8B-U7,can_spell,已学可拼写,ok,正式本
+8B-U7-036,8B,8B-U7,Unit 7,A Good Read,since,word,prep. / adv. & conj. / conj.,"prep. , adv. & conj. 自......以后；从......以来 conj. 既然；由于",,Y,,初中新增1095,since,N,,,8B-U7,N,8B-U7,can_spell,已学可拼写,ok,正式本
+8B-U7-037,8B,8B-U7,Unit 7,A Good Read,secretly,word,adv.,秘密地,,Y,,课标派生词,secret,N,,,8B-U7,N,8B-U7,can_spell,已学可拼写,ok,正式本
+8B-U7-038,8B,8B-U7,Unit 7,A Good Read,prove,word,v.,证明；证实；显示是,,Y,,初中新增1095,prove,N,,,8B-U7,N,8B-U7,can_spell,已学可拼写,ok,正式本
+8B-U7-039,8B,8B-U7,Unit 7,A Good Read,get to one's feet,phrase,,站起身来,,N,,短语(不适用),,N,,,8B-U7,N,8B-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U7-040,8B,8B-U7,Unit 7,A Good Read,day by day,phrase,,一天天；逐日,,N,,短语(不适用),,N,,,8B-U7,N,8B-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U7-041,8B,8B-U7,Unit 7,A Good Read,build-up,word,n.,准备期；准备过程,,N,,课标派生词,build+up,N,,,8B-U7,N,8B-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U7-042,8B,8B-U7,Unit 7,A Good Read,climax,word,n.,高潮；极点,,N,,课标外,,N,,,8B-U7,N,8B-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U7-043,8B,8B-U7,Unit 7,A Good Read,effect,word,n.,影响；结果,,Y,,初中新增1095,effect,N,,,8B-U7,N,8B-U7,can_spell,已学可拼写,ok,正式本
+8B-U7-044,8B,8B-U7,Unit 7,A Good Read,in time,phrase,,及时；来得及,,N,,短语(不适用),,N,,,8B-U7,N,8B-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U7-045,8B,8B-U7,Unit 7,A Good Read,reader,word,n.,读者；简易读物,,Y,,课标派生词,read,N,,,8B-U7,N,8B-U7,can_spell,已学可拼写,ok,正式本
+8B-U7-046,8B,8B-U7,Unit 7,A Good Read,librarian,word,n.,图书管理员；图书馆馆长,,Y,,课标外,,Y,5B Unit 3,seen_not_spelling,8B-U7,N,8B-U7,can_spell,已学可拼写,ok,正式本
+8B-U7-047,8B,8B-U7,Unit 7,A Good Read,consider,word,v.,认为；仔细考虑,,Y,,初中新增1095,consider,N,,,8B-U7,N,8B-U7,can_spell,已学可拼写,ok,正式本
+8B-U7-048,8B,8B-U7,Unit 7,A Good Read,enemy,word,n.,敌人,,Y,,初中新增1095,enemy,N,,,8B-U7,N,8B-U7,can_spell,已学可拼写,ok,正式本
+8B-U7-049,8B,8B-U7,Unit 7,A Good Read,naughty,word,adj.,淘气的,,N,,课标外,,N,,,8B-U7,N,8B-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U7-050,8B,8B-U7,Unit 7,A Good Read,gentle,word,adj.,温柔的,,N,,课标外,,N,,,8B-U7,N,8B-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U7-051,8B,8B-U7,Unit 7,A Good Read,defeat,word,v. / n.,v. 击败；战胜 n. 失败；击败,,N,,课标外,,N,,,8B-U7,N,8B-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U7-052,8B,8B-U7,Unit 7,A Good Read,basic,word,adj.,基本的；初步的,,Y,,初中新增1095,basic,N,,,8B-U7,N,8B-U7,can_spell,已学可拼写,ok,正式本
+8B-U7-053,8B,8B-U7,Unit 7,A Good Read,recommendation,word,n.,推荐；提议,,Y,,课标派生词,recommend,N,,,8B-U7,N,8B-U7,can_spell,已学可拼写,ok,正式本
+8B-U7-054,8B,8B-U7,Unit 7,A Good Read,American,word,adj. / n.,adj. 美国的；美洲的 n. 美国人；美洲人,,N,,课标外,,N,,,8B-U7,N,8B-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U7-055,8B,8B-U7,Unit 7,A Good Read,bone,word,n.,骨头,,N,,课标外,,N,,,8B-U7,N,8B-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U7-056,8B,8B-U7,Unit 7,A Good Read,doubt,word,v. / n.,v. 怀疑 n. 疑惑；不确定,,Y,,初中新增1095,doubt,N,,,8B-U7,N,8B-U7,can_spell,已学可拼写,ok,正式本
+8B-U7-057,8B,8B-U7,Unit 7,A Good Read,inspire,word,v.,激励；鼓舞,,N,,课标外,,N,,,8B-U7,N,8B-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U7-058,8B,8B-U7,Unit 7,A Good Read,destroy,word,v.,破坏；摧毁,,N,,课标外,,N,,,8B-U7,N,8B-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U7-059,8B,8B-U7,Unit 7,A Good Read,introduction,word,n.,介绍；序言,,Y,,课标外,,N,,,8B-U7,N,8B-U7,can_spell,已学可拼写,ok,正式本
+8B-U7-060,8B,8B-U7,Unit 7,A Good Read,Journey to the West,proper_noun,,《西游记》,,N,,专名(不适用),,N,,,8B-U7,N,8B-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U7-061,8B,8B-U7,Unit 7,A Good Read,Harry Potter and the Philosopher's Stone,proper_noun,,《哈利 · 波特与魔法石》,,N,,专名(不适用),,N,,,8B-U7,N,8B-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U7-062,8B,8B-U7,Unit 7,A Good Read,The Time Machine,proper_noun,,《时间机器》,,N,,专名(不适用),,N,,,8B-U7,N,8B-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U7-063,8B,8B-U7,Unit 7,A Good Read,The Final Problem,proper_noun,,《最后一案》,,N,,专名(不适用),,N,,,8B-U7,N,8B-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U7-064,8B,8B-U7,Unit 7,A Good Read,The Three-Body Problem,proper_noun,,《三体》,,N,,专名(不适用),,N,,,8B-U7,N,8B-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U7-065,8B,8B-U7,Unit 7,A Good Read,Around the World in Eighty Days,proper_noun,,《八十天环游地球》,,N,,专名(不适用),,N,,,8B-U7,N,8B-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U7-066,8B,8B-U7,Unit 7,A Good Read,Sherlock Holmes,proper_noun,,夏洛克 · 福尔摩斯,,N,,专名(不适用),,Y,5B Unit 3,seen_not_spelling,8B-U7,N,8B-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U7-067,8B,8B-U7,Unit 7,A Good Read,The Romance of the Three Kingdoms,proper_noun,,《三国演义》,,N,,专名(不适用),,N,,,8B-U7,N,8B-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U7-068,8B,8B-U7,Unit 7,A Good Read,Oliver Twist,proper_noun,,《雾都孤儿》,,N,,专名(不适用),,N,,,8B-U7,N,8B-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U7-069,8B,8B-U7,Unit 7,A Good Read,Charles Dickens,proper_noun,,查尔斯 · 狄更斯,,N,,专名(不适用),,Y,5B Plays,seen_not_spelling,8B-U7,N,8B-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U7-070,8B,8B-U7,Unit 7,A Good Read,Alice's Adventures in Wonderland,proper_noun,,《爱丽丝梦游仙境》,,N,,专名(不适用),,N,,,8B-U7,N,8B-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U7-071,8B,8B-U7,Unit 7,A Good Read,Lewis Carroll,proper_noun,,刘易斯 · 卡罗尔,,N,,专名(不适用),,N,,,8B-U7,N,8B-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U7-072,8B,8B-U7,Unit 7,A Good Read,The Little Prince,proper_noun,,《小王子》,,N,,专名(不适用),,N,,,8B-U7,N,8B-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U7-073,8B,8B-U7,Unit 7,A Good Read,The Little Match Girl,proper_noun,,《卖火柴的小女孩》,,N,,专名(不适用),,N,,,8B-U7,N,8B-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U7-074,8B,8B-U7,Unit 7,A Good Read,Outlaws of the Marsh,proper_noun,,《水浒传》,,N,,专名(不适用),,N,,,8B-U7,N,8B-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U7-075,8B,8B-U7,Unit 7,A Good Read,The Adventures of Tom Sawyer,proper_noun,,《汤姆 · 索亚历险记》,,N,,专名(不适用),,N,,,8B-U7,N,8B-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U7-076,8B,8B-U7,Unit 7,A Good Read,My Childhood,proper_noun,,《童年》,,N,,专名(不适用),,N,,,8B-U7,N,8B-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U7-077,8B,8B-U7,Unit 7,A Good Read,The Wonderful Wizard of Oz,proper_noun,,《绿野仙踪》,,N,,专名(不适用),,N,,,8B-U7,N,8B-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U7-078,8B,8B-U7,Unit 7,A Good Read,A Dream of Red Mansions,proper_noun,,《红楼梦》,,N,,专名(不适用),,N,,,8B-U7,N,8B-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U7-079,8B,8B-U7,Unit 7,A Good Read,Treasure Island,proper_noun,,《金银岛》,,N,,专名(不适用),,N,,,8B-U7,N,8B-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U7-080,8B,8B-U7,Unit 7,A Good Read,Red Star over China,proper_noun,,《红星照耀中国》,,N,,专名(不适用),,N,,,8B-U7,N,8B-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U7-081,8B,8B-U7,Unit 7,A Good Read,The Secret Garden,proper_noun,,《秘密花园》,,N,,专名(不适用),,N,,,8B-U7,N,8B-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U7-082,8B,8B-U7,Unit 7,A Good Read,Frances Hodgson Burnett,proper_noun,,弗朗西丝 ·霍奇森·伯内特,,N,,专名(不适用),,Y,5B Unit 3,seen_not_spelling,8B-U7,N,8B-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U7-083,8B,8B-U7,Unit 7,A Good Read,Lennox,proper_noun,,伦诺克斯,,N,,专名(不适用),,N,,,8B-U7,N,8B-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U7-084,8B,8B-U7,Unit 7,A Good Read,Craven,proper_noun,,克雷文,,N,,专名(不适用),,N,,,8B-U7,N,8B-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U7-085,8B,8B-U7,Unit 7,A Good Read,Dickon,proper_noun,,迪康,,N,,专名(不适用),,Y,5B Unit 3,seen_not_spelling,8B-U7,N,8B-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U7-086,8B,8B-U7,Unit 7,A Good Read,Colin,proper_noun,,科林,,N,,专名(不适用),,Y,5B Unit 3,seen_not_spelling,8B-U7,N,8B-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U7-087,8B,8B-U7,Unit 7,A Good Read,The Old Man and the Sea,proper_noun,,《老人与海》,,N,,专名(不适用),,N,,,8B-U7,N,8B-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U7-088,8B,8B-U7,Unit 7,A Good Read,Ernest Hemingway,proper_noun,,欧内斯特·海明威,,N,,专名(不适用),,N,,,8B-U7,N,8B-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U7-089,8B,8B-U7,Unit 7,A Good Read,Pulitzer Prize,proper_noun,,普利策奖,,N,,专名(不适用),,N,,,8B-U7,N,8B-U7,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U8-001,8B,8B-U8,Unit 8,Making a Difference,make a difference,phrase,,有作用；有影响,,N,,短语(不适用),,N,,,8B-U8,N,8B-U8,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U8-002,8B,8B-U8,Unit 8,Making a Difference,visitor,word,n.,参观者；来访者,,Y,,课标外,,N,,,8B-U8,N,8B-U8,can_spell,已学可拼写,ok,正式本
+8B-U8-003,8B,8B-U8,Unit 8,Making a Difference,elderly,word,adj.,年纪较大的；上了年纪的,,Y,,课标派生词,elder,N,,,8B-U8,N,8B-U8,can_spell,已学可拼写,ok,正式本
+8B-U8-004,8B,8B-U8,Unit 8,Making a Difference,the elderly,phrase,,老人；上了年纪的人,,N,,短语(不适用),,N,,,8B-U8,N,8B-U8,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U8-005,8B,8B-U8,Unit 8,Making a Difference,organization,word,n.,组织；团体；机构,(= organisation),Y,,课标派生词,organize,N,,,8B-U8,N,8B-U8,can_spell,已学可拼写,ok,正式本
+8B-U8-006,8B,8B-U8,Unit 8,Making a Difference,stadium,word,n.,体育馆；运动场,,N,,课标外,,N,,,8B-U8,N,8B-U8,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U8-007,8B,8B-U8,Unit 8,Making a Difference,provide,word,v.,提供；给予,,Y,,初中新增1095,provide,N,,,8B-U8,N,8B-U8,can_spell,已学可拼写,ok,正式本
+8B-U8-008,8B,8B-U8,Unit 8,Making a Difference,can,word,n.,（装食品或饮料的）金属罐；一罐（的量）,,N,,二级505,can,Y,3A Unit 3,can_spell,8B-U8,N,8B-U8,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U8-009,8B,8B-U8,Unit 8,Making a Difference,owner,word,n.,主人；物主,,Y,,课标外,,Y,6B Unit 2,seen_not_spelling,8B-U8,N,8B-U8,can_spell,已学可拼写,ok,正式本
+8B-U8-010,8B,8B-U8,Unit 8,Making a Difference,cage,word,n.,笼子,,N,,课标外,,N,,,8B-U8,N,8B-U8,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U8-011,8B,8B-U8,Unit 8,Making a Difference,donation,word,n.,捐赠物；捐赠,,Y,,课标派生词,donate,N,,,8B-U8,N,8B-U8,can_spell,已学可拼写,ok,正式本
+8B-U8-012,8B,8B-U8,Unit 8,Making a Difference,shelter,word,n.,庇护所；居所,,N,,课标外,,N,,,8B-U8,N,8B-U8,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U8-013,8B,8B-U8,Unit 8,Making a Difference,interviewer,word,n.,面试官；采访者,,Y,,课标派生词,interview,N,,,8B-U8,N,8B-U8,can_spell,已学可拼写,ok,正式本
+8B-U8-014,8B,8B-U8,Unit 8,Making a Difference,youth,word,n.,青年；青年时期,,Y,,初中新增1095,youth,N,,,8B-U8,N,8B-U8,can_spell,已学可拼写,ok,正式本
+8B-U8-015,8B,8B-U8,Unit 8,Making a Difference,nursing home,phrase,,养老院,,N,,短语(不适用),,N,,,8B-U8,N,8B-U8,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U8-016,8B,8B-U8,Unit 8,Making a Difference,active,word,adj.,活跃的；积极的,,Y,,初中新增1095,active,N,,,8B-U8,N,8B-U8,can_spell,已学可拼写,ok,正式本
+8B-U8-017,8B,8B-U8,Unit 8,Making a Difference,come along,phrase,,赶快；跟着来,,N,,短语(不适用),,N,,,8B-U8,N,8B-U8,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U8-018,8B,8B-U8,Unit 8,Making a Difference,army,word,n.,军队,,Y,,初中新增1095,army,Y,3A Plays,seen_not_spelling,8B-U8,N,8B-U8,can_spell,已学可拼写,ok,正式本
+8B-U8-019,8B,8B-U8,Unit 8,Making a Difference,soldier,word,n.,军人；士兵,,Y,,初中新增1095,soldier,Y,3A Plays,seen_not_spelling,8B-U8,N,8B-U8,can_spell,已学可拼写,ok,正式本
+8B-U8-020,8B,8B-U8,Unit 8,Making a Difference,primary,word,adj.,小学教育的；首要的,,Y,,初中新增1095,primary,N,,,8B-U8,N,8B-U8,can_spell,已学可拼写,ok,正式本
+8B-U8-021,8B,8B-U8,Unit 8,Making a Difference,help out,phrase,,分担工作；帮忙做,,N,,短语(不适用),,N,,,8B-U8,N,8B-U8,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U8-022,8B,8B-U8,Unit 8,Making a Difference,charity,word,n.,慈善机构（或组织）；慈善事业,,Y,,初中新增1095,charity,N,,,8B-U8,N,8B-U8,can_spell,已学可拼写,ok,正式本
+8B-U8-023,8B,8B-U8,Unit 8,Making a Difference,warmly,word,adv.,热情地；温暖地,,Y,,课标派生词,warm,N,,,8B-U8,N,8B-U8,can_spell,已学可拼写,ok,正式本
+8B-U8-024,8B,8B-U8,Unit 8,Making a Difference,lady,word,n.,女士；淑女,,Y,,初中新增1095,lady,N,,,8B-U8,N,8B-U8,can_spell,已学可拼写,ok,正式本
+8B-U8-025,8B,8B-U8,Unit 8,Making a Difference,gentleman,word,n.,先生；君子,(pl.gentlemen/ˈdʒentlmən/),Y,,初中新增1095,gentleman (pl. gentlemen),N,,,8B-U8,N,8B-U8,can_spell,已学可拼写,ok,正式本
+8B-U8-026,8B,8B-U8,Unit 8,Making a Difference,bark,word,v. / n.,v. （狗）吠叫 n. 狗叫声,,N,,课标外,,N,,,8B-U8,N,8B-U8 | 9A-U5,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U8-027,8B,8B-U8,Unit 8,Making a Difference,sign up,phrase,,报名,,N,,短语(不适用),,N,,,8B-U8,N,8B-U8,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U8-028,8B,8B-U8,Unit 8,Making a Difference,ever since,phrase,,自从；自......以后,,N,,短语(不适用),,N,,,8B-U8,N,8B-U8,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U8-029,8B,8B-U8,Unit 8,Making a Difference,adult,word,n. / adj.,n. 成年人 adj. 成年的；成熟的,,Y,,初中新增1095,adult,N,,,8B-U8,N,8B-U8,can_spell,已学可拼写,ok,正式本
+8B-U8-030,8B,8B-U8,Unit 8,Making a Difference,missing,word,adj.,失踪的；丢失的,,Y,,课标派生词,miss,N,,,8B-U8,N,8B-U8,can_spell,已学可拼写,ok,正式本
+8B-U8-031,8B,8B-U8,Unit 8,Making a Difference,practical,word,adj.,实用的；实际的,,Y,,课标派生词,practice,N,,,8B-U8,N,8B-U8,can_spell,已学可拼写,ok,正式本
+8B-U8-032,8B,8B-U8,Unit 8,Making a Difference,life-saving,word,adj.,救命的；救生的,,N,,课标外,,N,,,8B-U8,N,8B-U8,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U8-033,8B,8B-U8,Unit 8,Making a Difference,teamwork,word,n.,团队合作,,Y,,初中新增1095,teamwork,N,,,8B-U8,N,8B-U8,can_spell,已学可拼写,ok,正式本
+8B-U8-034,8B,8B-U8,Unit 8,Making a Difference,successful,word,adj.,成功的；有成就的,,Y,,课标派生词,success,N,,,8B-U8,N,8B-U8,can_spell,已学可拼写,ok,正式本
+8B-U8-035,8B,8B-U8,Unit 8,Making a Difference,most of all,phrase,,最主要的是,,N,,短语(不适用),,N,,,8B-U8,N,8B-U8,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U8-036,8B,8B-U8,Unit 8,Making a Difference,value,word,n.,重要作用；价值,,Y,,初中新增1095,value,N,,,8B-U8,N,8B-U8,can_spell,已学可拼写,ok,正式本
+8B-U8-037,8B,8B-U8,Unit 8,Making a Difference,voluntary,word,adj.,自愿的；无偿的,,Y,,初中新增1095,voluntary,N,,,8B-U8,N,8B-U8,can_spell,已学可拼写,ok,正式本
+8B-U8-038,8B,8B-U8,Unit 8,Making a Difference,ordinary,word,adj.,平凡的；普通的,,N,,课标外,,N,,,8B-U8,N,8B-U8,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U8-039,8B,8B-U8,Unit 8,Making a Difference,worth,word,adj.,值得；有价值,,Y,,初中新增1095,worth,N,,,8B-U8,N,8B-U8,can_spell,已学可拼写,ok,正式本
+8B-U8-040,8B,8B-U8,Unit 8,Making a Difference,audience,word,n.,听众；观众,,N,,课标外,,N,,,8B-U8,N,8B-U8,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U8-041,8B,8B-U8,Unit 8,Making a Difference,willing,word,adj.,乐意的；愿意的,,Y,,课标派生词,will,N,,,8B-U8,N,8B-U8,can_spell,已学可拼写,ok,正式本
+8B-U8-042,8B,8B-U8,Unit 8,Making a Difference,on the go,phrase,,在忙碌中,,N,,短语(不适用),,N,,,8B-U8,N,8B-U8,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U8-043,8B,8B-U8,Unit 8,Making a Difference,in need,phrase,,需要帮助的；生活困难的,,N,,短语(不适用),,N,,,8B-U8,N,8B-U8,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U8-044,8B,8B-U8,Unit 8,Making a Difference,completely,word,adv.,完全地；彻底地,,Y,,课标派生词,complete,N,,,8B-U8,N,8B-U8,can_spell,已学可拼写,ok,正式本
+8B-U8-045,8B,8B-U8,Unit 8,Making a Difference,success,word,n.,成功,,Y,,初中新增1095,success,N,,,8B-U8,N,8B-U8,can_spell,已学可拼写,ok,正式本
+8B-U8-046,8B,8B-U8,Unit 8,Making a Difference,elder,word,adj.,（两人中）年纪较长的（尤指哥哥姐姐）,,Y,,初中新增1095,elder,N,,,8B-U8,N,8B-U8,can_spell,已学可拼写,ok,正式本
+8B-U8-047,8B,8B-U8,Unit 8,Making a Difference,donate,word,v.,捐赠；赠送,,Y,,初中新增1095,donate,N,,,8B-U8,N,8B-U8,can_spell,已学可拼写,ok,正式本
+8B-U8-048,8B,8B-U8,Unit 8,Making a Difference,pocket,word,n.,口袋,,Y,,初中新增1095,pocket,N,,,8B-U8,N,8B-U8,can_spell,已学可拼写,ok,正式本
+8B-U8-049,8B,8B-U8,Unit 8,Making a Difference,pocket money,phrase,,零花钱,,N,,短语(不适用),,Y,6A Unit 1,seen_not_spelling,8B-U8,N,8B-U8,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U8-050,8B,8B-U8,Unit 8,Making a Difference,effort,word,n.,努力；艰难的尝试,,Y,,初中新增1095,effort,N,,,8B-U8,N,8B-U8,can_spell,已学可拼写,ok,正式本
+8B-U8-051,8B,8B-U8,Unit 8,Making a Difference,hand out,phrase,,分发,,N,,短语(不适用),,N,,,8B-U8,N,8B-U8,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U8-052,8B,8B-U8,Unit 8,Making a Difference,familiar with,phrase,,通晓；熟悉,,N,,短语(不适用),,N,,,8B-U8,N,8B-U8,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U8-053,8B,8B-U8,Unit 8,Making a Difference,etc.,word,,等等；以及诸如此类,,N,,课标外,,N,,,8B-U8,N,8B-U8,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U8-054,8B,8B-U8,Unit 8,Making a Difference,talent,word,n.,才能；天赋；天才,,Y,,初中新增1095,talent,Y,4B Unit 3,seen_not_spelling,8B-U8,N,8B-U8,can_spell,已学可拼写,ok,正式本
+8B-U8-055,8B,8B-U8,Unit 8,Making a Difference,madam,word,n.,（正式、礼貌的称呼）女士；夫人,,Y,,初中新增1095,madam,N,,,8B-U8,N,8B-U8 | 9B-U5,can_spell,已学可拼写,ok,正式本
+8B-U8-056,8B,8B-U8,Unit 8,Making a Difference,advertisement,word,n.,广告；启事,(= ad /æd/),Y,,初中新增1095,ad (=advertisement),N,,,8B-U8,N,8B-U8,can_spell,已学可拼写,ok,正式本
+8B-U8-057,8B,8B-U8,Unit 8,Making a Difference,Robert,proper_noun,,罗伯特,,N,,专名(不适用),,N,,,8B-U8,N,8B-U8,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U8-058,8B,8B-U8,Unit 8,Making a Difference,Argentina,proper_noun,,阿根廷,,N,,专名(不适用),,N,,,8B-U8,N,8B-U8,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U8-059,8B,8B-U8,Unit 8,Making a Difference,Blue Sky Rescue,proper_noun,,蓝天救援队,,N,,专名(不适用),,N,,,8B-U8,N,8B-U8,seen_not_spelling,见过不考拼写,ok,正式本
+8B-U8-060,8B,8B-U8,Unit 8,Making a Difference,Philippines,proper_noun,,菲律宾,,N,,专名(不适用),,N,,,8B-U8,N,8B-U8,seen_not_spelling,见过不考拼写,ok,正式本
