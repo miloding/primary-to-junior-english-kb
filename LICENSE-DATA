@@ -1,9 +1,9 @@
-本许可证适用于本仓库的数据（data/）、练习题（exercises/）与文档（docs/、README 等）。
+本许可证适用于本仓库的数据（primary/data/、junior/ 内数据）、练习题（primary/exercises/）与文档（primary/docs/、README 等）。
 版权所有 © 2026 吉娜教育 / Milo Ding。
 教材内容（课文、插图、音频、扫描件等）的著作权归外语教学与研究出版社所有，不在本许可证授权范围内。
-脚本（scripts/）适用 MIT License，见 LICENSE。
+脚本（primary/scripts/ 等）适用 MIT License，见 LICENSE。
 
-署名要求：请注明「吉娜教育 / Milo Ding：外研社三起（2024 新版）小学英语知识库」及仓库地址。
+署名要求：请注明「吉娜教育 / Milo Ding：小学到初中英语知识库」及仓库地址。
 许可证摘要：https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans
 以下为官方法律文本（英文）。
 

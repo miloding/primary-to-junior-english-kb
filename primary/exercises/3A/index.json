@@ -1,0 +1,4402 @@
+{
+ "name": "吉娜英语三年级上册语法测试题全套",
+ "edition": "外研社《英语》三年级起点 2024 新版 3A（三年级上册）",
+ "generated": "2026-12-02",
+ "vocab_checker": "primary/scripts/check_learned.py",
+ "knowledge_base": "primary/data/grammar/grammar_3A.csv（36 个语法点，已删除 3A-U3-2）",
+ "answers_pdf": "pdf/3A-全部11套测试题-参考答案与解析.pdf",
+ "dedup": {
+  "total": 220,
+  "unique_stems": 220,
+  "exact_duplicates": 0,
+  "normalized_duplicates": 0,
+  "whole_question_duplicates": 0
+ },
+ "tests": [
+  {
+   "key": "3A-U1",
+   "title": "吉娜英语三年级上册第一单元语法测试题",
+   "test_type": "unit",
+   "book": "3A",
+   "scope": "3A-U1",
+   "unit_range": "Unit 1",
+   "total_questions": 20,
+   "score_per_question": 5,
+   "full_score": 100,
+   "grammar_coverage": [
+    "3A-U1-1",
+    "3A-U1-2",
+    "3A-U1-3",
+    "3A-U1-7",
+    "3A-W-1",
+    "3A-W-2",
+    "3A-U1-6",
+    "3A-U1-5",
+    "3A-U1-4"
+   ],
+   "grammar_coverage_names": {
+    "3A-U1-1": "人称代词主格 I / he / she / we + be 动词（am / is / are）",
+    "3A-U1-2": "be 动词缩写形式",
+    "3A-U1-3": "用 be 动词表达年龄",
+    "3A-U1-7": "交际用语：Nice to meet you. / Here you are. / Thank you.",
+    "3A-W-1": "问候与道别",
+    "3A-W-2": "I'm + 名字；询问姓名 What's your name?",
+    "3A-U1-6": "副词 too（也，句末）",
+    "3A-U1-5": "Let's + 动词原形（提议）",
+    "3A-U1-4": "be from 表示来自"
+   },
+   "unit_distribution": {
+    "U1": {
+     "core": 15,
+     "perc": 5
+    }
+   },
+   "core_questions": 15,
+   "perception_questions": 5,
+   "answer_key": "BCAADDBABDBCBADCADCC",
+   "answer_distribution": {
+    "A": 5,
+    "B": 5,
+    "C": 5,
+    "D": 5
+   },
+   "unseen_words": 0,
+   "pdf_pages": 1,
+   "md": "md/3A-U1-吉娜英语三年级上册第一单元语法测试题.md",
+   "pdf": "pdf/3A-U1-吉娜英语三年级上册第一单元语法测试题.pdf",
+   "questions": [
+    {
+     "no": 1,
+     "stem": [
+      "I _____ Sam."
+     ],
+     "options": {
+      "A": "is",
+      "B": "am",
+      "C": "are",
+      "D": "be"
+     },
+     "answer": "B",
+     "grammar_id": "3A-U1-1",
+     "level": "核心",
+     "explanation": "主语 I 后的 be 动词用 am。"
+    },
+    {
+     "no": 2,
+     "stem": [
+      "She _____ my friend."
+     ],
+     "options": {
+      "A": "am",
+      "B": "are",
+      "C": "is",
+      "D": "do"
+     },
+     "answer": "C",
+     "grammar_id": "3A-U1-1",
+     "level": "核心",
+     "explanation": "主语 she 后的 be 动词用 is。"
+    },
+    {
+     "no": 3,
+     "stem": [
+      "We _____ friends."
+     ],
+     "options": {
+      "A": "are",
+      "B": "am",
+      "C": "is",
+      "D": "be"
+     },
+     "answer": "A",
+     "grammar_id": "3A-U1-1",
+     "level": "核心",
+     "explanation": "主语 we 后的 be 动词用 are。"
+    },
+    {
+     "no": 4,
+     "stem": [
+      "They _____ my new friends."
+     ],
+     "options": {
+      "A": "are",
+      "B": "is",
+      "C": "am",
+      "D": "do"
+     },
+     "answer": "A",
+     "grammar_id": "3A-U1-1",
+     "level": "核心",
+     "explanation": "主语 they 后的 be 动词用 are。"
+    },
+    {
+     "no": 5,
+     "stem": [
+      "Amy is my friend. _____ is nine."
+     ],
+     "options": {
+      "A": "He",
+      "B": "I",
+      "C": "We",
+      "D": "She"
+     },
+     "answer": "D",
+     "grammar_id": "3A-U1-1",
+     "level": "核心",
+     "explanation": "Amy 是女孩，用 she 指代；I 后用 am，we 后用 are。"
+    },
+    {
+     "no": 6,
+     "stem": [
+      "I'm = _____"
+     ],
+     "options": {
+      "A": "I is",
+      "B": "I are",
+      "C": "I be",
+      "D": "I am"
+     },
+     "answer": "D",
+     "grammar_id": "3A-U1-2",
+     "level": "核心",
+     "explanation": "I'm 是 I am 的缩写。"
+    },
+    {
+     "no": 7,
+     "stem": [
+      "She's nine. 句中 She's = _____"
+     ],
+     "options": {
+      "A": "She are",
+      "B": "She is",
+      "C": "She am",
+      "D": "She do"
+     },
+     "answer": "B",
+     "grammar_id": "3A-U1-2",
+     "level": "核心",
+     "explanation": "She's 是 She is 的缩写。"
+    },
+    {
+     "no": 8,
+     "stem": [
+      "We're = _____"
+     ],
+     "options": {
+      "A": "We are",
+      "B": "We is",
+      "C": "We am",
+      "D": "We do"
+     },
+     "answer": "A",
+     "grammar_id": "3A-U1-2",
+     "level": "核心",
+     "explanation": "We're 是 We are 的缩写。"
+    },
+    {
+     "no": 9,
+     "stem": [
+      "Sam is my friend. _____ nine."
+     ],
+     "options": {
+      "A": "He",
+      "B": "He's",
+      "C": "He are",
+      "D": "He am"
+     },
+     "answer": "B",
+     "grammar_id": "3A-U1-2",
+     "level": "核心",
+     "explanation": "Sam 是男孩，用 he；He's = He is，“他九岁”说 He's nine."
+    },
+    {
+     "no": 10,
+     "stem": [
+      "We _____ nine."
+     ],
+     "options": {
+      "A": "am",
+      "B": "is",
+      "C": "do",
+      "D": "are"
+     },
+     "answer": "D",
+     "grammar_id": "3A-U1-3",
+     "level": "核心",
+     "explanation": "用 be 动词表达年龄：We are nine.，we 后用 are。"
+    },
+    {
+     "no": 11,
+     "stem": [
+      "下面哪一句表达年龄是正确的？"
+     ],
+     "options": {
+      "A": "I nine.",
+      "B": "I'm nine.",
+      "C": "I is nine.",
+      "D": "I are nine."
+     },
+     "answer": "B",
+     "grammar_id": "3A-U1-3",
+     "level": "核心",
+     "explanation": "表达年龄要用 be 动词：I'm nine.（I am nine.）。"
+    },
+    {
+     "no": 12,
+     "stem": [
+      "— Nice to meet you.",
+      "— _____"
+     ],
+     "options": {
+      "A": "Here you are.",
+      "B": "Sit down.",
+      "C": "Nice to meet you, too.",
+      "D": "I'm nine."
+     },
+     "answer": "C",
+     "grammar_id": "3A-U1-7",
+     "level": "核心(交际用语)",
+     "explanation": "别人说 Nice to meet you.，回答 Nice to meet you, too."
+    },
+    {
+     "no": 13,
+     "stem": [
+      "— Here you are.",
+      "— _____"
+     ],
+     "options": {
+      "A": "Good morning.",
+      "B": "Thank you.",
+      "C": "Nice to meet you.",
+      "D": "I'm Amy."
+     },
+     "answer": "B",
+     "grammar_id": "3A-U1-7",
+     "level": "核心(交际用语)",
+     "explanation": "别人递东西说 Here you are.，要回答 Thank you."
+    },
+    {
+     "no": 14,
+     "stem": [
+      "— Good morning, Ms Smart!",
+      "— _____"
+     ],
+     "options": {
+      "A": "Good morning!",
+      "B": "Goodbye.",
+      "C": "Thank you.",
+      "D": "Here you are."
+     },
+     "answer": "A",
+     "grammar_id": "3A-W-1",
+     "level": "核心(交际用语)",
+     "explanation": "早上问候用 Good morning!，对方也用 Good morning! 回应。"
+    },
+    {
+     "no": 15,
+     "stem": [
+      "— What's your name?",
+      "— _____"
+     ],
+     "options": {
+      "A": "I'm nine.",
+      "B": "Thank you.",
+      "C": "Nice to meet you.",
+      "D": "My name is Amy."
+     },
+     "answer": "D",
+     "grammar_id": "3A-W-2",
+     "level": "核心",
+     "explanation": "问名字，回答 My name is… 或 I'm…。"
+    },
+    {
+     "no": 16,
+     "stem": [
+      "I'm nine. She's nine, _____."
+     ],
+     "options": {
+      "A": "do",
+      "B": "no",
+      "C": "too",
+      "D": "the"
+     },
+     "answer": "C",
+     "grammar_id": "3A-U1-6",
+     "level": "感知",
+     "explanation": "句末的 too 表示“也”。"
+    },
+    {
+     "no": 17,
+     "stem": [
+      "Let's _____ friends!"
+     ],
+     "options": {
+      "A": "be",
+      "B": "is",
+      "C": "are",
+      "D": "am"
+     },
+     "answer": "A",
+     "grammar_id": "3A-U1-5",
+     "level": "感知(高频)",
+     "explanation": "Let's 后接动词原形，be 的原形就是 be。"
+    },
+    {
+     "no": 18,
+     "stem": [
+      "Oh, no! Let's _____."
+     ],
+     "options": {
+      "A": "happy",
+      "B": "nice",
+      "C": "new",
+      "D": "help"
+     },
+     "answer": "D",
+     "grammar_id": "3A-U1-5",
+     "level": "感知(高频)",
+     "explanation": "Let's 后接动词原形；happy、nice、new 都不是动词。"
+    },
+    {
+     "no": 19,
+     "stem": [
+      "She's _____ the US."
+     ],
+     "options": {
+      "A": "and",
+      "B": "no",
+      "C": "from",
+      "D": "too"
+     },
+     "answer": "C",
+     "grammar_id": "3A-U1-4",
+     "level": "感知",
+     "explanation": "be from + 地点，表示“来自……”。"
+    },
+    {
+     "no": 20,
+     "stem": [
+      "Let's play _____!"
+     ],
+     "options": {
+      "A": "with",
+      "B": "from",
+      "C": "together",
+      "D": "the"
+     },
+     "answer": "C",
+     "grammar_id": "3A-U1-5",
+     "level": "感知(高频)",
+     "explanation": "课文原句 Let's play together!，together 表示“一起”。"
+    }
+   ]
+  },
+  {
+   "key": "3A-U2",
+   "title": "吉娜英语三年级上册第二单元语法测试题",
+   "test_type": "unit",
+   "book": "3A",
+   "scope": "3A-U2",
+   "unit_range": "Unit 2",
+   "total_questions": 20,
+   "score_per_question": 5,
+   "full_score": 100,
+   "grammar_coverage": [
+    "3A-U2-1",
+    "3A-U2-2",
+    "3A-U2-3",
+    "3A-U2-4",
+    "3A-U1-6",
+    "3A-U2-5"
+   ],
+   "grammar_coverage_names": {
+    "3A-U2-1": "特殊疑问句 What's this / that? 及回答 It's a / an + 名词",
+    "3A-U2-2": "不定冠词 a / an",
+    "3A-U2-3": "一般疑问句 Is it…? 及肯定/否定回答",
+    "3A-U2-4": "Is this your…? 及物主代词 my / your",
+    "3A-U1-6": "副词 too（也，句末）",
+    "3A-U2-5": "祈使句 Look at…! / Take care of…! / Come back!"
+   },
+   "unit_distribution": {
+    "U1": {
+     "core": 0,
+     "perc": 1
+    },
+    "U2": {
+     "core": 16,
+     "perc": 3
+    }
+   },
+   "core_questions": 16,
+   "perception_questions": 4,
+   "answer_key": "ABADCCACDABBDBDBDCAC",
+   "answer_distribution": {
+    "A": 5,
+    "B": 5,
+    "C": 5,
+    "D": 5
+   },
+   "unseen_words": 0,
+   "pdf_pages": 1,
+   "md": "md/3A-U2-吉娜英语三年级上册第二单元语法测试题.md",
+   "pdf": "pdf/3A-U2-吉娜英语三年级上册第二单元语法测试题.pdf",
+   "questions": [
+    {
+     "no": 1,
+     "stem": [
+      "— What's this?",
+      "— _____ a pen."
+     ],
+     "options": {
+      "A": "It's",
+      "B": "This",
+      "C": "It",
+      "D": "Is"
+     },
+     "answer": "A",
+     "grammar_id": "3A-U2-1",
+     "level": "核心",
+     "explanation": "回答 What's this? 用 It's a…（It's = It is）。"
+    },
+    {
+     "no": 2,
+     "stem": [
+      "— _____ that?",
+      "— It's a ruler."
+     ],
+     "options": {
+      "A": "What",
+      "B": "What's",
+      "C": "Is",
+      "D": "It's"
+     },
+     "answer": "B",
+     "grammar_id": "3A-U2-1",
+     "level": "核心",
+     "explanation": "问“那是什么”用 What's that?（What's = What is）。"
+    },
+    {
+     "no": 3,
+     "stem": [
+      "— What's this, Amy?",
+      "— _____"
+     ],
+     "options": {
+      "A": "It's a book.",
+      "B": "Yes, it is.",
+      "C": "No, it isn't.",
+      "D": "I'm Sam."
+     },
+     "answer": "A",
+     "grammar_id": "3A-U2-1",
+     "level": "核心",
+     "explanation": "What's this? 问的是什么东西，要用 It's a… 回答，不能用 Yes / No。"
+    },
+    {
+     "no": 4,
+     "stem": [
+      "— What's that?",
+      "— It's _____ eraser."
+     ],
+     "options": {
+      "A": "a",
+      "B": "is",
+      "C": "it",
+      "D": "an"
+     },
+     "answer": "D",
+     "grammar_id": "3A-U2-2",
+     "level": "核心",
+     "explanation": "eraser 以元音音素开头，前面用 an。"
+    },
+    {
+     "no": 5,
+     "stem": [
+      "It's _____ pencil."
+     ],
+     "options": {
+      "A": "an",
+      "B": "is",
+      "C": "a",
+      "D": "are"
+     },
+     "answer": "C",
+     "grammar_id": "3A-U2-2",
+     "level": "核心",
+     "explanation": "pencil 以辅音音素开头，前面用 a。"
+    },
+    {
+     "no": 6,
+     "stem": [
+      "下面哪一个冠词搭配是正确的？"
+     ],
+     "options": {
+      "A": "an pen",
+      "B": "a eraser",
+      "C": "an eraser",
+      "D": "an ruler"
+     },
+     "answer": "C",
+     "grammar_id": "3A-U2-2",
+     "level": "核心",
+     "explanation": "元音开头的 eraser 用 an；pen、ruler 用 a。"
+    },
+    {
+     "no": 7,
+     "stem": [
+      "an _____"
+     ],
+     "options": {
+      "A": "eraser",
+      "B": "pen",
+      "C": "ruler",
+      "D": "book"
+     },
+     "answer": "A",
+     "grammar_id": "3A-U2-2",
+     "level": "核心",
+     "explanation": "an 后面接元音开头的词，四个词里只有 eraser。"
+    },
+    {
+     "no": 8,
+     "stem": [
+      "— Is it a pen?",
+      "— Yes, _____."
+     ],
+     "options": {
+      "A": "it isn't",
+      "B": "is it",
+      "C": "it is",
+      "D": "it's"
+     },
+     "answer": "C",
+     "grammar_id": "3A-U2-3",
+     "level": "核心",
+     "explanation": "肯定回答用 Yes, it is.；句末不能用缩写 it's。"
+    },
+    {
+     "no": 9,
+     "stem": [
+      "— Is it a pencil?",
+      "— No, it _____. It's a pen."
+     ],
+     "options": {
+      "A": "is",
+      "B": "not",
+      "C": "are",
+      "D": "isn't"
+     },
+     "answer": "D",
+     "grammar_id": "3A-U2-3",
+     "level": "核心",
+     "explanation": "否定回答用 No, it isn't.（isn't = is not）。"
+    },
+    {
+     "no": 10,
+     "stem": [
+      "— _____ it a bag?",
+      "— Yes, it is."
+     ],
+     "options": {
+      "A": "Is",
+      "B": "Are",
+      "C": "Am",
+      "D": "What"
+     },
+     "answer": "A",
+     "grammar_id": "3A-U2-3",
+     "level": "核心",
+     "explanation": "一般疑问句把 is 提到句首：Is it a…?"
+    },
+    {
+     "no": 11,
+     "stem": [
+      "— Is it a book?",
+      "— _____ It's a schoolbag."
+     ],
+     "options": {
+      "A": "Yes, it is.",
+      "B": "No, it isn't.",
+      "C": "Yes, I am.",
+      "D": "No, I'm not."
+     },
+     "answer": "B",
+     "grammar_id": "3A-U2-3",
+     "level": "核心",
+     "explanation": "后面说“它是书包”，说明不是书，用 No, it isn't."
+    },
+    {
+     "no": 12,
+     "stem": [
+      "— Is this your pen?",
+      "— Yes, _____. Thank you."
+     ],
+     "options": {
+      "A": "this is",
+      "B": "it is",
+      "C": "I am",
+      "D": "it isn't"
+     },
+     "answer": "B",
+     "grammar_id": "3A-U2-4",
+     "level": "感知→核心",
+     "explanation": "Is this your…? 的回答用 it 代替 this：Yes, it is."
+    },
+    {
+     "no": 13,
+     "stem": [
+      "— Is this your book, Sam?",
+      "— Yes, it is. It's _____ book."
+     ],
+     "options": {
+      "A": "your",
+      "B": "I",
+      "C": "me",
+      "D": "my"
+     },
+     "answer": "D",
+     "grammar_id": "3A-U2-4",
+     "level": "感知→核心",
+     "explanation": "Sam 说的是自己的书，用 my book。"
+    },
+    {
+     "no": 14,
+     "stem": [
+      "— Is _____ your pencil?",
+      "— No, it isn't."
+     ],
+     "options": {
+      "A": "what",
+      "B": "this",
+      "C": "is",
+      "D": "my"
+     },
+     "answer": "B",
+     "grammar_id": "3A-U2-4",
+     "level": "感知→核心",
+     "explanation": "Is this your…? 问“这是你的……吗”。"
+    },
+    {
+     "no": 15,
+     "stem": [
+      "— _____",
+      "— It's an eraser."
+     ],
+     "options": {
+      "A": "Are you Sam?",
+      "B": "What's your name?",
+      "C": "Nice to meet you.",
+      "D": "What's this?"
+     },
+     "answer": "D",
+     "grammar_id": "3A-U2-1",
+     "level": "核心",
+     "explanation": "答语说的是物品，问句用 What's this?。"
+    },
+    {
+     "no": 16,
+     "stem": [
+      "— What's that, Sam?",
+      "— _____"
+     ],
+     "options": {
+      "A": "It's bag.",
+      "B": "It's a bag.",
+      "C": "It a bag.",
+      "D": "It's an bag."
+     },
+     "answer": "B",
+     "grammar_id": "3A-U2-1",
+     "level": "核心",
+     "explanation": "bag 前要加 a，并且要有 be 动词：It's a bag."
+    },
+    {
+     "no": 17,
+     "stem": [
+      "Is it a ruler, _____?"
+     ],
+     "options": {
+      "A": "for",
+      "B": "to",
+      "C": "the",
+      "D": "too"
+     },
+     "answer": "D",
+     "grammar_id": "3A-U1-6",
+     "level": "感知(复现)",
+     "explanation": "句末 too 表示“也”，课文 Is it a pen, too?。"
+    },
+    {
+     "no": 18,
+     "stem": [
+      "_____ at your schoolbag!"
+     ],
+     "options": {
+      "A": "Find",
+      "B": "Pack",
+      "C": "Look",
+      "D": "Open"
+     },
+     "answer": "C",
+     "grammar_id": "3A-U2-5",
+     "level": "感知",
+     "explanation": "固定搭配 look at，表示“看……”。"
+    },
+    {
+     "no": 19,
+     "stem": [
+      "Take care _____ your school things!"
+     ],
+     "options": {
+      "A": "of",
+      "B": "at",
+      "C": "in",
+      "D": "for"
+     },
+     "answer": "A",
+     "grammar_id": "3A-U2-5",
+     "level": "感知",
+     "explanation": "固定搭配 take care of，表示“爱护、照顾”。"
+    },
+    {
+     "no": 20,
+     "stem": [
+      "Sam, please come _____!"
+     ],
+     "options": {
+      "A": "at",
+      "B": "of",
+      "C": "back",
+      "D": "for"
+     },
+     "answer": "C",
+     "grammar_id": "3A-U2-5",
+     "level": "感知",
+     "explanation": "come back 表示“回来”。"
+    }
+   ]
+  },
+  {
+   "key": "3A-U3",
+   "title": "吉娜英语三年级上册第三单元语法测试题",
+   "test_type": "unit",
+   "book": "3A",
+   "scope": "3A-U3",
+   "unit_range": "Unit 3",
+   "total_questions": 20,
+   "score_per_question": 5,
+   "full_score": 100,
+   "grammar_coverage": [
+    "3A-U3-1",
+    "3A-U2-3",
+    "3A-U2-2",
+    "3A-U3-3",
+    "3A-U3-4",
+    "3A-U3-5"
+   ],
+   "grammar_coverage_names": {
+    "3A-U3-1": "询问颜色 What colour is it? — It's + 颜色",
+    "3A-U2-3": "一般疑问句 Is it…? 及肯定/否定回答",
+    "3A-U2-2": "不定冠词 a / an",
+    "3A-U3-3": "want + 名词（想要）",
+    "3A-U3-4": "情态动词 can 初步感知（Can you…? / can see）",
+    "3A-U3-5": "名词复数感知（colours）/ So many…!"
+   },
+   "unit_distribution": {
+    "U2": {
+     "core": 4,
+     "perc": 0
+    },
+    "U3": {
+     "core": 10,
+     "perc": 6
+    }
+   },
+   "core_questions": 14,
+   "perception_questions": 6,
+   "answer_key": "BADCCBBDBACCDAABACDD",
+   "answer_distribution": {
+    "A": 5,
+    "B": 5,
+    "C": 5,
+    "D": 5
+   },
+   "unseen_words": 0,
+   "pdf_pages": 1,
+   "md": "md/3A-U3-吉娜英语三年级上册第三单元语法测试题.md",
+   "pdf": "pdf/3A-U3-吉娜英语三年级上册第三单元语法测试题.pdf",
+   "questions": [
+    {
+     "no": 1,
+     "stem": [
+      "— What colour is it?",
+      "— It's _____."
+     ],
+     "options": {
+      "A": "a red",
+      "B": "red",
+      "C": "an red",
+      "D": "pen"
+     },
+     "answer": "B",
+     "grammar_id": "3A-U3-1",
+     "level": "核心",
+     "explanation": "颜色词前不加 a / an：It's red."
+    },
+    {
+     "no": 2,
+     "stem": [
+      "— What _____ is it?",
+      "— It's green."
+     ],
+     "options": {
+      "A": "colour",
+      "B": "colours",
+      "C": "name",
+      "D": "this"
+     },
+     "answer": "A",
+     "grammar_id": "3A-U3-1",
+     "level": "核心",
+     "explanation": "问颜色用 What colour is it?。"
+    },
+    {
+     "no": 3,
+     "stem": [
+      "— What colour is it?",
+      "— _____"
+     ],
+     "options": {
+      "A": "It's a pen.",
+      "B": "Yes, it is.",
+      "C": "It's an eraser.",
+      "D": "It's blue."
+     },
+     "answer": "D",
+     "grammar_id": "3A-U3-1",
+     "level": "核心",
+     "explanation": "问颜色就答颜色：It's blue."
+    },
+    {
+     "no": 4,
+     "stem": [
+      "— Look! What's this?",
+      "— _____"
+     ],
+     "options": {
+      "A": "It's red.",
+      "B": "It's pink.",
+      "C": "It's a balloon.",
+      "D": "Yes, it is."
+     },
+     "answer": "C",
+     "grammar_id": "3A-U3-1",
+     "level": "核心",
+     "explanation": "What's this? 问物品，答 It's a balloon.；It's red. 是回答颜色的。"
+    },
+    {
+     "no": 5,
+     "stem": [
+      "下面哪一句描述颜色是正确的？"
+     ],
+     "options": {
+      "A": "It's a red.",
+      "B": "It's an red.",
+      "C": "It's red.",
+      "D": "It red."
+     },
+     "answer": "C",
+     "grammar_id": "3A-U3-1",
+     "level": "核心",
+     "explanation": "说颜色时不加 a / an，也不能缺 be 动词。"
+    },
+    {
+     "no": 6,
+     "stem": [
+      "— What colour is the umbrella?",
+      "— _____"
+     ],
+     "options": {
+      "A": "It's an umbrella.",
+      "B": "It's purple.",
+      "C": "Yes, it is.",
+      "D": "No, it isn't."
+     },
+     "answer": "B",
+     "grammar_id": "3A-U3-1",
+     "level": "核心",
+     "explanation": "问雨伞的颜色，回答颜色 It's purple."
+    },
+    {
+     "no": 7,
+     "stem": [
+      "— What colour is your bag?",
+      "— _____ pink."
+     ],
+     "options": {
+      "A": "It",
+      "B": "It's",
+      "C": "This",
+      "D": "Is"
+     },
+     "answer": "B",
+     "grammar_id": "3A-U3-1",
+     "level": "核心",
+     "explanation": "回答用 It's + 颜色。"
+    },
+    {
+     "no": 8,
+     "stem": [
+      "— Is it green?",
+      "— _____ It's blue."
+     ],
+     "options": {
+      "A": "Yes, it is.",
+      "B": "It's green.",
+      "C": "No, it is.",
+      "D": "No, it isn't."
+     },
+     "answer": "D",
+     "grammar_id": "3A-U2-3",
+     "level": "核心(复现)",
+     "explanation": "后面说它是蓝色，所以否定回答 No, it isn't."
+    },
+    {
+     "no": 9,
+     "stem": [
+      "— Is it black?",
+      "— Yes, _____."
+     ],
+     "options": {
+      "A": "it's",
+      "B": "it is",
+      "C": "is it",
+      "D": "it isn't"
+     },
+     "answer": "B",
+     "grammar_id": "3A-U2-3",
+     "level": "核心(复现)",
+     "explanation": "肯定回答 Yes, it is.，句末不用缩写。"
+    },
+    {
+     "no": 10,
+     "stem": [
+      "— _____",
+      "— It's yellow."
+     ],
+     "options": {
+      "A": "What colour is it?",
+      "B": "What's this?",
+      "C": "Is it a pen?",
+      "D": "What's your name?"
+     },
+     "answer": "A",
+     "grammar_id": "3A-U3-1",
+     "level": "核心",
+     "explanation": "答语是颜色，问句用 What colour is it?。"
+    },
+    {
+     "no": 11,
+     "stem": [
+      "It's _____ umbrella."
+     ],
+     "options": {
+      "A": "a",
+      "B": "is",
+      "C": "an",
+      "D": "are"
+     },
+     "answer": "C",
+     "grammar_id": "3A-U2-2",
+     "level": "核心(复现)",
+     "explanation": "umbrella 以元音音素开头，用 an。"
+    },
+    {
+     "no": 12,
+     "stem": [
+      "— What's this?",
+      "— It's _____ eraser. It's pink."
+     ],
+     "options": {
+      "A": "a",
+      "B": "is",
+      "C": "an",
+      "D": "it"
+     },
+     "answer": "C",
+     "grammar_id": "3A-U2-2",
+     "level": "核心(复现)",
+     "explanation": "eraser 以元音音素开头，用 an。"
+    },
+    {
+     "no": 13,
+     "stem": [
+      "I _____ a balloon."
+     ],
+     "options": {
+      "A": "wants",
+      "B": "am",
+      "C": "is",
+      "D": "want"
+     },
+     "answer": "D",
+     "grammar_id": "3A-U3-3",
+     "level": "感知",
+     "explanation": "I 后面直接用动词原形 want：I want a balloon."
+    },
+    {
+     "no": 14,
+     "stem": [
+      "— I want a balloon.",
+      "— I want a balloon, _____."
+     ],
+     "options": {
+      "A": "too",
+      "B": "to",
+      "C": "no",
+      "D": "the"
+     },
+     "answer": "A",
+     "grammar_id": "3A-U3-3",
+     "level": "感知",
+     "explanation": "句末 too 表示“我也想要”。"
+    },
+    {
+     "no": 15,
+     "stem": [
+      "— What colours _____ you see?",
+      "— Red, yellow and blue."
+     ],
+     "options": {
+      "A": "can",
+      "B": "are",
+      "C": "is",
+      "D": "am"
+     },
+     "answer": "A",
+     "grammar_id": "3A-U3-4",
+     "level": "感知",
+     "explanation": "What colours can you see? 用 can + 动词原形。"
+    },
+    {
+     "no": 16,
+     "stem": [
+      "What colour is it? _____ you guess?"
+     ],
+     "options": {
+      "A": "Is",
+      "B": "Can",
+      "C": "Am",
+      "D": "What"
+     },
+     "answer": "B",
+     "grammar_id": "3A-U3-4",
+     "level": "感知",
+     "explanation": "Can you guess? 表示“你能猜猜吗？”"
+    },
+    {
+     "no": 17,
+     "stem": [
+      "So _____ colours!"
+     ],
+     "options": {
+      "A": "many",
+      "B": "colour",
+      "C": "red",
+      "D": "a"
+     },
+     "answer": "A",
+     "grammar_id": "3A-U3-5",
+     "level": "感知",
+     "explanation": "So many…! 表示“这么多……！”"
+    },
+    {
+     "no": 18,
+     "stem": [
+      "Look at the rainbow! So many _____!"
+     ],
+     "options": {
+      "A": "colour",
+      "B": "a colour",
+      "C": "colours",
+      "D": "an colour"
+     },
+     "answer": "C",
+     "grammar_id": "3A-U3-5",
+     "level": "感知",
+     "explanation": "many 后接名词复数 colours。"
+    },
+    {
+     "no": 19,
+     "stem": [
+      "What colour _____ the balloon?"
+     ],
+     "options": {
+      "A": "am",
+      "B": "are",
+      "C": "do",
+      "D": "is"
+     },
+     "answer": "D",
+     "grammar_id": "3A-U3-1",
+     "level": "核心",
+     "explanation": "the balloon 是单数，用 What colour is…?"
+    },
+    {
+     "no": 20,
+     "stem": [
+      "下面哪一个问句是正确的？"
+     ],
+     "options": {
+      "A": "What colour it is?",
+      "B": "What colours is it?",
+      "C": "What colour are it?",
+      "D": "What colour is it?"
+     },
+     "answer": "D",
+     "grammar_id": "3A-U3-1",
+     "level": "核心",
+     "explanation": "问颜色的句型是 What colour is it?。"
+    }
+   ]
+  },
+  {
+   "key": "3A-U4",
+   "title": "吉娜英语三年级上册第四单元语法测试题",
+   "test_type": "unit",
+   "book": "3A",
+   "scope": "3A-U4",
+   "unit_range": "Unit 4",
+   "total_questions": 20,
+   "score_per_question": 5,
+   "full_score": 100,
+   "grammar_coverage": [
+    "3A-U4-1",
+    "3A-U4-2",
+    "3A-U4-3",
+    "3A-U4-4",
+    "3A-U4-5"
+   ],
+   "grammar_coverage_names": {
+    "3A-U4-1": "询问数量 How many + 可数名词复数? 及回答",
+    "3A-U4-2": "名词单数变复数（加 -s；baby→babies）",
+    "3A-U4-3": "基数词 1–12",
+    "3A-U4-4": "Who can…? / Let me…（感知）",
+    "3A-U4-5": "This is a…（介绍物品）"
+   },
+   "unit_distribution": {
+    "U4": {
+     "core": 15,
+     "perc": 5
+    }
+   },
+   "core_questions": 15,
+   "perception_questions": 5,
+   "answer_key": "DACDCBBABADBCDCCAADB",
+   "answer_distribution": {
+    "A": 5,
+    "B": 5,
+    "C": 5,
+    "D": 5
+   },
+   "unseen_words": 0,
+   "pdf_pages": 1,
+   "md": "md/3A-U4-吉娜英语三年级上册第四单元语法测试题.md",
+   "pdf": "pdf/3A-U4-吉娜英语三年级上册第四单元语法测试题.pdf",
+   "questions": [
+    {
+     "no": 1,
+     "stem": [
+      "How many _____?"
+     ],
+     "options": {
+      "A": "pencil",
+      "B": "a pencil",
+      "C": "an pencil",
+      "D": "pencils"
+     },
+     "answer": "D",
+     "grammar_id": "3A-U4-1",
+     "level": "核心",
+     "explanation": "How many 后接可数名词复数。"
+    },
+    {
+     "no": 2,
+     "stem": [
+      "— How many birds?",
+      "— _____"
+     ],
+     "options": {
+      "A": "Twelve.",
+      "B": "It's red.",
+      "C": "Yes, it is.",
+      "D": "It's a bird."
+     },
+     "answer": "A",
+     "grammar_id": "3A-U4-1",
+     "level": "核心",
+     "explanation": "How many 问数量，用数字回答。"
+    },
+    {
+     "no": 3,
+     "stem": [
+      "— _____ eggs?",
+      "— Ten."
+     ],
+     "options": {
+      "A": "What colour",
+      "B": "What's",
+      "C": "How many",
+      "D": "Who"
+     },
+     "answer": "C",
+     "grammar_id": "3A-U4-1",
+     "level": "核心",
+     "explanation": "答语是数量，问句用 How many。"
+    },
+    {
+     "no": 4,
+     "stem": [
+      "— How many ropes?",
+      "— Only one _____."
+     ],
+     "options": {
+      "A": "ropes",
+      "B": "a rope",
+      "C": "an rope",
+      "D": "rope"
+     },
+     "answer": "D",
+     "grammar_id": "3A-U4-1",
+     "level": "核心",
+     "explanation": "数量是 one 时名词用单数：only one rope。"
+    },
+    {
+     "no": 5,
+     "stem": [
+      "— How many books?",
+      "— _____"
+     ],
+     "options": {
+      "A": "Three book.",
+      "B": "One books.",
+      "C": "Three books.",
+      "D": "Eleven book."
+     },
+     "answer": "C",
+     "grammar_id": "3A-U4-1",
+     "level": "核心",
+     "explanation": "大于一的数量后用复数，one 后用单数。"
+    },
+    {
+     "no": 6,
+     "stem": [
+      "— _____ many babies?",
+      "— Twelve."
+     ],
+     "options": {
+      "A": "What",
+      "B": "How",
+      "C": "Who",
+      "D": "Is"
+     },
+     "answer": "B",
+     "grammar_id": "3A-U4-1",
+     "level": "核心",
+     "explanation": "问数量用 How many。"
+    },
+    {
+     "no": 7,
+     "stem": [
+      "egg 的复数形式是 _____"
+     ],
+     "options": {
+      "A": "egges",
+      "B": "eggs",
+      "C": "egg",
+      "D": "an egg"
+     },
+     "answer": "B",
+     "grammar_id": "3A-U4-2",
+     "level": "核心",
+     "explanation": "egg 直接加 -s 变复数：eggs。"
+    },
+    {
+     "no": 8,
+     "stem": [
+      "baby 的复数形式是 _____"
+     ],
+     "options": {
+      "A": "babies",
+      "B": "babys",
+      "C": "babyes",
+      "D": "a baby"
+     },
+     "answer": "A",
+     "grammar_id": "3A-U4-2",
+     "level": "核心",
+     "explanation": "baby 变复数要把 y 变成 i 再加 -es：babies。"
+    },
+    {
+     "no": 9,
+     "stem": [
+      "Look! I can see five _____."
+     ],
+     "options": {
+      "A": "bird",
+      "B": "birds",
+      "C": "a bird",
+      "D": "an bird"
+     },
+     "answer": "B",
+     "grammar_id": "3A-U4-2",
+     "level": "核心",
+     "explanation": "five 后接复数 birds。"
+    },
+    {
+     "no": 10,
+     "stem": [
+      "One pencil, two _____."
+     ],
+     "options": {
+      "A": "pencils",
+      "B": "pencil",
+      "C": "a pencil",
+      "D": "one pencil"
+     },
+     "answer": "A",
+     "grammar_id": "3A-U4-2",
+     "level": "核心",
+     "explanation": "two 后接复数 pencils。"
+    },
+    {
+     "no": 11,
+     "stem": [
+      "Six and five is _____."
+     ],
+     "options": {
+      "A": "twelve",
+      "B": "ten",
+      "C": "nine",
+      "D": "eleven"
+     },
+     "answer": "D",
+     "grammar_id": "3A-U4-3",
+     "level": "核心",
+     "explanation": "6 + 5 = 11，eleven。"
+    },
+    {
+     "no": 12,
+     "stem": [
+      "Ten, _____, twelve."
+     ],
+     "options": {
+      "A": "nine",
+      "B": "eleven",
+      "C": "seven",
+      "D": "eight"
+     },
+     "answer": "B",
+     "grammar_id": "3A-U4-3",
+     "level": "核心",
+     "explanation": "10 和 12 之间是 11，eleven。"
+    },
+    {
+     "no": 13,
+     "stem": [
+      "Three and four is _____."
+     ],
+     "options": {
+      "A": "six",
+      "B": "eight",
+      "C": "seven",
+      "D": "five"
+     },
+     "answer": "C",
+     "grammar_id": "3A-U4-3",
+     "level": "核心",
+     "explanation": "3 + 4 = 7，seven。"
+    },
+    {
+     "no": 14,
+     "stem": [
+      "One, three, five, _____, nine."
+     ],
+     "options": {
+      "A": "six",
+      "B": "eight",
+      "C": "two",
+      "D": "seven"
+     },
+     "answer": "D",
+     "grammar_id": "3A-U4-3",
+     "level": "核心",
+     "explanation": "按单数排列：1、3、5、7、9。"
+    },
+    {
+     "no": 15,
+     "stem": [
+      "— How many eggs?（12）",
+      "— _____ eggs."
+     ],
+     "options": {
+      "A": "Two",
+      "B": "Ten",
+      "C": "Twelve",
+      "D": "Eleven"
+     },
+     "answer": "C",
+     "grammar_id": "3A-U4-3",
+     "level": "核心",
+     "explanation": "12 是 twelve。"
+    },
+    {
+     "no": 16,
+     "stem": [
+      "_____ can make a Chinese knot?"
+     ],
+     "options": {
+      "A": "How",
+      "B": "Is",
+      "C": "Who",
+      "D": "It's"
+     },
+     "answer": "C",
+     "grammar_id": "3A-U4-4",
+     "level": "感知",
+     "explanation": "问“谁会……”用 Who can…?"
+    },
+    {
+     "no": 17,
+     "stem": [
+      "Let me _____ you."
+     ],
+     "options": {
+      "A": "show",
+      "B": "shows",
+      "C": "am",
+      "D": "is"
+     },
+     "answer": "A",
+     "grammar_id": "3A-U4-4",
+     "level": "感知",
+     "explanation": "Let me 后接动词原形：Let me show you."
+    },
+    {
+     "no": 18,
+     "stem": [
+      "Let me _____. One, two, three…"
+     ],
+     "options": {
+      "A": "count",
+      "B": "counts",
+      "C": "is",
+      "D": "a"
+     },
+     "answer": "A",
+     "grammar_id": "3A-U4-4",
+     "level": "感知",
+     "explanation": "Let me count. 让我数一数，count 用原形。"
+    },
+    {
+     "no": 19,
+     "stem": [
+      "— Wow! What is it?",
+      "— _____ a Chinese knot."
+     ],
+     "options": {
+      "A": "This",
+      "B": "Is this",
+      "C": "Are",
+      "D": "This is"
+     },
+     "answer": "D",
+     "grammar_id": "3A-U4-5",
+     "level": "复现",
+     "explanation": "介绍物品用 This is a…。"
+    },
+    {
+     "no": 20,
+     "stem": [
+      "This is _____ egg."
+     ],
+     "options": {
+      "A": "a",
+      "B": "an",
+      "C": "is",
+      "D": "are"
+     },
+     "answer": "B",
+     "grammar_id": "3A-U4-5",
+     "level": "复现",
+     "explanation": "egg 以元音音素开头，用 an。"
+    }
+   ]
+  },
+  {
+   "key": "3A-U5",
+   "title": "吉娜英语三年级上册第五单元语法测试题",
+   "test_type": "unit",
+   "book": "3A",
+   "scope": "3A-U5",
+   "unit_range": "Unit 5",
+   "total_questions": 20,
+   "score_per_question": 5,
+   "full_score": 100,
+   "grammar_coverage": [
+    "3A-U5-1",
+    "3A-U5-2",
+    "3A-U5-3",
+    "3A-U5-4",
+    "3A-U5-5",
+    "3A-U5-6"
+   ],
+   "grammar_coverage_names": {
+    "3A-U5-1": "指示代词 this / that 介绍人物",
+    "3A-U5-2": "询问人物 Who is this / that?",
+    "3A-U5-3": "He is / She is + 家庭成员",
+    "3A-U5-4": "否定祈使句 Don't…! / 感知 We can help.",
+    "3A-U5-5": "Where's…? It's in…（提前感知）",
+    "3A-U5-6": "I love…（动词 love + 宾语）"
+   },
+   "unit_distribution": {
+    "U5": {
+     "core": 13,
+     "perc": 7
+    }
+   },
+   "core_questions": 13,
+   "perception_questions": 7,
+   "answer_key": "BACDBACDBACDABCDABCD",
+   "answer_distribution": {
+    "A": 5,
+    "B": 5,
+    "C": 5,
+    "D": 5
+   },
+   "unseen_words": 0,
+   "pdf_pages": 1,
+   "md": "md/3A-U5-吉娜英语三年级上册第五单元语法测试题.md",
+   "pdf": "pdf/3A-U5-吉娜英语三年级上册第五单元语法测试题.pdf",
+   "questions": [
+    {
+     "no": 1,
+     "stem": [
+      "Look! This _____ my dad."
+     ],
+     "options": {
+      "A": "am",
+      "B": "is",
+      "C": "are",
+      "D": "be"
+     },
+     "answer": "B",
+     "grammar_id": "3A-U5-1",
+     "level": "核心",
+     "explanation": "介绍人物用 This is…；主语 this 后的 be 动词用 is。"
+    },
+    {
+     "no": 2,
+     "stem": [
+      "— Who is that?",
+      "— _____ is my grandma."
+     ],
+     "options": {
+      "A": "That",
+      "B": "This",
+      "C": "It",
+      "D": "What"
+     },
+     "answer": "A",
+     "grammar_id": "3A-U5-1",
+     "level": "核心",
+     "explanation": "问句是 Who is that?，答句与问句呼应，用 That is my… 介绍人物。"
+    },
+    {
+     "no": 3,
+     "stem": [
+      "_____ my grandpa."
+     ],
+     "options": {
+      "A": "That",
+      "B": "What's",
+      "C": "That's",
+      "D": "Who"
+     },
+     "answer": "C",
+     "grammar_id": "3A-U5-1",
+     "level": "核心",
+     "explanation": "That's 是 That is 的缩写，后面直接接 my grandpa。"
+    },
+    {
+     "no": 4,
+     "stem": [
+      "In the story, this is my dad. _____ who is that?"
+     ],
+     "options": {
+      "A": "In",
+      "B": "Too",
+      "C": "For",
+      "D": "But"
+     },
+     "answer": "D",
+     "grammar_id": "3A-U5-2",
+     "level": "核心",
+     "explanation": "课文原句是 But who is that? 用 but 表示转折后再提问。"
+    },
+    {
+     "no": 5,
+     "stem": [
+      "— _____ is that?",
+      "— That is my grandma."
+     ],
+     "options": {
+      "A": "What",
+      "B": "Who",
+      "C": "Where",
+      "D": "How"
+     },
+     "answer": "B",
+     "grammar_id": "3A-U5-2",
+     "level": "核心",
+     "explanation": "问“那是谁”用 Who；What 问物，Where 问地点，How 不问身份。"
+    },
+    {
+     "no": 6,
+     "stem": [
+      "— Who is that?",
+      "— _____"
+     ],
+     "options": {
+      "A": "That is my sister.",
+      "B": "It's a pencil.",
+      "C": "It's pink.",
+      "D": "Yes, it is."
+     },
+     "answer": "A",
+     "grammar_id": "3A-U5-2",
+     "level": "核心",
+     "explanation": "问句问的是人，答语应是 That is my…；不能用介绍物品、颜色或一般疑问句的答法。"
+    },
+    {
+     "no": 7,
+     "stem": [
+      "— _____ this?",
+      "— It's a cap."
+     ],
+     "options": {
+      "A": "Who's",
+      "B": "Where's",
+      "C": "What's",
+      "D": "How"
+     },
+     "answer": "C",
+     "grammar_id": "3A-U5-2",
+     "level": "核心",
+     "explanation": "答语 It's a cap 说的是物品，问句要用 What's this?；Who's 用来问人。"
+    },
+    {
+     "no": 8,
+     "stem": [
+      "Look! So many people are in the photo.",
+      "— Who's this?",
+      "— _____"
+     ],
+     "options": {
+      "A": "It's a box.",
+      "B": "It's orange.",
+      "C": "I am nine.",
+      "D": "This is my mum."
+     },
+     "answer": "D",
+     "grammar_id": "3A-U5-2",
+     "level": "核心",
+     "explanation": "Who's this? 问的是人，要用 This is my… 来介绍；不能答物品、颜色或年龄。"
+    },
+    {
+     "no": 9,
+     "stem": [
+      "She _____ my mother."
+     ],
+     "options": {
+      "A": "am",
+      "B": "is",
+      "C": "are",
+      "D": "do"
+     },
+     "answer": "B",
+     "grammar_id": "3A-U5-3",
+     "level": "核心(复现)",
+     "explanation": "主语 she 后用 is，说 She is my mother（mother = mum）。"
+    },
+    {
+     "no": 10,
+     "stem": [
+      "This is my brother. _____ is nine."
+     ],
+     "options": {
+      "A": "He",
+      "B": "She",
+      "C": "It",
+      "D": "We"
+     },
+     "answer": "A",
+     "grammar_id": "3A-U5-3",
+     "level": "核心(复现)",
+     "explanation": "brother 是男性，用 he 来指代；she 用于女性。"
+    },
+    {
+     "no": 11,
+     "stem": [
+      "We _____ a happy family."
+     ],
+     "options": {
+      "A": "am",
+      "B": "is",
+      "C": "are",
+      "D": "be"
+     },
+     "answer": "C",
+     "grammar_id": "3A-U5-3",
+     "level": "核心(复现)",
+     "explanation": "主语 we 后用 are，课文中也有 We're a happy family!"
+    },
+    {
+     "no": 12,
+     "stem": [
+      "He is my _____."
+     ],
+     "options": {
+      "A": "sister",
+      "B": "mum",
+      "C": "grandma",
+      "D": "father"
+     },
+     "answer": "D",
+     "grammar_id": "3A-U5-3",
+     "level": "核心(复现)",
+     "explanation": "he 指男性，四个选项里只有 father 是男性家庭成员（father = dad）。"
+    },
+    {
+     "no": 13,
+     "stem": [
+      "Don't _____! We can help!"
+     ],
+     "options": {
+      "A": "worry",
+      "B": "love",
+      "C": "sing",
+      "D": "write"
+     },
+     "answer": "A",
+     "grammar_id": "3A-U5-4",
+     "level": "感知",
+     "explanation": "课文原句是 Don't worry! We can help! 这里要选动词 worry。"
+    },
+    {
+     "no": 14,
+     "stem": [
+      "Come on, Daddy! Come _____, Mummy!"
+     ],
+     "options": {
+      "A": "is",
+      "B": "on",
+      "C": "to",
+      "D": "for"
+     },
+     "answer": "B",
+     "grammar_id": "3A-U5-4",
+     "level": "感知",
+     "explanation": "课文韵句是 Come on, Daddy! / Come on, Mummy! 固定搭配 come on。"
+    },
+    {
+     "no": 15,
+     "stem": [
+      "The cap is not here. _____ worry! We can help!"
+     ],
+     "options": {
+      "A": "Not",
+      "B": "No",
+      "C": "Don't",
+      "D": "Isn't"
+     },
+     "answer": "C",
+     "grammar_id": "3A-U5-4",
+     "level": "感知",
+     "explanation": "否定祈使句用 Don't + 动词原形，不能用 Not / No / Isn't 直接加 worry。"
+    },
+    {
+     "no": 16,
+     "stem": [
+      "— What's that?",
+      "— _____"
+     ],
+     "options": {
+      "A": "That is my mum.",
+      "B": "She is my mum.",
+      "C": "He is my dad.",
+      "D": "It's a box."
+     },
+     "answer": "D",
+     "grammar_id": "3A-U5-2",
+     "level": "核心",
+     "explanation": "What's that? 问的是物，答语用 It's a…；介绍人物的句子不能用来回答 What's…?"
+    },
+    {
+     "no": 17,
+     "stem": [
+      "— Where's the dog?",
+      "— _____"
+     ],
+     "options": {
+      "A": "It's in the orange box.",
+      "B": "It's a dog.",
+      "C": "This is my dog.",
+      "D": "Yes, it is."
+     },
+     "answer": "A",
+     "grammar_id": "3A-U5-5",
+     "level": "感知(预习 U6)",
+     "explanation": "Where's 问地点，课文韵句答语是 It's in the orange box! 其他选项不表示位置。"
+    },
+    {
+     "no": 18,
+     "stem": [
+      "— _____ the photo?",
+      "— It's in the yellow bag."
+     ],
+     "options": {
+      "A": "What's",
+      "B": "Where's",
+      "C": "Who's",
+      "D": "How"
+     },
+     "answer": "B",
+     "grammar_id": "3A-U5-5",
+     "level": "感知(预习 U6)",
+     "explanation": "答语 It's in the yellow bag 说的是位置，问句要用 Where's。"
+    },
+    {
+     "no": 19,
+     "stem": [
+      "— I love you, Mum.",
+      "— I love you, _____."
+     ],
+     "options": {
+      "A": "to",
+      "B": "two",
+      "C": "too",
+      "D": "do"
+     },
+     "answer": "C",
+     "grammar_id": "3A-U5-6",
+     "level": "感知",
+     "explanation": "表示“也”用句末的 too；to / two 是同音易混词，do 不能放在这里。"
+    },
+    {
+     "no": 20,
+     "stem": [
+      "I _____ my family."
+     ],
+     "options": {
+      "A": "am",
+      "B": "is",
+      "C": "are",
+      "D": "love"
+     },
+     "answer": "D",
+     "grammar_id": "3A-U5-6",
+     "level": "感知",
+     "explanation": "love 是实义动词，说 I love my family；这里不需要 be 动词。"
+    }
+   ]
+  },
+  {
+   "key": "3A-U6",
+   "title": "吉娜英语三年级上册第六单元语法测试题",
+   "test_type": "unit",
+   "book": "3A",
+   "scope": "3A-U6",
+   "unit_range": "Unit 6",
+   "total_questions": 20,
+   "score_per_question": 5,
+   "full_score": 100,
+   "grammar_coverage": [
+    "3A-U6-1",
+    "3A-U6-2",
+    "3A-U6-3",
+    "3A-U6-4",
+    "3A-U6-5",
+    "3A-U6-6"
+   ],
+   "grammar_coverage_names": {
+    "3A-U6-1": "询问位置 Where is / Where's…? 及回答",
+    "3A-U6-2": "方位介词 in / on / under + the + 名词",
+    "3A-U6-3": "名词所有格 's（感知）",
+    "3A-U6-4": "Where are…?（复数感知）/ 形容词作定语 the black cat",
+    "3A-U6-5": "祈使句 Put … in the…",
+    "3A-U6-6": "物主代词 our / their（感知）"
+   },
+   "unit_distribution": {
+    "U6": {
+     "core": 15,
+     "perc": 5
+    }
+   },
+   "core_questions": 15,
+   "perception_questions": 5,
+   "answer_key": "BBCADAADDBCBACDACDCB",
+   "answer_distribution": {
+    "A": 5,
+    "B": 5,
+    "C": 5,
+    "D": 5
+   },
+   "unseen_words": 0,
+   "pdf_pages": 1,
+   "md": "md/3A-U6-吉娜英语三年级上册第六单元语法测试题.md",
+   "pdf": "pdf/3A-U6-吉娜英语三年级上册第六单元语法测试题.pdf",
+   "questions": [
+    {
+     "no": 1,
+     "stem": [
+      "— _____ is the ball?",
+      "— It's under the table."
+     ],
+     "options": {
+      "A": "What",
+      "B": "Where",
+      "C": "Who",
+      "D": "How"
+     },
+     "answer": "B",
+     "grammar_id": "3A-U6-1",
+     "level": "核心",
+     "explanation": "答语说的是位置，用 Where 提问。"
+    },
+    {
+     "no": 2,
+     "stem": [
+      "— Where's the cat?",
+      "— _____"
+     ],
+     "options": {
+      "A": "It's a cat.",
+      "B": "It's on the bed.",
+      "C": "It's black.",
+      "D": "Yes, it is."
+     },
+     "answer": "B",
+     "grammar_id": "3A-U6-1",
+     "level": "核心",
+     "explanation": "Where's…? 问位置，答语要说出在哪里。"
+    },
+    {
+     "no": 3,
+     "stem": [
+      "— Where is Dad?",
+      "— _____ in the living room."
+     ],
+     "options": {
+      "A": "She's",
+      "B": "It's",
+      "C": "He's",
+      "D": "They're"
+     },
+     "answer": "C",
+     "grammar_id": "3A-U6-1",
+     "level": "核心",
+     "explanation": "Dad 是男性，用 He's 回答。"
+    },
+    {
+     "no": 4,
+     "stem": [
+      "— Where is Mum?",
+      "— _____ in the kitchen."
+     ],
+     "options": {
+      "A": "She's",
+      "B": "He's",
+      "C": "It's",
+      "D": "We're"
+     },
+     "answer": "A",
+     "grammar_id": "3A-U6-1",
+     "level": "核心",
+     "explanation": "Mum 是女性，用 She's 回答。"
+    },
+    {
+     "no": 5,
+     "stem": [
+      "— Where _____ the book?",
+      "— It's on the chair."
+     ],
+     "options": {
+      "A": "am",
+      "B": "are",
+      "C": "do",
+      "D": "is"
+     },
+     "answer": "D",
+     "grammar_id": "3A-U6-1",
+     "level": "核心",
+     "explanation": "the book 是单数，用 Where is…?"
+    },
+    {
+     "no": 6,
+     "stem": [
+      "— _____",
+      "— It's in the box."
+     ],
+     "options": {
+      "A": "Where's the toy?",
+      "B": "What's this?",
+      "C": "What colour is it?",
+      "D": "Is it a toy?"
+     },
+     "answer": "A",
+     "grammar_id": "3A-U6-1",
+     "level": "核心",
+     "explanation": "答语说位置，问句用 Where's…?"
+    },
+    {
+     "no": 7,
+     "stem": [
+      "— Where's my pen?",
+      "— _____"
+     ],
+     "options": {
+      "A": "It's in your schoolbag.",
+      "B": "It's my pen.",
+      "C": "It's blue.",
+      "D": "No, it isn't."
+     },
+     "answer": "A",
+     "grammar_id": "3A-U6-1",
+     "level": "核心",
+     "explanation": "问位置，答 It's in…。"
+    },
+    {
+     "no": 8,
+     "stem": [
+      "The ball is _____ the table.（在桌子下面）"
+     ],
+     "options": {
+      "A": "in",
+      "B": "on",
+      "C": "to",
+      "D": "under"
+     },
+     "answer": "D",
+     "grammar_id": "3A-U6-2",
+     "level": "核心",
+     "explanation": "“在……下面”用 under。"
+    },
+    {
+     "no": 9,
+     "stem": [
+      "The apple is _____ the table.（在桌子上）"
+     ],
+     "options": {
+      "A": "in",
+      "B": "under",
+      "C": "to",
+      "D": "on"
+     },
+     "answer": "D",
+     "grammar_id": "3A-U6-2",
+     "level": "核心",
+     "explanation": "“在……上面”用 on。"
+    },
+    {
+     "no": 10,
+     "stem": [
+      "The toy is _____ the box.（在盒子里）"
+     ],
+     "options": {
+      "A": "on",
+      "B": "in",
+      "C": "under",
+      "D": "to"
+     },
+     "answer": "B",
+     "grammar_id": "3A-U6-2",
+     "level": "核心",
+     "explanation": "“在……里面”用 in。"
+    },
+    {
+     "no": 11,
+     "stem": [
+      "The dog is _____ the bed.（在床下）"
+     ],
+     "options": {
+      "A": "in",
+      "B": "on",
+      "C": "under",
+      "D": "to"
+     },
+     "answer": "C",
+     "grammar_id": "3A-U6-2",
+     "level": "核心",
+     "explanation": "“在……下面”用 under。"
+    },
+    {
+     "no": 12,
+     "stem": [
+      "下面哪一个方位短语是正确的？"
+     ],
+     "options": {
+      "A": "on chair",
+      "B": "on the chair",
+      "C": "chair on the",
+      "D": "the chair on"
+     },
+     "answer": "B",
+     "grammar_id": "3A-U6-2",
+     "level": "核心",
+     "explanation": "方位介词 + the + 名词：on the chair。"
+    },
+    {
+     "no": 13,
+     "stem": [
+      "The cat is _____ the chair.（在椅子上）"
+     ],
+     "options": {
+      "A": "on",
+      "B": "in",
+      "C": "under",
+      "D": "to"
+     },
+     "answer": "A",
+     "grammar_id": "3A-U6-2",
+     "level": "核心",
+     "explanation": "“在……上面”用 on。"
+    },
+    {
+     "no": 14,
+     "stem": [
+      "— Where are you, Sam?",
+      "— I'm _____ the bathroom.（在卫生间里）"
+     ],
+     "options": {
+      "A": "on",
+      "B": "under",
+      "C": "in",
+      "D": "to"
+     },
+     "answer": "C",
+     "grammar_id": "3A-U6-2",
+     "level": "核心",
+     "explanation": "在房间里用 in。"
+    },
+    {
+     "no": 15,
+     "stem": [
+      "— Mum, where is the cat?",
+      "— _____"
+     ],
+     "options": {
+      "A": "It's in dining room.",
+      "B": "It in the dining room.",
+      "C": "It's dining room.",
+      "D": "It's in the dining room."
+     },
+     "answer": "D",
+     "grammar_id": "3A-U6-1",
+     "level": "核心",
+     "explanation": "完整答语：It's + 介词 + the + 名词。"
+    },
+    {
+     "no": 16,
+     "stem": [
+      "This is _____ schoolbag.（艾米的）"
+     ],
+     "options": {
+      "A": "Amy's",
+      "B": "Amy",
+      "C": "Amys",
+      "D": "Amy is"
+     },
+     "answer": "A",
+     "grammar_id": "3A-U6-3",
+     "level": "感知",
+     "explanation": "名词所有格 's 表示“……的”：Amy's schoolbag。"
+    },
+    {
+     "no": 17,
+     "stem": [
+      "— Where _____ the cats?",
+      "— The black cat is on the table."
+     ],
+     "options": {
+      "A": "is",
+      "B": "am",
+      "C": "are",
+      "D": "do"
+     },
+     "answer": "C",
+     "grammar_id": "3A-U6-4",
+     "level": "感知",
+     "explanation": "the cats 是复数，用 Where are…?"
+    },
+    {
+     "no": 18,
+     "stem": [
+      "_____ the apple in the kitchen."
+     ],
+     "options": {
+      "A": "Puts",
+      "B": "Is",
+      "C": "Are",
+      "D": "Put"
+     },
+     "answer": "D",
+     "grammar_id": "3A-U6-5",
+     "level": "感知",
+     "explanation": "祈使句用动词原形开头：Put… in the…。"
+    },
+    {
+     "no": 19,
+     "stem": [
+      "This is _____ sweet home!"
+     ],
+     "options": {
+      "A": "we",
+      "B": "I",
+      "C": "our",
+      "D": "they"
+     },
+     "answer": "C",
+     "grammar_id": "3A-U6-6",
+     "level": "感知",
+     "explanation": "名词前用物主代词 our（我们的）。"
+    },
+    {
+     "no": 20,
+     "stem": [
+      "The _____ cat is on the table."
+     ],
+     "options": {
+      "A": "blacks",
+      "B": "black",
+      "C": "a black",
+      "D": "an black"
+     },
+     "answer": "B",
+     "grammar_id": "3A-U6-4",
+     "level": "感知",
+     "explanation": "颜色词放在名词前作修饰：the black cat。"
+    }
+   ]
+  },
+  {
+   "key": "3A-C1",
+   "title": "吉娜英语三年级上册语法综合测试题（一）",
+   "test_type": "comprehensive",
+   "book": "3A",
+   "scope": "3A-U6",
+   "unit_range": "Welcome + Unit 1–6",
+   "total_questions": 20,
+   "score_per_question": 5,
+   "full_score": 100,
+   "grammar_coverage": [
+    "3A-W-1",
+    "3A-U1-1",
+    "3A-U1-3",
+    "3A-U2-1",
+    "3A-U2-2",
+    "3A-U2-3",
+    "3A-U2-4",
+    "3A-U3-1",
+    "3A-U4-1",
+    "3A-U4-2",
+    "3A-U4-3",
+    "3A-U5-2",
+    "3A-U5-3",
+    "3A-U5-1",
+    "3A-U6-1",
+    "3A-U6-2",
+    "3A-U1-5",
+    "3A-U3-3"
+   ],
+   "grammar_coverage_names": {
+    "3A-W-1": "问候与道别",
+    "3A-U1-1": "人称代词主格 I / he / she / we + be 动词（am / is / are）",
+    "3A-U1-3": "用 be 动词表达年龄",
+    "3A-U2-1": "特殊疑问句 What's this / that? 及回答 It's a / an + 名词",
+    "3A-U2-2": "不定冠词 a / an",
+    "3A-U2-3": "一般疑问句 Is it…? 及肯定/否定回答",
+    "3A-U2-4": "Is this your…? 及物主代词 my / your",
+    "3A-U3-1": "询问颜色 What colour is it? — It's + 颜色",
+    "3A-U4-1": "询问数量 How many + 可数名词复数? 及回答",
+    "3A-U4-2": "名词单数变复数（加 -s；baby→babies）",
+    "3A-U4-3": "基数词 1–12",
+    "3A-U5-2": "询问人物 Who is this / that?",
+    "3A-U5-3": "He is / She is + 家庭成员",
+    "3A-U5-1": "指示代词 this / that 介绍人物",
+    "3A-U6-1": "询问位置 Where is / Where's…? 及回答",
+    "3A-U6-2": "方位介词 in / on / under + the + 名词",
+    "3A-U1-5": "Let's + 动词原形（提议）",
+    "3A-U3-3": "want + 名词（想要）"
+   },
+   "unit_distribution": {
+    "U1": {
+     "core": 3,
+     "perc": 1
+    },
+    "U2": {
+     "core": 4,
+     "perc": 0
+    },
+    "U3": {
+     "core": 2,
+     "perc": 1
+    },
+    "U4": {
+     "core": 3,
+     "perc": 0
+    },
+    "U5": {
+     "core": 3,
+     "perc": 0
+    },
+    "U6": {
+     "core": 3,
+     "perc": 0
+    }
+   },
+   "core_questions": 18,
+   "perception_questions": 2,
+   "answer_key": "BADABCCADACADBDCBDCB",
+   "answer_distribution": {
+    "A": 5,
+    "B": 5,
+    "C": 5,
+    "D": 5
+   },
+   "unseen_words": 0,
+   "pdf_pages": 1,
+   "md": "md/3A-C1-吉娜英语三年级上册语法综合测试题（一）.md",
+   "pdf": "pdf/3A-C1-吉娜英语三年级上册语法综合测试题（一）.pdf",
+   "questions": [
+    {
+     "no": 1,
+     "stem": [
+      "— Goodbye, Bobo!",
+      "— _____"
+     ],
+     "options": {
+      "A": "Good morning!",
+      "B": "Goodbye!",
+      "C": "Thank you.",
+      "D": "Nice to meet you."
+     },
+     "answer": "B",
+     "grammar_id": "3A-W-1",
+     "level": "核心(交际用语)",
+     "explanation": "道别时用 Goodbye! 回应。"
+    },
+    {
+     "no": 2,
+     "stem": [
+      "Tom and I _____ friends."
+     ],
+     "options": {
+      "A": "are",
+      "B": "am",
+      "C": "is",
+      "D": "be"
+     },
+     "answer": "A",
+     "grammar_id": "3A-U1-1",
+     "level": "核心",
+     "explanation": "Tom and I 是两个人（复数），be 动词用 are。"
+    },
+    {
+     "no": 3,
+     "stem": [
+      "My friend Tom is nine. I _____ nine, too."
+     ],
+     "options": {
+      "A": "is",
+      "B": "are",
+      "C": "be",
+      "D": "am"
+     },
+     "answer": "D",
+     "grammar_id": "3A-U1-3",
+     "level": "核心",
+     "explanation": "用 be 动词表达年龄，主语 I 后用 am。"
+    },
+    {
+     "no": 4,
+     "stem": [
+      "— What's that?",
+      "— _____ an umbrella."
+     ],
+     "options": {
+      "A": "It's",
+      "B": "It",
+      "C": "That",
+      "D": "Is"
+     },
+     "answer": "A",
+     "grammar_id": "3A-U2-1",
+     "level": "核心",
+     "explanation": "回答 What's that? 用 It's a / an…。"
+    },
+    {
+     "no": 5,
+     "stem": [
+      "I have _____ apple."
+     ],
+     "options": {
+      "A": "a",
+      "B": "an",
+      "C": "is",
+      "D": "are"
+     },
+     "answer": "B",
+     "grammar_id": "3A-U2-2",
+     "level": "核心",
+     "explanation": "apple 以元音音素开头，用 an。"
+    },
+    {
+     "no": 6,
+     "stem": [
+      "— Is it a cat?",
+      "— No, _____. It's a dog."
+     ],
+     "options": {
+      "A": "it is",
+      "B": "is it",
+      "C": "it isn't",
+      "D": "it not"
+     },
+     "answer": "C",
+     "grammar_id": "3A-U2-3",
+     "level": "核心",
+     "explanation": "后面说它是狗，所以否定回答 No, it isn't."
+    },
+    {
+     "no": 7,
+     "stem": [
+      "— Is this _____ ruler?",
+      "— Yes, it is. It's my ruler."
+     ],
+     "options": {
+      "A": "you",
+      "B": "I",
+      "C": "your",
+      "D": "me"
+     },
+     "answer": "C",
+     "grammar_id": "3A-U2-4",
+     "level": "感知→核心",
+     "explanation": "名词前用物主代词 your（你的）：Is this your ruler?"
+    },
+    {
+     "no": 8,
+     "stem": [
+      "— What colour is the cat?",
+      "— _____ black."
+     ],
+     "options": {
+      "A": "It's",
+      "B": "It",
+      "C": "Is",
+      "D": "They're"
+     },
+     "answer": "A",
+     "grammar_id": "3A-U3-1",
+     "level": "核心",
+     "explanation": "一只猫是单数，回答 It's + 颜色。"
+    },
+    {
+     "no": 9,
+     "stem": [
+      "— What colour is your ball?",
+      "— _____"
+     ],
+     "options": {
+      "A": "It's a ball.",
+      "B": "Yes, it is.",
+      "C": "It's my ball.",
+      "D": "It's orange."
+     },
+     "answer": "D",
+     "grammar_id": "3A-U3-1",
+     "level": "核心",
+     "explanation": "问颜色就答颜色：It's orange."
+    },
+    {
+     "no": 10,
+     "stem": [
+      "— How many apples?",
+      "— _____"
+     ],
+     "options": {
+      "A": "Eleven.",
+      "B": "It's red.",
+      "C": "It's an apple.",
+      "D": "Yes, it is."
+     },
+     "answer": "A",
+     "grammar_id": "3A-U4-1",
+     "level": "核心",
+     "explanation": "How many 问数量，用数字回答。"
+    },
+    {
+     "no": 11,
+     "stem": [
+      "I can see three _____."
+     ],
+     "options": {
+      "A": "cat",
+      "B": "a cat",
+      "C": "cats",
+      "D": "an cat"
+     },
+     "answer": "C",
+     "grammar_id": "3A-U4-2",
+     "level": "核心",
+     "explanation": "three 后面接名词复数 cats。"
+    },
+    {
+     "no": 12,
+     "stem": [
+      "Five and seven is _____."
+     ],
+     "options": {
+      "A": "twelve",
+      "B": "eleven",
+      "C": "ten",
+      "D": "nine"
+     },
+     "answer": "A",
+     "grammar_id": "3A-U4-3",
+     "level": "核心",
+     "explanation": "5 + 7 = 12，twelve。"
+    },
+    {
+     "no": 13,
+     "stem": [
+      "— _____ is this?",
+      "— This is my brother."
+     ],
+     "options": {
+      "A": "What",
+      "B": "Where",
+      "C": "How",
+      "D": "Who"
+     },
+     "answer": "D",
+     "grammar_id": "3A-U5-2",
+     "level": "核心",
+     "explanation": "答语介绍的是人，问“这是谁”用 Who。"
+    },
+    {
+     "no": 14,
+     "stem": [
+      "This is my grandma. _____ is nice."
+     ],
+     "options": {
+      "A": "He",
+      "B": "She",
+      "C": "It",
+      "D": "They"
+     },
+     "answer": "B",
+     "grammar_id": "3A-U5-3",
+     "level": "核心(复现)",
+     "explanation": "grandma 是女性，用 she 指代。"
+    },
+    {
+     "no": 15,
+     "stem": [
+      "— Who's that?",
+      "— _____ my sister."
+     ],
+     "options": {
+      "A": "That",
+      "B": "Who's",
+      "C": "This",
+      "D": "That's"
+     },
+     "answer": "D",
+     "grammar_id": "3A-U5-1",
+     "level": "核心",
+     "explanation": "That's = That is，回答 Who's that? 用 That's my…。"
+    },
+    {
+     "no": 16,
+     "stem": [
+      "— Where's my cap?",
+      "— _____"
+     ],
+     "options": {
+      "A": "It's red.",
+      "B": "It's a cap.",
+      "C": "It's on the bed.",
+      "D": "Yes, it is."
+     },
+     "answer": "C",
+     "grammar_id": "3A-U6-1",
+     "level": "核心",
+     "explanation": "Where's…? 问位置，答语要说出在哪里。"
+    },
+    {
+     "no": 17,
+     "stem": [
+      "My pencil is _____ the schoolbag.（在书包里）"
+     ],
+     "options": {
+      "A": "on",
+      "B": "in",
+      "C": "under",
+      "D": "to"
+     },
+     "answer": "B",
+     "grammar_id": "3A-U6-2",
+     "level": "核心",
+     "explanation": "“在……里面”用 in。"
+    },
+    {
+     "no": 18,
+     "stem": [
+      "— Where is Grandpa?",
+      "— _____ in the kitchen."
+     ],
+     "options": {
+      "A": "She's",
+      "B": "It's",
+      "C": "We're",
+      "D": "He's"
+     },
+     "answer": "D",
+     "grammar_id": "3A-U6-1",
+     "level": "核心",
+     "explanation": "Grandpa 是男性，用 He's 回答。"
+    },
+    {
+     "no": 19,
+     "stem": [
+      "Let's _____ a song."
+     ],
+     "options": {
+      "A": "sings",
+      "B": "happy",
+      "C": "sing",
+      "D": "nice"
+     },
+     "answer": "C",
+     "grammar_id": "3A-U1-5",
+     "level": "感知(高频)",
+     "explanation": "Let's 后接动词原形：Let's sing a song."
+    },
+    {
+     "no": 20,
+     "stem": [
+      "I _____ a new schoolbag."
+     ],
+     "options": {
+      "A": "wants",
+      "B": "want",
+      "C": "am",
+      "D": "is"
+     },
+     "answer": "B",
+     "grammar_id": "3A-U3-3",
+     "level": "感知",
+     "explanation": "I 后接动词原形 want，表示“想要”。"
+    }
+   ]
+  },
+  {
+   "key": "3A-C2",
+   "title": "吉娜英语三年级上册语法综合测试题（二）",
+   "test_type": "comprehensive",
+   "book": "3A",
+   "scope": "3A-U6",
+   "unit_range": "Welcome + Unit 1–6",
+   "total_questions": 20,
+   "score_per_question": 5,
+   "full_score": 100,
+   "grammar_coverage": [
+    "3A-W-2",
+    "3A-U1-2",
+    "3A-U1-7",
+    "3A-U2-1",
+    "3A-U2-2",
+    "3A-U2-3",
+    "3A-U2-4",
+    "3A-U3-1",
+    "3A-U4-1",
+    "3A-U4-2",
+    "3A-U4-3",
+    "3A-U5-1",
+    "3A-U5-2",
+    "3A-U5-3",
+    "3A-U6-1",
+    "3A-U6-2",
+    "3A-U6-5",
+    "3A-U3-4"
+   ],
+   "grammar_coverage_names": {
+    "3A-W-2": "I'm + 名字；询问姓名 What's your name?",
+    "3A-U1-2": "be 动词缩写形式",
+    "3A-U1-7": "交际用语：Nice to meet you. / Here you are. / Thank you.",
+    "3A-U2-1": "特殊疑问句 What's this / that? 及回答 It's a / an + 名词",
+    "3A-U2-2": "不定冠词 a / an",
+    "3A-U2-3": "一般疑问句 Is it…? 及肯定/否定回答",
+    "3A-U2-4": "Is this your…? 及物主代词 my / your",
+    "3A-U3-1": "询问颜色 What colour is it? — It's + 颜色",
+    "3A-U4-1": "询问数量 How many + 可数名词复数? 及回答",
+    "3A-U4-2": "名词单数变复数（加 -s；baby→babies）",
+    "3A-U4-3": "基数词 1–12",
+    "3A-U5-1": "指示代词 this / that 介绍人物",
+    "3A-U5-2": "询问人物 Who is this / that?",
+    "3A-U5-3": "He is / She is + 家庭成员",
+    "3A-U6-1": "询问位置 Where is / Where's…? 及回答",
+    "3A-U6-2": "方位介词 in / on / under + the + 名词",
+    "3A-U6-5": "祈使句 Put … in the…",
+    "3A-U3-4": "情态动词 can 初步感知（Can you…? / can see）"
+   },
+   "unit_distribution": {
+    "U1": {
+     "core": 3,
+     "perc": 0
+    },
+    "U2": {
+     "core": 4,
+     "perc": 0
+    },
+    "U3": {
+     "core": 2,
+     "perc": 1
+    },
+    "U4": {
+     "core": 3,
+     "perc": 0
+    },
+    "U5": {
+     "core": 3,
+     "perc": 0
+    },
+    "U6": {
+     "core": 3,
+     "perc": 1
+    }
+   },
+   "core_questions": 18,
+   "perception_questions": 2,
+   "answer_key": "BBCBABCABDDAACDCDCAD",
+   "answer_distribution": {
+    "A": 5,
+    "B": 5,
+    "C": 5,
+    "D": 5
+   },
+   "unseen_words": 0,
+   "pdf_pages": 1,
+   "md": "md/3A-C2-吉娜英语三年级上册语法综合测试题（二）.md",
+   "pdf": "pdf/3A-C2-吉娜英语三年级上册语法综合测试题（二）.pdf",
+   "questions": [
+    {
+     "no": 1,
+     "stem": [
+      "— What's your name?",
+      "— _____ Tom."
+     ],
+     "options": {
+      "A": "I",
+      "B": "I'm",
+      "C": "My",
+      "D": "Me"
+     },
+     "answer": "B",
+     "grammar_id": "3A-W-2",
+     "level": "核心",
+     "explanation": "介绍自己的名字用 I'm…（I am）。"
+    },
+    {
+     "no": 2,
+     "stem": [
+      "He's my friend Tom. 句中 He's = _____"
+     ],
+     "options": {
+      "A": "He are",
+      "B": "He is",
+      "C": "He am",
+      "D": "He do"
+     },
+     "answer": "B",
+     "grammar_id": "3A-U1-2",
+     "level": "核心",
+     "explanation": "He's 是 He is 的缩写。"
+    },
+    {
+     "no": 3,
+     "stem": [
+      "— Hi, I'm Amy. Nice to meet you!",
+      "— _____"
+     ],
+     "options": {
+      "A": "Here you are.",
+      "B": "Goodbye.",
+      "C": "Nice to meet you, too.",
+      "D": "Sit down."
+     },
+     "answer": "C",
+     "grammar_id": "3A-U1-7",
+     "level": "核心(交际用语)",
+     "explanation": "回应 Nice to meet you. 用 Nice to meet you, too."
+    },
+    {
+     "no": 4,
+     "stem": [
+      "— _____ this, Tom?",
+      "— It's a ruler."
+     ],
+     "options": {
+      "A": "What",
+      "B": "What's",
+      "C": "Who's",
+      "D": "Where's"
+     },
+     "answer": "B",
+     "grammar_id": "3A-U2-1",
+     "level": "核心",
+     "explanation": "答语是物品，问“这是什么”用 What's this?"
+    },
+    {
+     "no": 5,
+     "stem": [
+      "This is a bag and that is _____ eraser."
+     ],
+     "options": {
+      "A": "an",
+      "B": "a",
+      "C": "is",
+      "D": "are"
+     },
+     "answer": "A",
+     "grammar_id": "3A-U2-2",
+     "level": "核心",
+     "explanation": "eraser 以元音音素开头，用 an。"
+    },
+    {
+     "no": 6,
+     "stem": [
+      "— Is it a bird?",
+      "— Yes, _____."
+     ],
+     "options": {
+      "A": "it's",
+      "B": "it is",
+      "C": "is it",
+      "D": "I am"
+     },
+     "answer": "B",
+     "grammar_id": "3A-U2-3",
+     "level": "核心",
+     "explanation": "肯定回答 Yes, it is.，句末不用缩写。"
+    },
+    {
+     "no": 7,
+     "stem": [
+      "— Is this your pencil, Amy?",
+      "— _____ It's my pencil."
+     ],
+     "options": {
+      "A": "No, it isn't.",
+      "B": "Yes, I am.",
+      "C": "Yes, it is.",
+      "D": "No, I'm not."
+     },
+     "answer": "C",
+     "grammar_id": "3A-U2-4",
+     "level": "感知→核心",
+     "explanation": "后面说“是我的铅笔”，所以肯定回答 Yes, it is."
+    },
+    {
+     "no": 8,
+     "stem": [
+      "— _____ is the sun?",
+      "— It's red."
+     ],
+     "options": {
+      "A": "What colour",
+      "B": "What",
+      "C": "Who",
+      "D": "How many"
+     },
+     "answer": "A",
+     "grammar_id": "3A-U3-1",
+     "level": "核心",
+     "explanation": "答语是颜色，问句用 What colour。"
+    },
+    {
+     "no": 9,
+     "stem": [
+      "— What colour is your schoolbag?",
+      "— _____"
+     ],
+     "options": {
+      "A": "It's a green.",
+      "B": "It's green.",
+      "C": "It green.",
+      "D": "It's an green."
+     },
+     "answer": "B",
+     "grammar_id": "3A-U3-1",
+     "level": "核心",
+     "explanation": "颜色词前不加 a / an，也不能缺 be 动词。"
+    },
+    {
+     "no": 10,
+     "stem": [
+      "How many _____ can you see?"
+     ],
+     "options": {
+      "A": "bird",
+      "B": "a bird",
+      "C": "an bird",
+      "D": "birds"
+     },
+     "answer": "D",
+     "grammar_id": "3A-U4-1",
+     "level": "核心",
+     "explanation": "How many 后接名词复数 birds。"
+    },
+    {
+     "no": 11,
+     "stem": [
+      "One baby, five _____."
+     ],
+     "options": {
+      "A": "babys",
+      "B": "baby",
+      "C": "babyes",
+      "D": "babies"
+     },
+     "answer": "D",
+     "grammar_id": "3A-U4-2",
+     "level": "核心",
+     "explanation": "baby 的复数是 babies（y 变 i 加 -es）。"
+    },
+    {
+     "no": 12,
+     "stem": [
+      "Ten, nine, eight, _____, six."
+     ],
+     "options": {
+      "A": "seven",
+      "B": "five",
+      "C": "eleven",
+      "D": "twelve"
+     },
+     "answer": "A",
+     "grammar_id": "3A-U4-3",
+     "level": "核心",
+     "explanation": "从 10 倒数：10、9、8、7、6。"
+    },
+    {
+     "no": 13,
+     "stem": [
+      "Look at my photo. _____ is my mum."
+     ],
+     "options": {
+      "A": "This",
+      "B": "What",
+      "C": "Who",
+      "D": "Where"
+     },
+     "answer": "A",
+     "grammar_id": "3A-U5-1",
+     "level": "核心",
+     "explanation": "介绍照片里的人用 This is my…。"
+    },
+    {
+     "no": 14,
+     "stem": [
+      "— _____",
+      "— He's my dad."
+     ],
+     "options": {
+      "A": "What's that?",
+      "B": "Where's that?",
+      "C": "Who's that?",
+      "D": "What colour is it?"
+     },
+     "answer": "C",
+     "grammar_id": "3A-U5-2",
+     "level": "核心",
+     "explanation": "答语介绍的是人，问句用 Who's that?"
+    },
+    {
+     "no": 15,
+     "stem": [
+      "This is my sister. _____ nine."
+     ],
+     "options": {
+      "A": "He's",
+      "B": "It's",
+      "C": "We're",
+      "D": "She's"
+     },
+     "answer": "D",
+     "grammar_id": "3A-U5-3",
+     "level": "核心(复现)",
+     "explanation": "sister 是女性，用 She's（She is）。"
+    },
+    {
+     "no": 16,
+     "stem": [
+      "— _____ are you, Mum?",
+      "— I'm in the kitchen."
+     ],
+     "options": {
+      "A": "What",
+      "B": "Who",
+      "C": "Where",
+      "D": "How many"
+     },
+     "answer": "C",
+     "grammar_id": "3A-U6-1",
+     "level": "核心",
+     "explanation": "答语说的是位置，用 Where 提问。"
+    },
+    {
+     "no": 17,
+     "stem": [
+      "The ball is _____ the chair.（在椅子下面）"
+     ],
+     "options": {
+      "A": "in",
+      "B": "on",
+      "C": "to",
+      "D": "under"
+     },
+     "answer": "D",
+     "grammar_id": "3A-U6-2",
+     "level": "核心",
+     "explanation": "“在……下面”用 under。"
+    },
+    {
+     "no": 18,
+     "stem": [
+      "The book is _____ the bed.（在床上）"
+     ],
+     "options": {
+      "A": "in",
+      "B": "under",
+      "C": "on",
+      "D": "to"
+     },
+     "answer": "C",
+     "grammar_id": "3A-U6-2",
+     "level": "核心",
+     "explanation": "“在……上面”用 on。"
+    },
+    {
+     "no": 19,
+     "stem": [
+      "_____ the books in the schoolbag."
+     ],
+     "options": {
+      "A": "Put",
+      "B": "Puts",
+      "C": "Is",
+      "D": "Are"
+     },
+     "answer": "A",
+     "grammar_id": "3A-U6-5",
+     "level": "感知",
+     "explanation": "祈使句用动词原形开头：Put… in the…。"
+    },
+    {
+     "no": 20,
+     "stem": [
+      "— _____ you see the bird?",
+      "— Yes, I can."
+     ],
+     "options": {
+      "A": "Is",
+      "B": "Am",
+      "C": "Are",
+      "D": "Can"
+     },
+     "answer": "D",
+     "grammar_id": "3A-U3-4",
+     "level": "感知",
+     "explanation": "答语 Yes, I can.，问句用 Can you…?"
+    }
+   ]
+  },
+  {
+   "key": "3A-C3",
+   "title": "吉娜英语三年级上册语法综合测试题（三）",
+   "test_type": "comprehensive",
+   "book": "3A",
+   "scope": "3A-U6",
+   "unit_range": "Welcome + Unit 1–6",
+   "total_questions": 20,
+   "score_per_question": 5,
+   "full_score": 100,
+   "grammar_coverage": [
+    "3A-W-1",
+    "3A-U1-1",
+    "3A-U1-3",
+    "3A-U2-1",
+    "3A-U2-2",
+    "3A-U2-3",
+    "3A-U3-1",
+    "3A-U4-1",
+    "3A-U4-3",
+    "3A-U4-2",
+    "3A-U5-2",
+    "3A-U5-3",
+    "3A-U5-1",
+    "3A-U6-1",
+    "3A-U6-2",
+    "3A-U1-6",
+    "3A-U5-6"
+   ],
+   "grammar_coverage_names": {
+    "3A-W-1": "问候与道别",
+    "3A-U1-1": "人称代词主格 I / he / she / we + be 动词（am / is / are）",
+    "3A-U1-3": "用 be 动词表达年龄",
+    "3A-U2-1": "特殊疑问句 What's this / that? 及回答 It's a / an + 名词",
+    "3A-U2-2": "不定冠词 a / an",
+    "3A-U2-3": "一般疑问句 Is it…? 及肯定/否定回答",
+    "3A-U3-1": "询问颜色 What colour is it? — It's + 颜色",
+    "3A-U4-1": "询问数量 How many + 可数名词复数? 及回答",
+    "3A-U4-3": "基数词 1–12",
+    "3A-U4-2": "名词单数变复数（加 -s；baby→babies）",
+    "3A-U5-2": "询问人物 Who is this / that?",
+    "3A-U5-3": "He is / She is + 家庭成员",
+    "3A-U5-1": "指示代词 this / that 介绍人物",
+    "3A-U6-1": "询问位置 Where is / Where's…? 及回答",
+    "3A-U6-2": "方位介词 in / on / under + the + 名词",
+    "3A-U1-6": "副词 too（也，句末）",
+    "3A-U5-6": "I love…（动词 love + 宾语）"
+   },
+   "unit_distribution": {
+    "U1": {
+     "core": 4,
+     "perc": 1
+    },
+    "U2": {
+     "core": 3,
+     "perc": 0
+    },
+    "U3": {
+     "core": 2,
+     "perc": 0
+    },
+    "U4": {
+     "core": 3,
+     "perc": 0
+    },
+    "U5": {
+     "core": 3,
+     "perc": 1
+    },
+    "U6": {
+     "core": 3,
+     "perc": 0
+    }
+   },
+   "core_questions": 18,
+   "perception_questions": 2,
+   "answer_key": "DACCBABCDCADCBBDBDAA",
+   "answer_distribution": {
+    "A": 5,
+    "B": 5,
+    "C": 5,
+    "D": 5
+   },
+   "unseen_words": 0,
+   "pdf_pages": 1,
+   "md": "md/3A-C3-吉娜英语三年级上册语法综合测试题（三）.md",
+   "pdf": "pdf/3A-C3-吉娜英语三年级上册语法综合测试题（三）.pdf",
+   "questions": [
+    {
+     "no": 1,
+     "stem": [
+      "— Good morning, Tom!",
+      "— _____"
+     ],
+     "options": {
+      "A": "Goodbye, Sam!",
+      "B": "Thank you, Sam!",
+      "C": "Here you are!",
+      "D": "Good morning, Sam!"
+     },
+     "answer": "D",
+     "grammar_id": "3A-W-1",
+     "level": "核心(交际用语)",
+     "explanation": "早上问候用 Good morning! 回应。"
+    },
+    {
+     "no": 2,
+     "stem": [
+      "Yoyo and Bobo _____ my friends."
+     ],
+     "options": {
+      "A": "are",
+      "B": "is",
+      "C": "am",
+      "D": "be"
+     },
+     "answer": "A",
+     "grammar_id": "3A-U1-1",
+     "level": "核心",
+     "explanation": "两个人作主语是复数，be 动词用 are。"
+    },
+    {
+     "no": 3,
+     "stem": [
+      "Look! This is Sam. _____ is my friend."
+     ],
+     "options": {
+      "A": "She",
+      "B": "I",
+      "C": "He",
+      "D": "We"
+     },
+     "answer": "C",
+     "grammar_id": "3A-U1-1",
+     "level": "核心",
+     "explanation": "Sam 是男孩，用 he 指代。"
+    },
+    {
+     "no": 4,
+     "stem": [
+      "下面哪一句表示“我九岁”？"
+     ],
+     "options": {
+      "A": "I'm Sam.",
+      "B": "I nine.",
+      "C": "I'm nine.",
+      "D": "She's nine."
+     },
+     "answer": "C",
+     "grammar_id": "3A-U1-3",
+     "level": "核心",
+     "explanation": "用 be 动词表达年龄：I'm nine."
+    },
+    {
+     "no": 5,
+     "stem": [
+      "— What's this, Bobo?",
+      "— _____"
+     ],
+     "options": {
+      "A": "It's red.",
+      "B": "It's a cap.",
+      "C": "Yes, it is.",
+      "D": "He's my dad."
+     },
+     "answer": "B",
+     "grammar_id": "3A-U2-1",
+     "level": "核心",
+     "explanation": "What's this? 问物品，答 It's a cap."
+    },
+    {
+     "no": 6,
+     "stem": [
+      "I have an _____."
+     ],
+     "options": {
+      "A": "umbrella",
+      "B": "bag",
+      "C": "ball",
+      "D": "cap"
+     },
+     "answer": "A",
+     "grammar_id": "3A-U2-2",
+     "level": "核心",
+     "explanation": "an 后接元音开头的词，只有 umbrella。"
+    },
+    {
+     "no": 7,
+     "stem": [
+      "— Is it a ruler?",
+      "— _____ It's a pencil."
+     ],
+     "options": {
+      "A": "Yes, it is.",
+      "B": "No, it isn't.",
+      "C": "It's a ruler.",
+      "D": "No, it is."
+     },
+     "answer": "B",
+     "grammar_id": "3A-U2-3",
+     "level": "核心",
+     "explanation": "后面说它是铅笔，所以否定回答 No, it isn't."
+    },
+    {
+     "no": 8,
+     "stem": [
+      "— What colour is the bird?",
+      "— _____"
+     ],
+     "options": {
+      "A": "It's a bird.",
+      "B": "Yes, it is.",
+      "C": "It's blue.",
+      "D": "It's in the box."
+     },
+     "answer": "C",
+     "grammar_id": "3A-U3-1",
+     "level": "核心",
+     "explanation": "问颜色就答颜色：It's blue."
+    },
+    {
+     "no": 9,
+     "stem": [
+      "— Is the apple red?",
+      "— _____ It's green."
+     ],
+     "options": {
+      "A": "Yes, it is.",
+      "B": "It's red.",
+      "C": "No, it is.",
+      "D": "No, it isn't."
+     },
+     "answer": "D",
+     "grammar_id": "3A-U3-1",
+     "level": "核心",
+     "explanation": "后面说它是绿色，所以否定回答 No, it isn't."
+    },
+    {
+     "no": 10,
+     "stem": [
+      "— How many _____?",
+      "— Only one."
+     ],
+     "options": {
+      "A": "ball",
+      "B": "a ball",
+      "C": "balls",
+      "D": "an ball"
+     },
+     "answer": "C",
+     "grammar_id": "3A-U4-1",
+     "level": "核心",
+     "explanation": "How many 后面一定用复数，即使答案是 one。"
+    },
+    {
+     "no": 11,
+     "stem": [
+      "Two and _____ is ten."
+     ],
+     "options": {
+      "A": "eight",
+      "B": "six",
+      "C": "seven",
+      "D": "nine"
+     },
+     "answer": "A",
+     "grammar_id": "3A-U4-3",
+     "level": "核心",
+     "explanation": "2 + 8 = 10，eight。"
+    },
+    {
+     "no": 12,
+     "stem": [
+      "下面哪一组单复数对应正确？"
+     ],
+     "options": {
+      "A": "baby — babys",
+      "B": "egg — egges",
+      "C": "bird — birdes",
+      "D": "cat — cats"
+     },
+     "answer": "D",
+     "grammar_id": "3A-U4-2",
+     "level": "核心",
+     "explanation": "cat 加 -s 变 cats；babies、eggs、birds 才对。"
+    },
+    {
+     "no": 13,
+     "stem": [
+      "— Who's that, Amy?",
+      "— _____"
+     ],
+     "options": {
+      "A": "It's a dog.",
+      "B": "It's black.",
+      "C": "That's my grandpa.",
+      "D": "Yes, it is."
+     },
+     "answer": "C",
+     "grammar_id": "3A-U5-2",
+     "level": "核心",
+     "explanation": "Who's that? 问人，答 That's my…。"
+    },
+    {
+     "no": 14,
+     "stem": [
+      "_____ is my brother Tom."
+     ],
+     "options": {
+      "A": "She",
+      "B": "He",
+      "C": "They",
+      "D": "I"
+     },
+     "answer": "B",
+     "grammar_id": "3A-U5-3",
+     "level": "核心(复现)",
+     "explanation": "brother 是男性，用 he。"
+    },
+    {
+     "no": 15,
+     "stem": [
+      "This is my mum and _____ is my dad."
+     ],
+     "options": {
+      "A": "what",
+      "B": "that",
+      "C": "who",
+      "D": "where"
+     },
+     "answer": "B",
+     "grammar_id": "3A-U5-1",
+     "level": "核心",
+     "explanation": "介绍人物用 this / that is my…；what、who、where 是疑问词。"
+    },
+    {
+     "no": 16,
+     "stem": [
+      "— Where is your sister?",
+      "— _____ in the bedroom."
+     ],
+     "options": {
+      "A": "He's",
+      "B": "It's",
+      "C": "They're",
+      "D": "She's"
+     },
+     "answer": "D",
+     "grammar_id": "3A-U6-1",
+     "level": "核心",
+     "explanation": "sister 是女性，用 She's 回答。"
+    },
+    {
+     "no": 17,
+     "stem": [
+      "The egg is _____ the table.（在桌子上）"
+     ],
+     "options": {
+      "A": "in",
+      "B": "on",
+      "C": "under",
+      "D": "to"
+     },
+     "answer": "B",
+     "grammar_id": "3A-U6-2",
+     "level": "核心",
+     "explanation": "“在……上面”用 on。"
+    },
+    {
+     "no": 18,
+     "stem": [
+      "下面哪一个表示“在床下”？"
+     ],
+     "options": {
+      "A": "on the bed",
+      "B": "in the bed",
+      "C": "under bed",
+      "D": "under the bed"
+     },
+     "answer": "D",
+     "grammar_id": "3A-U6-2",
+     "level": "核心",
+     "explanation": "“在床下”是 under the bed，介词后要加 the。"
+    },
+    {
+     "no": 19,
+     "stem": [
+      "— I like the red ball.",
+      "— I like it, _____."
+     ],
+     "options": {
+      "A": "too",
+      "B": "to",
+      "C": "two",
+      "D": "do"
+     },
+     "answer": "A",
+     "grammar_id": "3A-U1-6",
+     "level": "感知",
+     "explanation": "句末 too 表示“也”；to、two 是同音易混词。"
+    },
+    {
+     "no": 20,
+     "stem": [
+      "I _____ my mum and dad."
+     ],
+     "options": {
+      "A": "love",
+      "B": "am",
+      "C": "is",
+      "D": "are"
+     },
+     "answer": "A",
+     "grammar_id": "3A-U5-6",
+     "level": "感知",
+     "explanation": "love 是实义动词，I love my mum and dad."
+    }
+   ]
+  },
+  {
+   "key": "3A-C4",
+   "title": "吉娜英语三年级上册语法综合测试题（四）",
+   "test_type": "comprehensive",
+   "book": "3A",
+   "scope": "3A-U6",
+   "unit_range": "Welcome + Unit 1–6",
+   "total_questions": 20,
+   "score_per_question": 5,
+   "full_score": 100,
+   "grammar_coverage": [
+    "3A-W-2",
+    "3A-U1-1",
+    "3A-U1-2",
+    "3A-W-1",
+    "3A-U2-1",
+    "3A-U2-2",
+    "3A-U2-3",
+    "3A-U3-1",
+    "3A-U4-1",
+    "3A-U4-2",
+    "3A-U4-3",
+    "3A-U5-1",
+    "3A-U5-2",
+    "3A-U5-3",
+    "3A-U6-1",
+    "3A-U6-2",
+    "3A-U2-5",
+    "3A-U6-3"
+   ],
+   "grammar_coverage_names": {
+    "3A-W-2": "I'm + 名字；询问姓名 What's your name?",
+    "3A-U1-1": "人称代词主格 I / he / she / we + be 动词（am / is / are）",
+    "3A-U1-2": "be 动词缩写形式",
+    "3A-W-1": "问候与道别",
+    "3A-U2-1": "特殊疑问句 What's this / that? 及回答 It's a / an + 名词",
+    "3A-U2-2": "不定冠词 a / an",
+    "3A-U2-3": "一般疑问句 Is it…? 及肯定/否定回答",
+    "3A-U3-1": "询问颜色 What colour is it? — It's + 颜色",
+    "3A-U4-1": "询问数量 How many + 可数名词复数? 及回答",
+    "3A-U4-2": "名词单数变复数（加 -s；baby→babies）",
+    "3A-U4-3": "基数词 1–12",
+    "3A-U5-1": "指示代词 this / that 介绍人物",
+    "3A-U5-2": "询问人物 Who is this / that?",
+    "3A-U5-3": "He is / She is + 家庭成员",
+    "3A-U6-1": "询问位置 Where is / Where's…? 及回答",
+    "3A-U6-2": "方位介词 in / on / under + the + 名词",
+    "3A-U2-5": "祈使句 Look at…! / Take care of…! / Come back!",
+    "3A-U6-3": "名词所有格 's（感知）"
+   },
+   "unit_distribution": {
+    "U1": {
+     "core": 4,
+     "perc": 0
+    },
+    "U2": {
+     "core": 3,
+     "perc": 1
+    },
+    "U3": {
+     "core": 2,
+     "perc": 0
+    },
+    "U4": {
+     "core": 3,
+     "perc": 0
+    },
+    "U5": {
+     "core": 3,
+     "perc": 0
+    },
+    "U6": {
+     "core": 3,
+     "perc": 1
+    }
+   },
+   "core_questions": 18,
+   "perception_questions": 2,
+   "answer_key": "BACCBBAADDCBBDDCDCAA",
+   "answer_distribution": {
+    "A": 5,
+    "B": 5,
+    "C": 5,
+    "D": 5
+   },
+   "unseen_words": 0,
+   "pdf_pages": 1,
+   "md": "md/3A-C4-吉娜英语三年级上册语法综合测试题（四）.md",
+   "pdf": "pdf/3A-C4-吉娜英语三年级上册语法综合测试题（四）.pdf",
+   "questions": [
+    {
+     "no": 1,
+     "stem": [
+      "— _____ your name?",
+      "— My name is Yoyo."
+     ],
+     "options": {
+      "A": "What",
+      "B": "What's",
+      "C": "Who",
+      "D": "How"
+     },
+     "answer": "B",
+     "grammar_id": "3A-W-2",
+     "level": "核心",
+     "explanation": "问名字用 What's your name?"
+    },
+    {
+     "no": 2,
+     "stem": [
+      "You _____ my new friend."
+     ],
+     "options": {
+      "A": "are",
+      "B": "is",
+      "C": "am",
+      "D": "be"
+     },
+     "answer": "A",
+     "grammar_id": "3A-U1-1",
+     "level": "核心",
+     "explanation": "主语 you 后的 be 动词用 are。"
+    },
+    {
+     "no": 3,
+     "stem": [
+      "下面哪一个缩写是正确的？"
+     ],
+     "options": {
+      "A": "I am → I's",
+      "B": "She is → She'm",
+      "C": "We are → We're",
+      "D": "He is → He're"
+     },
+     "answer": "C",
+     "grammar_id": "3A-U1-2",
+     "level": "核心",
+     "explanation": "We are 缩写为 We're；I'm、She's、He's 才对。"
+    },
+    {
+     "no": 4,
+     "stem": [
+      "— Have a nice day!",
+      "— _____"
+     ],
+     "options": {
+      "A": "Good morning!",
+      "B": "I'm nine.",
+      "C": "Thank you. Goodbye!",
+      "D": "Nice to meet you."
+     },
+     "answer": "C",
+     "grammar_id": "3A-W-1",
+     "level": "核心(交际用语)",
+     "explanation": "别人祝你今天愉快，回答 Thank you. Goodbye!"
+    },
+    {
+     "no": 5,
+     "stem": [
+      "— Mum, what's that?",
+      "— _____"
+     ],
+     "options": {
+      "A": "Yes, it is.",
+      "B": "It's a door.",
+      "C": "It's yellow.",
+      "D": "That's my mum."
+     },
+     "answer": "B",
+     "grammar_id": "3A-U2-1",
+     "level": "核心",
+     "explanation": "What's that? 问物品，答 It's a door."
+    },
+    {
+     "no": 6,
+     "stem": [
+      "This is _____ book and that is _____ umbrella."
+     ],
+     "options": {
+      "A": "an; a",
+      "B": "a; an",
+      "C": "a; a",
+      "D": "an; an"
+     },
+     "answer": "B",
+     "grammar_id": "3A-U2-2",
+     "level": "核心",
+     "explanation": "book 以辅音开头用 a，umbrella 以元音开头用 an。"
+    },
+    {
+     "no": 7,
+     "stem": [
+      "— _____",
+      "— Yes, it is."
+     ],
+     "options": {
+      "A": "Is it a toy?",
+      "B": "What's this?",
+      "C": "What colour is it?",
+      "D": "Where is it?"
+     },
+     "answer": "A",
+     "grammar_id": "3A-U2-3",
+     "level": "核心",
+     "explanation": "Yes, it is. 回答一般疑问句 Is it…?"
+    },
+    {
+     "no": 8,
+     "stem": [
+      "— What colour is it?",
+      "— It's red and _____."
+     ],
+     "options": {
+      "A": "yellow",
+      "B": "a yellow",
+      "C": "an yellow",
+      "D": "pen"
+     },
+     "answer": "A",
+     "grammar_id": "3A-U3-1",
+     "level": "核心",
+     "explanation": "颜色词前不加 a / an：It's red and yellow."
+    },
+    {
+     "no": 9,
+     "stem": [
+      "— _____",
+      "— It's pink."
+     ],
+     "options": {
+      "A": "What's your cap?",
+      "B": "Where's your cap?",
+      "C": "Is it your cap?",
+      "D": "What colour is your cap?"
+     },
+     "answer": "D",
+     "grammar_id": "3A-U3-1",
+     "level": "核心",
+     "explanation": "答语是颜色，问句用 What colour is…?"
+    },
+    {
+     "no": 10,
+     "stem": [
+      "— How many dogs?",
+      "— _____"
+     ],
+     "options": {
+      "A": "Two dog.",
+      "B": "One dogs.",
+      "C": "A dogs.",
+      "D": "Two dogs."
+     },
+     "answer": "D",
+     "grammar_id": "3A-U4-1",
+     "level": "核心",
+     "explanation": "two 后用复数 dogs；one / a 后用单数。"
+    },
+    {
+     "no": 11,
+     "stem": [
+      "Look at the _____! They are hungry."
+     ],
+     "options": {
+      "A": "baby",
+      "B": "babys",
+      "C": "babies",
+      "D": "a baby"
+     },
+     "answer": "C",
+     "grammar_id": "3A-U4-2",
+     "level": "核心",
+     "explanation": "They are 说明是复数，baby 的复数是 babies。"
+    },
+    {
+     "no": 12,
+     "stem": [
+      "Four and four is _____."
+     ],
+     "options": {
+      "A": "eleven",
+      "B": "eight",
+      "C": "three",
+      "D": "six"
+     },
+     "answer": "B",
+     "grammar_id": "3A-U4-3",
+     "level": "核心",
+     "explanation": "4 + 4 = 8，eight。"
+    },
+    {
+     "no": 13,
+     "stem": [
+      "— Mum, _____ is my friend Sam.",
+      "— Nice to meet you, Sam."
+     ],
+     "options": {
+      "A": "what",
+      "B": "this",
+      "C": "who",
+      "D": "where"
+     },
+     "answer": "B",
+     "grammar_id": "3A-U5-1",
+     "level": "核心",
+     "explanation": "介绍别人用 This is…。"
+    },
+    {
+     "no": 14,
+     "stem": [
+      "— Who's this?",
+      "— _____ my grandma."
+     ],
+     "options": {
+      "A": "He's",
+      "B": "They're",
+      "C": "We're",
+      "D": "She's"
+     },
+     "answer": "D",
+     "grammar_id": "3A-U5-2",
+     "level": "核心",
+     "explanation": "grandma 是女性，用 She's 回答。"
+    },
+    {
+     "no": 15,
+     "stem": [
+      "He _____ my grandpa."
+     ],
+     "options": {
+      "A": "am",
+      "B": "are",
+      "C": "be",
+      "D": "is"
+     },
+     "answer": "D",
+     "grammar_id": "3A-U5-3",
+     "level": "核心(复现)",
+     "explanation": "主语 he 后的 be 动词用 is。"
+    },
+    {
+     "no": 16,
+     "stem": [
+      "— Where's the ball?",
+      "— _____"
+     ],
+     "options": {
+      "A": "It's a ball.",
+      "B": "It's blue.",
+      "C": "It's in the bathroom.",
+      "D": "Yes, it is."
+     },
+     "answer": "C",
+     "grammar_id": "3A-U6-1",
+     "level": "核心",
+     "explanation": "Where's…? 问位置，答 It's in…。"
+    },
+    {
+     "no": 17,
+     "stem": [
+      "Yoyo's ball is _____ the bed.（在床上）"
+     ],
+     "options": {
+      "A": "in",
+      "B": "under",
+      "C": "to",
+      "D": "on"
+     },
+     "answer": "D",
+     "grammar_id": "3A-U6-2",
+     "level": "核心",
+     "explanation": "“在……上面”用 on。"
+    },
+    {
+     "no": 18,
+     "stem": [
+      "Sam is _____ the living room.（在客厅里）"
+     ],
+     "options": {
+      "A": "on",
+      "B": "under",
+      "C": "in",
+      "D": "to"
+     },
+     "answer": "C",
+     "grammar_id": "3A-U6-2",
+     "level": "核心",
+     "explanation": "在房间里用 in。"
+    },
+    {
+     "no": 19,
+     "stem": [
+      "_____ at the picture!"
+     ],
+     "options": {
+      "A": "Look",
+      "B": "See",
+      "C": "Find",
+      "D": "Open"
+     },
+     "answer": "A",
+     "grammar_id": "3A-U2-5",
+     "level": "感知",
+     "explanation": "固定搭配 look at，表示“看……”。"
+    },
+    {
+     "no": 20,
+     "stem": [
+      "This is _____ ball.（汤姆的）"
+     ],
+     "options": {
+      "A": "Tom's",
+      "B": "Tom",
+      "C": "Toms",
+      "D": "Tom is"
+     },
+     "answer": "A",
+     "grammar_id": "3A-U6-3",
+     "level": "感知",
+     "explanation": "名词所有格 's 表示“……的”：Tom's ball。"
+    }
+   ]
+  },
+  {
+   "key": "3A-C5",
+   "title": "吉娜英语三年级上册语法综合测试题（五）",
+   "test_type": "comprehensive",
+   "book": "3A",
+   "scope": "3A-U6",
+   "unit_range": "Welcome + Unit 1–6",
+   "total_questions": 20,
+   "score_per_question": 5,
+   "full_score": 100,
+   "grammar_coverage": [
+    "3A-W-1",
+    "3A-U1-1",
+    "3A-U1-3",
+    "3A-U1-2",
+    "3A-U2-1",
+    "3A-U2-2",
+    "3A-U2-3",
+    "3A-U3-1",
+    "3A-U4-1",
+    "3A-U4-2",
+    "3A-U4-3",
+    "3A-U5-2",
+    "3A-U5-1",
+    "3A-U5-3",
+    "3A-U6-1",
+    "3A-U6-2",
+    "3A-U6-4",
+    "3A-U3-5"
+   ],
+   "grammar_coverage_names": {
+    "3A-W-1": "问候与道别",
+    "3A-U1-1": "人称代词主格 I / he / she / we + be 动词（am / is / are）",
+    "3A-U1-3": "用 be 动词表达年龄",
+    "3A-U1-2": "be 动词缩写形式",
+    "3A-U2-1": "特殊疑问句 What's this / that? 及回答 It's a / an + 名词",
+    "3A-U2-2": "不定冠词 a / an",
+    "3A-U2-3": "一般疑问句 Is it…? 及肯定/否定回答",
+    "3A-U3-1": "询问颜色 What colour is it? — It's + 颜色",
+    "3A-U4-1": "询问数量 How many + 可数名词复数? 及回答",
+    "3A-U4-2": "名词单数变复数（加 -s；baby→babies）",
+    "3A-U4-3": "基数词 1–12",
+    "3A-U5-2": "询问人物 Who is this / that?",
+    "3A-U5-1": "指示代词 this / that 介绍人物",
+    "3A-U5-3": "He is / She is + 家庭成员",
+    "3A-U6-1": "询问位置 Where is / Where's…? 及回答",
+    "3A-U6-2": "方位介词 in / on / under + the + 名词",
+    "3A-U6-4": "Where are…?（复数感知）/ 形容词作定语 the black cat",
+    "3A-U3-5": "名词复数感知（colours）/ So many…!"
+   },
+   "unit_distribution": {
+    "U1": {
+     "core": 4,
+     "perc": 0
+    },
+    "U2": {
+     "core": 3,
+     "perc": 0
+    },
+    "U3": {
+     "core": 2,
+     "perc": 1
+    },
+    "U4": {
+     "core": 3,
+     "perc": 0
+    },
+    "U5": {
+     "core": 3,
+     "perc": 0
+    },
+    "U6": {
+     "core": 3,
+     "perc": 1
+    }
+   },
+   "core_questions": 18,
+   "perception_questions": 2,
+   "answer_key": "ACBAADCBBDCDBCBDACAD",
+   "answer_distribution": {
+    "A": 5,
+    "B": 5,
+    "C": 5,
+    "D": 5
+   },
+   "unseen_words": 0,
+   "pdf_pages": 1,
+   "md": "md/3A-C5-吉娜英语三年级上册语法综合测试题（五）.md",
+   "pdf": "pdf/3A-C5-吉娜英语三年级上册语法综合测试题（五）.pdf",
+   "questions": [
+    {
+     "no": 1,
+     "stem": [
+      "— Hello! I'm Ms Smart.",
+      "— _____"
+     ],
+     "options": {
+      "A": "Hello, Ms Smart!",
+      "B": "Goodbye, Ms Smart!",
+      "C": "Thank you!",
+      "D": "Here you are!"
+     },
+     "answer": "A",
+     "grammar_id": "3A-W-1",
+     "level": "核心(交际用语)",
+     "explanation": "别人打招呼说 Hello!，也用 Hello! 回应。"
+    },
+    {
+     "no": 2,
+     "stem": [
+      "_____ are twins."
+     ],
+     "options": {
+      "A": "He",
+      "B": "She",
+      "C": "We",
+      "D": "I"
+     },
+     "answer": "C",
+     "grammar_id": "3A-U1-1",
+     "level": "核心",
+     "explanation": "be 动词是 are，twins 是复数，主语用 we。"
+    },
+    {
+     "no": 3,
+     "stem": [
+      "Amy and Sam _____ nine."
+     ],
+     "options": {
+      "A": "is",
+      "B": "are",
+      "C": "am",
+      "D": "be"
+     },
+     "answer": "B",
+     "grammar_id": "3A-U1-3",
+     "level": "核心",
+     "explanation": "两个人作主语，表达年龄用 are。"
+    },
+    {
+     "no": 4,
+     "stem": [
+      "I am Sam. = _____ Sam."
+     ],
+     "options": {
+      "A": "I'm",
+      "B": "I's",
+      "C": "I're",
+      "D": "I'am"
+     },
+     "answer": "A",
+     "grammar_id": "3A-U1-2",
+     "level": "核心",
+     "explanation": "I am 的缩写是 I'm。"
+    },
+    {
+     "no": 5,
+     "stem": [
+      "— _____ that?",
+      "— It's a bed."
+     ],
+     "options": {
+      "A": "What's",
+      "B": "Who's",
+      "C": "Where's",
+      "D": "How"
+     },
+     "answer": "A",
+     "grammar_id": "3A-U2-1",
+     "level": "核心",
+     "explanation": "答语是物品，问“那是什么”用 What's that?"
+    },
+    {
+     "no": 6,
+     "stem": [
+      "Look! _____ eraser and a pencil."
+     ],
+     "options": {
+      "A": "A",
+      "B": "Is",
+      "C": "It",
+      "D": "An"
+     },
+     "answer": "D",
+     "grammar_id": "3A-U2-2",
+     "level": "核心",
+     "explanation": "eraser 以元音音素开头，用 an。"
+    },
+    {
+     "no": 7,
+     "stem": [
+      "— Is it a cap?",
+      "— _____ It's a cap."
+     ],
+     "options": {
+      "A": "No, it isn't.",
+      "B": "Yes, I am.",
+      "C": "Yes, it is.",
+      "D": "No, it is."
+     },
+     "answer": "C",
+     "grammar_id": "3A-U2-3",
+     "level": "核心",
+     "explanation": "后面说它就是帽子，所以肯定回答 Yes, it is."
+    },
+    {
+     "no": 8,
+     "stem": [
+      "— What colour is the door?",
+      "— _____"
+     ],
+     "options": {
+      "A": "It's a door.",
+      "B": "It's green.",
+      "C": "It's in the room.",
+      "D": "Yes, it is."
+     },
+     "answer": "B",
+     "grammar_id": "3A-U3-1",
+     "level": "核心",
+     "explanation": "问颜色就答颜色：It's green."
+    },
+    {
+     "no": 9,
+     "stem": [
+      "— What colour is the cat?",
+      "— It's _____."
+     ],
+     "options": {
+      "A": "a black",
+      "B": "black",
+      "C": "an black",
+      "D": "cat"
+     },
+     "answer": "B",
+     "grammar_id": "3A-U3-1",
+     "level": "核心",
+     "explanation": "颜色词前不加 a / an：It's black."
+    },
+    {
+     "no": 10,
+     "stem": [
+      "— _____ pencils?",
+      "— Seven."
+     ],
+     "options": {
+      "A": "What colour",
+      "B": "What",
+      "C": "Where",
+      "D": "How many"
+     },
+     "answer": "D",
+     "grammar_id": "3A-U4-1",
+     "level": "核心",
+     "explanation": "答语是数量，问句用 How many。"
+    },
+    {
+     "no": 11,
+     "stem": [
+      "I have two _____."
+     ],
+     "options": {
+      "A": "egg",
+      "B": "an egg",
+      "C": "eggs",
+      "D": "a egg"
+     },
+     "answer": "C",
+     "grammar_id": "3A-U4-2",
+     "level": "核心",
+     "explanation": "two 后接复数 eggs。"
+    },
+    {
+     "no": 12,
+     "stem": [
+      "Twelve, eleven, _____, nine."
+     ],
+     "options": {
+      "A": "two",
+      "B": "one",
+      "C": "eight",
+      "D": "ten"
+     },
+     "answer": "D",
+     "grammar_id": "3A-U4-3",
+     "level": "核心",
+     "explanation": "从 12 倒数：12、11、10、9。"
+    },
+    {
+     "no": 13,
+     "stem": [
+      "— _____ is she?",
+      "— She's my sister."
+     ],
+     "options": {
+      "A": "What",
+      "B": "Who",
+      "C": "Where",
+      "D": "How"
+     },
+     "answer": "B",
+     "grammar_id": "3A-U5-2",
+     "level": "核心",
+     "explanation": "答语介绍的是人，问“她是谁”用 Who。"
+    },
+    {
+     "no": 14,
+     "stem": [
+      "— Who's this, Amy?",
+      "— _____ my dad."
+     ],
+     "options": {
+      "A": "This",
+      "B": "Is this",
+      "C": "This is",
+      "D": "What's"
+     },
+     "answer": "C",
+     "grammar_id": "3A-U5-1",
+     "level": "核心",
+     "explanation": "回答 Who's this? 用 This is my…。"
+    },
+    {
+     "no": 15,
+     "stem": [
+      "Look at my grandpa. _____ is happy."
+     ],
+     "options": {
+      "A": "She",
+      "B": "He",
+      "C": "We",
+      "D": "They"
+     },
+     "answer": "B",
+     "grammar_id": "3A-U5-3",
+     "level": "核心(复现)",
+     "explanation": "grandpa 是男性，用 he 指代。"
+    },
+    {
+     "no": 16,
+     "stem": [
+      "— _____ is my schoolbag?",
+      "— It's under the chair."
+     ],
+     "options": {
+      "A": "What",
+      "B": "Who",
+      "C": "How many",
+      "D": "Where"
+     },
+     "answer": "D",
+     "grammar_id": "3A-U6-1",
+     "level": "核心",
+     "explanation": "答语说的是位置，用 Where 提问。"
+    },
+    {
+     "no": 17,
+     "stem": [
+      "— Where's Mum?",
+      "— _____"
+     ],
+     "options": {
+      "A": "She's in the dining room.",
+      "B": "He's in the dining room.",
+      "C": "It's in the dining room.",
+      "D": "She's my mum."
+     },
+     "answer": "A",
+     "grammar_id": "3A-U6-1",
+     "level": "核心",
+     "explanation": "Mum 是女性，用 She's 回答，并说出位置。"
+    },
+    {
+     "no": 18,
+     "stem": [
+      "Lucky is _____ the box.（在盒子下面）"
+     ],
+     "options": {
+      "A": "in",
+      "B": "on",
+      "C": "under",
+      "D": "to"
+     },
+     "answer": "C",
+     "grammar_id": "3A-U6-2",
+     "level": "核心",
+     "explanation": "“在……下面”用 under。"
+    },
+    {
+     "no": 19,
+     "stem": [
+      "— Where _____ the balls?",
+      "— They're in the box."
+     ],
+     "options": {
+      "A": "are",
+      "B": "is",
+      "C": "am",
+      "D": "do"
+     },
+     "answer": "A",
+     "grammar_id": "3A-U6-4",
+     "level": "感知",
+     "explanation": "the balls 是复数，用 Where are…?"
+    },
+    {
+     "no": 20,
+     "stem": [
+      "Look! So many _____!"
+     ],
+     "options": {
+      "A": "balloon",
+      "B": "a balloon",
+      "C": "an balloon",
+      "D": "balloons"
+     },
+     "answer": "D",
+     "grammar_id": "3A-U3-5",
+     "level": "感知",
+     "explanation": "So many 后接名词复数 balloons。"
+    }
+   ]
+  }
+ ]
+}

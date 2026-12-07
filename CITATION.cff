@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "如使用本数据，请按下列信息署名。"
-title: "外研社三起（2024 新版）小学英语知识库"
+title: "小学到初中英语知识库（Primary-to-Junior English KB）"
 authors:
   - name: "吉娜教育 / Milo Ding"
-repository-code: "https://github.com/miloding/fltrp-primary-english-kb"
+repository-code: "https://github.com/miloding/primary-to-junior-english-kb"
 license: "CC-BY-NC-SA-4.0"
 date-released: "2026-12-07"
