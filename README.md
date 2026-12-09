@@ -6,6 +6,8 @@
 
 > **本仓库不含教材原文、课本扫描件、页图或原版音频。** 教材著作权归相应出版社所有，详见 [`NOTICE.md`](NOTICE.md)。
 
+> **配套语文资料**：小学一至六年级十二册的识字、写字、词语、纵向进阶、背诵索引与语文园地研究，见同一维护者的[小学语文识字与写字知识库](https://github.com/miloding/primary-chinese-kb)。
+
 ## 特色：小学 → 初中的语法衔接
 
 小学与初中的语法点放在同一套编号与「先修」关系里，可以回答：某个初中语法点要先学过小学哪几课？一个小学语法点后面在初中怎样加深？一个孩子学到某册某单元，下一句话里有没有他还没学过的词？
@@ -52,6 +54,12 @@ python3 junior/scripts/check_learned.py 8A-U1 "During the holiday, I went to the
 ## 署名方式
 
 > 吉娜教育 / Milo Ding：小学到初中英语知识库，https://github.com/miloding/primary-to-junior-english-kb
+
+## 相关知识库
+
+- **小学语文识字与写字知识库**：[https://github.com/miloding/primary-chinese-kb](https://github.com/miloding/primary-chinese-kb)
+  - 内容：十二册识字表、写字表和词语表，本课音义与推荐组词、纵向进阶、背诵索引及语文园地研究。
+  - 两个仓库由 **吉娜教育 / Milo Ding** 维护，分别提供英语与语文资料；使用时请同时查看各自的版本状态、质量说明和许可证。
 
 ## 维护者
 
